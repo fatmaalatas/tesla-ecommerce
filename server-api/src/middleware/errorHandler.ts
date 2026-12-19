@@ -1,16 +1,5 @@
 import { Request, Response, NextFunction } from 'express';
-
-/**
- * types/index.ts içindeki ApiResponse arayüzü ile uyumlu yerel tanım.
- * Dış klasör bağımlılığını minimize etmek için burada da tanımlanmıştır.
- */
-interface ApiResponse<T = unknown> {
-  success: boolean;
-  data?: T;
-  error?: string;
-  message?: string;
-  statusCode?: number;
-}
+import { ApiResponse } from '../types';
 
 /**
  * Özel Hata Arayüzü

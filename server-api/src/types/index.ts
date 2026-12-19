@@ -1,0 +1,215 @@
+// ==========================================
+// Tesla E-Ticaret Klonu - TypeScript Tipleri
+// ==========================================
+
+// 1. Product
+export interface ProductSpec {
+  name: string
+  value: string
+}
+
+export interface ProductOption {
+  name: string
+  values: string[]
+}
+
+export interface Product {
+  id: string
+  title: string
+  slug: string
+  description: string
+  price: number
+  originalPrice?: number
+  currency: string
+  images: string[]
+  categoryId: string
+  collectionId: string
+  inStock: boolean
+  stockCount: number
+  specs?: ProductSpec[]
+  options?: ProductOption[]
+  rating: number
+  reviewCount: number
+  tags: string[]
+  isNew?: boolean
+  isFeatured?: boolean
+  createdAt: string
+  updatedAt?: string
+}
+
+// 2. Category
+export interface Category {
+  id: string
+  name: string
+  slug: string
+  description: string
+  image: string
+  icon?: string
+  productCount: number
+  featured?: boolean
+}
+
+// 3. Collection
+export interface Collection {
+  id: string
+  name: string
+  slug: string
+  description: string
+  bannerImage: string
+  productCount: number
+  featured?: boolean
+}
+
+// 4. CartItem
+export interface CartItemOption {
+  name: string
+  value: string
+}
+
+export interface CartItem {
+  id: string
+  productId: string
+  product: Product
+  quantity: number
+  selectedOptions?: CartItemOption[]
+  price: number
+  total: number
+}
+
+// 5. Order
+export type OrderStatus = 'pending' | 'processing' | 'shipped' | 'delivered' | 'cancelled'
+export type PaymentStatus = 'pending' | 'paid' | 'failed' | 'refunded'
+export type PaymentMethod = 'credit_card' | 'apple_pay' | 'google_pay' | 'tesla_pay'
+
+export interface Order {
+  id: string
+  userId: string
+  orderNumber: string
+  items: CartItem[]
+  shippingAddress: Address
+  billingAddress: Address
+  status: OrderStatus
+  paymentStatus: PaymentStatus
+  paymentMethod: PaymentMethod
+  subtotal: number
+  tax: number
+  shippingCost: number
+  total: number
+  trackingNumber?: string
+  notes?: string
+  createdAt: string
+  updatedAt?: string
+}
+
+// 6. User
+export type UserRole = 'user' | 'admin'
+
+export interface User {
+  uid: string
+  email: string
+  displayName: string
+  photoURL?: string
+  phoneNumber?: string
+  role: UserRole
+  createdAt: string
+  updatedAt?: string
+}
+
+// 7. Address
+export interface Address {
+  id: string
+  userId: string
+  title: string
+  fullName: string
+  phone: string
+  addressLine1: string
+  addressLine2?: string
+  city: string
+  state: string
+  postalCode: string
+  country: string
+  isDefault: boolean
+}
+
+// 8. Review
+export interface Review {
+  id: string
+  productId: string
+  userId: string
+  userName: string
+  userAvatar?: string
+  rating: number
+  title: string
+  comment: string
+  verifiedPurchase: boolean
+  createdAt: string
+}
+
+// 9. Campaign
+export type DiscountType = 'percentage' | 'fixed'
+
+export interface Campaign {
+  id: string
+  title: string
+  slug: string
+  description: string
+  discountType: DiscountType
+  discountValue: number
+  code: string
+  minSpend?: number
+  startDate: string
+  endDate: string
+  isActive: boolean
+  bannerImage?: string
+}
+
+// 10. Banner
+export type BannerPosition = 'hero' | 'category' | 'promo'
+
+export interface Banner {
+  id: string
+  title: string
+  subtitle?: string
+  ctaText?: string
+  ctaLink?: string
+  imageUrl: string
+  mobileImageUrl?: string
+  position: BannerPosition
+  order: number
+  isActive: boolean
+}
+
+// 11. ApiResponse
+export interface ApiResponse<T = unknown> {
+  success: boolean
+  data?: T
+  error?: string
+  message?: string
+  statusCode?: number
+}
+
+// 12. PaginatedResponse
+export interface PaginatedResponse<T> {
+  items: T[]
+  total: number
+  page: number
+  limit: number
+  totalPages: number
+  hasNext: boolean
+  hasPrev: boolean
+}
+
+// Yardımcı Katalog Filtreleme ve Sıralama Tipleri
+export type ProductSortOption = 'price_asc' | 'price_desc' | 'rating' | 'newest' | 'popular'
+
+export interface CatalogFilterParams {
+  category?: string
+  collection?: string
+  minPrice?: number
+  maxPrice?: number
+  inStock?: boolean
+  sortBy?: ProductSortOption
+  page?: number
+  limit?: number
+  search?: string
+}
