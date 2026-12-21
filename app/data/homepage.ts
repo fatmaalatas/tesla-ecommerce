@@ -33,6 +33,7 @@ export interface HeroData {
 }
 
 export interface CarouselSlide {
+  tag?: string;
   subtitle?: string;
   title: string;
   image: string;
