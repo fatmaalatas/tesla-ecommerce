@@ -2,6 +2,8 @@ import express from 'express';
 import cors from 'cors';
 import dotenv from 'dotenv';
 import { errorHandler, notFoundHandler } from './middleware/errorHandler';
+import productRouter from './routes/products';
+import categoryRouter from './routes/categories';
 
 // .env dosyasını yükle (varsa)
 dotenv.config();
@@ -32,6 +34,10 @@ app.get('/api/health', (req, res) => {
     }
   });
 });
+
+// Rotaları Mount Etme
+app.use('/api/products', productRouter);
+app.use('/api/categories', categoryRouter);
 
 // 404 Yakalayıcı
 app.use(notFoundHandler);
