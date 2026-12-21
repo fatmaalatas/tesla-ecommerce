@@ -1,5 +1,5 @@
 <script setup lang="ts">
-import { ref, onMounted, onUnmounted } from 'vue'
+import { computed, ref, onMounted, onUnmounted } from 'vue'
 import type { CarouselSlide } from '~/data/homepage'
 
 const props = defineProps<{
@@ -8,10 +8,30 @@ const props = defineProps<{
 
 const currentIndex = ref(0)
 const failedImages = ref<Record<string, boolean>>({})
+const carouselRef = ref<HTMLElement | null>(null)
 
 const handleImageError = (image: string) => {
   failedImages.value[image] = true
 }
+
+const trackStyle = computed(() => {
+  const total = props.slides.length
+  const i = currentIndex.value
+
+  if (total <= 1 || i === 0) {
+    return { transform: 'translateX(var(--edge))' }
+  }
+
+  if (i === total - 1) {
+    return {
+      transform: `translateX(calc(100% - var(--card-w) - var(--edge) - ${i} * (var(--card-w) + var(--gap))))`
+    }
+  }
+
+  return {
+    transform: `translateX(calc((100% - var(--card-w)) / 2 - ${i} * (var(--card-w) + var(--gap))))`
+  }
+})
 
 const nextSlide = () => {
   if (currentIndex.value < props.slides.length - 1) {
@@ -41,6 +61,17 @@ const handleKeydown = (e: KeyboardEvent) => {
 
 onMounted(() => {
   window.addEventListener('keydown', handleKeydown)
+
+  // SSR sırasında 404 dönen görseller hydration öncesi hata verdiği için mevcut kırık img'leri yakala
+  const imgs = carouselRef.value?.querySelectorAll<HTMLImageElement>('img.carousel-image')
+  imgs?.forEach((img) => {
+    if (img.complete && img.naturalWidth === 0) {
+      const src = img.getAttribute('src')
+      if (src) {
+        failedImages.value[src] = true
+      }
+    }
+  })
 })
 
 onUnmounted(() => {
@@ -49,22 +80,12 @@ onUnmounted(() => {
 </script>
 
 <template>
-  <div class="card-carousel-wrapper">
-    <div
-      class="carousel-track-container"
-      :class="{
-        'align-left': currentIndex === 0,
-        'align-center': currentIndex > 0 && currentIndex < slides.length - 1,
-        'align-right': currentIndex === slides.length - 1
-      }"
-    >
-      <div
-        class="carousel-track"
-        :style="{ transform: `translateX(calc(-${currentIndex} * (68% + 24px)))` }"
-      >
-        <div
+  <div ref="carouselRef" class="card-carousel-wrapper">
+    <div class="carousel-track-container">
+      <div class="carousel-track" :style="trackStyle">
+        <article
           v-for="(slide, index) in slides"
-          :key="index"
+          :key="`${slide.title}-${index}`"
           class="carousel-card"
           :class="{ active: index === currentIndex }"
         >
@@ -79,12 +100,14 @@ onUnmounted(() => {
 
           <div class="card-overlay">
             <div v-if="slide.tag" class="card-tag">{{ slide.tag }}</div>
+
             <div class="card-bottom-content">
               <div class="title-subtitle-group">
                 <p v-if="slide.subtitle" class="card-subtitle">{{ slide.subtitle }}</p>
                 <RoadsterWordmark v-if="slide.useRoadsterWordmark" />
                 <h3 v-else class="card-title">{{ slide.title }}</h3>
               </div>
+
               <div class="card-cta-group">
                 <BaseButton variant="primary" :to="slide.primaryCta.href">
                   {{ slide.primaryCta.label }}
@@ -99,23 +122,25 @@ onUnmounted(() => {
               </div>
             </div>
           </div>
-        </div>
+        </article>
       </div>
     </div>
 
     <button
       v-if="currentIndex > 0"
+      type="button"
       class="carousel-arrow left-arrow"
+      aria-label="Önceki slayt"
       @click="prevSlide"
-      aria-label="Previous Slide"
     >
       <NavIcon name="chevron-left" :size="20" />
     </button>
     <button
       v-if="currentIndex < slides.length - 1"
+      type="button"
       class="carousel-arrow right-arrow"
+      aria-label="Sonraki slayt"
       @click="nextSlide"
-      aria-label="Next Slide"
     >
       <NavIcon name="chevron-right" :size="20" />
     </button>
@@ -124,10 +149,11 @@ onUnmounted(() => {
       <button
         v-for="(_, index) in slides"
         :key="index"
+        type="button"
         class="carousel-dot"
         :class="{ active: index === currentIndex }"
+        :aria-label="`${index + 1}. slayta git`"
         @click="goToSlide(index)"
-        :aria-label="`Go to slide ${index + 1}`"
       />
     </div>
   </div>
@@ -135,9 +161,12 @@ onUnmounted(() => {
 
 <style scoped>
 .card-carousel-wrapper {
+  --card-w: 68%;
+  --gap: 24px;
+  --edge: 48px;
   position: relative;
   width: 100%;
-  padding-bottom: 40px;
+  padding-bottom: 16px;
   overflow: hidden;
   box-sizing: border-box;
 }
@@ -148,24 +177,16 @@ onUnmounted(() => {
   box-sizing: border-box;
 }
 
-.carousel-track-container.align-left {
-  padding-left: 48px;
-}
-
-.carousel-track-container.align-right {
-  padding-right: 48px;
-}
-
 .carousel-track {
   display: flex;
-  gap: 24px;
-  transition: transform 0.4s cubic-bezier(0.25, 0.46, 0.45, 0.94);
+  gap: var(--gap);
+  transition: transform 0.45s cubic-bezier(0.25, 0.46, 0.45, 0.94);
   will-change: transform;
 }
 
 .carousel-card {
-  flex: 0 0 68%;
-  width: 68%;
+  flex: 0 0 var(--card-w);
+  width: var(--card-w);
   height: 540px;
   border-radius: 8px;
   overflow: hidden;
@@ -184,24 +205,20 @@ onUnmounted(() => {
 .carousel-fallback {
   width: 100%;
   height: 100%;
-  background: linear-gradient(135deg, #0a192f 0%, #1e3a8a 50%, #0f172a 100%);
+  background: linear-gradient(135deg, #1b2434 0%, #2b3a55 50%, #141820 100%);
 }
 
 .card-overlay {
   position: absolute;
-  top: 0;
-  left: 0;
-  width: 100%;
-  height: 100%;
+  inset: 0;
   display: flex;
   flex-direction: column;
-  justify-content: space-between;
-  padding: 48px;
+  padding: 28px 36px 36px;
   background: linear-gradient(
     180deg,
-    rgba(0, 0, 0, 0.2) 0%,
-    transparent 40%,
-    rgba(0, 0, 0, 0.6) 100%
+    rgba(0, 0, 0, 0.25) 0%,
+    transparent 42%,
+    rgba(0, 0, 0, 0.72) 100%
   );
   box-sizing: border-box;
   pointer-events: none;
@@ -212,46 +229,48 @@ onUnmounted(() => {
 }
 
 .card-tag {
-  font-size: 14px;
+  font-size: 16px;
   font-weight: 500;
   color: #ffffff;
-  background: rgba(0, 0, 0, 0.4);
-  padding: 6px 12px;
-  border-radius: 4px;
   align-self: flex-start;
-  backdrop-filter: blur(4px);
+  text-shadow: 0 1px 4px rgba(0, 0, 0, 0.35);
 }
 
 .card-bottom-content {
+  margin-top: auto;
   display: flex;
-  justify-content: space-between;
-  align-items: flex-end;
-  width: 100%;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 20px;
+  max-width: 580px;
 }
 
 .title-subtitle-group {
   display: flex;
   flex-direction: column;
-  gap: 8px;
+  gap: 6px;
 }
 
 .card-subtitle {
   font-size: 16px;
-  color: #B8B9BC;
+  font-weight: 500;
+  color: rgba(255, 255, 255, 0.9);
   margin: 0;
 }
 
 .card-title {
-  font-size: 44px;
-  font-weight: 500;
+  font-size: clamp(28px, 3vw, 42px);
+  font-weight: 600;
   color: #ffffff;
   margin: 0;
-  line-height: 1.1;
+  line-height: 1.12;
+  letter-spacing: -0.01em;
 }
 
 .card-cta-group {
   display: flex;
-  gap: 16px;
+  flex-wrap: wrap;
+  gap: 12px;
   align-items: center;
 }
 
@@ -261,10 +280,11 @@ onUnmounted(() => {
 
 .carousel-arrow {
   position: absolute;
-  top: calc(50% - 20px);
+  top: 251px;
   width: 38px;
   height: 38px;
   background: rgba(255, 255, 255, 0.88);
+  color: #171A20;
   border: none;
   border-radius: 4px;
   display: flex;
@@ -277,24 +297,24 @@ onUnmounted(() => {
 }
 
 .carousel-arrow:hover {
-  background: rgba(255, 255, 255, 1);
-  transform: scale(1.05);
+  background: #ffffff;
+  transform: scale(1.04);
 }
 
 .left-arrow {
-  left: 12px;
+  left: 16px;
 }
 
 .right-arrow {
-  right: 12px;
+  right: 16px;
 }
 
 .carousel-dots {
   display: flex;
   justify-content: center;
   align-items: center;
-  gap: 12px;
-  margin-top: 24px;
+  gap: 10px;
+  margin-top: 20px;
 }
 
 .carousel-dot {
@@ -304,7 +324,7 @@ onUnmounted(() => {
   border: none;
   background-color: #B8B9BC;
   cursor: pointer;
-  transition: background-color 0.3s ease, transform 0.2s ease;
+  transition: background-color 0.25s ease;
   padding: 0;
 }
 
@@ -313,40 +333,31 @@ onUnmounted(() => {
 }
 
 @media (max-width: 768px) {
-  .carousel-card {
-    height: 420px;
-    flex: 0 0 85%;
-    width: 85%;
+  .card-carousel-wrapper {
+    --card-w: 86%;
+    --gap: 16px;
+    --edge: 20px;
   }
 
-  .carousel-track-container.align-left,
-  .carousel-track-container.align-right {
-    padding-left: 24px;
-    padding-right: 24px;
+  .carousel-card {
+    height: 440px;
   }
 
   .card-overlay {
-    padding: 24px;
+    padding: 20px 22px 24px;
   }
 
-  .card-bottom-content {
-    flex-direction: column;
-    align-items: flex-start;
-    gap: 20px;
-  }
-
-  .card-title {
-    font-size: 32px;
+  .carousel-arrow {
+    top: 201px;
   }
 
   .card-cta-group {
     width: 100%;
-    flex-direction: column;
   }
 
   .card-cta-group :deep(.base-button) {
-    width: 100%;
-    min-width: unset;
+    flex: 1 1 140px;
+    min-width: 0;
   }
 }
 </style>

@@ -1,24 +1,37 @@
 <template>
-  <NuxtLink to="/" aria-label="Tesla Ana Sayfa" class="tesla-logo-link">
-    <svg class="tesla-logo" viewBox="0 0 342 35" xmlns="http://www.w3.org/2000/svg">
-      <path fill="currentColor" d="M0 .1a9.7 9.7 0 00-7 2.7l-25.2 25.3h-10.4V35h15.2V17.8L-14 4.8h11.2V.1H0zm-49.8 0a9.8 9.8 0 00-7 2.7l-25.2 25.3h-10.4V35h15.2V17.8l-15.6-13h11.2V.1h-10.4zm71.4 0c-4.2 0-7.7 1.2-10.5 3.5a13.3 13.3 0 00-4.6 10.5c0 4 1.5 7.4 4.6 10.3 2.8 2.8 6.3 4.2 10.5 4.2 4.2 0 7.7-1.4 10.5-4.2 3.1-2.9 4.6-6.3 4.6-10.3 0-4.1-1.5-7.5-4.6-10.5-2.8-2.3-6.3-3.5-10.5-3.5zm0 4.8c2.8 0 5 1 6.8 2.9 1.8 1.9 2.7 4.2 2.7 6.9 0 2.7-.9 5-2.7 6.9-1.8 1.9-4 2.9-6.8 2.9s-5-1-6.8-2.9c-1.8-1.9-2.7-4.2-2.7-6.9 0-2.7.9-5 2.7-6.9 1.8-1.9 4-2.9 6.8-2.9zm50.6-4.8c-4.2 0-7.7 1.2-10.5 3.5a13.3 13.3 0 00-4.6 10.5c0 4 1.5 7.4 4.6 10.3 2.8 2.8 6.3 4.2 10.5 4.2 4.2 0 7.7-1.4 10.5-4.2 3.1-2.9 4.6-6.3 4.6-10.3 0-4.1-1.5-7.5-4.6-10.5-2.8-2.3-6.3-3.5-10.5-3.5zm0 4.8c2.8 0 5 1 6.8 2.9 1.8 1.9 2.7 4.2 2.7 6.9 0 2.7-.9 5-2.7 6.9-1.8 1.9-4 2.9-6.8 2.9s-5-1-6.8-2.9c-1.8-1.9-2.7-4.2-2.7-6.9 0-2.7.9-5 2.7-6.9 1.8-1.9 4-2.9 6.8-2.9zm50.6-4.8c-3.6 0-6.6 1-9 3v-2.6h-14.4V35h15.2V17.8h8.2l8.2 17.2h16.2l-10-18.4c3.4-1.2 5.8-3.5 7.2-7 1.4-3.5.7-7.4-2.1-10.2-2.4-2.4-5.4-3.6-9.1-3.6zm-1.8 4.8c2.1 0 3.8.7 5.1 2s2 2.9 2 4.9c0 2-.7 3.6-2 4.9-1.3 1.3-3 2-5.1 2h-6.4V9.6h6.4zM242.4.1h-15.2V35h15.2V.1z"/>
+  <NuxtLink to="/" class="tesla-logo" aria-label="Tesla Ana Sayfa">
+    <svg
+      class="tesla-wordmark"
+      viewBox="0 0 168 18"
+      fill="none"
+      xmlns="http://www.w3.org/2000/svg"
+      aria-hidden="true"
+    >
+      <!-- T -->
+      <path d="M0 2H24L21.6 4.3H2.4L0 2ZM10.8 5.5H13.2V16H10.8V5.5Z" fill="currentColor" />
+      <!-- E -->
+      <path d="M38 2H60L58.2 4.2H39.8L38 2ZM39.5 7.9H58.5V10.1H39.5V7.9ZM38 13.8H60V16H38V13.8Z" fill="currentColor" />
+      <!-- S -->
+      <path d="M74 2H96L94.2 4.2H76.4V7.9H96V16H74L75.8 13.8H93.6V10.1H74V2Z" fill="currentColor" />
+      <!-- L -->
+      <path d="M110 2H112.4V13.8H132L130.2 16H110V2Z" fill="currentColor" />
+      <!-- A -->
+      <path d="M146 2H168L166.2 4.2H147.8L146 2ZM146 7.9H168V16H165.6V10.1H148.4V16H146V7.9Z" fill="currentColor" />
     </svg>
   </NuxtLink>
 </template>
 
-<script setup lang="ts">
-</script>
-
 <style scoped>
-.tesla-logo-link {
+.tesla-logo {
   display: inline-flex;
   align-items: center;
-  text-decoration: none;
   color: var(--color-ink, #171A20);
+  padding: 4px 0;
 }
 
-.tesla-logo {
-  height: 14px;
-  width: auto;
+.tesla-wordmark {
+  width: 120px;
+  height: auto;
+  display: block;
 }
 </style>

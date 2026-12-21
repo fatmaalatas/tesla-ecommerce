@@ -1,23 +1,33 @@
 <script setup lang="ts">
-import { ref } from 'vue'
+import { onMounted, ref } from 'vue'
 import type { HeroData } from '~/data/homepage'
 
 defineProps<{
   data: HeroData
 }>()
 
-const imageError = ref(false)
+const imageError = ref<boolean>(false)
+const heroImgRef = ref<HTMLImageElement | null>(null)
+
+onMounted(() => {
+  const img = heroImgRef.value
+  if (img && img.complete && img.naturalWidth === 0) {
+    imageError.value = true
+  }
+})
 </script>
 
 <template>
-  <div class="hero-banner">
+  <section class="hero-banner">
     <img
-      v-show="!imageError"
+      v-if="!imageError"
+      ref="heroImgRef"
       :src="data.image"
       :alt="data.title"
       class="hero-image"
       @error="imageError = true"
     />
+    <div class="hero-scrim" aria-hidden="true" />
     <div class="hero-content">
       <h1 class="hero-title">{{ data.title }}</h1>
       <div class="cta-group">
@@ -33,7 +43,7 @@ const imageError = ref(false)
         </BaseButton>
       </div>
     </div>
-  </div>
+  </section>
 </template>
 
 <style scoped>
@@ -44,76 +54,83 @@ const imageError = ref(false)
   max-height: 760px;
   position: relative;
   overflow: hidden;
-  background: linear-gradient(135deg, #0a192f 0%, #1e3a8a 50%, #0f172a 100%);
+  background: linear-gradient(180deg, #3c6ea8 0%, #1d3557 55%, #111827 100%);
 }
 
 .hero-image {
   position: absolute;
-  top: 0;
-  left: 0;
+  inset: 0;
   width: 100%;
   height: 100%;
   object-fit: cover;
+  object-position: center;
   z-index: 1;
 }
 
-.hero-content {
+.hero-scrim {
   position: absolute;
-  top: 0;
-  left: 0;
-  width: 100%;
-  height: 100%;
-  display: flex;
-  flex-direction: column;
-  align-items: center;
-  justify-content: space-between;
-  padding-top: 52px;
-  padding-bottom: 48px;
-  box-sizing: border-box;
+  inset: 0;
   z-index: 2;
+  background: linear-gradient(
+    180deg,
+    rgba(0, 0, 0, 0.28) 0%,
+    rgba(0, 0, 0, 0.08) 38%,
+    rgba(0, 0, 0, 0.12) 100%
+  );
   pointer-events: none;
 }
 
-.hero-content > * {
-  pointer-events: auto;
+.hero-content {
+  position: relative;
+  z-index: 3;
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: flex-start;
+  gap: 20px;
+  padding: 52px 24px 0;
+  box-sizing: border-box;
 }
 
 .hero-title {
-  font-size: 54px;
+  font-size: clamp(38px, 4.5vw, 56px);
   font-weight: 500;
   color: #ffffff;
   text-align: center;
-  text-shadow: 0 2px 4px rgba(0, 0, 0, 0.3);
+  letter-spacing: -0.02em;
+  line-height: 1.1;
+  text-shadow: 0 2px 10px rgba(0, 0, 0, 0.25);
   margin: 0;
-  padding: 0 24px;
 }
 
 .cta-group {
   display: flex;
-  gap: 24px;
+  gap: 16px;
   justify-content: center;
   align-items: center;
-  width: 100%;
-  padding: 0 24px;
+  flex-wrap: wrap;
 }
 
 .cta-group :deep(.base-button) {
   min-width: 200px;
 }
 
-@media (max-width: 768px) {
-  .hero-title {
-    font-size: 36px;
+@media (max-width: 640px) {
+  .hero-content {
+    padding-top: 36px;
   }
-  
+
   .cta-group {
+    width: 100%;
     flex-direction: column;
-    gap: 16px;
+    gap: 12px;
   }
 
   .cta-group :deep(.base-button) {
     width: 100%;
-    min-width: unset;
+    max-width: 320px;
+    min-width: 0;
   }
 }
 </style>
