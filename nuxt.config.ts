@@ -54,4 +54,4 @@ export default defineNuxtConfig({
     '/auth/**': { ssr: false },
     '/account/**': { ssr: false }
   }
-})
+})/
