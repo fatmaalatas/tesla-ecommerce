@@ -109,7 +109,7 @@ onUnmounted(() => {
       @click="prevSlide"
       aria-label="Previous Slide"
     >
-      <NavIcon name="chevron-left" size="20" />
+      <NavIcon name="chevron-left" :size="20" />
     </button>
     <button
       v-if="currentIndex < slides.length - 1"
@@ -117,7 +117,7 @@ onUnmounted(() => {
       @click="nextSlide"
       aria-label="Next Slide"
     >
-      <NavIcon name="chevron-right" size="20" />
+      <NavIcon name="chevron-right" :size="20" />
     </button>
 
     <div class="carousel-dots">
