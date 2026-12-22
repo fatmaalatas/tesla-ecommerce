@@ -71,18 +71,18 @@ function shiftColor(step: number): void {
 <style scoped>
 .designer { display: grid; grid-template-columns: minmax(0, 1fr) 400px; gap: 48px; padding: 0 48px 56px; }
 .view { position: sticky; top: var(--nav-height); align-self: start; height: calc(100svh - var(--nav-height) - 84px); min-height: 380px; display: flex; flex-direction: column; justify-content: center; gap: 40px; }
-.car { width: 100%; flex: 0 1 auto; min-height: 0; aspect-ratio: 16 / 10; border-radius: var(--radius); overflow: hidden; }
+.car { width: 100%; flex: 0 1 auto; min-height: 0; aspect-ratio: 15 / 8; }
 .pager { display: flex; justify-content: center; align-items: center; gap: 14px; } .pager button { width: 38px; height: 38px; display: grid; place-items: center; border: 0; border-radius: var(--radius-sm); background: var(--color-surface); }
-.dots { display: flex; gap: 8px; } .dots i { width: 9px; height: 9px; border-radius: 50%; background: #b8b9bc; } .dots .on { background: var(--color-ink); }
-.options { padding-top: 32px; display: grid; gap: 32px; } .options h1, .lead { text-align: center; } .lead { margin-top: -24px; color: var(--color-text-secondary); }
+.dots { display: flex; gap: 8px; } .dots i { width: 8px; height: 8px; border-radius: 50%; background: #b8b9bc; } .dots .on { background: var(--color-ink); }
+.options { padding-top: 32px; display: grid; gap: 32px; } .options h1, .lead { text-align: center; } .lead { margin-top: -28px; color: var(--color-muted); }
 .box { display: grid; gap: 12px; padding: 24px; border-radius: var(--radius); background: var(--color-surface); } .box :deep(.base-radio) { background: #fff; }
-dl { display: grid; grid-template-columns: repeat(3, 1fr); gap: 8px; margin-bottom: 8px; } dl div { display: grid; align-content: start; } dd { font-size: 17px; font-weight: 600; } dt { font-size: 12px; color: var(--color-muted); }
-.options section { display: grid; gap: 12px; } h2 { font-size: 22px; font-weight: 600; text-align: center; }
+dl { display: grid; grid-template-columns: repeat(3, 1fr); gap: 8px; margin-bottom: 8px; } dl div { display: grid; align-content: start; } dd { font-size: 20px; letter-spacing: -0.02em; font-weight: 500; } dt { font-size: 12px; color: var(--color-muted); }
+.options section { display: grid; gap: 12px; } h2 { font-size: 28px; letter-spacing: -0.02em; font-weight: 500; text-align: center; }
 .row { display: flex; justify-content: space-between; gap: 12px; font-size: 14px; font-weight: 500; } b { font-weight: 500; color: var(--color-muted); }
 .compare { display: flex; justify-content: space-between; align-items: center; padding: 14px 16px; border-radius: var(--radius); background: #fff; color: inherit; text-decoration: none; font-size: 14px; font-weight: 500; }
 .swatches { display: flex; justify-content: center; gap: 14px; } .picked { text-align: center; font-size: 14px; font-weight: 500; }
-.summary { position: sticky; bottom: 0; z-index: 40; display: flex; align-items: center; gap: 32px; padding: 14px 48px; background: #fff; box-shadow: 0 -4px 16px rgb(0 0 0 / 0.09); }
-.chosen { margin-right: auto; min-width: 0; } .summary strong { display: block; font-size: 18px; font-weight: 600; } .summary span { font-size: 12px; color: var(--color-muted); }
+.summary { position: sticky; bottom: 0; z-index: 40; display: flex; align-items: center; gap: 32px; padding: 14px 48px; background: #fff; box-shadow: 0 -2px 8px rgb(0 0 0 / 0.1); }
+.chosen { margin-right: auto; min-width: 0; } .summary strong { display: block; font-size: 18px; font-weight: 500; } .summary span { font-size: 12px; color: var(--color-muted); }
 @media (max-width: 960px) { .designer { grid-template-columns: minmax(0, 1fr); gap: 0; padding: 0 20px 40px; } .view { position: static; height: auto; min-height: 0; gap: 20px; padding: 28px 0 0; } .summary { padding: 12px 20px; gap: 16px; } .chosen span { display: none; } }
 @media (max-width: 480px) { .chosen { display: none; } .total { margin-right: auto; } }
 </style>

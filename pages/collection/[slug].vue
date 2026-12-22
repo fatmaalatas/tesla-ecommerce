@@ -21,7 +21,7 @@ const { data, status, error, refresh, query, update, clear } = await useProducts
 
 <template>
   <div class="container">
-    <BreadcrumbNav :items="[{ label: 'Mağaza', to: '/shop' }, { label: 'Seriler', to: '/collection' }, { label: item?.name ?? 'Seri' }]" />
+    <BreadcrumbNav :items="[{ label: 'Shop', to: '/shop' }, { label: 'Seriler', to: '/collection' }, { label: item?.name ?? 'Seri' }]" />
     <div v-if="item" class="cover" :style="{ backgroundImage: `url(${item.bannerImage})` }" />
     <h1 class="page-title">{{ item?.name ?? 'Seri' }}</h1>
     <p class="page-lead">{{ item?.description }}</p>

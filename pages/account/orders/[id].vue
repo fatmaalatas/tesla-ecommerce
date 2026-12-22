@@ -19,5 +19,5 @@ const order = computed(() => account.orders.find(o => o.id === id))
 </template>
 
 <style scoped>
-li { display: grid; grid-template-columns: 80px 1fr auto; gap: 16px; align-items: center; padding: 10px 0; } .thumb { aspect-ratio: 4 / 3; border-radius: 8px; overflow: hidden; } .two { display: grid; grid-template-columns: 1fr 1fr; gap: 16px; } h2 { font-size: 16px; margin-bottom: 10px; } a { color: inherit; font-weight: 600; } @media (max-width: 700px) { .two { grid-template-columns: 1fr; } }
+li { display: grid; grid-template-columns: 80px 1fr auto; gap: 16px; align-items: center; padding: 10px 0; } .thumb { aspect-ratio: 4 / 3; border-radius: 8px; overflow: hidden; } .two { display: grid; grid-template-columns: 1fr 1fr; gap: 16px; } h2 { font-size: 16px; margin-bottom: 10px; } a { color: inherit; font-weight: 500; } @media (max-width: 700px) { .two { grid-template-columns: 1fr; } }
 </style>

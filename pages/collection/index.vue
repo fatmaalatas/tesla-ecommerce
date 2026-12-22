@@ -15,5 +15,5 @@ const { data, status, error, refresh } = await useAsyncData('collections', () =>
 </template>
 
 <style scoped>
-.cards { display: grid; grid-template-columns: repeat(auto-fill, minmax(280px, 1fr)); gap: 24px; margin-top: 28px; } a { color: inherit; text-decoration: none; } img { height: 160px; border-radius: var(--radius); } h2 { font-size: 18px; margin-top: 10px; } p { color: var(--color-muted); font-size: 14px; }
+.cards { display: grid; grid-template-columns: repeat(auto-fill, minmax(280px, 1fr)); gap: 24px; margin-top: 28px; } a { color: inherit; text-decoration: none; } .cards img { height: auto; aspect-ratio: 14 / 9; border-radius: var(--radius); } h2 { font-size: 20px; margin-top: 10px; } p { color: var(--color-muted); font-size: 14px; }
 </style>

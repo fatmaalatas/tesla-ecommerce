@@ -32,7 +32,7 @@ useSeoMeta({
     <ErrorState v-if="error" @retry="refresh()" />
     <BaseSpinner v-else-if="!data" />
     <template v-else>
-      <BreadcrumbNav :items="[{ label: 'Mağaza', to: '/shop' }, { label: catalog.categoryName(data.product.categoryId), to: `/category/${data.product.categoryId}` }, { label: data.product.title }]" />
+      <BreadcrumbNav :items="[{ label: 'Shop', to: '/shop' }, { label: catalog.categoryName(data.product.categoryId), to: `/category/${data.product.categoryId}` }, { label: data.product.title }]" />
       <div class="product">
         <ProductGallery :images="data.product.images" :title="data.product.title" :selected="image" />
         <div class="stack info">

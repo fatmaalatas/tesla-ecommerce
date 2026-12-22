@@ -137,14 +137,14 @@ function restart(): void {
 .drive { max-width: 1120px; margin: 0 auto; padding: 48px 24px 72px; }
 header { text-align: center; } header p { max-width: 620px; margin: 10px auto 0; color: var(--color-text-secondary); font-size: 15px; }
 .photo { height: clamp(220px, 40vw, 440px); margin-top: 36px; overflow: hidden; border-radius: var(--radius); } .photo img { object-position: center 78%; }
-section { margin-top: 48px; } h2 { font-size: 26px; font-weight: 600; margin-bottom: 16px; } h3 { font-size: 16px; font-weight: 600; margin: 28px 0 12px; } .hint { margin: -8px 0 16px; color: var(--color-muted); font-size: 14px; }
+section { margin-top: 48px; } h2 { font-size: 26px; font-weight: 500; margin-bottom: 16px; } h3 { font-size: 16px; font-weight: 500; margin: 28px 0 12px; } .hint { margin: -8px 0 16px; color: var(--color-muted); font-size: 14px; }
 .pills { display: flex; flex-wrap: wrap; gap: 10px; }
 .pills button { padding: 11px 20px; border: 1px solid var(--color-border); border-radius: var(--radius-sm); background: #fff; font-size: 14px; font-weight: 500; } .pills button:hover:not(:disabled) { border-color: var(--color-ink); }
 .pills [aria-pressed='true'] { border-color: var(--color-ink); box-shadow: inset 0 0 0 1px var(--color-ink); } .pills :disabled { color: #a3a5a8; background: var(--color-surface); text-decoration: line-through; }
 .dates button { min-width: 78px; padding: 9px 12px; } .dates small { display: block; color: var(--color-muted); font-weight: 400; }
 .where { display: grid; grid-template-columns: 340px minmax(0, 1fr); gap: 20px; } .stores { display: grid; gap: 10px; align-content: start; }
 .steps ol { list-style: none; display: grid; grid-template-columns: repeat(3, 1fr); gap: 24px; } .steps li { font-size: 14px; color: var(--color-text-secondary); } .steps strong { display: block; font-size: 17px; color: var(--color-ink); margin-bottom: 4px; }
-.summary { position: sticky; bottom: 0; z-index: 40; display: flex; justify-content: space-between; align-items: center; gap: 20px; padding: 14px clamp(20px, 3.6vw, 48px); background: #fff; box-shadow: 0 -4px 16px rgb(0 0 0 / 0.09); } .summary strong { display: block; font-size: 18px; font-weight: 600; } .summary span { font-size: 13px; color: var(--color-muted); }
-.done { display: grid; justify-items: center; gap: 16px; text-align: center; } .done > svg { color: var(--color-accent); } dl { width: min(480px, 100%); } dl div { display: flex; justify-content: space-between; gap: 20px; padding: 12px 0; border-bottom: 1px solid var(--color-divider); } dt { color: var(--color-muted); } dd { font-weight: 600; text-align: right; }
+.summary { position: sticky; bottom: 0; z-index: 40; display: flex; justify-content: space-between; align-items: center; gap: 20px; padding: 14px clamp(20px, 3.6vw, 48px); background: #fff; box-shadow: 0 -4px 16px rgb(0 0 0 / 0.09); } .summary strong { display: block; font-size: 18px; font-weight: 500; } .summary span { font-size: 13px; color: var(--color-muted); }
+.done { display: grid; justify-items: center; gap: 16px; text-align: center; } .done > svg { color: var(--color-accent); } dl { width: min(480px, 100%); } dl div { display: flex; justify-content: space-between; gap: 20px; padding: 12px 0; border-bottom: 1px solid var(--color-divider); } dt { color: var(--color-muted); } dd { font-weight: 500; text-align: right; }
 @media (max-width: 860px) { .where, .steps ol { grid-template-columns: minmax(0, 1fr); } .where > :last-child { height: 380px; } }
 </style>
