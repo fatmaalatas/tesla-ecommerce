@@ -54,7 +54,6 @@
  },
  {
   "files": [
-   "carousel-megapack.webp",
    "scenes/megapack.webp"
   ],
   "title": "Unsplash fotoğrafı",
@@ -2539,5 +2538,91 @@
   "url": "https://www.pexels.com/photo/28851165/",
   "license": "Pexels Lisansı",
   "licenseUrl": "https://www.pexels.com/license/"
+ },
+ {
+  "files": [
+   "stories/megapack-crew.webp",
+   "stories/megapack-crew-mobile.webp"
+  ],
+  "title": "Pexels fotoğrafı",
+  "author": "Harrun Muhammad",
+  "url": "https://www.pexels.com/photo/37198881/",
+  "license": "Pexels Lisansı",
+  "licenseUrl": "https://www.pexels.com/license/"
+ },
+ {
+  "files": [
+   "stories/megapack-desert.webp"
+  ],
+  "title": "Pexels fotoğrafı; batarya üniteleri proje için çizildi",
+  "author": "K",
+  "url": "https://www.pexels.com/photo/9229394/",
+  "license": "Pexels Lisansı",
+  "licenseUrl": "https://www.pexels.com/license/"
+ },
+ {
+  "files": [
+   "stories/megapack-field.webp"
+  ],
+  "title": "Pexels fotoğrafı; batarya üniteleri proje için çizildi",
+  "author": "K",
+  "url": "https://www.pexels.com/photo/9229396/",
+  "license": "Pexels Lisansı",
+  "licenseUrl": "https://www.pexels.com/license/"
+ },
+ {
+  "files": [
+   "stories/megapack-meadow.webp"
+  ],
+  "title": "Pexels fotoğrafı; batarya üniteleri proje için çizildi",
+  "author": "Anonim Zero",
+  "url": "https://www.pexels.com/photo/16659262/",
+  "license": "Pexels Lisansı",
+  "licenseUrl": "https://www.pexels.com/license/"
+ },
+ {
+  "files": [
+   "stories/megapack-build.webp"
+  ],
+  "title": "Pexels fotoğrafı; batarya üniteleri proje için çizildi",
+  "author": "Brett Jordan",
+  "url": "https://www.pexels.com/photo/13134998/",
+  "license": "Pexels Lisansı",
+  "licenseUrl": "https://www.pexels.com/license/"
+ },
+ {
+  "files": [
+   "stories/megapack-factory.webp"
+  ],
+  "title": "Pexels fotoğrafı",
+  "author": "Kindel Media",
+  "url": "https://www.pexels.com/photo/8486921/",
+  "license": "Pexels Lisansı",
+  "licenseUrl": "https://www.pexels.com/license/"
+ },
+ {
+  "files": [
+   "stories/megapack-service.webp"
+  ],
+  "title": "Pexels fotoğrafı",
+  "author": "ThisIsEngineering",
+  "url": "https://www.pexels.com/photo/19895917/",
+  "license": "Pexels Lisansı",
+  "licenseUrl": "https://www.pexels.com/license/"
+ },
+ {
+  "files": [
+   "stories/megapack-close.webp",
+   "stories/megapack-block.webp",
+   "stories/megapack-rows.webp",
+   "stories/megapack-software.webp",
+   "stories/megapack-unit.webp",
+   "stories/powerwall-unit.webp"
+  ],
+  "title": "Batarya üniteleri ve yazılım ekranı (proje için üç boyutlu çizildi)",
+  "author": "Proje çizimi",
+  "url": "https://threejs.org/",
+  "license": "Proje çizimi",
+  "licenseUrl": "https://github.com/fatmaalatas/tesla-ecommerce"
  }
 ]
