@@ -46,6 +46,7 @@ Kaynak: Web Programlama – Dönem Projesi Gereksinim Belgesi.
 - [x] **M. Nuxt 3:** sürüm ve klasör yapısı gereksinim belgesine uyduruldu
 - [x] **N. Randevular:** test sürüşü randevuları Firestore'a kaydediliyor, hesapta listeleniyor ve iptal edilebiliyor
 - [x] **O. Tasarım uyumu:** yazı tipi, renk, düğme, menü, hero, karusel ve model sayfaları Tesla'nın Türkiye sitesinden alınan ölçülere uyduruldu
+- [x] **P. Bölüm bölüm eşleştirme:** Powerwall, Megapack, araç, evde şarj, kategori ve ürün sayfaları Tesla'daki karşılıklarının bölüm sırasına ve ölçülerine göre yeniden kuruldu
 
 ## 3. Öğrencinin yapması gerekenler
 
