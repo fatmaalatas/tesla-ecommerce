@@ -27,8 +27,8 @@ export const navGroups: NavGroup[] = [
   {
     id: 'enerji', name: 'Enerji',
     cards: [
-      { label: 'Powerwall', image: '/images/vehicles/powerwall.webp', links: [{ label: 'İncele', href: '/models/powerwall' }] },
-      { label: 'Megapack', image: '/images/vehicles/megapack.webp', links: [{ label: 'İncele', href: '/models/megapack' }] }
+      { label: 'Powerwall', image: '/images/stories/powerwall-unit.webp', links: [{ label: 'İncele', href: '/models/powerwall' }] },
+      { label: 'Megapack', image: '/images/stories/megapack-unit.webp', links: [{ label: 'İncele', href: '/models/megapack' }] }
     ],
     links: [
       { label: 'Powerwall', href: '/models/powerwall' }, { label: 'Megapack', href: '/models/megapack' },
@@ -80,7 +80,7 @@ export const vehicleSlides: CarouselSlide[] = [
 
 export const energySlides: CarouselSlide[] = [
   { title: 'Powerwall', subtitle: 'Şebeke susar, eviniz çalışır', image: '/images/carousel-powerwall.webp', primaryCta: { label: 'İncele', href: '/models/powerwall' } },
-  { title: 'Megapack', subtitle: 'Santral ölçeğinde depolama', image: '/images/carousel-megapack.webp', primaryCta: { label: 'İncele', href: '/models/megapack' } }
+  { title: 'Megapack', subtitle: 'Santral ölçeğinde depolama', image: '/images/stories/megapack-field.webp', primaryCta: { label: 'İncele', href: '/models/megapack' } }
 ]
 
 export const promoCards = [

@@ -172,27 +172,49 @@ export const modelStories: Record<string, ModelStory> = {
     closing: { title: 'Evinize Güç Verin', text: 'Ev bataryasını sepete ekleyin, kurulum için sizi arayalım.' }
   },
   'megapack': {
-    theme: 'light', subtitle: 'Büyük Ölçekte Enerji Depolama',
-    heroImages: [{ src: '/images/scenes/megapack.webp', focus: 'center bottom' }, { src: img('solar-valley') }],
+    theme: 'light', brochure: true, tallHero: true, subtitle: 'Santral Ölçeğinde Enerji Depolama',
+    actions: { primary: { label: 'Güncellemeleri Al', href: '#guncellemeler' }, secondary: { label: 'Ek Bilgi', href: '#sebeke' } },
+    heroImages: [{ src: img('megapack-crew'), mobile: img('megapack-crew-mobile'), focus: 'center top' }],
     blocks: [
-      { type: 'stats', items: [{ value: '3,9', unit: 'MWh', label: 'Ünite Başına Enerji' }, { value: '1,9', unit: 'MW', label: 'Ünite Başına Güç' }, { value: '20', unit: 'yıl', label: 'Hedeflenen Ömür' }] },
-      { type: 'media', title: 'Güneş Batınca da Çalışan Santral', text: 'Rüzgâr ve güneş her saat aynı üretmez. Megapack fazlasını saklar, şehir ihtiyaç duyduğunda geri verir.', image: img('solar-valley') },
-      { type: 'media', title: 'Fabrikadan Hazır Gelir', text: 'Batarya, güç elektroniği ve soğutma tek kasanın içinde. Sahada yalnızca yerine konur ve bağlanır.', image: '/images/vehicles/megapack.webp', items: [
-        { title: 'Kolay Kurulum', text: 'Tek parça taban ve hazır bağlantılar, saha işini haftalardan günlere indirir.' },
-        { title: 'Güvenli Çalışma', text: 'Her modül ayrı izlenir, sıcaklık ve gerilim sürekli denetlenir.' },
-        { title: 'Uzun Ömür', text: 'Uzaktan gelen güncellemeler ve bakım planı, performansı yıllarca korur.' }
+      { type: 'stats', items: [{ value: '>77', unit: 'GWh', label: 'Dünyada Devrede' }, { value: '99,3', unit: '%', label: 'Çalışır Durumda Kalma¹' }, { value: '', icon: 'globe', label: 'Sahada Kanıtlandı' }] },
+      { type: 'media', id: 'sebeke', shape: 'strip', title: 'Temiz Enerjiyle Çalışan Sağlam Bir Şebeke', text: 'Güneş geceleri doğmaz, rüzgâr her saat esmez. Megapack bol olduğu saatte üretilen elektriği saklar, talep yükseldiğinde şebekeye geri verir. Böylece yedekte bekleyen fosil yakıtlı santrallere daha az iş düşer ve kesinti riski azalır.', image: img('megapack-desert'), alt: 'Çölde güneş panellerinin yanında sıralanmış batarya üniteleri' },
+      { type: 'media', shape: 'strip', title: 'Endüstriyel Depolamanın Yeni Hâli', text: 'Batarya, güç elektroniği ve soğutma tek kasada birleşir. Birkaç üniteyle başlayan kurulum, aynı parçalarla dev bir santrale büyüyebilir.', image: img('megapack-close'), alt: 'Beyaz batarya ünitelerinin yakından görünümü', items: [
+        { title: 'Kolay Kurulum', text: 'Üniteler fabrikadan bağlantıları yapılmış olarak çıkar. Sahada yerine konur, kablosu takılır ve çalışmaya hazır olur. Montaj ve devreye alma boyunca teknik ekip yanınızdadır.' },
+        { title: 'Güvenli Çalışma', text: 'Hücre sıcaklığı ve gerilim her an izlenir. Bir modülde sorun çıkarsa sistem onu ayırır, kalanlar çalışmayı sürdürür. Tasarım, yangının yayılmasını önlemeye göre yapılmıştır.' },
+        { title: 'Uzun Süreli Performans', text: '25 yıla varan garanti seçeneği, kapasitenin yıllar boyunca korunmasını güvenceye alır. Uzaktan izleme ve güncellemeler, sistemi ilk günkü gibi tutar.' }
       ] },
-      { type: 'media', title: 'Şebekenin Her Noktasında', text: 'Bir işletmenin çatısından bölgesel santrallere kadar ölçeklenir.', image: img('substation'), items: [
-        { title: 'Şebeke', text: 'Frekansı dengeler, ani talep artışını karşılar.' },
-        { title: 'Yenilenebilir', text: 'Güneş ve rüzgâr santrallerinin üretimini düzenler.' },
-        { title: 'Veri Merkezi', text: 'Kesintisiz güç isteyen sunucuları besler.' },
-        { title: 'Sanayi', text: 'Pahalı saatlerdeki tüketimi bataryaya kaydırır.' }
+      { type: 'media', shape: 'half', title: 'Megablock: Hazır Birleşmiş Megapack', text: 'Megablock, birden çok Megapack ünitesini trafosu ve kumanda donanımıyla tek pakette toplar. Sahadaki bağlantı sayısı azalır, santral daha kısa sürede tamamlanır.', image: img('megapack-block'), alt: 'Çakıl zeminde yan yana duran batarya blokları', items: [
+        { title: 'Zamanında Teslimat', text: 'Hücreler birden çok tedarikçiden gelir. Bir kaynaktaki gecikme projenizi durdurmaz.' },
+        { title: 'Hızlı Bağlantı', text: '1 GWh büyüklüğündeki kurulum, 20 iş gününde devreye alınabilecek şekilde planlanır.' },
+        { title: 'Yüksek Güç', text: 'Tek blok 9,4 MWh enerji saklar ve iki saat boyunca 4,7 MW verir.' },
+        { title: 'Verimli Depolama', text: 'Saklanan enerjinin yaklaşık %91’i geri alınır. Sistem 25 yıllık kullanım için tasarlanır.' }
       ] },
-      { type: 'split', title: 'Bataryanın İçinde', text: 'Hücreler modüllere, modüller tek bir sisteme dönüşür. Her katman ayrı ayrı korunur.', image: img('battery-cells') },
-      { type: 'split', title: 'Sunucular Durmasın', text: 'Saniyeler içinde devreye giren depolama, jeneratör beklemeyi gereksiz kılar.', image: img('data-center'), reverse: true },
-      { type: 'media', title: 'Çölden Şehre', text: 'Gündüz üretilen enerji, akşam binlerce evin ışığını yakar.', image: img('solar-desert') }
+      { type: 'media', shape: 'full', layout: 'rail', title: 'Her İhtiyaca Göre Güç', text: 'Kurulumun büyüklüğünü siz belirlersiniz. Aynı ünite, tek bir fabrikanın bahçesinde de bölgesel bir santralde de çalışır.', image: img('megapack-field'), alt: 'Dağların önünde geniş bir batarya santrali', items: [
+        { title: 'Tek Başına Santral', text: 'Şebekenin frekansını ve gerilimini dengede tutar, en yoğun saatlerde devreye girer.' },
+        { title: 'Yenilenebilir Yanında', text: 'Güneş ve rüzgâr santralinin fazla üretimini saklar, bulutlu ya da durgun saatlerde kullanır.' },
+        { title: 'Veri Merkezi', text: 'Sunucuların ani güç değişimlerini karşılar, kesinti anında çalışmayı sürdürür.' },
+        { title: 'Sanayi', text: 'Pahalı saatlerdeki tüketimi bataryaya kaydırır, üretim hattını kesintiden korur.' },
+        { title: 'Mikro Şebeke', text: 'Ana hattın ulaşmadığı ada ve yerleşimlerde kendi başına çalışan bir ağ kurar.' }
+      ] },
+      { type: 'media', shape: 'half', title: 'Büyük Bataryaların Fabrikası', text: 'Megapack, yalnızca bu iş için kurulan Megafactory tesislerinde üretilir. Hatların yan yana çalışması, artan talebe yetişmeyi ve her üniteyi yola çıkmadan önce denemeyi sağlar.', image: img('megapack-factory'), alt: 'Koruyucu gözlükle matkap kullanan bir çalışan' },
+      { type: 'media', shape: 'strip', layout: 'cards', title: 'Sisteminizi Tek Ekrandan Yönetin', text: 'İlk çizimden günlük işletmeye kadar her adımın bir yazılım karşılığı vardır. Ne zaman şarj olacağına, ne zaman satacağına veriye bakarak karar verirsiniz.', image: img('megapack-software'), alt: 'Enerji piyasası ve ünite izleme ekranları', items: [
+        { title: 'Autobidder', text: 'Elektrik fiyatını izler, bataryadaki enerjiyi en kazançlı saatte piyasaya sunar.', link: { label: 'Ek Bilgi', href: '/contact' } },
+        { title: 'Powerhub', text: 'Bütün ünitelerin durumunu tek panoda toplar, uyarıları gösterir ve uzaktan kumanda sağlar.', link: { label: 'Ek Bilgi', href: '/contact' } }
+      ] },
+      { type: 'media', shape: 'strip', title: 'Yakın Destek, Kesintisiz Çalışma', text: 'Bakımı bize bırakabilir ya da kendi ekibinizi yetiştirebilirsiniz. İki seçenekte de performans güvencesi sürer.', image: img('megapack-service'), alt: 'Batarya ve soğutma ünitelerinin yanında bir servis teknisyeni', items: [
+        { title: 'Bakım Bizden', text: 'Planlı bakım ve arıza onarımı teknisyenlerimizin işidir. Çoğu sorun uzaktan görülür ve santral durmadan giderilir.' },
+        { title: 'Sertifikalı Ekip', text: 'Kendi çalışanlarınız eğitimden geçip belge alır. Günlük bakımı onlar yapar, gerektiğinde uzmanlarımıza danışır.' }
+      ] },
+      { type: 'media', shape: 'strip', title: 'Daha Fazlasını Öğrenin', text: 'Megapack’in şebekelerde nasıl çalıştığına yakından bakın.', image: img('megapack-rows'), alt: 'Yukarıdan görülen batarya sıraları', items: [
+        { title: 'Güvenlik', text: 'Tasarım, deneme ve denetim adımları.' },
+        { title: 'Şebeke Kurma', text: 'Santral olmadan da ayakta duran bir ağ.' },
+        { title: 'Veri Merkezleri', text: 'Yapay zekâ ve bulut için kesintisiz güç.' }
+      ], actions: [{ label: 'Ek Bilgi', href: '/faq' }, { label: 'Güncellemeleri Al', href: '#guncellemeler' }] },
+      { type: 'media', shape: 'full', title: 'Megapack’in Etkisi', text: 'Depolanan her birim temiz enerji, yakılmayan yakıt demektir. Megapack güneşi ve rüzgârı günün her saatinde kullanılabilir kılar, büyük ölçekli depolamayı daha çok kuruma ulaştırır.', image: img('megapack-meadow'), alt: 'Yeşil bir alanda güneş panelleri ve batarya üniteleri', actions: [{ label: 'Hakkımızda', href: '/about' }] },
+      { type: 'updates', id: 'guncellemeler', title: 'Güncellemeleri Al' },
+      { type: 'notes', items: ['Bakım sözleşmesi olan sistemlerin yıllık ortalaması.', 'Bu sayfadaki değerler tanıtım amaçlı örneklerdir; metinler bu ödev için yazılmıştır.'] }
     ],
-    specGroups: [{ title: 'Kurulum', specs: [{ name: 'Yerleşim', value: 'Beton zemin üzerine' }, { name: 'Soğutma', value: 'Sıvı soğutmalı' }, { name: 'İzleme', value: 'Uzaktan, 7 gün 24 saat' }] }],
-    closing: { title: 'Projenizi Konuşalım', text: 'Kapasite ihtiyacınızı yazın, size uygun kurulumu birlikte planlayalım.', image: img('grid-wind') }
+    specGroups: [],
+    closing: { title: 'Sürdürülebilir Şebekeyi Birlikte Kuralım', text: 'Projeniz için bizimle iletişime geçin.', image: img('megapack-build'), action: { label: 'Bize Ulaşın', href: '/contact' } }
   }
 }

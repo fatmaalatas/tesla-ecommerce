@@ -18,8 +18,8 @@ const isCar = computed(() => vehicle.value?.kind === 'vehicle')
 const color = ref(vehicle.value?.colors[0] ?? 'white')
 const story = modelStories[slug]
 const [hero, ...moreHeroes] = story?.heroImages ?? []
-const primary = computed(() => isCar.value ? { label: 'Kendin Tasarla', href: `/design/${slug}` } : slug === 'powerwall' ? { label: 'Hemen Satın Al', href: '/product/ev-bataryasi-13-5-kwh' } : { label: 'Teklif İste', href: '/contact' })
-const secondary = computed(() => slug === 'roadster' ? { label: 'Koleksiyon', href: '/collection/roadster' } : isCar.value ? { label: 'Test Sürüşü', href: `/drive?model=${slug}` } : { label: 'Enerji Ürünleri', href: '/category/energy' })
+const primary = computed(() => story?.actions ? story.actions.primary : isCar.value ? { label: 'Kendin Tasarla', href: `/design/${slug}` } : slug === 'powerwall' ? { label: 'Hemen Satın Al', href: '/product/ev-bataryasi-13-5-kwh' } : { label: 'Bize Ulaşın', href: '/contact' })
+const secondary = computed(() => story?.actions ? story.actions.secondary : slug === 'roadster' ? { label: 'Koleksiyon', href: '/collection/roadster' } : isCar.value ? { label: 'Test Sürüşü', href: `/drive?model=${slug}` } : { label: 'Enerji Ürünleri', href: '/category/energy' })
 const specGroups = computed(() => [
   { title: isCar.value ? 'Sürüş' : 'Güç', specs: [...(vehicle.value?.specs ?? []), ...(vehicle.value?.basePrice ? [{ name: 'Başlangıç fiyatı', value: formatPrice(vehicle.value.basePrice) }] : [])] },
   ...(story?.specGroups ?? [])
@@ -40,7 +40,7 @@ useSeoMeta({ title: () => vehicle.value?.name ?? 'Model', description: () => veh
   <div v-else>
     <EnergyHero v-if="slug === 'powerwall'" :title="vehicle.name" :subtitle="story?.subtitle" :primary="primary" />
     <HeroBanner v-else overlay :tall="story?.tallHero" :align="slug === 'roadster' ? 'left' : 'top'" :title="vehicle.name" :text="story?.subtitle" :image="hero?.src ?? vehicle.sceneImage" :mobile-image="hero?.mobile" :focus="hero?.focus" :more="moreHeroes" :primary="primary" :secondary="slug === 'roadster' ? undefined : secondary" />
-    <nav class="subnav" :aria-label="`${vehicle.name} sayfası`">
+    <nav v-if="!story?.brochure" class="subnav" :aria-label="`${vehicle.name} sayfası`">
       <strong>{{ vehicle.name }}</strong>
       <BaseButton :to="primary.href">{{ primary.label }}</BaseButton>
       <NuxtLink :to="secondary.href">{{ secondary.label }}</NuxtLink>
@@ -67,14 +67,18 @@ useSeoMeta({ title: () => vehicle.value?.name ?? 'Model', description: () => veh
       </section>
     </template>
 
-    <ModelStory v-if="story" :blocks="story.blocks" :theme="story.theme" />
-    <SpecSheet id="ozellikler" :title="`${vehicle.name} Özellikleri`" :groups="specGroups" :image="isCar ? vehicleImage(vehicle.slug, vehicle.colors[0] ?? 'white') : undefined" note="Özellikler, süreler ve fiyatlar bu ödev için hazırlanmış örnek verilerdir." />
-    <section v-if="story" :class="['closing', story.theme]">
+    <ModelStory v-if="story" :blocks="story.blocks" :theme="story.theme" :brochure="story.brochure" />
+    <section v-if="story?.brochure" class="cover">
+      <BaseImage :src="story.closing.image ?? vehicle.image" alt="" />
+      <div><h2>{{ story.closing.title }}</h2><p>{{ story.closing.text }}</p><BaseButton v-if="story.closing.action" :to="story.closing.action.href">{{ story.closing.action.label }}</BaseButton></div>
+    </section>
+    <SpecSheet v-if="!story?.brochure" id="ozellikler" :title="`${vehicle.name} Özellikleri`" :groups="specGroups" :image="isCar ? vehicleImage(vehicle.slug, vehicle.colors[0] ?? 'white') : undefined" note="Özellikler, süreler ve fiyatlar bu ödev için hazırlanmış örnek verilerdir." />
+    <section v-if="story && !story.brochure" :class="['closing', story.theme]">
       <div><h2>{{ story.closing.title }}</h2><p>{{ story.closing.text }}</p><div class="actions"><BaseButton :to="primary.href">{{ primary.label }}</BaseButton><BaseButton variant="secondary" :to="secondary.href">{{ secondary.label }}</BaseButton></div></div>
       <span v-if="slug === 'powerwall'" class="unit" aria-hidden="true" />
       <BaseImage v-else :src="isCar ? vehicleImage(vehicle.slug, color) : story.closing.image ?? vehicle.image" alt="" />
     </section>
-    <div v-if="data.products.length" class="container"><ProductRail :title="isCar ? `${vehicle.name} aksesuarları` : 'Enerji ürünleri'" :products="data.products" :to="isCar ? `/collection/${vehicle.slug}` : '/category/energy'" /></div>
+    <div v-if="data.products.length && !story?.brochure" class="container"><ProductRail :title="isCar ? `${vehicle.name} aksesuarları` : 'Enerji ürünleri'" :products="data.products" :to="isCar ? `/collection/${vehicle.slug}` : '/category/energy'" /></div>
   </div>
 </template>
 
@@ -99,9 +103,16 @@ dt { color: var(--color-muted); font-size: 14px; line-height: 20px; }
 .closing { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1.2fr); gap: 48px; align-items: center; padding: 96px clamp(20px, 11.2vw, 168px); background: var(--color-surface); } .closing p { margin: 4px 0 20px; color: var(--color-muted); }
 .closing.dark { background: #000; color: #fff; overflow: hidden; } .closing.dark h2 { color: #fff; } .closing.dark p { color: #d0d1d2; }
 .closing .base-image { height: auto; max-height: 380px; object-fit: contain; }
+.cover { position: relative; height: 100svh; min-height: 560px; overflow: hidden; color: #fff; text-align: center; } .cover > .base-image { position: absolute; inset: 0; } .cover::after { content: ''; position: absolute; inset: 0; background: linear-gradient(rgb(0 0 0 / 0.3), transparent 50%); }
+.cover div { position: relative; z-index: 1; max-width: 900px; margin: 0 auto; padding: 120px 24px 0; } .cover h2 { font-size: clamp(36px, 4.45vw, 64px); line-height: 1; letter-spacing: -0.007em; color: #fff; } .cover p { margin: 8px 0 24px; font-size: 20px; line-height: 28px; font-weight: 500; letter-spacing: -0.035em; } .cover .base-button { width: 200px; }
 .unit { justify-self: center; width: 200px; aspect-ratio: 609 / 1105; border-radius: 6px; background: linear-gradient(152deg, #fdfdfd 26%, #ededee 26.300%, #f4f4f5 60%, #dcdcde); box-shadow: 0 0 90px 10px rgb(255 158 52 / 0.36); }
 @media (max-width: 760px) {
   .closing { grid-template-columns: minmax(0, 1fr); gap: 32px; padding-block: 64px; } .subnav .wide { display: none; } .tabs button { min-width: 72px; padding: 0 12px; font-size: 14px; } .intro p { font-size: 17px; line-height: 26px; }
   .facts { flex-direction: column; gap: 16px; text-align: center; } .facts dl div { padding: 0 16px; } .facts dl div:last-child { padding-right: 16px; }
 }
+</style>
+
+<style>
+/* Tanıtım sayfasında üst menü sayfayla birlikte kayar. */
+body:has(.model-story.brochure) .site-header { position: absolute; inset: 0 0 auto; }
 </style>
