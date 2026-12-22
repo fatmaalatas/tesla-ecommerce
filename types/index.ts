@@ -1,5 +1,5 @@
 // ==========================================
-// Tesla E-Ticaret Klonu - TypeScript Tipleri
+// Volta E-Ticaret Klonu - TypeScript Tipleri
 // ==========================================
 
 // 1. Product
@@ -71,6 +71,8 @@ export interface CartItem {
   productId: string
   product: Product
   quantity: number
+  /** Seçilen renge ait görsel */
+  image: string
   selectedOptions?: CartItemOption[]
   price: number
   total: number
@@ -79,7 +81,7 @@ export interface CartItem {
 // 5. Order
 export type OrderStatus = 'pending' | 'processing' | 'shipped' | 'delivered' | 'cancelled'
 export type PaymentStatus = 'pending' | 'paid' | 'failed' | 'refunded'
-export type PaymentMethod = 'credit_card' | 'apple_pay' | 'google_pay' | 'tesla_pay'
+export type PaymentMethod = 'credit_card' | 'cash_on_delivery'
 
 export interface Order {
   id: string
@@ -248,7 +250,7 @@ export interface SearchSuggestion {
 
 // 14. Araç / enerji ürünü tanıtım verisi
 export type VehicleKind = 'vehicle' | 'energy'
-export type VehicleBody = 'sedan' | 'suv' | 'roadster' | 'truck' | 'battery'
+export type VehicleBody = 'sedan' | 'suv' | 'comet' | 'truck' | 'battery'
 
 export interface Vehicle {
   id: string
