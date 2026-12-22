@@ -3,7 +3,7 @@
 Web Programlama dersi dönem projesi. Nuxt 3, Vue 3, TypeScript, Pinia, Express ve Firebase ile yazılmış, uçtan uca çalışan bir e-ticaret ön yüzü.
 
 **Hedef site:** Tesla (araç tanıtımı + aksesuar mağazası). Araç, enerji ve mağaza bölümlerini birleştirdiği için sayfa ve akış çeşitliliği yüksektir.
-**Yaklaşım:** Sayfa kapsamı, düzen ve akışlar Tesla'nın sitesi örnek alınarak sıfırdan yazıldı. Tesla ve model adları, öğretim üyesinin isteğiyle düz metin olarak kullanılır. Metinler ve ürün verisi bu proje için üretildi. Fotoğraflar Tesla'nın sitesinden değil, özgür lisanslı kaynaklardan (Unsplash, Pexels, Wikimedia Commons, rawpixel) alındı; fotoğrafçı ve lisans listesi `/credits` sayfasındadır. Mağaza ürünlerindeki fotoğraflar temsilîdir.
+**Yaklaşım:** Sayfa kapsamı, düzen ve akışlar Tesla'nın sitesi örnek alınarak sıfırdan yazıldı. Tesla ve model adları, öğretim üyesinin isteğiyle düz metin olarak kullanılır. Bölüm başlıkları, düğme ve ürün adları ile teknik değerler Tesla'nın Türkiye sitesini izler; açıklama metinleri, yorumlar ve diğer katalog verileri bu proje için yazıldı. Fotoğraflar Tesla'nın sitesinden değil, özgür lisanslı kaynaklardan (Unsplash, Pexels, Wikimedia Commons, rawpixel) alındı; fotoğrafçı ve lisans listesi `/credits` sayfasındadır. Mağaza ürünlerindeki fotoğraflar temsilîdir.
 
 > Bu bir ders ödevidir. Tesla ile bağlantısı yoktur, fiyatlar ve özellikler örnektir, gerçek satış yapılmaz.
 
@@ -62,8 +62,8 @@ tests            Vitest testleri
 
 | Mod | Sayfalar | Gerekçe |
 | --- | --- | --- |
-| SSR | `/`, `/shop`, `/category/[slug]`, `/collection`, `/collection/[slug]`, `/product/[id]`, `/search`, `/campaigns`, `/campaigns/[slug]`, `/models/[slug]`, `/design/[slug]`, `/compare`, `/locations` | Arama motorları içeriği görmeli; fiyat, stok ve kampanya değişebilir |
-| SSG | `/charging`, `/about`, `/faq`, `/contact`, `/privacy`, `/returns`, `/terms`, `/credits` | İçerik nadiren değişir, HTML derlemede üretilir |
+| SSR | `/`, `/shop`, `/category/[slug]`, `/collection`, `/collection/[slug]`, `/product/[id]`, `/search`, `/campaigns`, `/campaigns/[slug]`, `/models/[slug]`, `/design/[slug]`, `/compare`, `/inventory`, `/locations` | Arama motorları içeriği görmeli; fiyat, stok ve kampanya değişebilir |
+| SSG | `/charging`, `/home-charging`, `/about`, `/faq`, `/contact`, `/privacy`, `/returns`, `/terms`, `/credits` | İçerik nadiren değişir, HTML derlemede üretilir |
 | CSR | `/cart`, `/checkout/{address,shipping,payment}`, `/checkout/success/[id]`, `/auth/{login,register,forgot-password}`, `/account` ve alt sayfaları (`orders`, `orders/[id]`, `addresses`, `favorites`, `reviews`, `appointments`), `/drive` | Kullanıcıya özel; sunucu oturumu bilmez. `/drive` tarih listesini kullanıcının gününe göre üretir |
 
 **Pencereler:** mini sepet, mobil menü, mobil filtre, arama, giriş, adres ekle/düzenle, hızlı önizleme, bildirim. **Sistem:** 404 ve genel hata (`error.vue`).
