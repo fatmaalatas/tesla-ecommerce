@@ -32,11 +32,11 @@ const TONES = {
 
 /** 400x300 alanda ürün çizimleri. m: ana, s: gölge, h: vurgu rengi */
 const ART = {
-  charger: (m, s, h) => `<rect x="150" y="50" width="100" height="170" rx="22" fill="${m}" stroke="${s}" stroke-width="2"/><rect x="196" y="70" width="8" height="70" rx="4" fill="#0E8F7E"/><path d="M200 220c0 50 80 40 80-10v-60" fill="none" stroke="${s}" stroke-width="11" stroke-linecap="round"/><rect x="266" y="112" width="28" height="48" rx="9" fill="${h}" stroke="${s}" stroke-width="2"/>`,
+  charger: (m, s, h) => `<rect x="150" y="50" width="100" height="170" rx="22" fill="${m}" stroke="${s}" stroke-width="2"/><rect x="196" y="70" width="8" height="70" rx="4" fill="#2F5FD8"/><path d="M200 220c0 50 80 40 80-10v-60" fill="none" stroke="${s}" stroke-width="11" stroke-linecap="round"/><rect x="266" y="112" width="28" height="48" rx="9" fill="${h}" stroke="${s}" stroke-width="2"/>`,
   cable: (m, s, h) => `<ellipse cx="200" cy="155" rx="92" ry="76" fill="none" stroke="${m}" stroke-width="15"/><ellipse cx="200" cy="155" rx="70" ry="56" fill="none" stroke="${s}" stroke-width="13"/><path d="M285 185q28 26 18 48" fill="none" stroke="${m}" stroke-width="15" stroke-linecap="round"/><rect x="284" y="222" width="38" height="34" rx="9" fill="${h}"/><rect x="92" y="82" width="42" height="30" rx="8" fill="${h}"/>`,
   adapter: (m, s, h) => `<rect x="130" y="95" width="100" height="110" rx="20" fill="${m}" stroke="${s}" stroke-width="2"/><rect x="230" y="118" width="46" height="64" rx="12" fill="${s}"/><circle cx="180" cy="135" r="13" fill="${h}"/><circle cx="160" cy="170" r="9" fill="${h}"/><circle cx="200" cy="170" r="9" fill="${h}"/>`,
   organizer: (m, s, h) => `<path d="M95 130h210l-16 95H111z" fill="${m}"/><path d="M95 130h210l12-32H83z" fill="${s}"/><path d="M165 130l4 95M235 130l-4 95" stroke="${h}" stroke-width="3"/>`,
-  pedestal: (m, s, h) => `<rect x="172" y="50" width="56" height="180" rx="6" fill="${m}"/><rect x="140" y="230" width="120" height="14" rx="4" fill="${s}"/><rect x="156" y="66" width="88" height="80" rx="16" fill="#f4f5f6" stroke="${h}" stroke-width="2"/><rect x="197" y="80" width="6" height="36" rx="3" fill="#0E8F7E"/>`,
+  pedestal: (m, s, h) => `<rect x="172" y="50" width="56" height="180" rx="6" fill="${m}"/><rect x="140" y="230" width="120" height="14" rx="4" fill="${s}"/><rect x="156" y="66" width="88" height="80" rx="16" fill="#f4f5f6" stroke="${h}" stroke-width="2"/><rect x="197" y="80" width="6" height="36" rx="3" fill="#2F5FD8"/>`,
   bag: (m, s, h) => `<path d="M150 120c0-60 100-60 100 0" fill="none" stroke="${s}" stroke-width="10"/><rect x="90" y="115" width="220" height="120" rx="24" fill="${m}"/><path d="M90 160h220" stroke="${s}" stroke-width="4"/><rect x="180" y="150" width="40" height="20" rx="5" fill="${h}"/>`,
   backpack: (m, s, h) => `<path d="M170 72c0-34 60-34 60 0" fill="none" stroke="${s}" stroke-width="9"/><rect x="130" y="65" width="140" height="180" rx="42" fill="${m}"/><rect x="148" y="155" width="104" height="70" rx="16" fill="${s}"/><path d="M148 178h104" stroke="${h}" stroke-width="3"/>`,
   mat: (m, s, h) => `<path d="M80 90l100-10 10 130-95 14z" fill="${m}" stroke="${h}" stroke-width="4"/><path d="M220 80l100 10-15 134-95-14z" fill="${m}" stroke="${h}" stroke-width="4"/><g stroke="${s}" stroke-width="4">${[0, 1, 2, 3, 4].map(i => `<path d="M${98 + i * 2} ${112 + i * 20}l76-7M${228 - i * 1} ${105 + i * 20}l${78 - i * 2} 7"/>`).join('')}</g>`,
@@ -46,7 +46,7 @@ const ART = {
   flap: (m, s, h) => `${[90, 165, 240].map(x => `<path d="M${x} 80q50-6 60 10l-6 130q-30 10-52-2z" fill="${m}" stroke="${s}" stroke-width="3"/><circle cx="${x + 28}" cy="104" r="5" fill="${h}"/>`).join('')}`,
   sill: (m, s, h) => `<path d="M60 130l280-22v26L60 158z" fill="${m}" stroke="${s}" stroke-width="2"/><path d="M60 190l280-22v26L60 218z" fill="${m}" stroke="${s}" stroke-width="2"/><path d="M80 141l240-19M80 201l240-19" stroke="${h}" stroke-width="4"/>`,
   wheel: (m, s, h) => `<circle cx="200" cy="150" r="102" fill="#17181b"/><circle cx="200" cy="150" r="76" fill="${s}"/><circle cx="200" cy="150" r="70" fill="#2b2d31"/>${[0, 72, 144, 216, 288].map(a => `<path d="M190 150l-14-66q24-10 48 0l-14 66z" fill="${m}" stroke="${h}" stroke-width="1.5" transform="rotate(${a} 200 150)"/>`).join('')}<circle cx="200" cy="150" r="17" fill="${h}"/>`,
-  phonepad: (m, s, h) => `<rect x="80" y="100" width="240" height="120" rx="20" fill="${m}"/><rect x="104" y="84" width="84" height="122" rx="12" fill="${s}" stroke="${h}" stroke-width="3"/><rect x="212" y="84" width="84" height="122" rx="12" fill="${s}" stroke="${h}" stroke-width="3"/><path d="M148 130l-10 20h16l-10 20M256 130l-10 20h16l-10 20" fill="none" stroke="#0E8F7E" stroke-width="4"/>`,
+  phonepad: (m, s, h) => `<rect x="80" y="100" width="240" height="120" rx="20" fill="${m}"/><rect x="104" y="84" width="84" height="122" rx="12" fill="${s}" stroke="${h}" stroke-width="3"/><rect x="212" y="84" width="84" height="122" rx="12" fill="${s}" stroke="${h}" stroke-width="3"/><path d="M148 130l-10 20h16l-10 20M256 130l-10 20h16l-10 20" fill="none" stroke="#2F5FD8" stroke-width="4"/>`,
   rack: (m, s, h) => `<path d="M60 205q140-60 280 0" fill="none" stroke="${h}" stroke-width="4"/><path d="M75 120l240-14M95 165l230-14" stroke="${m}" stroke-width="14" stroke-linecap="round"/><path d="M100 120v60M300 108v66" stroke="${s}" stroke-width="12"/>`,
   spoiler: (m, s, h) => `<path d="M60 170q140-60 280 0l-10 20q-130-48-260 0z" fill="${m}"/><path d="M72 172q128-50 256 0" fill="none" stroke="${h}" stroke-width="3"/><path d="M80 186q120-40 240 0" fill="none" stroke="${s}" stroke-width="3" stroke-dasharray="6 4"/>`,
   screen: (m, s, h) => `<rect x="80" y="75" width="240" height="150" rx="12" fill="${m}"/><rect x="90" y="85" width="220" height="130" rx="6" fill="#dfe7f5"/><path d="M90 175l70-40 50 26 60-46 40 26v68a6 6 0 0 1-6 6H96a6 6 0 0 1-6-6z" fill="#9db6e8"/><path d="M250 85l-60 130" stroke="${h}" stroke-width="3" opacity=".5"/><rect x="186" y="225" width="28" height="16" fill="${s}"/>`,
@@ -67,7 +67,7 @@ const ART = {
   bottle: (m, s, h) => `<path d="M160 90l12-18h56l12 18v140l-10 12h-60l-10-12z" fill="${m}"/><path d="M160 90l12-18h56l12 18z" fill="${h}"/><path d="M214 90v152" stroke="${s}" stroke-width="6"/><rect x="178" y="46" width="44" height="26" rx="4" fill="#26282c"/>`,
   mug: (m, s, h) => `<path d="M130 85h130v120q0 30-30 30h-70q-30 0-30-30z" fill="${m}" stroke="${s}" stroke-width="2"/><path d="M260 115q52 0 46 42t-50 40" fill="none" stroke="${m}" stroke-width="15"/><ellipse cx="195" cy="85" rx="65" ry="12" fill="${s}"/><rect x="172" y="150" width="46" height="6" rx="3" fill="${h}"/>`,
   desktopcharger: (m, s, h) => `<path d="M165 60h70l12 170h-94z" fill="${m}" stroke="${s}" stroke-width="2"/><path d="M182 82h36l6 90h-48z" fill="#26282c"/><rect x="135" y="230" width="130" height="14" rx="6" fill="${s}"/><path d="M200 182v24" stroke="${h}" stroke-width="6"/>`,
-  powerbank: (m, s, h) => `<rect x="130" y="60" width="140" height="180" rx="26" fill="${m}" stroke="${s}" stroke-width="3"/><path d="M206 100l-28 56h24l-8 44 32-60h-24z" fill="#0E8F7E"/><g fill="${h}"><circle cx="180" cy="220" r="4"/><circle cx="194" cy="220" r="4"/><circle cx="208" cy="220" r="4"/></g>`,
+  powerbank: (m, s, h) => `<rect x="130" y="60" width="140" height="180" rx="26" fill="${m}" stroke="${s}" stroke-width="3"/><path d="M206 100l-28 56h24l-8 44 32-60h-24z" fill="#2F5FD8"/><g fill="${h}"><circle cx="180" cy="220" r="4"/><circle cx="194" cy="220" r="4"/><circle cx="208" cy="220" r="4"/></g>`,
   decanter: (m, s, h) => `<path d="M182 50h36v62q0 18 34 50 26 26 12 58-8 20-30 20h-68q-22 0-30-20-14-32 12-58 34-32 34-50z" fill="${m}" stroke="${s}" stroke-width="4"/><path d="M146 196q54-16 108 0-2 38-22 38h-64q-20 0-22-38z" fill="#7a1a2c" opacity=".7"/><path d="M194 58v50" stroke="${h}" stroke-width="5"/>`,
   band: (m, s, h) => `<ellipse cx="200" cy="150" rx="100" ry="68" fill="none" stroke="${m}" stroke-width="28"/><ellipse cx="200" cy="150" rx="86" ry="54" fill="none" stroke="${s}" stroke-width="4"/><rect x="172" y="198" width="56" height="34" rx="12" fill="${h}"/>`,
   umbrella: (m, s, h) => `<path d="M80 150q10-90 120-90t120 90q-20-18-40 0-20-18-40 0-20-18-40 0-20-18-40 0-20-18-40 0-20-18-40 0z" fill="${m}"/><path d="M200 60v170q0 20-20 20t-20-18" fill="none" stroke="${s}" stroke-width="8" stroke-linecap="round"/><path d="M200 60l-40 88M200 60l40 88" stroke="${h}" stroke-width="2"/>`,
@@ -93,8 +93,8 @@ const CAR = {
     glass: 'M236 134q74-46 160-47v47zM410 87q84 2 142 47H410z', front: 172, rear: 612
   },
   suv: {
-    body: 'M54 212q-8-52 38-66l102-24q86-72 200-72 134 0 206 76l84 18q52 12 58 42l2 28q0 14-14 14H68q-12 0-14-16z',
-    glass: 'M222 122q72-56 164-57v57zM400 65q104 2 170 57H400z', front: 170, rear: 612
+    body: 'M54 212q-8-50 32-66 42-16 112-28Q292 42 408 40q122 0 208 46 56 26 110 40 18 6 22 34l2 52q0 12-14 12H68q-12 0-14-12z',
+    glass: 'M224 119Q298 62 392 59v58zM406 59q104 0 182 42 20 11 30 17l-212-1z', front: 170, rear: 612
   },
   comet: {
     body: 'M46 216q-4-36 44-48l150-26q76-48 156-48 92 0 170 46l128 14q48 8 54 36l2 26q0 12-14 12H62q-14 0-16-12z',
@@ -177,7 +177,11 @@ function megapilScene(path, w = 1600, h = 900) {
   save(path, svg(w, h, `${l.body}${[0, 1, 2, 3].map(i => `<g transform="translate(${120 + i * 350} ${h * 0.5 + i * 12})"><rect width="320" height="250" fill="#f3f4f5" stroke="#b9bdc3" stroke-width="3"/>${[0, 1, 2, 3].map(j => `<rect x="${14 + j * 75}" y="18" width="66" height="214" fill="#e3e5e8" stroke="#c3c7cc" stroke-width="2"/>`).join('')}<rect y="250" width="320" height="16" fill="#6b7078"/></g>`).join('')}`, l.defs))
 }
 
-carScene('hero-nova.svg', 'suv', 'white', 'day', { w: 1920, h: 960, scale: 1.25, cy: 0.88 })
+carScene('hero-nova.svg', 'suv', 'blue', 'day', { w: 1920, h: 1000, scale: 1.2, cy: 0.88 })
+carScene('hero-nova-mobile.svg', 'suv', 'blue', 'day', { w: 900, h: 1400, scale: 0.88, cy: 0.84 })
+for (const [name, w, h, k] of [['hero-shop', 1920, 1000, 3], ['hero-shop-mobile', 900, 1400, 3.2]]) {
+  save(`${name}.svg`, svg(w, h, `<rect width="${w}" height="${h}" fill="url(#b)"/><rect width="${w * 0.32}" height="${h}" fill="#1d2026"/><g transform="translate(${w / 2 - 215 * k} ${h * 0.4 - 150 * k}) scale(${k})">${ART.charger(...TONES.white)}</g>`, gradient('b', [[0, '#aeb2b8'], [1, '#6d727a']], false)))
+}
 carScene('carousel-nova.svg', 'suv', 'blue', 'sand', { cy: 0.74, scale: 1.1 })
 carScene('carousel-lyra.svg', 'sedan', 'red', 'dusk', { cy: 0.74, scale: 1.1 })
 carScene('carousel-comet.svg', 'comet', 'red', 'night', { cy: 0.74, scale: 1.1 })
@@ -194,6 +198,7 @@ for (const v of data('vehicles')) {
     continue
   }
   carScene(`scenes/${v.id}.svg`, v.body, v.colors[0], VEHICLE_SKY[v.id])
+  carScene(`scenes/${v.id}-mobile.svg`, v.body, v.colors[0], VEHICLE_SKY[v.id], { w: 900, h: 1400, scale: 0.88, cy: 0.84 })
   for (const color of v.colors) save(`vehicles/${v.id}-${color}.svg`, svg(800, 300, carShape(v.body, ...TONES[color])))
   save(`vehicles/${v.id}.svg`, svg(800, 300, carShape(v.body, ...TONES[v.colors[0]])))
 }
