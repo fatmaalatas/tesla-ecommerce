@@ -3,20 +3,22 @@ import { vehicleImage } from '~/utils/vehicles'
 
 export interface NavLink { label: string, href: string }
 export interface NavCard { label: string, image: string, links: NavLink[] }
-export interface NavColumn extends NavLink { links: NavLink[] }
+/** Bağlantısı olmayan sütun başlığı düz metin olarak yazılır. */
+export interface NavColumn { label: string, href?: string, links: NavLink[] }
 export interface NavGroup { id: string, name: string, links: NavLink[], href?: string, cards?: NavCard[], columns?: NavColumn[] }
 export interface CarouselSlide { title: string, image: string, primaryCta: NavLink, secondaryCta?: NavLink, tag?: string, subtitle?: string }
 
 const model = (label: string, slug: string): NavCard => ({
   label, image: vehicleImage(slug, slug === 'cybertruck' ? 'silver' : slug === 'roadster' ? 'red' : 'white'),
-  links: [{ label: 'Ek Bilgi', href: `/models/${slug}` }, { label: 'Şimdi sipariş et', href: `/design/${slug}` }]
+  links: [{ label: 'Öğren', href: `/models/${slug}` }, ...(slug === 'model-y' ? [{ label: 'Şimdi Tasarla', href: `/design/${slug}` }] : [])]
 })
 
 const column = (label: string, slug: string, sections: string[]): NavColumn => ({
   label, href: `/category/${slug}`, links: sections.map(title => ({ label: title, href: `/category/${slug}#${sectionId(title)}` }))
 })
 const ACCESSORIES = ['En Çok Satanlar', 'Yer Paspasları', 'İç Mekan', 'Dış', 'Jantlar ve Lastikler']
-const shopGroup = (id: string, name: string, columns: NavColumn[]): NavGroup => ({ id, name, columns, links: columns.map(c => ({ label: c.label, href: c.href })) })
+const shopGroup = (id: string, name: string, columns: NavColumn[]): NavGroup => ({ id, name, columns, links: columns.flatMap(c => c.href ? [{ label: c.label, href: c.href }] : []) })
+const exploreGroup = (columns: NavColumn[]): NavGroup => ({ id: 'kesfet', name: 'Keşfet', columns, links: columns.flatMap(c => c.links) })
 
 /** Mağaza sayfalarında ana menünün yerini alan kategori menüsü. */
 export const shopNavGroups: NavGroup[] = [
@@ -35,40 +37,42 @@ export const shopNavGroups: NavGroup[] = [
 export const navGroups: NavGroup[] = [
   {
     id: 'modeller', name: 'Araçlar',
-    cards: [model('Model Y', 'model-y'), model('Model 3', 'model-3'), model('Model S', 'model-s'), model('Model X', 'model-x'), model('Cybertruck', 'cybertruck'), model('Roadster', 'roadster')],
+    cards: [model('Model 3', 'model-3'), model('Model Y', 'model-y'), model('Roadster', 'roadster')],
     links: [
-      { label: 'Model Y', href: '/models/model-y' }, { label: 'Model 3', href: '/models/model-3' }, { label: 'Model S', href: '/models/model-s' },
-      { label: 'Model X', href: '/models/model-x' }, { label: 'Cybertruck', href: '/models/cybertruck' }, { label: 'Roadster', href: '/models/roadster' },
-      { label: 'Envanter', href: '/inventory' }, { label: 'Karşılaştır', href: '/compare' }, { label: 'Test Sürüşü', href: '/drive' }
+      { label: 'Model 3', href: '/models/model-3' }, { label: 'Model Y', href: '/models/model-y' }, { label: 'Roadster', href: '/models/roadster' },
+      { label: 'Test sürüşü', href: '/drive' }, { label: 'Trip Planner', href: '/charging#rota' }, { label: 'Envanter', href: '/inventory' }, { label: 'Sertifikalı İkinci El', href: '/inventory?condition=used' },
+      { label: 'Karşılaştır', href: '/compare' }, { label: 'Model S', href: '/models/model-s' }, { label: 'Model X', href: '/models/model-x' }, { label: 'Cybertruck', href: '/models/cybertruck' }
     ]
   },
   {
     id: 'enerji', name: 'Enerji',
     cards: [
-      { label: 'Powerwall', image: '/images/stories/powerwall-unit.webp', links: [{ label: 'Ek Bilgi', href: '/models/powerwall' }] },
-      { label: 'Megapack', image: '/images/stories/megapack-unit.webp', links: [{ label: 'Ek Bilgi', href: '/models/megapack' }] }
+      { label: 'Powerwall', image: '/images/stories/powerwall-unit.webp', links: [{ label: 'Öğren', href: '/models/powerwall' }] },
+      { label: 'Megapack', image: '/images/stories/megapack-unit.webp', links: [{ label: 'Öğren', href: '/models/megapack' }] }
     ],
     links: [
       { label: 'Powerwall', href: '/models/powerwall' }, { label: 'Megapack', href: '/models/megapack' },
-      { label: 'Enerji ürünleri', href: '/category/energy' }, { label: 'Teklif iste', href: '/contact' }
+      { label: 'Tesla ile Ortaklık Yapın', href: '/contact' }, { label: 'Enerji Ürünleri', href: '/category/energy' }
     ]
   },
   {
     id: 'sarj', name: 'Şarj',
     cards: [
-      { label: 'Evde Şarj', image: '/images/categories/charging.webp', links: [{ label: 'Ek Bilgi', href: '/home-charging' }, { label: 'Satın Al', href: '/category/charging' }] },
-      { label: 'Supercharger', image: '/images/stories/supercharger.webp', links: [{ label: 'Bizi Bul', href: '/locations?type=charger' }] }
+      { label: 'Şarj', image: '/images/stories/garage-charging.webp', links: [{ label: 'Öğren', href: '/charging' }] },
+      { label: 'Evde Şarj', image: '/images/categories/charging.webp', links: [{ label: 'Öğren', href: '/home-charging' }] },
+      { label: 'Supercharger', image: '/images/stories/supercharger.webp', links: [{ label: 'Öğren', href: '/supercharger' }, { label: 'Bul', href: '/locations?type=charger' }] }
     ],
-    links: [{ label: 'Şarj', href: '/charging' }, { label: 'Evde Şarj', href: '/home-charging' }, { label: 'Şarj ekipmanları', href: '/category/charging' }, { label: 'Şarj noktaları', href: '/locations?type=charger' }, { label: 'Mobil Konnektör', href: '/product/mobil-sarj-kiti' }, { label: 'Kurulum desteği', href: '/contact' }]
-  },
-  {
-    id: 'kesfet', name: 'Keşfet',
     links: [
-      { label: 'Hakkımızda', href: '/about' }, { label: 'Mağaza ve servisler', href: '/locations' }, { label: 'Kampanyalar', href: '/campaigns' },
-      { label: 'Destek', href: '/faq' }, { label: 'İletişim', href: '/contact' }, { label: 'İade ve değişim', href: '/returns' },
-      { label: 'Ürün ara', href: '/search' }, { label: 'Favorilerim', href: '/account/favorites' }
+      { label: 'Şarj', href: '/charging' }, { label: 'Evde Şarj', href: '/home-charging' }, { label: 'Supercharger', href: '/supercharger' },
+      { label: 'Wall Connector Sahibi Ol', href: '/product/duvar-tipi-sarj-unitesi' }, { label: 'Şarj Ürünleri', href: '/category/charging' }
     ]
   },
+  exploreGroup([
+    { label: 'Kaynaklar', links: [{ label: 'Test sürüşü', href: '/drive' }, { label: 'Kampanyalar', href: '/campaigns' }, { label: 'Bilgi', href: '/learn' }, { label: 'Destek', href: '/faq' }] },
+    { label: 'Konum Hizmetleri', links: [{ label: 'Bizi bul', href: '/locations' }, { label: 'Servis Merkezleri', href: '/locations?type=service' }, { label: 'Supercharger\'lar', href: '/locations?type=charger' }] },
+    { label: 'Şirket', links: [{ label: 'Hakkında', href: '/about' }, { label: 'İletişim', href: '/contact' }, { label: 'Güncellemeleri Al', href: '/updates' }] },
+    { label: 'Mağaza', links: [{ label: 'Ürün ara', href: '/search' }, { label: 'Favorilerim', href: '/account/favorites' }, { label: 'İade ve değişim', href: '/returns' }] }
+  ]),
   {
     // Tesla'daki gibi alt menü açmaz, doğrudan mağazaya gider.
     id: 'magaza', name: 'Shop', href: '/shop',
@@ -81,7 +85,7 @@ export const navGroups: NavGroup[] = [
 
 export const footerLinks: NavLink[] = [
   { label: 'Gizlilik ve Mevzuat', href: '/privacy' }, { label: 'İletişim', href: '/contact' }, { label: 'Konumlar', href: '/locations' },
-  { label: 'Öğren', href: '/faq' }, { label: 'Görsel kaynakları', href: '/credits' }
+  { label: 'Öğren', href: '/learn' }, { label: 'Güncellemeleri Al', href: '/updates' }, { label: 'Görsel kaynakları', href: '/credits' }
 ]
 
 export const vehicleSlides: CarouselSlide[] = [
@@ -96,6 +100,6 @@ export const energySlides: CarouselSlide[] = [
 ]
 
 export const promoCards = [
-  { title: 'Envanter', text: 'Hazır bekleyen araçları görün.', image: '/images/promo-envanter.webp', link: { label: 'Envanteri Keşfedin', href: '/inventory' } },
-  { title: 'Tesla Shop', text: 'Aksesuar, giyim ve şarj ekipmanları.', image: '/images/promo-shop.webp', link: { label: 'Şimdi satın al', href: '/shop' } }
+  { title: 'Envanter', text: 'Teslime hazır Tesla araçlarını bulun', image: '/images/promo-envanter.webp', link: { label: 'Envanteri Keşfedin', href: '/inventory' } },
+  { title: 'Tesla Shop', text: 'Araç aksesuarları ve Tesla ürünleri satın alın', image: '/images/promo-shop.webp', link: { label: 'Şimdi satın al', href: '/shop' } }
 ]

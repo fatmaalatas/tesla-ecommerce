@@ -59,7 +59,7 @@ watch(() => route.fullPath, () => {
           <div class="card-links"><NuxtLink v-for="link in card.links" :key="link.href" :to="link.href" :aria-label="`${card.label}: ${link.label}`">{{ link.label }}</NuxtLink></div>
         </li>
       </ul>
-      <div v-if="activeGroup.columns" class="columns"><ul v-for="column in activeGroup.columns" :key="column.href"><li><NuxtLink :to="column.href">{{ column.label }}</NuxtLink></li><li v-for="link in column.links" :key="link.href"><NuxtLink :to="link.href">{{ link.label }}</NuxtLink></li></ul></div>
+      <div v-if="activeGroup.columns" class="columns"><ul v-for="column in activeGroup.columns" :key="column.label"><li><NuxtLink v-if="column.href" :to="column.href">{{ column.label }}</NuxtLink><span v-else>{{ column.label }}</span></li><li v-for="link in column.links" :key="link.href"><NuxtLink :to="link.href">{{ link.label }}</NuxtLink></li></ul></div>
       <ul v-else :class="['extra', { alone: !activeGroup.cards }]"><li v-for="link in extraLinks" :key="link.href"><NuxtLink :to="link.href">{{ link.label }}</NuxtLink></li></ul>
     </div>
   </header>
@@ -88,7 +88,7 @@ watch(() => route.fullPath, () => {
 .extra { flex: 0 0 220px; border-left: 1px solid var(--color-divider); padding-left: 40px; }
 .extra a { display: block; padding: 9px 0; color: inherit; text-decoration: none; font-weight: 500; font-size: 14px; } .extra a:hover { text-decoration: underline; text-underline-offset: 4px; }
 .extra.alone { flex: 0 1 620px; columns: 2; border: 0; padding: 0; }
-.columns { display: flex; justify-content: center; gap: clamp(28px, 4.4vw, 64px); font-size: 14px; line-height: 20px; } .columns a { display: block; padding: 6px 0; color: var(--color-muted); text-decoration: none; } .columns a:hover { color: var(--color-ink); text-decoration: underline; text-underline-offset: 4px; } .columns li:first-child a { color: var(--color-ink); font-weight: 500; font-size: 17px; }
+.columns { display: flex; justify-content: center; gap: clamp(28px, 4.4vw, 64px); font-size: 14px; line-height: 20px; } .columns a { display: block; padding: 6px 0; color: var(--color-muted); text-decoration: none; } .columns a:hover { color: var(--color-ink); text-decoration: underline; text-underline-offset: 4px; } .columns li:first-child span { display: block; padding: 6px 0 14px; color: var(--color-muted); } .columns li:first-child span, .columns ul:has(li:first-child > span) a { font-weight: 500; } .columns ul:has(li:first-child > span) a { color: var(--color-ink); } .columns li:first-child a { color: var(--color-ink); font-weight: 500; font-size: 17px; }
 /* Mağazada Tesla'daki gibi yalnızca arama, sepet ve menü görünür; hesap ve favoriler menünün içindedir. */
 .in-shop .tools .wide { display: none; } .in-shop .tools .burger { display: grid; }
 @media (max-width: 900px) { .bar { grid-template-columns: 1fr auto; } .tools { grid-column: 2; } .desktop, .mega, .tools .wide { display: none; } .tools .burger { display: grid; } }
