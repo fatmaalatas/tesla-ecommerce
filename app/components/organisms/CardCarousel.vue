@@ -51,6 +51,14 @@ const goToSlide = (index: number) => {
   }
 }
 
+let startX = 0
+const touchStart = (e: TouchEvent) => { startX = e.changedTouches[0]?.clientX ?? 0 }
+const touchEnd = (e: TouchEvent) => {
+  const moved = (e.changedTouches[0]?.clientX ?? startX) - startX
+  if (moved < -50) nextSlide()
+  if (moved > 50) prevSlide()
+}
+
 const handleKeydown = (e: KeyboardEvent) => {
   if (e.key === 'ArrowRight') {
     nextSlide()
@@ -76,7 +84,7 @@ onMounted(() => {
 
 <template>
   <div ref="carouselRef" class="card-carousel-wrapper" @keydown="handleKeydown">
-    <div class="carousel-track-container">
+    <div class="carousel-track-container" @touchstart.passive="touchStart" @touchend.passive="touchEnd">
       <div class="carousel-track" :style="trackStyle">
         <article
           v-for="(slide, index) in slides"
@@ -95,11 +103,12 @@ onMounted(() => {
           <div v-else class="carousel-fallback" />
 
           <div class="card-overlay">
+            <p v-if="slide.tag" class="card-tag">{{ slide.tag }}</p>
 
             <div class="card-bottom-content">
               <div class="title-subtitle-group">
+                <h2 class="card-title">{{ slide.title }}</h2>
                 <p v-if="slide.subtitle" class="card-subtitle">{{ slide.subtitle }}</p>
-                <h3 class="card-title">{{ slide.title }}</h3>
               </div>
 
               <div class="card-cta-group">
@@ -155,7 +164,7 @@ onMounted(() => {
 
 <style scoped>
 .card-carousel-wrapper {
-  --card-w: 68%;
+  --card-w: 78%;
   --gap: 24px;
   --edge: 48px;
   position: relative;
@@ -181,7 +190,7 @@ onMounted(() => {
 .carousel-card {
   flex: 0 0 var(--card-w);
   width: var(--card-w);
-  height: 540px;
+  height: min(620px, 74vh);
   border-radius: var(--radius);
   overflow: hidden;
   position: relative;
@@ -274,9 +283,9 @@ onMounted(() => {
 
 .carousel-arrow {
   position: absolute;
-  top: 251px;
-  width: 38px;
-  height: 38px;
+  top: calc(min(620px, 74vh) / 2 - 19px);
+  width: 40px;
+  height: 40px;
   background: rgba(255, 255, 255, 0.88);
   color: #171A20;
   border: none;

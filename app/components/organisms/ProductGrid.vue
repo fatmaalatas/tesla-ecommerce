@@ -16,7 +16,7 @@ const { isFavorite, toggleFavorite } = useFavorites()
 </template>
 
 <style scoped>
-.grid { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 32px 20px; }
+.grid { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 48px 24px; }
 .grid[data-columns='3'] { grid-template-columns: repeat(3, minmax(0, 1fr)); }
 @media (max-width: 1000px) { .grid, .grid[data-columns='3'] { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
 @media (max-width: 420px) { .grid, .grid[data-columns='3'] { grid-template-columns: 1fr; } }

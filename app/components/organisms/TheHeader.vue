@@ -6,7 +6,20 @@ const cart = useCartStore()
 const auth = useAuthStore()
 const route = useRoute()
 const active = ref<string | null>(null)
+const scrolled = ref(false)
 const activeGroup = computed(() => navGroups.find(g => g.id === active.value))
+const extraLinks = computed(() => {
+  const inCards = new Set(activeGroup.value?.cards?.flatMap(c => c.links.map(l => l.href)))
+  return activeGroup.value?.links.filter(l => !inCards.has(l.href)) ?? []
+})
+const inShop = computed(() => ['/shop', '/category', '/collection', '/product', '/search', '/cart'].some(p => route.path.startsWith(p)))
+
+const onScroll = (): void => { scrolled.value = window.scrollY > 8 }
+onMounted(() => {
+  onScroll()
+  window.addEventListener('scroll', onScroll, { passive: true })
+})
+onBeforeUnmount(() => window.removeEventListener('scroll', onScroll))
 
 watch(() => route.fullPath, () => {
   active.value = null
@@ -15,9 +28,9 @@ watch(() => route.fullPath, () => {
 </script>
 
 <template>
-  <header class="site-header" @keydown.esc="active = null" @mouseleave="active = null">
+  <header :class="['site-header', { solid: scrolled || activeGroup }]" @keydown.esc="active = null" @mouseleave="active = null">
     <div class="bar">
-      <VoltaLogo />
+      <div class="brand"><VoltaLogo /><NuxtLink v-if="inShop" to="/shop" class="shop">Mağaza</NuxtLink></div>
       <nav class="desktop" aria-label="Ana menü">
         <button v-for="group in navGroups" :key="group.id" type="button" :aria-expanded="active === group.id" @mouseenter="active = group.id" @click="active = group.id">{{ group.name }}</button>
       </nav>
@@ -27,32 +40,42 @@ watch(() => route.fullPath, () => {
         <NuxtLink v-if="auth.isLoggedIn" to="/account" class="wide" aria-label="Hesabım"><NavIcon name="user" /></NuxtLink>
         <button v-else type="button" class="wide" aria-label="Giriş yap" @click="ui.open('login')"><NavIcon name="user" /></button>
         <button type="button" class="cart" :aria-label="`Sepet, ${cart.totalItems} ürün`" @click="ui.open('cart')"><NavIcon name="cart" /><b v-if="cart.totalItems">{{ cart.totalItems }}</b></button>
-        <button type="button" class="burger" aria-label="Menüyü aç" @click="ui.open('menu')"><NavIcon name="menu" /></button>
+        <button type="button" class="burger" @click="ui.open('menu')">Menü</button>
       </div>
     </div>
     <div v-if="activeGroup" class="mega">
-      <div class="mega-copy"><h2>{{ activeGroup.name }}</h2><p>{{ activeGroup.intro }}</p></div>
-      <ul><li v-for="link in activeGroup.links" :key="link.href"><NuxtLink :to="link.href">{{ link.label }}</NuxtLink></li></ul>
-      <div class="mega-art"><BaseImage :src="activeGroup.image" alt="" fit="contain" /></div>
+      <ul v-if="activeGroup.cards" class="cards">
+        <li v-for="card in activeGroup.cards" :key="card.label">
+          <div class="art"><BaseImage :src="card.image" alt="" fit="contain" /></div>
+          <strong>{{ card.label }}</strong>
+          <div class="card-links"><NuxtLink v-for="link in card.links" :key="link.href" :to="link.href" :aria-label="`${card.label}: ${link.label}`">{{ link.label }}</NuxtLink></div>
+        </li>
+      </ul>
+      <ul :class="['extra', { alone: !activeGroup.cards }]"><li v-for="link in extraLinks" :key="link.href"><NuxtLink :to="link.href">{{ link.label }}</NuxtLink></li></ul>
     </div>
   </header>
 </template>
 
 <style scoped>
-.site-header { position: sticky; top: 0; z-index: 50; background: #fff; border-bottom: 1px solid var(--color-divider); }
-.bar { height: var(--nav-height); display: flex; align-items: center; gap: 36px; padding: 0 clamp(16px, 3vw, 40px); }
-.desktop { display: flex; gap: 4px; }
-.desktop button { background: none; border: 0; padding: 9px 16px; border-radius: 999px; font-size: 15px; font-weight: 500; }
-.desktop button[aria-expanded='true'] { background: var(--color-accent-soft); }
-.tools { margin-left: auto; display: flex; gap: 2px; }
-.tools > * { position: relative; width: 44px; height: 44px; display: grid; place-items: center; background: none; border: 0; border-radius: 50%; color: inherit; }
-.tools > *:hover { background: var(--color-surface); }
-.cart b { position: absolute; top: 3px; right: 1px; min-width: 19px; height: 19px; padding: 0 5px; border-radius: 10px; background: var(--color-accent); color: #fff; font-size: 11px; line-height: 19px; text-align: center; }
-.tools .burger { display: none; }
-.mega { position: absolute; inset: 100% 0 auto; display: grid; grid-template-columns: 1fr 1.4fr 1fr; gap: 40px; padding: 32px clamp(16px, 3vw, 40px); background: #fff; box-shadow: 0 24px 40px rgb(0 0 0 / 0.1); }
-.mega-copy p { color: var(--color-muted); margin-top: 6px; }
-.mega ul { columns: 2; } .mega li { break-inside: avoid; }
-.mega li a { display: block; padding: 8px 0; color: inherit; text-decoration: none; font-weight: 500; } .mega li a:hover { color: var(--color-accent-hover); }
-.mega-art { height: 150px; }
-@media (max-width: 900px) { .desktop, .mega, .tools .wide { display: none; } .tools .burger { display: grid; } }
+.site-header { position: sticky; top: 0; z-index: 50; background: #fff; transition: background-color var(--transition-smooth), color var(--transition-smooth); }
+.bar { height: var(--nav-height); display: grid; grid-template-columns: 1fr auto 1fr; align-items: center; gap: 16px; padding: 0 clamp(16px, 3.6vw, 48px); }
+.brand { display: flex; align-items: center; gap: 14px; }
+.shop { color: inherit; text-decoration: none; font-weight: 500; font-size: 15px; padding-left: 14px; border-left: 1.5px solid currentColor; line-height: 1.1; }
+.desktop { display: flex; }
+.desktop button { background: none; border: 0; padding: 7px 16px; border-radius: var(--radius-sm); font-size: 14px; font-weight: 500; transition: background-color var(--transition-smooth); }
+.desktop button:hover, .desktop button[aria-expanded='true'] { background: rgb(0 0 0 / 0.06); }
+.tools { grid-column: 3; justify-self: end; display: flex; gap: 2px; }
+.tools > * { position: relative; min-width: 42px; height: 42px; display: grid; place-items: center; background: none; border: 0; border-radius: var(--radius-sm); color: inherit; }
+.tools > *:hover { background: rgb(0 0 0 / 0.06); }
+.cart b { position: absolute; top: 2px; right: 0; min-width: 18px; height: 18px; padding: 0 5px; border-radius: 9px; background: var(--color-accent); color: #fff; font-size: 11px; line-height: 18px; text-align: center; }
+.tools .burger { display: none; padding: 0 12px; font-weight: 500; font-size: 15px; }
+.mega { position: absolute; inset: 100% 0 auto; min-height: 260px; display: flex; justify-content: center; gap: 48px; padding: 28px clamp(16px, 3.6vw, 48px) 48px; background: #fff; box-shadow: 0 24px 32px rgb(0 0 0 / 0.08); }
+.cards { flex: 0 1 960px; display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 28px; text-align: center; }
+.art { height: 110px; } .cards strong { font-weight: 600; font-size: 17px; }
+.card-links { display: flex; justify-content: center; gap: 16px; font-size: 14px; }
+.card-links a { color: var(--color-muted); text-underline-offset: 4px; } .card-links a:hover { color: var(--color-ink); }
+.extra { flex: 0 0 220px; border-left: 1px solid var(--color-divider); padding-left: 40px; }
+.extra a { display: block; padding: 9px 0; color: inherit; text-decoration: none; font-weight: 500; font-size: 14px; } .extra a:hover { text-decoration: underline; text-underline-offset: 4px; }
+.extra.alone { flex: 0 1 620px; columns: 2; border: 0; padding: 0; }
+@media (max-width: 900px) { .bar { grid-template-columns: 1fr auto; } .tools { grid-column: 2; } .desktop, .mega, .tools .wide { display: none; } .tools .burger { display: grid; } }
 </style>

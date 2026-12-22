@@ -16,7 +16,7 @@ watch(() => props.selected, (value) => { if (value) active.value = value })
 </template>
 
 <style scoped>
-.main { aspect-ratio: 4 / 3; border-radius: var(--radius); overflow: hidden; background: var(--color-surface); }
+.main { aspect-ratio: 1; overflow: hidden; background: var(--color-surface); }
 .thumbs { display: flex; gap: 10px; margin-top: 12px; overflow-x: auto; padding: 4px; }
 .thumbs button { width: 84px; aspect-ratio: 4 / 3; flex-shrink: 0; border: 0; border-radius: var(--radius-sm); overflow: hidden; }
 [aria-pressed='true'] { box-shadow: 0 0 0 2px var(--color-accent); }

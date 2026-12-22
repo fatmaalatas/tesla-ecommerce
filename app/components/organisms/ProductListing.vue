@@ -6,6 +6,7 @@ const emit = defineEmits<{ change: [changes: Record<string, string>], clear: [],
 
 const catalog = useCatalogStore()
 const drawerOpen = ref(false)
+const listing = ref<HTMLElement | null>(null)
 const chips = computed(() => [
   ...(props.query.category ?? '').split(',').filter(Boolean).map(id => ({ key: 'category', id, label: catalog.categoryName(id) })),
   ...(props.query.collection ?? '').split(',').filter(Boolean).map(id => ({ key: 'collection', id, label: catalog.collectionName(id) })),
@@ -18,13 +19,13 @@ const removeChip = (key: string, id: string): void =>
   emit('change', { [key]: (props.query[key] ?? '').split(',').filter(v => v !== id).join(',') })
 function goTo(page: number): void {
   emit('change', { page: String(page) })
-  window.scrollTo({ top: 0 })
+  listing.value?.scrollIntoView()
 }
 </script>
 
 <template>
   <ErrorState v-if="failed" @retry="emit('retry')" />
-  <div v-else class="listing">
+  <div v-else ref="listing" class="listing">
     <aside v-if="data" class="side" aria-label="Filtreler"><FilterSidebar :facets="data.facets" :query="query" :hide-category="hideCategory" :hide-collection="hideCollection" @change="emit('change', $event)" @clear="emit('clear')" /></aside>
     <div class="results">
       <div class="toolbar">
@@ -46,7 +47,7 @@ function goTo(page: number): void {
 </template>
 
 <style scoped>
-.listing { display: grid; grid-template-columns: 240px minmax(0, 1fr); gap: 40px; margin-top: 32px; }
+.listing { display: grid; grid-template-columns: 240px minmax(0, 1fr); gap: 40px; margin-top: 32px; scroll-margin-top: calc(var(--nav-height) + 16px); }
 .results:only-child { grid-column: 1 / -1; }
 .toolbar { display: flex; align-items: center; gap: 12px; margin-bottom: 20px; } .toolbar p { margin-right: auto; color: var(--color-muted); }
 .toolbar .filter-button { display: none; } .chips { display: flex; flex-wrap: wrap; gap: 8px; margin-bottom: 20px; } .dim { opacity: 0.5; }

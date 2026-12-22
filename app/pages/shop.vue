@@ -1,23 +1,31 @@
 <script setup lang="ts">
-import type { Banner } from '~~/types'
+import type { Banner, Product } from '~~/types'
 
 useSeoMeta({ title: 'Mağaza', description: 'Araç aksesuarları, şarj ekipmanları, giyim ve enerji ürünleri.', ogTitle: 'Mağaza | VOLTA', ogDescription: 'Araç aksesuarları, şarj ekipmanları, giyim ve enerji ürünleri.' })
 const catalog = useCatalogStore()
 await callOnce('catalog', () => catalog.load().catch(() => undefined))
 const { fetchData } = useApi()
-const { data: banners } = await useAsyncData('banners', () => fetchData<Banner[]>('/banners', { position: 'promo' }))
+const { data: rails } = await useAsyncData('shop-rails', async () => {
+  const [banners, featured] = await Promise.all([fetchData<Banner[]>('/banners', { position: 'promo' }), fetchData<Product[]>('/products/featured')])
+  return { banners, featured }
+})
 const { data, status, error, refresh, query, update, clear } = await useProducts('shop', () => ({}))
 </script>
 
 <template>
-  <div class="container">
-    <h1 class="page-title">Mağaza</h1>
-    <p class="page-lead">Aracınız, eviniz ve günlük hayatınız için {{ data?.total ?? '' }} ürün.</p>
-    <div v-if="banners?.length" class="banners"><NuxtLink v-for="b in banners" :key="b.id" :to="b.ctaLink ?? '/shop'" :style="{ backgroundImage: `url(${b.imageUrl})` }"><strong>{{ b.title }}</strong><span>{{ b.subtitle }}</span></NuxtLink></div>
-    <ProductListing :data="data" :pending="status === 'pending'" :failed="Boolean(error)" :query="query" @change="update" @clear="clear" @retry="refresh()" />
+  <div>
+    <HeroBanner title="Duvar şarj ünitesi" text="Evde şarj etmenin en kolay yolu" align="bottom" image="/images/hero-shop.svg" mobile-image="/images/hero-shop-mobile.svg" :primary="{ label: 'Şarj ürünlerini gör', href: '/category/charging' }" />
+    <div class="container">
+      <SnapRail label="Kategoriler" class="tiles"><OverlayCard v-for="c in catalog.categories" :key="c.id" :title="c.name" :image="c.image" :href="`/category/${c.slug}`" /></SnapRail>
+      <ProductRail v-if="rails" title="Öne çıkanlar" :products="rails.featured" />
+      <div v-if="rails?.banners.length" class="banners"><NuxtLink v-for="b in rails.banners" :key="b.id" :to="b.ctaLink ?? '/shop'" :style="{ backgroundImage: `linear-gradient(transparent 35%, rgb(0 0 0 / 0.6)), url(${b.imageUrl})` }"><strong>{{ b.title }}</strong><span>{{ b.subtitle }}</span></NuxtLink></div>
+      <h2 class="section-title all">Tüm ürünler</h2>
+      <ProductListing :data="data" :pending="status === 'pending'" :failed="Boolean(error)" :query="query" @change="update" @clear="clear" @retry="refresh()" />
+    </div>
   </div>
 </template>
 
 <style scoped>
-.banners { display: grid; grid-template-columns: 1fr 1fr; gap: 16px; margin-top: 24px; } .banners a { min-height: 170px; padding: 24px; border-radius: var(--radius); background-size: cover; background-position: right; color: #fff; text-decoration: none; display: grid; align-content: end; text-shadow: 0 1px 6px rgb(0 0 0 / 0.6); } .banners strong { font-size: 22px; } @media (max-width: 640px) { .banners { grid-template-columns: 1fr; } }
+.tiles { --item: clamp(200px, 22vw, 300px); margin-top: 16px; } .all { margin-top: 64px; }
+.banners { display: grid; grid-template-columns: 1fr 1fr; gap: 24px; margin-top: 64px; } .banners a { min-height: 320px; padding: 28px; border-radius: var(--radius); background-size: cover; background-position: right; color: #fff; text-decoration: none; display: grid; align-content: end; } .banners strong { font-size: 26px; font-weight: 600; } @media (max-width: 640px) { .banners { grid-template-columns: 1fr; } .banners a { min-height: 220px; } }
 </style>

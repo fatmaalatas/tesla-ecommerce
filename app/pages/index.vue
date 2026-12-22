@@ -1,6 +1,6 @@
 <script setup lang="ts">
 import type { Campaign, Category, Product } from '~~/types'
-import { energySlides, vehicleSlides } from '~/data/homepage'
+import { energySlides, promoCards, vehicleSlides } from '~/data/homepage'
 
 useSeoMeta({ title: 'Elektrikli araçlar, enerji ve aksesuar', description: 'VOLTA elektrikli modelleri, ev enerjisi çözümleri, aksesuar ve giyim ürünleri.', ogTitle: 'Elektrikli araçlar, enerji ve aksesuar | VOLTA', ogDescription: 'VOLTA elektrikli modelleri, ev enerjisi çözümleri, aksesuar ve giyim ürünleri.' })
 
@@ -15,31 +15,41 @@ const { data, status, error, refresh } = await useAsyncData('home', async () => 
 
 <template>
   <div>
-    <HeroBanner title="Yol sessiz, manzara sizin." text="Nova; beş kişilik ferah kabini ve 565 km menziliyle her güne hazır." image="/images/vehicles/nova-blue.svg" :primary="{ label: 'Nova’yı tasarla', href: '/design/nova' }" :secondary="{ label: 'Modeli incele', href: '/models/nova' }" />
+    <HeroBanner title="Nova" text="Beş kişilik kabin, 565 km menzil" image="/images/hero-nova.svg" mobile-image="/images/hero-nova-mobile.svg" :primary="{ label: 'Kendin tasarla', href: '/design/nova' }" :secondary="{ label: 'Test sürüşü', href: '/drive' }" />
+    <section class="band" aria-label="Modeller"><CardCarousel :slides="vehicleSlides" /></section>
+    <section class="promos" aria-label="Keşfet">
+      <article v-for="card in promoCards" :key="card.title">
+        <div><h2>{{ card.title }}</h2><p>{{ card.text }}</p><BaseButton variant="secondary" :to="card.link.href">{{ card.link.label }}</BaseButton></div>
+        <BaseImage :src="card.image" alt="" />
+      </article>
+    </section>
+    <section class="band" aria-label="Enerji"><CardCarousel :slides="energySlides" /></section>
     <div class="container">
       <ErrorState v-if="error" message="Mağaza ürünleri yüklenemedi." @retry="refresh()" />
-      <template v-else>
-        <section v-if="data" class="tiles" aria-label="Kategoriler">
-          <NuxtLink v-for="c in data.categories" :key="c.id" :to="`/category/${c.slug}`"><BaseImage :src="c.image" alt="" /><strong>{{ c.name }}</strong></NuxtLink>
-        </section>
+      <ProductGrid v-else-if="status === 'pending' && !data" :products="[]" loading />
+      <template v-else-if="data">
+        <ProductRail title="Mağazadan öne çıkanlar" :products="data.featured" to="/shop" />
         <section class="section">
-          <div class="section-head"><h2 class="section-title">Öne çıkan ürünler</h2><NuxtLink to="/shop" class="text-link">Mağazaya git</NuxtLink></div>
-          <ProductGrid :products="data?.featured ?? []" :loading="status === 'pending' && !data" />
+          <h2 class="section-title">Kategoriler</h2>
+          <SnapRail label="Kategoriler" class="tiles"><OverlayCard v-for="c in data.categories" :key="c.id" :title="c.name" :image="c.image" :href="`/category/${c.slug}`" /></SnapRail>
+        </section>
+        <section class="section offers">
+          <NuxtLink v-for="c in data.campaigns" :key="c.id" :to="`/campaigns/${c.slug}`"><h2>{{ c.title }}</h2><p>{{ c.description }}</p><span>Kod: {{ c.code }}</span></NuxtLink>
         </section>
       </template>
     </div>
-    <section aria-label="Modeller"><CardCarousel :slides="vehicleSlides" /></section>
-    <div v-if="data" class="container promos">
-      <NuxtLink v-for="c in data.campaigns" :key="c.id" :to="`/campaigns/${c.slug}`"><h2>{{ c.title }}</h2><p>{{ c.description }}</p><span>Kod: {{ c.code }}</span></NuxtLink>
-    </div>
-    <section aria-label="Enerji"><CardCarousel :slides="energySlides" /></section>
   </div>
 </template>
 
 <style scoped>
-.tiles { display: grid; grid-template-columns: repeat(auto-fit, minmax(150px, 1fr)); gap: 16px; }
-.tiles a { color: inherit; text-decoration: none; display: grid; gap: 8px; text-align: center; } .tiles img { border-radius: var(--radius); }
-.promos { display: grid; grid-template-columns: 1fr 1fr; gap: 20px; padding-bottom: 40px; }
-.promos a { background: var(--color-surface); border-radius: var(--radius); padding: 32px; color: inherit; text-decoration: none; display: grid; gap: 8px; } .promos span { font-weight: 600; color: var(--color-accent-hover); }
-@media (max-width: 700px) { .promos { grid-template-columns: 1fr; } }
+.band { padding-top: 24px; }
+.promos { display: grid; grid-template-columns: 1fr 1fr; gap: 24px; padding: 32px 48px; }
+.promos article { display: grid; grid-template-columns: 3fr 2fr; min-height: 240px; border-radius: var(--radius); overflow: hidden; background: var(--color-surface); }
+.promos article > div { padding: 32px; display: flex; flex-direction: column; align-items: flex-start; gap: 6px; } .promos article .base-button { margin-top: auto; }
+.promos article > img { height: 100%; min-height: 0; }
+.promos h2 { font-size: 26px; font-weight: 600; } .promos p { color: var(--color-text-secondary); font-size: 14px; }
+.tiles { --item: clamp(200px, 22vw, 300px); margin-top: 20px; }
+.offers { display: grid; grid-template-columns: 1fr 1fr; gap: 24px; }
+.offers a { background: var(--color-surface); border-radius: var(--radius); padding: 28px; color: inherit; text-decoration: none; display: grid; gap: 6px; } .offers h2 { font-size: 20px; } .offers span { font-weight: 600; }
+@media (max-width: 860px) { .promos, .offers { grid-template-columns: minmax(0, 1fr); } .promos { padding: 24px 20px; } }
 </style>

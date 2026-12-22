@@ -16,8 +16,8 @@ const pages = computed(() => Array.from({ length: props.totalPages }, (_, i) => 
 </template>
 
 <style scoped>
-.pagination { display: flex; justify-content: center; gap: 6px; margin-top: 36px; }
-button { min-width: 42px; height: 42px; border-radius: 50%; border: 0; background: none; font-weight: 600; }
+.pagination { display: flex; justify-content: center; gap: 6px; margin-top: 56px; }
+button { min-width: 42px; height: 42px; border-radius: var(--radius-sm); border: 0; background: none; font-weight: 600; }
 button:hover:not(:disabled) { background: var(--color-surface); }
 button:disabled { opacity: 0.3; }
 [aria-current] { background: var(--color-ink) !important; color: #fff; }
