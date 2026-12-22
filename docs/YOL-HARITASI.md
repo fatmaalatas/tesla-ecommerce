@@ -1,0 +1,50 @@
+# Yol Haritası ve Denetim (22.12.2026)
+
+Kaynak: Web Programlama – Dönem Projesi Gereksinim Belgesi.
+
+## 1. Başlangıç denetimi
+
+| Kalem | Asgari | Başlangıçta | Durum |
+| --- | ---: | ---: | --- |
+| Sayfa | 15 | 1 (+1 commit edilmemiş) | Eksik |
+| Layout | 4 | 1 | Eksik |
+| Atom / Molecule / Organism | 15 / 12 / 8 | 4 / 0 / 6 | Eksik |
+| Pinia store | 5 | 2 | Eksik |
+| Composable | 6 | 1 | Eksik |
+| Route middleware | 3 | 0 | Eksik |
+| Dinamik / iç içe rota | 4 | 0 | Eksik |
+| Express GET ucu | 12 | 7 | Eksik |
+| Ürün / kategori / marka | 100 / 10 / 8 | 24 / 9 / 2 | Eksik |
+| Firebase koleksiyonu | 4 | 0 | Eksik |
+| Doğrulamalı form | 4 | 0 (test sürüşü formu taslak) | Eksik |
+| Commit | 50 | 13 | Eksik |
+
+### Bulunan hatalar
+1. `nuxt build` başarısız: `routeRules` içindeki 6 prerender sayfası yok.
+2. `drive.vue` ve `testDrive.ts` strict tip kontrolünden geçmiyor.
+3. Kataloğun kaynağı `.ts`; belge `.json` istiyor.
+4. Arayüz `sortBy` gönderiyor, API `sort` bekliyor: sıralama hiç çalışmaz.
+5. Sepet deposu `localStorage`'ı kurulumda okuyor: SSR sayfalarında hidrasyon uyuşmazlığı.
+6. Fiyatlar USD, kargo eşiği TL.
+7. Kökteki `npm install`, `server-api` bağımlılıklarını kurmuyor (temiz kurulumda çalışmayan proje en fazla 50 alır).
+8. `public/images` boş; menüdeki bağlantıların çoğu `#`.
+
+## 2. Aşamalar
+
+- [x] **A. Hazırlık:** denetim, tip hataları, tek komutla kurulum
+- [ ] **B. Veri:** JSON katalog, Express uçları, filtre/sıralama/sayfalama
+- [ ] **C. Arayüz kütüphanesi:** özgün SVG görseller, atom ve molecule bileşenleri
+- [ ] **D. Durum ve kullanıcı verisi:** store'lar, composable'lar, Firebase, güvenlik kuralları, middleware
+- [ ] **E. Alışveriş (SSR):** ana sayfa, mağaza, kategori, seri, arama, ürün, kampanya, araç
+- [ ] **F. Statik (SSG):** hakkımızda, SSS, iletişim, gizlilik, iade, kullanım koşulları
+- [ ] **G. Kullanıcı (CSR):** sepet, ödeme adımları, giriş/kayıt/şifre, hesap
+- [ ] **H. Kalite:** testler, build/generate, hidrasyon, responsive
+- [ ] **I. Belgeler:** README, AI-LOG, rapor taslağı
+
+## 3. Öğrencinin yapması gerekenler
+
+- [ ] Hedef site için öğretim üyesi onayı
+- [ ] Nuxt 4 kullanımının (belge Nuxt 3 diyor) kabul edildiğinin teyidi
+- [ ] Firebase projesini açmak ve `.env` dosyasını doldurmak
+- [ ] Demo videosu (3–5 dk) ve raporun kendi cümleleriyle tamamlanması
+- [ ] Savunma hazırlığı: her katmandan bir dosyayı açıklayabilmek
