@@ -1,9 +1,11 @@
-# VOLTA: Elektrikli Araç Mağazası
+# Tesla: Elektrikli Araç Mağazası
 
 Web Programlama dersi dönem projesi. Nuxt, Vue 3, TypeScript, Pinia, Express ve Firebase ile yazılmış, uçtan uca çalışan bir e-ticaret ön yüzü.
 
 **Hedef site:** Tesla (araç tanıtımı + aksesuar mağazası). Araç, enerji ve mağaza bölümlerini birleştirdiği için sayfa ve akış çeşitliliği yüksektir.
-**Yaklaşım:** Site türü ve sayfa kapsamı örnek alındı; marka, renkler, çizimler, metinler ve ürün verisi bu proje için özgün üretildi. Tesla'ya ait logo, fotoğraf veya metin kullanılmaz. Gerçek satış yapılmaz.
+**Yaklaşım:** Sayfa kapsamı, düzen ve akışlar Tesla'nın sitesi örnek alınarak sıfırdan yazıldı. Tesla ve model adları, öğretim üyesinin isteğiyle düz metin olarak kullanılır. Çizimler, metinler ve ürün verisi bu proje için üretildi; resmî logo, fotoğraf ve metinler kullanılmaz.
+
+> Bu bir ders ödevidir. Tesla ile bağlantısı yoktur, fiyatlar ve özellikler örnektir, gerçek satış yapılmaz.
 
 ## Kurulum
 
@@ -22,6 +24,9 @@ npm run dev      # 2. terminal: site, http://localhost:3000
 2. `.env.example` dosyasını `.env` olarak kopyalayıp web uygulaması ayarlarını girin.
 3. `firestore.rules` içeriğini Firestore > Rules bölümünde yayınlayın.
 4. `SEED_EMAIL` ve `SEED_PASSWORD` değerlerini belirleyip `npm run seed` ile test kullanıcısı ve örnek sipariş oluşturun.
+
+### Harita
+`/drive` ve `/locations` sayfaları Leaflet ile OpenStreetMap haritası gösterir; API anahtarı gerekmez, internet bağlantısı gerekir. Harita açılmazsa konum listeden seçilebilir.
 
 ## Komutlar
 

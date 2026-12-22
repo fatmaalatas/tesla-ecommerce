@@ -40,11 +40,12 @@ Kaynak: Web Programlama – Dönem Projesi Gereksinim Belgesi.
 - [x] **G. Kullanıcı (CSR):** sepet, ödeme adımları, giriş/kayıt/şifre, hesap
 - [x] **H. Kalite:** testler, build/generate, hidrasyon, responsive
 - [x] **I. Belgeler:** README, AI-LOG, rapor taslağı
+- [x] **J. Son gözden geçirme:** Tesla adları, gerçek harita, test sürüşü, konum ve karşılaştırma sayfaları
 
 ## 3. Öğrencinin yapması gerekenler
 
-- [ ] Hedef site ve özgün marka (VOLTA) yaklaşımı için öğretim üyesi onayı
-- [ ] `AI-LOG.md` içindeki öğrenci notlarını doldurmak
+- [x] Marka kararı: öğretim üyesi Tesla adının kalmasını istedi (22.12.2026)
+- [ ] `AI-LOG.md` ve `docs/RAPOR.md` içindeki taslak öğrenci notlarını okuyup kendi cümleleriyle düzeltmek
 - [ ] Nuxt 4 kullanımının (belge Nuxt 3 diyor) kabul edildiğinin teyidi
 - [ ] Firebase projesini açmak ve `.env` dosyasını doldurmak
 - [ ] Demo videosu (3–5 dk) ve raporun kendi cümleleriyle tamamlanması

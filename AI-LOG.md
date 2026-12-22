@@ -1,7 +1,7 @@
 # Yapay Zeka Kullanım Günlüğü (AI-LOG)
 
 > Kayıt 2 ve sonrası Claude Code (Claude Opus 5.6) tarafından, yaptığı işin dökümü olarak yazıldı.
-> **Öğrenci notu** satırlarını öğrenci, kodu inceledikten sonra kendi cümleleriyle doldurmalıdır.
+> **Öğrenci notu (taslak)** satırlarını da Claude Code yazdı. Öğrenci kodu inceleyip bunları kendi cümleleriyle düzeltmeli ve "(taslak)" ibaresini kaldırmalıdır.
 
 ## Kayıt 1 - Proje Kurulumu ve Kural Dosyası
 - **Tarih:** 18.12.2026
@@ -18,72 +18,78 @@
 - **Araç:** Claude Code
 - **Çıktı:** Belge ile kod karşılaştırıldı, eksikler `docs/YOL-HARITASI.md` dosyasına yazıldı.
 - **Değerlendirme ve düzeltmeler:** `nuxt build` 6 eksik statik sayfa yüzünden başarısızdı; `sortBy`/`sort` uyuşmazlığı sıralamayı etkisiz bırakıyordu.
-- **Öğrenci notu:** _(doldurulacak)_
+- **Öğrenci notu (taslak):** Projenin çalışması için derlemenin hatasız olması yetmiyor; sıralama gibi sessiz hatalar ancak arayüz ile API birlikte denenince görülüyor.
 
 ## Kayıt 3 - Express API ve JSON katalog
 - **Araç:** Claude Code
 - **Çıktı:** 104 ürün, 10 kategori, 8 seri ve GET uçları.
 - **Değerlendirme ve düzeltmeler:** Eski veri `.ts` ve USD idi; `.json` ve TL'ye geçildi. Geçersiz sıralama ve sayı parametreleri 400 döndürüyor.
-- **Öğrenci notu:** _(doldurulacak)_
+- **Öğrenci notu (taslak):** Filtreleme, sıralama ve sayfalama sunucuda yapılıyor. Yanlış parametrede boş liste yerine 400 dönmesi hatayı bulmayı kolaylaştırıyor.
 
 ## Kayıt 4 - Özgün görseller
 - **Araç:** Claude Code
 - **Çıktı:** 327 SVG, `scripts/generate-images.mjs` ile üretildi.
 - **Değerlendirme ve düzeltmeler:** İlk çizimler tarayıcıda gözle kontrol edildi; pikap çizimi özgün bir gövdeyle değiştirildi.
-- **Öğrenci notu:** _(doldurulacak)_
+- **Öğrenci notu (taslak):** Görseller elle değil betikle üretildiği için bir renk veya gövde değişince hepsi aynı anda güncelleniyor.
 
 ## Kayıt 5 - Atom ve molecule bileşenleri
 - **Araç:** Claude Code
 - **Çıktı:** 16 atom, 21 molecule.
 - **Değerlendirme ve düzeltmeler:** Betik, silinen klasör yüzünden yarıda kaldı ve kalan kısmı yeniden çalıştırıldı.
-- **Öğrenci notu:** _(doldurulacak)_
+- **Öğrenci notu (taslak):** Atom ve molecule bileşenleri store kullanmıyor, yalnızca props ve emits ile çalışıyor. Bu sayede aynı kart birçok sayfada kullanılabiliyor.
 
 ## Kayıt 6 - Kullanıcı verisi katmanı
 - **Araç:** Claude Code
 - **Çıktı:** `UserBackend` arayüzü; Firebase ve demo uygulaması.
 - **Değerlendirme ve düzeltmeler:** Anahtar olmadan da projenin açılması için demo modu eklendi. Güvenli kimlik doğrulama yerine geçmez.
-- **Öğrenci notu:** _(doldurulacak)_
+- **Öğrenci notu (taslak):** Bileşenler verinin Firebase'den mi demo modundan mı geldiğini bilmiyor. Firebase bağlanınca sayfaların değişmesi gerekmiyor.
 
 ## Kayıt 7 - Sepet ve kupon
 - **Araç:** Claude Code
 - **Çıktı:** Toplamlar saf fonksiyonlarla hesaplanıyor, misafir sepeti girişte birleşiyor.
 - **Değerlendirme ve düzeltmeler:** Eski store `localStorage`'ı kurulumda okuyordu; SSR uyuşmazlığı yaratacağı için değiştirildi.
-- **Öğrenci notu:** _(doldurulacak)_
+- **Öğrenci notu (taslak):** Toplam hesabı saf fonksiyonlarda olduğu için tarayıcı açmadan test edilebiliyor.
 
 ## Kayıt 8 - Sayfalar ve render modları
 - **Araç:** Claude Code
 - **Çıktı:** SSR, SSG ve CSR dağılımı `routeRules` ile tanımlandı.
 - **Değerlendirme ve düzeltmeler:** CSR sayfalarının başlığı '| VOLTA' görünüyordu, başlık şablonu düzeltildi.
-- **Öğrenci notu:** _(doldurulacak)_
+- **Öğrenci notu (taslak):** SSR arama motorlarının görmesi gereken sayfalarda, SSG değişmeyen metinlerde, CSR kullanıcıya özel sayfalarda kullanıldı.
 
 ## Kayıt 9 - Hidrasyon hatası
 - **Araç:** Claude Code
 - **Çıktı:** Giriş yapılmışken kategori sayfasında uyuşmazlık bulundu.
 - **Değerlendirme ve düzeltmeler:** İlk çözüm (`app:mounted`) hatalıydı: asenkron sayfalardan önce çalışıyordu. `onNuxtReady` ile düzeltildi ve tarayıcıda doğrulandı.
-- **Öğrenci notu:** _(doldurulacak)_
+- **Öğrenci notu (taslak):** Hidrasyon hatası, sunucunun ürettiği HTML ile tarayıcının ilk çizimi farklı olunca çıkıyor. Yapay zekanın ilk çözümü yanlıştı, tarayıcıda denenince anlaşıldı.
 
 ## Kayıt 10 - Ödeme akışı
 - **Araç:** Claude Code
 - **Çıktı:** Adres, kargo, ödeme, onay adımları.
 - **Değerlendirme ve düzeltmeler:** Tarayıcıda baştan sona denendi. Hatalı kart reddedildi; kartın yalnızca son 4 hanesi saklanıyor.
-- **Öğrenci notu:** _(doldurulacak)_
+- **Öğrenci notu (taslak):** Kart bilgisi saklanmıyor, yalnızca son 4 hane siparişe yazılıyor. Gerçek bir sitede tutarın sunucuda doğrulanması gerekir.
 
 ## Kayıt 11 - Güvenlik kuralları
 - **Araç:** Claude Code
 - **Çıktı:** `firestore.rules` ve emülatör testleri.
 - **Değerlendirme ve düzeltmeler:** Güncel firebase-tools Java 25 istediği için Java 17 destekleyen 14. sürüme sabitlendi. 4 emülatör testi geçti.
-- **Öğrenci notu:** _(doldurulacak)_
+- **Öğrenci notu (taslak):** Middleware yalnızca yönlendirme yapıyor. Veriyi asıl koruyan Firestore kuralları.
 
 ## Kayıt 12 - Birim testleri ve responsive
 - **Araç:** Claude Code
 - **Çıktı:** 22 birim testi; sayfalar mobil, tablet ve masaüstünde tarandı.
 - **Değerlendirme ve düzeltmeler:** `/drive` mobilde 266 px taşıyordu, ızgara sütunları düzeltildi.
-- **Öğrenci notu:** _(doldurulacak)_
+- **Öğrenci notu (taslak):** Izgara sütunlarında `minmax(0, 1fr)` kullanılmazsa uzun içerik sayfayı yana taşırabiliyor.
 
 ## Kayıt 13 - Hedef siteye yaklaştırılan sayfa düzeni
 - **Araç:** Claude Code
 - **İstem:** "Her şey birebir aynı olsun: logo, ikon, sayfalama."
 - **Çıktı:** Tesla'nın düzeni tarayıcıda incelendi; saydam üst menü, tam ekran görsel, kart karuseli, yapışkan model çubuğu, iki sütunlu tasarlama sayfası ve sade mağaza kartları VOLTA için sıfırdan yazıldı. Logo, fotoğraf, ikon ve metin kopyalanmadı.
 - **Değerlendirme ve düzeltmeler:** Yeni kaydırmalı şerit sayfada yatay taşma yarattı ve düzeltildi. SUV çizimi sedana benzediği için yeniden çizildi.
-- **Öğrenci notu:** _(doldurulacak)_
+- **Öğrenci notu (taslak):** Düzen hedef siteye bakılarak yeniden yazıldı. Yapışkan çubuk ve kaydırmalı şerit tarayıcının kendi CSS özellikleriyle yapıldı.
 
+## Kayıt 14 - Tesla adları, gerçek harita ve son gözden geçirme
+- **Araç:** Claude Code
+- **İstem:** "Hoca Tesla markasının kalmasını istedi, test sürüşü sayfasında harita yok ve bazı şeyler benzememiş; siteyi tekrar gözden geçir."
+- **Çıktı:** VOLTA ve model adları Tesla adlarıyla değiştirildi. Test sürüşü sayfası tek akış halinde yeniden yazıldı; Leaflet ve OpenStreetMap ile gerçek harita eklendi. Konum sayfası liste ve harita, karşılaştırma sayfası üç sütun oldu; mağaza filtreleri çekmeceye taşındı. Resmî logo, fotoğraf ve metin kopyalanmadı.
+- **Değerlendirme ve düzeltmeler:** Önceki toplu ad değişikliği "Model Seçin" başlığını "Vegaeçin" yapmıştı; yeni betik yalnızca tam sözcükleri değiştiriyor. Haritadaki iğneler ilk denemede yanlış yerdeydi: CSS `rotate`, Leaflet'in `transform` konumunu da döndürüyordu. Döndürme iç öğeye taşındı.
+- **Öğrenci notu (taslak):** Toplu değiştirme hızlı ama riskli; sonucu mutlaka ekranda kontrol etmek gerekiyor.

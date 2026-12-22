@@ -1,10 +1,10 @@
-# AGENTS.md — VOLTA E-Ticaret Projesi Kuralları
+# AGENTS.md — Tesla E-Ticaret Projesi Kuralları
 
 Bu dosya, projede çalışan tüm yapay zeka kodlama ajanları (Gemini Code Assist, Gemini CLI vb.) ve geliştiriciler için bağlayıcı mimari ve kodlama kurallarını içerir.
 
 ## 1. Proje Kapsamı ve Hedef
-- **Hedef Site:** Tesla (sayfa kapsamı ve akışlar örnek alınır). Marka, renk, çizim ve metinler özgündür: **VOLTA**.
-- **Katalog Yapısı:** En az 100 ürün, 10 kategori (Şarj, Vega/Lyra/Orion/Nova/Titan Aksesuarları, Giyim, Yaşam Tarzı, Yedek Parça, Enerji) ve 8 koleksiyon/seri (Vega, Lyra, Orion, Nova, Titan, Comet, Volta Energy, Volta Apparel).
+- **Hedef Site:** Tesla (sayfa kapsamı ve akışlar örnek alınır). Marka ve model adları (Tesla, Model Y vb.) öğretim üyesinin isteğiyle düz metin olarak kullanılır; çizimler ve metinler bu proje için üretilir, resmî logo ve fotoğraflar kullanılmaz.
+- **Katalog Yapısı:** En az 100 ürün, 10 kategori (Şarj, Model S/Model 3/Model X/Model Y/Cybertruck Aksesuarları, Giyim, Yaşam Tarzı, Yedek Parça, Enerji) ve 8 koleksiyon/seri (Model S, Model 3, Model X, Model Y, Cybertruck, Roadster, Tesla Energy, Tesla Apparel).
 - **Telif ve Etik:** Gerçek Tesla API'lerine scraping yapmak, orijinal logo veya telifli ürün görsellerini doğrudan kopyalamak YASAKTIR. Tüm katalog verileri yerel JSON dosyalarında simüle edilir; yer tutucu veya lisanssız görseller kullanılır.
 
 ## 2. Zorunlu Teknoloji Yığını
