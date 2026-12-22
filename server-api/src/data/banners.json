@@ -1,0 +1,35 @@
+[
+  {
+    "id": "shop-hero",
+    "title": "Yolculuğa hazır",
+    "subtitle": "Aracınıza tam uyumlu aksesuarlar.",
+    "ctaText": "Aksesuarları Gör",
+    "ctaLink": "/category/model-y-accessories",
+    "imageUrl": "/images/campaigns/kis-hazirligi.svg",
+    "position": "hero",
+    "order": 1,
+    "isActive": true
+  },
+  {
+    "id": "shop-promo-sarj",
+    "title": "Evde Şarj",
+    "subtitle": "Güne dolu bataryayla başlayın.",
+    "ctaText": "Şarj Ürünleri",
+    "ctaLink": "/category/charging",
+    "imageUrl": "/images/campaigns/evde-sarj.svg",
+    "position": "promo",
+    "order": 1,
+    "isActive": true
+  },
+  {
+    "id": "shop-promo-giyim",
+    "title": "Yeni Sezon Giyim",
+    "subtitle": "Sade çizgiler, rahat kalıplar.",
+    "ctaText": "Giyimi Keşfet",
+    "ctaLink": "/category/apparel",
+    "imageUrl": "/images/campaigns/gardirop.svg",
+    "position": "promo",
+    "order": 2,
+    "isActive": true
+  }
+]

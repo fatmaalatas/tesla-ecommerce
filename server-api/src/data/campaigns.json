@@ -1,0 +1,68 @@
+[
+  {
+    "id": "kis-hazirligi",
+    "title": "Kış Hazırlığı",
+    "slug": "kis-hazirligi",
+    "description": "Model Y aksesuarlarında sepette %15 indirim.",
+    "discountType": "percentage",
+    "discountValue": 15,
+    "code": "KIS15",
+    "categoryId": "model-y-accessories",
+    "startDate": "2026-11-15T00:00:00Z",
+    "endDate": "2027-12-31T23:59:59Z",
+    "bannerImage": "/images/campaigns/kis-hazirligi.svg"
+  },
+  {
+    "id": "gardirop",
+    "title": "Gardırop Yenileme",
+    "slug": "gardirop",
+    "description": "Giyim ürünlerinde sepette %20 indirim.",
+    "discountType": "percentage",
+    "discountValue": 20,
+    "code": "GIYIM20",
+    "categoryId": "apparel",
+    "startDate": "2026-12-01T00:00:00Z",
+    "endDate": "2027-12-31T23:59:59Z",
+    "bannerImage": "/images/campaigns/gardirop.svg"
+  },
+  {
+    "id": "evde-sarj",
+    "title": "Evde Şarj Günleri",
+    "slug": "evde-sarj",
+    "description": "Şarj ürünlerinde 15.000 TL üzeri alışverişe 1.500 TL indirim.",
+    "discountType": "fixed",
+    "discountValue": 1500,
+    "code": "SARJ1500",
+    "minSpend": 15000,
+    "categoryId": "charging",
+    "startDate": "2026-12-01T00:00:00Z",
+    "endDate": "2027-12-31T23:59:59Z",
+    "bannerImage": "/images/campaigns/evde-sarj.svg"
+  },
+  {
+    "id": "hosgeldin",
+    "title": "Hoş Geldin İndirimi",
+    "slug": "hosgeldin",
+    "description": "2.000 TL üzeri ilk siparişinizde 250 TL indirim.",
+    "discountType": "fixed",
+    "discountValue": 250,
+    "code": "MERHABA250",
+    "minSpend": 2000,
+    "startDate": "2026-01-01T00:00:00Z",
+    "endDate": "2027-12-31T23:59:59Z",
+    "bannerImage": "/images/campaigns/hosgeldin.svg"
+  },
+  {
+    "id": "yaz-2026",
+    "title": "Yaz Yolculuğu",
+    "slug": "yaz-2026",
+    "description": "Yaşam tarzı ürünlerinde %10 indirim. Bu kampanya sona erdi.",
+    "discountType": "percentage",
+    "discountValue": 10,
+    "code": "YAZ10",
+    "categoryId": "lifestyle",
+    "startDate": "2026-06-01T00:00:00Z",
+    "endDate": "2026-08-31T23:59:59Z",
+    "bannerImage": "/images/campaigns/yaz-2026.svg"
+  }
+]

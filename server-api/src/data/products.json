@@ -1,0 +1,4825 @@
+[
+  {
+    "id": "p001",
+    "title": "Duvar Tipi Şarj Ünitesi",
+    "slug": "duvar-tipi-sarj-unitesi",
+    "description": "Garajınız için 22 kW'a kadar güç veren, telefondan yönetilebilen duvar tipi şarj ünitesi.",
+    "price": 21900,
+    "currency": "TRY",
+    "images": [
+      "/images/products/charger-white.svg",
+      "/images/products/charger-black.svg",
+      "/images/products/charger-white-dark.svg",
+      "/images/products/charger-white-detail.svg"
+    ],
+    "categoryId": "charging",
+    "collectionId": "tesla-energy",
+    "inStock": true,
+    "stockCount": 54,
+    "specs": [
+      {
+        "name": "Malzeme",
+        "value": "UV dayanımlı polimer"
+      },
+      {
+        "name": "Garanti",
+        "value": "4 yıl"
+      },
+      {
+        "name": "Ürün kodu",
+        "value": "TK-1000"
+      }
+    ],
+    "options": [
+      {
+        "name": "Renk",
+        "values": [
+          "Beyaz",
+          "Siyah"
+        ]
+      },
+      {
+        "name": "Kablo Uzunluğu",
+        "values": [
+          "2,6 m",
+          "7,3 m"
+        ]
+      }
+    ],
+    "rating": 5,
+    "reviewCount": 5,
+    "tags": [
+      "charging",
+      "tesla-energy",
+      "charger"
+    ],
+    "isNew": false,
+    "isFeatured": false,
+    "createdAt": "2025-09-21T09:00:00.000Z"
+  },
+  {
+    "id": "p002",
+    "title": "Mobil Şarj Kiti",
+    "slug": "mobil-sarj-kiti",
+    "description": "Standart prizden şarj için taşınabilir kit; çantası ve priz başlığı kutudadır.",
+    "price": 11900,
+    "currency": "TRY",
+    "images": [
+      "/images/products/cable-black.svg",
+      "/images/products/cable-black-dark.svg",
+      "/images/products/cable-black-detail.svg"
+    ],
+    "categoryId": "charging",
+    "collectionId": "tesla-energy",
+    "inStock": true,
+    "stockCount": 73,
+    "specs": [
+      {
+        "name": "Malzeme",
+        "value": "UV dayanımlı polimer"
+      },
+      {
+        "name": "Garanti",
+        "value": "4 yıl"
+      },
+      {
+        "name": "Ürün kodu",
+        "value": "TK-1007"
+      }
+    ],
+    "rating": 2.8,
+    "reviewCount": 4,
+    "tags": [
+      "charging",
+      "tesla-energy",
+      "cable"
+    ],
+    "isNew": false,
+    "isFeatured": false,
+    "createdAt": "2025-12-27T09:00:00.000Z"
+  },
+  {
+    "id": "p003",
+    "title": "Tip 2 Şarj Kablosu",
+    "slug": "tip-2-sarj-kablosu",
+    "description": "Halka açık AC istasyonları için üç fazlı, esnek Tip 2 kablo.",
+    "price": 8450,
+    "originalPrice": 9590,
+    "currency": "TRY",
+    "images": [
+      "/images/products/cable-graphite.svg",
+      "/images/products/cable-red.svg",
+      "/images/products/cable-graphite-dark.svg",
+      "/images/products/cable-graphite-detail.svg"
+    ],
+    "categoryId": "charging",
+    "collectionId": "tesla-energy",
+    "inStock": true,
+    "stockCount": 29,
+    "specs": [
+      {
+        "name": "Malzeme",
+        "value": "UV dayanımlı polimer"
+      },
+      {
+        "name": "Garanti",
+        "value": "4 yıl"
+      },
+      {
+        "name": "Ürün kodu",
+        "value": "TK-1014"
+      }
+    ],
+    "options": [
+      {
+        "name": "Renk",
+        "values": [
+          "Grafit",
+          "Kırmızı"
+        ]
+      },
+      {
+        "name": "Uzunluk",
+        "values": [
+          "5 m",
+          "7 m"
+        ]
+      }
+    ],
+    "rating": 2,
+    "reviewCount": 2,
+    "tags": [
+      "charging",
+      "tesla-energy",
+      "cable",
+      "indirim"
+    ],
+    "isNew": false,
+    "isFeatured": true,
+    "createdAt": "2025-05-02T09:00:00.000Z"
+  },
+  {
+    "id": "p004",
+    "title": "CCS Hızlı Şarj Adaptörü",
+    "slug": "ccs-hizli-sarj-adaptoru",
+    "description": "Uyumlu araçlarda üçüncü parti DC istasyonlarını kullanmanızı sağlar.",
+    "price": 7900,
+    "currency": "TRY",
+    "images": [
+      "/images/products/adapter-black.svg",
+      "/images/products/adapter-black-dark.svg",
+      "/images/products/adapter-black-detail.svg"
+    ],
+    "categoryId": "charging",
+    "collectionId": "tesla-energy",
+    "inStock": true,
+    "stockCount": 91,
+    "specs": [
+      {
+        "name": "Malzeme",
+        "value": "UV dayanımlı polimer"
+      },
+      {
+        "name": "Garanti",
+        "value": "4 yıl"
+      },
+      {
+        "name": "Ürün kodu",
+        "value": "TK-1021"
+      }
+    ],
+    "rating": 4,
+    "reviewCount": 1,
+    "tags": [
+      "charging",
+      "tesla-energy",
+      "adapter"
+    ],
+    "isNew": false,
+    "isFeatured": false,
+    "createdAt": "2026-04-05T09:00:00.000Z"
+  },
+  {
+    "id": "p005",
+    "title": "Schuko Priz Başlığı",
+    "slug": "schuko-priz-basligi",
+    "description": "Mobil şarj kiti için ev tipi priz başlığı.",
+    "price": 1690,
+    "currency": "TRY",
+    "images": [
+      "/images/products/adapter-white.svg",
+      "/images/products/adapter-white-dark.svg",
+      "/images/products/adapter-white-detail.svg"
+    ],
+    "categoryId": "charging",
+    "collectionId": "tesla-energy",
+    "inStock": true,
+    "stockCount": 83,
+    "specs": [
+      {
+        "name": "Malzeme",
+        "value": "UV dayanımlı polimer"
+      },
+      {
+        "name": "Garanti",
+        "value": "4 yıl"
+      },
+      {
+        "name": "Ürün kodu",
+        "value": "TK-1028"
+      }
+    ],
+    "rating": 2,
+    "reviewCount": 4,
+    "tags": [
+      "charging",
+      "tesla-energy",
+      "adapter"
+    ],
+    "isNew": false,
+    "isFeatured": false,
+    "createdAt": "2026-01-16T09:00:00.000Z"
+  },
+  {
+    "id": "p006",
+    "title": "CEE Kırmızı 16A Başlık",
+    "slug": "cee-kirmizi-16a-baslik",
+    "description": "Trifaze endüstriyel prizlerden 11 kW şarj için başlık.",
+    "price": 1890,
+    "originalPrice": 2160,
+    "currency": "TRY",
+    "images": [
+      "/images/products/adapter-red.svg",
+      "/images/products/adapter-red-dark.svg",
+      "/images/products/adapter-red-detail.svg"
+    ],
+    "categoryId": "charging",
+    "collectionId": "tesla-energy",
+    "inStock": true,
+    "stockCount": 10,
+    "specs": [
+      {
+        "name": "Malzeme",
+        "value": "UV dayanımlı polimer"
+      },
+      {
+        "name": "Garanti",
+        "value": "4 yıl"
+      },
+      {
+        "name": "Ürün kodu",
+        "value": "TK-1035"
+      }
+    ],
+    "rating": 4,
+    "reviewCount": 4,
+    "tags": [
+      "charging",
+      "tesla-energy",
+      "adapter",
+      "indirim"
+    ],
+    "isNew": false,
+    "isFeatured": true,
+    "createdAt": "2025-01-14T09:00:00.000Z"
+  },
+  {
+    "id": "p007",
+    "title": "CEE Mavi 32A Başlık",
+    "slug": "cee-mavi-32a-baslik",
+    "description": "Kamp ve karavan prizleri için monofaze başlık.",
+    "price": 1890,
+    "currency": "TRY",
+    "images": [
+      "/images/products/adapter-blue.svg",
+      "/images/products/adapter-blue-dark.svg",
+      "/images/products/adapter-blue-detail.svg"
+    ],
+    "categoryId": "charging",
+    "collectionId": "tesla-energy",
+    "inStock": false,
+    "stockCount": 0,
+    "specs": [
+      {
+        "name": "Malzeme",
+        "value": "UV dayanımlı polimer"
+      },
+      {
+        "name": "Garanti",
+        "value": "4 yıl"
+      },
+      {
+        "name": "Ürün kodu",
+        "value": "TK-1042"
+      }
+    ],
+    "rating": 4,
+    "reviewCount": 2,
+    "tags": [
+      "charging",
+      "tesla-energy",
+      "adapter"
+    ],
+    "isNew": false,
+    "isFeatured": false,
+    "createdAt": "2026-01-07T09:00:00.000Z"
+  },
+  {
+    "id": "p008",
+    "title": "Şarj Kablosu Düzenleyici",
+    "slug": "sarj-kablosu-duzenleyici",
+    "description": "Kabloyu duvarda toplu ve yerden yüksek tutan askı.",
+    "price": 1450,
+    "currency": "TRY",
+    "images": [
+      "/images/products/organizer-black.svg",
+      "/images/products/organizer-white.svg",
+      "/images/products/organizer-black-dark.svg",
+      "/images/products/organizer-black-detail.svg"
+    ],
+    "categoryId": "charging",
+    "collectionId": "tesla-energy",
+    "inStock": true,
+    "stockCount": 129,
+    "specs": [
+      {
+        "name": "Malzeme",
+        "value": "UV dayanımlı polimer"
+      },
+      {
+        "name": "Garanti",
+        "value": "4 yıl"
+      },
+      {
+        "name": "Ürün kodu",
+        "value": "TK-1049"
+      }
+    ],
+    "options": [
+      {
+        "name": "Renk",
+        "values": [
+          "Siyah",
+          "Beyaz"
+        ]
+      }
+    ],
+    "rating": 2,
+    "reviewCount": 1,
+    "tags": [
+      "charging",
+      "tesla-energy",
+      "organizer"
+    ],
+    "isNew": true,
+    "isFeatured": false,
+    "createdAt": "2026-09-19T09:00:00.000Z"
+  },
+  {
+    "id": "p009",
+    "title": "Şarj Ünitesi Ayağı",
+    "slug": "sarj-unitesi-ayagi",
+    "description": "Duvar bulunmayan alanlar için paslanmaz çelik zemin ayağı.",
+    "price": 14900,
+    "currency": "TRY",
+    "images": [
+      "/images/products/pedestal-graphite.svg",
+      "/images/products/pedestal-graphite-dark.svg",
+      "/images/products/pedestal-graphite-detail.svg"
+    ],
+    "categoryId": "charging",
+    "collectionId": "tesla-energy",
+    "inStock": true,
+    "stockCount": 4,
+    "specs": [
+      {
+        "name": "Malzeme",
+        "value": "UV dayanımlı polimer"
+      },
+      {
+        "name": "Garanti",
+        "value": "4 yıl"
+      },
+      {
+        "name": "Ürün kodu",
+        "value": "TK-1056"
+      }
+    ],
+    "options": [
+      {
+        "name": "Tip",
+        "values": [
+          "Tekli",
+          "Çiftli"
+        ]
+      }
+    ],
+    "rating": 5,
+    "reviewCount": 4,
+    "tags": [
+      "charging",
+      "tesla-energy",
+      "pedestal"
+    ],
+    "isNew": false,
+    "isFeatured": false,
+    "createdAt": "2025-01-11T09:00:00.000Z"
+  },
+  {
+    "id": "p010",
+    "title": "Mobil Kit Taşıma Çantası",
+    "slug": "mobil-kit-tasima-cantasi",
+    "description": "Kablo ve başlıklar için bölmeli, su itici çanta.",
+    "price": 1290,
+    "currency": "TRY",
+    "images": [
+      "/images/products/bag-black.svg",
+      "/images/products/bag-black-dark.svg",
+      "/images/products/bag-black-detail.svg"
+    ],
+    "categoryId": "charging",
+    "collectionId": "tesla-energy",
+    "inStock": true,
+    "stockCount": 8,
+    "specs": [
+      {
+        "name": "Malzeme",
+        "value": "UV dayanımlı polimer"
+      },
+      {
+        "name": "Garanti",
+        "value": "4 yıl"
+      },
+      {
+        "name": "Ürün kodu",
+        "value": "TK-1063"
+      }
+    ],
+    "rating": 3,
+    "reviewCount": 5,
+    "tags": [
+      "charging",
+      "tesla-energy",
+      "bag"
+    ],
+    "isNew": false,
+    "isFeatured": false,
+    "createdAt": "2025-02-01T09:00:00.000Z"
+  },
+  {
+    "id": "p011",
+    "title": "Model S Her Mevsim Paspas Seti",
+    "slug": "model-s-her-mevsim-paspas-seti",
+    "description": "Yüksek kenarlı, kolay yıkanan üç parçalı paspas seti.",
+    "price": 7900,
+    "currency": "TRY",
+    "images": [
+      "/images/products/mat-black.svg",
+      "/images/products/mat-black-dark.svg",
+      "/images/products/mat-black-detail.svg"
+    ],
+    "categoryId": "model-s-accessories",
+    "collectionId": "model-s",
+    "inStock": true,
+    "stockCount": 26,
+    "specs": [
+      {
+        "name": "Malzeme",
+        "value": "Termoplastik ve çelik"
+      },
+      {
+        "name": "Garanti",
+        "value": "2 yıl"
+      },
+      {
+        "name": "Ürün kodu",
+        "value": "TK-1070"
+      }
+    ],
+    "rating": 3.8,
+    "reviewCount": 5,
+    "tags": [
+      "model-s-accessories",
+      "model-s",
+      "mat"
+    ],
+    "isNew": false,
+    "isFeatured": false,
+    "createdAt": "2025-05-01T09:00:00.000Z"
+  },
+  {
+    "id": "p012",
+    "title": "Model S Bagaj Havuzu",
+    "slug": "model-s-bagaj-havuzu",
+    "description": "Bagaj tabanını sıvı ve çamurdan koruyan tek parça havuz.",
+    "price": 5400,
+    "currency": "TRY",
+    "images": [
+      "/images/products/liner-black.svg",
+      "/images/products/liner-black-dark.svg",
+      "/images/products/liner-black-detail.svg"
+    ],
+    "categoryId": "model-s-accessories",
+    "collectionId": "model-s",
+    "inStock": true,
+    "stockCount": 67,
+    "specs": [
+      {
+        "name": "Malzeme",
+        "value": "Termoplastik ve çelik"
+      },
+      {
+        "name": "Garanti",
+        "value": "2 yıl"
+      },
+      {
+        "name": "Ürün kodu",
+        "value": "TK-1077"
+      }
+    ],
+    "rating": 2,
+    "reviewCount": 4,
+    "tags": [
+      "model-s-accessories",
+      "model-s",
+      "liner"
+    ],
+    "isNew": false,
+    "isFeatured": false,
+    "createdAt": "2025-11-08T09:00:00.000Z"
+  },
+  {
+    "id": "p013",
+    "title": "Model S Cam Tavan Güneşliği",
+    "slug": "model-s-cam-tavan-gunesligi",
+    "description": "Kabini serin tutan, dakikalar içinde takılan katlanır güneşlik.",
+    "price": 4600,
+    "currency": "TRY",
+    "images": [
+      "/images/products/sunshade-graphite.svg",
+      "/images/products/sunshade-graphite-dark.svg",
+      "/images/products/sunshade-graphite-detail.svg"
+    ],
+    "categoryId": "model-s-accessories",
+    "collectionId": "model-s",
+    "inStock": true,
+    "stockCount": 136,
+    "specs": [
+      {
+        "name": "Malzeme",
+        "value": "Termoplastik ve çelik"
+      },
+      {
+        "name": "Garanti",
+        "value": "2 yıl"
+      },
+      {
+        "name": "Ürün kodu",
+        "value": "TK-1084"
+      }
+    ],
+    "rating": 5,
+    "reviewCount": 3,
+    "tags": [
+      "model-s-accessories",
+      "model-s",
+      "sunshade"
+    ],
+    "isNew": true,
+    "isFeatured": false,
+    "createdAt": "2026-10-13T09:00:00.000Z"
+  },
+  {
+    "id": "p014",
+    "title": "Model S Araç Örtüsü",
+    "slug": "model-s-arac-ortusu",
+    "description": "Nefes alan kumaşı sayesinde kapalı alanda boyayı korur.",
+    "price": 13900,
+    "currency": "TRY",
+    "images": [
+      "/images/products/cover-graphite.svg",
+      "/images/products/cover-blue.svg",
+      "/images/products/cover-graphite-dark.svg",
+      "/images/products/cover-graphite-detail.svg"
+    ],
+    "categoryId": "model-s-accessories",
+    "collectionId": "model-s",
+    "inStock": true,
+    "stockCount": 125,
+    "specs": [
+      {
+        "name": "Malzeme",
+        "value": "Termoplastik ve çelik"
+      },
+      {
+        "name": "Garanti",
+        "value": "2 yıl"
+      },
+      {
+        "name": "Ürün kodu",
+        "value": "TK-1091"
+      }
+    ],
+    "options": [
+      {
+        "name": "Renk",
+        "values": [
+          "Grafit",
+          "Mavi"
+        ]
+      }
+    ],
+    "rating": 4,
+    "reviewCount": 4,
+    "tags": [
+      "model-s-accessories",
+      "model-s",
+      "cover"
+    ],
+    "isNew": true,
+    "isFeatured": false,
+    "createdAt": "2026-08-31T09:00:00.000Z"
+  },
+  {
+    "id": "p015",
+    "title": "Model S Çamurluk Seti",
+    "slug": "model-s-camurluk-seti",
+    "description": "Delme gerektirmeyen dört parçalı çamurluk seti.",
+    "price": 2350,
+    "currency": "TRY",
+    "images": [
+      "/images/products/flap-black.svg",
+      "/images/products/flap-black-dark.svg",
+      "/images/products/flap-black-detail.svg"
+    ],
+    "categoryId": "model-s-accessories",
+    "collectionId": "model-s",
+    "inStock": true,
+    "stockCount": 55,
+    "specs": [
+      {
+        "name": "Malzeme",
+        "value": "Termoplastik ve çelik"
+      },
+      {
+        "name": "Garanti",
+        "value": "2 yıl"
+      },
+      {
+        "name": "Ürün kodu",
+        "value": "TK-1098"
+      }
+    ],
+    "rating": 5,
+    "reviewCount": 5,
+    "tags": [
+      "model-s-accessories",
+      "model-s",
+      "flap"
+    ],
+    "isNew": false,
+    "isFeatured": false,
+    "createdAt": "2025-09-15T09:00:00.000Z"
+  },
+  {
+    "id": "p016",
+    "title": "Model S Ön Bagaj Düzenleyici",
+    "slug": "model-s-on-bagaj-duzenleyici",
+    "description": "Ön bagaj için ayarlanabilir bölmeli düzenleyici.",
+    "price": 3200,
+    "currency": "TRY",
+    "images": [
+      "/images/products/organizer-black.svg",
+      "/images/products/organizer-black-dark.svg",
+      "/images/products/organizer-black-detail.svg"
+    ],
+    "categoryId": "model-s-accessories",
+    "collectionId": "model-s",
+    "inStock": true,
+    "stockCount": 124,
+    "specs": [
+      {
+        "name": "Malzeme",
+        "value": "Termoplastik ve çelik"
+      },
+      {
+        "name": "Garanti",
+        "value": "2 yıl"
+      },
+      {
+        "name": "Ürün kodu",
+        "value": "TK-1105"
+      }
+    ],
+    "rating": 5,
+    "reviewCount": 5,
+    "tags": [
+      "model-s-accessories",
+      "model-s",
+      "organizer"
+    ],
+    "isNew": false,
+    "isFeatured": false,
+    "createdAt": "2026-08-08T09:00:00.000Z"
+  },
+  {
+    "id": "p017",
+    "title": "Model S Kapı Eşiği Koruması",
+    "slug": "model-s-kapi-esigi-korumasi",
+    "description": "Eşikleri çizilmeye karşı koruyan fırçalanmış metal kaplama.",
+    "price": 2900,
+    "currency": "TRY",
+    "images": [
+      "/images/products/sill-silver.svg",
+      "/images/products/sill-silver-dark.svg",
+      "/images/products/sill-silver-detail.svg"
+    ],
+    "categoryId": "model-s-accessories",
+    "collectionId": "model-s",
+    "inStock": false,
+    "stockCount": 0,
+    "specs": [
+      {
+        "name": "Malzeme",
+        "value": "Termoplastik ve çelik"
+      },
+      {
+        "name": "Garanti",
+        "value": "2 yıl"
+      },
+      {
+        "name": "Ürün kodu",
+        "value": "TK-1112"
+      }
+    ],
+    "rating": 5,
+    "reviewCount": 2,
+    "tags": [
+      "model-s-accessories",
+      "model-s",
+      "sill"
+    ],
+    "isNew": false,
+    "isFeatured": false,
+    "createdAt": "2025-07-29T09:00:00.000Z"
+  },
+  {
+    "id": "p018",
+    "title": "Model S 21\" Kış Jant Seti",
+    "slug": "model-s-21-kis-jant-seti",
+    "description": "Kış lastikleriyle birlikte, basınç sensörlü dörtlü set.",
+    "price": 139000,
+    "currency": "TRY",
+    "images": [
+      "/images/products/wheel-graphite.svg",
+      "/images/products/wheel-graphite-dark.svg",
+      "/images/products/wheel-graphite-detail.svg"
+    ],
+    "categoryId": "model-s-accessories",
+    "collectionId": "model-s",
+    "inStock": true,
+    "stockCount": 33,
+    "specs": [
+      {
+        "name": "Malzeme",
+        "value": "Termoplastik ve çelik"
+      },
+      {
+        "name": "Garanti",
+        "value": "2 yıl"
+      },
+      {
+        "name": "Ürün kodu",
+        "value": "TK-1119"
+      }
+    ],
+    "rating": 4,
+    "reviewCount": 4,
+    "tags": [
+      "model-s-accessories",
+      "model-s",
+      "wheel"
+    ],
+    "isNew": false,
+    "isFeatured": false,
+    "createdAt": "2025-05-11T09:00:00.000Z"
+  },
+  {
+    "id": "p019",
+    "title": "Model 3 Her Mevsim Paspas Seti",
+    "slug": "model-3-her-mevsim-paspas-seti",
+    "description": "Taban hatlarını birebir izleyen, kaymaz termoplastik paspas.",
+    "price": 6900,
+    "currency": "TRY",
+    "images": [
+      "/images/products/mat-black.svg",
+      "/images/products/mat-black-dark.svg",
+      "/images/products/mat-black-detail.svg"
+    ],
+    "categoryId": "model-3-accessories",
+    "collectionId": "model-3",
+    "inStock": false,
+    "stockCount": 0,
+    "specs": [
+      {
+        "name": "Malzeme",
+        "value": "Termoplastik ve çelik"
+      },
+      {
+        "name": "Garanti",
+        "value": "2 yıl"
+      },
+      {
+        "name": "Ürün kodu",
+        "value": "TK-1126"
+      }
+    ],
+    "rating": 5,
+    "reviewCount": 3,
+    "tags": [
+      "model-3-accessories",
+      "model-3",
+      "mat"
+    ],
+    "isNew": false,
+    "isFeatured": false,
+    "createdAt": "2026-06-28T09:00:00.000Z"
+  },
+  {
+    "id": "p020",
+    "title": "Model 3 Bagaj Havuzu",
+    "slug": "model-3-bagaj-havuzu",
+    "description": "Alışveriş ve kamp malzemeleri için yüksek kenarlı havuz.",
+    "price": 4700,
+    "currency": "TRY",
+    "images": [
+      "/images/products/liner-black.svg",
+      "/images/products/liner-black-dark.svg",
+      "/images/products/liner-black-detail.svg"
+    ],
+    "categoryId": "model-3-accessories",
+    "collectionId": "model-3",
+    "inStock": true,
+    "stockCount": 79,
+    "specs": [
+      {
+        "name": "Malzeme",
+        "value": "Termoplastik ve çelik"
+      },
+      {
+        "name": "Garanti",
+        "value": "2 yıl"
+      },
+      {
+        "name": "Ürün kodu",
+        "value": "TK-1133"
+      }
+    ],
+    "rating": 4,
+    "reviewCount": 4,
+    "tags": [
+      "model-3-accessories",
+      "model-3",
+      "liner"
+    ],
+    "isNew": false,
+    "isFeatured": false,
+    "createdAt": "2026-01-06T09:00:00.000Z"
+  },
+  {
+    "id": "p021",
+    "title": "Model 3 Cam Tavan Güneşliği",
+    "slug": "model-3-cam-tavan-gunesligi",
+    "description": "Isıyı azaltan file yapılı güneşlik; taşıma kılıfıyla gelir.",
+    "price": 3900,
+    "originalPrice": 4420,
+    "currency": "TRY",
+    "images": [
+      "/images/products/sunshade-graphite.svg",
+      "/images/products/sunshade-graphite-dark.svg",
+      "/images/products/sunshade-graphite-detail.svg"
+    ],
+    "categoryId": "model-3-accessories",
+    "collectionId": "model-3",
+    "inStock": true,
+    "stockCount": 27,
+    "specs": [
+      {
+        "name": "Malzeme",
+        "value": "Termoplastik ve çelik"
+      },
+      {
+        "name": "Garanti",
+        "value": "2 yıl"
+      },
+      {
+        "name": "Ürün kodu",
+        "value": "TK-1140"
+      }
+    ],
+    "rating": 4,
+    "reviewCount": 4,
+    "tags": [
+      "model-3-accessories",
+      "model-3",
+      "sunshade",
+      "indirim"
+    ],
+    "isNew": false,
+    "isFeatured": true,
+    "createdAt": "2025-04-18T09:00:00.000Z"
+  },
+  {
+    "id": "p022",
+    "title": "Model 3 Çamurluk Seti",
+    "slug": "model-3-camurluk-seti",
+    "description": "Taş sıçramalarına karşı dört parça koruma.",
+    "price": 1950,
+    "currency": "TRY",
+    "images": [
+      "/images/products/flap-black.svg",
+      "/images/products/flap-black-dark.svg",
+      "/images/products/flap-black-detail.svg"
+    ],
+    "categoryId": "model-3-accessories",
+    "collectionId": "model-3",
+    "inStock": true,
+    "stockCount": 105,
+    "specs": [
+      {
+        "name": "Malzeme",
+        "value": "Termoplastik ve çelik"
+      },
+      {
+        "name": "Garanti",
+        "value": "2 yıl"
+      },
+      {
+        "name": "Ürün kodu",
+        "value": "TK-1147"
+      }
+    ],
+    "rating": 4,
+    "reviewCount": 1,
+    "tags": [
+      "model-3-accessories",
+      "model-3",
+      "flap"
+    ],
+    "isNew": false,
+    "isFeatured": false,
+    "createdAt": "2026-05-21T09:00:00.000Z"
+  },
+  {
+    "id": "p023",
+    "title": "Model 3 Telefon Şarj Yüzeyi",
+    "slug": "model-3-telefon-sarj-yuzeyi",
+    "description": "İki telefonu aynı anda kablosuz şarj eden konsol yüzeyi.",
+    "price": 4200,
+    "originalPrice": 4770,
+    "currency": "TRY",
+    "images": [
+      "/images/products/phonepad-black.svg",
+      "/images/products/phonepad-black-dark.svg",
+      "/images/products/phonepad-black-detail.svg"
+    ],
+    "categoryId": "model-3-accessories",
+    "collectionId": "model-3",
+    "inStock": true,
+    "stockCount": 13,
+    "specs": [
+      {
+        "name": "Malzeme",
+        "value": "Termoplastik ve çelik"
+      },
+      {
+        "name": "Garanti",
+        "value": "2 yıl"
+      },
+      {
+        "name": "Ürün kodu",
+        "value": "TK-1154"
+      }
+    ],
+    "rating": 4,
+    "reviewCount": 4,
+    "tags": [
+      "model-3-accessories",
+      "model-3",
+      "phonepad",
+      "indirim"
+    ],
+    "isNew": false,
+    "isFeatured": true,
+    "createdAt": "2025-02-15T09:00:00.000Z"
+  },
+  {
+    "id": "p024",
+    "title": "Model 3 Konsol Düzenleyici",
+    "slug": "model-3-konsol-duzenleyici",
+    "description": "Orta konsol için iki katlı, keçe kaplı bölme.",
+    "price": 1250,
+    "currency": "TRY",
+    "images": [
+      "/images/products/organizer-black.svg",
+      "/images/products/organizer-white.svg",
+      "/images/products/organizer-black-dark.svg",
+      "/images/products/organizer-black-detail.svg"
+    ],
+    "categoryId": "model-3-accessories",
+    "collectionId": "model-3",
+    "inStock": true,
+    "stockCount": 107,
+    "specs": [
+      {
+        "name": "Malzeme",
+        "value": "Termoplastik ve çelik"
+      },
+      {
+        "name": "Garanti",
+        "value": "2 yıl"
+      },
+      {
+        "name": "Ürün kodu",
+        "value": "TK-1161"
+      }
+    ],
+    "options": [
+      {
+        "name": "Renk",
+        "values": [
+          "Siyah",
+          "Beyaz"
+        ]
+      }
+    ],
+    "rating": 5,
+    "reviewCount": 1,
+    "tags": [
+      "model-3-accessories",
+      "model-3",
+      "organizer"
+    ],
+    "isNew": false,
+    "isFeatured": false,
+    "createdAt": "2026-05-31T09:00:00.000Z"
+  },
+  {
+    "id": "p025",
+    "title": "Model 3 Tavan Taşıyıcı",
+    "slug": "model-3-tavan-tasiyici",
+    "description": "Bisiklet ve kayak aparatlarıyla uyumlu aerodinamik taşıyıcı.",
+    "price": 17900,
+    "currency": "TRY",
+    "images": [
+      "/images/products/rack-black.svg",
+      "/images/products/rack-black-dark.svg",
+      "/images/products/rack-black-detail.svg"
+    ],
+    "categoryId": "model-3-accessories",
+    "collectionId": "model-3",
+    "inStock": true,
+    "stockCount": 110,
+    "specs": [
+      {
+        "name": "Malzeme",
+        "value": "Termoplastik ve çelik"
+      },
+      {
+        "name": "Garanti",
+        "value": "2 yıl"
+      },
+      {
+        "name": "Ürün kodu",
+        "value": "TK-1168"
+      }
+    ],
+    "rating": 4,
+    "reviewCount": 2,
+    "tags": [
+      "model-3-accessories",
+      "model-3",
+      "rack"
+    ],
+    "isNew": false,
+    "isFeatured": false,
+    "createdAt": "2026-07-07T09:00:00.000Z"
+  },
+  {
+    "id": "p026",
+    "title": "Model 3 Karbon Spoiler",
+    "slug": "model-3-karbon-spoiler",
+    "description": "Gerçek karbon fiberden, fabrika hattına uyumlu spoiler.",
+    "price": 26500,
+    "currency": "TRY",
+    "images": [
+      "/images/products/spoiler-black.svg",
+      "/images/products/spoiler-black-dark.svg",
+      "/images/products/spoiler-black-detail.svg"
+    ],
+    "categoryId": "model-3-accessories",
+    "collectionId": "model-3",
+    "inStock": true,
+    "stockCount": 131,
+    "specs": [
+      {
+        "name": "Malzeme",
+        "value": "Termoplastik ve çelik"
+      },
+      {
+        "name": "Garanti",
+        "value": "2 yıl"
+      },
+      {
+        "name": "Ürün kodu",
+        "value": "TK-1175"
+      }
+    ],
+    "rating": 5,
+    "reviewCount": 3,
+    "tags": [
+      "model-3-accessories",
+      "model-3",
+      "spoiler"
+    ],
+    "isNew": true,
+    "isFeatured": false,
+    "createdAt": "2026-09-28T09:00:00.000Z"
+  },
+  {
+    "id": "p027",
+    "title": "Model 3 Araç Örtüsü",
+    "slug": "model-3-arac-ortusu",
+    "description": "Şarj kapağı bölmeli, iç mekân için araç örtüsü.",
+    "price": 12400,
+    "originalPrice": 13950,
+    "currency": "TRY",
+    "images": [
+      "/images/products/cover-graphite.svg",
+      "/images/products/cover-graphite-dark.svg",
+      "/images/products/cover-graphite-detail.svg"
+    ],
+    "categoryId": "model-3-accessories",
+    "collectionId": "model-3",
+    "inStock": true,
+    "stockCount": 136,
+    "specs": [
+      {
+        "name": "Malzeme",
+        "value": "Termoplastik ve çelik"
+      },
+      {
+        "name": "Garanti",
+        "value": "2 yıl"
+      },
+      {
+        "name": "Ürün kodu",
+        "value": "TK-1182"
+      }
+    ],
+    "rating": 3,
+    "reviewCount": 2,
+    "tags": [
+      "model-3-accessories",
+      "model-3",
+      "cover",
+      "indirim"
+    ],
+    "isNew": true,
+    "isFeatured": false,
+    "createdAt": "2026-10-23T09:00:00.000Z"
+  },
+  {
+    "id": "p028",
+    "title": "Model 3 19\" Kış Jant Seti",
+    "slug": "model-3-19-kis-jant-seti",
+    "description": "Dengelenmiş ve takılmaya hazır dörtlü kış seti.",
+    "price": 89000,
+    "currency": "TRY",
+    "images": [
+      "/images/products/wheel-silver.svg",
+      "/images/products/wheel-silver-dark.svg",
+      "/images/products/wheel-silver-detail.svg"
+    ],
+    "categoryId": "model-3-accessories",
+    "collectionId": "model-3",
+    "inStock": true,
+    "stockCount": 55,
+    "specs": [
+      {
+        "name": "Malzeme",
+        "value": "Termoplastik ve çelik"
+      },
+      {
+        "name": "Garanti",
+        "value": "2 yıl"
+      },
+      {
+        "name": "Ürün kodu",
+        "value": "TK-1189"
+      }
+    ],
+    "rating": 4,
+    "reviewCount": 2,
+    "tags": [
+      "model-3-accessories",
+      "model-3",
+      "wheel"
+    ],
+    "isNew": false,
+    "isFeatured": false,
+    "createdAt": "2025-09-17T09:00:00.000Z"
+  },
+  {
+    "id": "p029",
+    "title": "Model 3 Ekran Koruyucu",
+    "slug": "model-3-ekran-koruyucu",
+    "description": "Parmak izini ve yansımayı azaltan temperli cam.",
+    "price": 1690,
+    "currency": "TRY",
+    "images": [
+      "/images/products/screen-black.svg",
+      "/images/products/screen-black-dark.svg",
+      "/images/products/screen-black-detail.svg"
+    ],
+    "categoryId": "model-3-accessories",
+    "collectionId": "model-3",
+    "inStock": true,
+    "stockCount": 121,
+    "specs": [
+      {
+        "name": "Malzeme",
+        "value": "Termoplastik ve çelik"
+      },
+      {
+        "name": "Garanti",
+        "value": "2 yıl"
+      },
+      {
+        "name": "Ürün kodu",
+        "value": "TK-1196"
+      }
+    ],
+    "rating": 5,
+    "reviewCount": 3,
+    "tags": [
+      "model-3-accessories",
+      "model-3",
+      "screen"
+    ],
+    "isNew": false,
+    "isFeatured": false,
+    "createdAt": "2026-07-25T09:00:00.000Z"
+  },
+  {
+    "id": "p030",
+    "title": "Model X Her Mevsim Paspas Seti",
+    "slug": "model-x-her-mevsim-paspas-seti",
+    "description": "Üç sıra koltuk için tam kapsama sağlayan paspas seti.",
+    "price": 9400,
+    "currency": "TRY",
+    "images": [
+      "/images/products/mat-black.svg",
+      "/images/products/mat-black-dark.svg",
+      "/images/products/mat-black-detail.svg"
+    ],
+    "categoryId": "model-x-accessories",
+    "collectionId": "model-x",
+    "inStock": true,
+    "stockCount": 129,
+    "specs": [
+      {
+        "name": "Malzeme",
+        "value": "Termoplastik ve çelik"
+      },
+      {
+        "name": "Garanti",
+        "value": "2 yıl"
+      },
+      {
+        "name": "Ürün kodu",
+        "value": "TK-1203"
+      }
+    ],
+    "options": [
+      {
+        "name": "Koltuk Düzeni",
+        "values": [
+          "5 Koltuk",
+          "6 Koltuk",
+          "7 Koltuk"
+        ]
+      }
+    ],
+    "rating": 4.2,
+    "reviewCount": 5,
+    "tags": [
+      "model-x-accessories",
+      "model-x",
+      "mat"
+    ],
+    "isNew": true,
+    "isFeatured": false,
+    "createdAt": "2026-10-07T09:00:00.000Z"
+  },
+  {
+    "id": "p031",
+    "title": "Model X Evcil Hayvan Örtüsü",
+    "slug": "model-x-evcil-hayvan-ortusu",
+    "description": "Arka koltuğu tüy ve çizikten koruyan, yıkanabilir örtü.",
+    "price": 5900,
+    "currency": "TRY",
+    "images": [
+      "/images/products/petliner-graphite.svg",
+      "/images/products/petliner-graphite-dark.svg",
+      "/images/products/petliner-graphite-detail.svg"
+    ],
+    "categoryId": "model-x-accessories",
+    "collectionId": "model-x",
+    "inStock": true,
+    "stockCount": 98,
+    "specs": [
+      {
+        "name": "Malzeme",
+        "value": "Termoplastik ve çelik"
+      },
+      {
+        "name": "Garanti",
+        "value": "2 yıl"
+      },
+      {
+        "name": "Ürün kodu",
+        "value": "TK-1210"
+      }
+    ],
+    "rating": 2,
+    "reviewCount": 1,
+    "tags": [
+      "model-x-accessories",
+      "model-x",
+      "petliner"
+    ],
+    "isNew": false,
+    "isFeatured": false,
+    "createdAt": "2026-05-02T09:00:00.000Z"
+  },
+  {
+    "id": "p032",
+    "title": "Model X Bagaj Havuzu",
+    "slug": "model-x-bagaj-havuzu",
+    "description": "Üçüncü sıra katlıyken de kullanılabilen bagaj havuzu.",
+    "price": 5600,
+    "currency": "TRY",
+    "images": [
+      "/images/products/liner-black.svg",
+      "/images/products/liner-black-dark.svg",
+      "/images/products/liner-black-detail.svg"
+    ],
+    "categoryId": "model-x-accessories",
+    "collectionId": "model-x",
+    "inStock": true,
+    "stockCount": 74,
+    "specs": [
+      {
+        "name": "Malzeme",
+        "value": "Termoplastik ve çelik"
+      },
+      {
+        "name": "Garanti",
+        "value": "2 yıl"
+      },
+      {
+        "name": "Ürün kodu",
+        "value": "TK-1217"
+      }
+    ],
+    "rating": 5,
+    "reviewCount": 1,
+    "tags": [
+      "model-x-accessories",
+      "model-x",
+      "liner"
+    ],
+    "isNew": false,
+    "isFeatured": false,
+    "createdAt": "2025-12-06T09:00:00.000Z"
+  },
+  {
+    "id": "p033",
+    "title": "Model X Cam Güneşliği",
+    "slug": "model-x-cam-gunesligi",
+    "description": "Panoramik ön cam için iki parçalı güneşlik.",
+    "price": 4900,
+    "currency": "TRY",
+    "images": [
+      "/images/products/sunshade-graphite.svg",
+      "/images/products/sunshade-graphite-dark.svg",
+      "/images/products/sunshade-graphite-detail.svg"
+    ],
+    "categoryId": "model-x-accessories",
+    "collectionId": "model-x",
+    "inStock": true,
+    "stockCount": 3,
+    "specs": [
+      {
+        "name": "Malzeme",
+        "value": "Termoplastik ve çelik"
+      },
+      {
+        "name": "Garanti",
+        "value": "2 yıl"
+      },
+      {
+        "name": "Ürün kodu",
+        "value": "TK-1224"
+      }
+    ],
+    "rating": 4,
+    "reviewCount": 2,
+    "tags": [
+      "model-x-accessories",
+      "model-x",
+      "sunshade"
+    ],
+    "isNew": false,
+    "isFeatured": false,
+    "createdAt": "2025-01-10T09:00:00.000Z"
+  },
+  {
+    "id": "p034",
+    "title": "Model X Çeki Demiri Paketi",
+    "slug": "model-x-ceki-demiri-paketi",
+    "description": "Kablo demeti ve römork modu desteğiyle çeki paketi.",
+    "price": 38900,
+    "currency": "TRY",
+    "images": [
+      "/images/products/hitch-graphite.svg",
+      "/images/products/hitch-graphite-dark.svg",
+      "/images/products/hitch-graphite-detail.svg"
+    ],
+    "categoryId": "model-x-accessories",
+    "collectionId": "model-x",
+    "inStock": true,
+    "stockCount": 49,
+    "specs": [
+      {
+        "name": "Malzeme",
+        "value": "Termoplastik ve çelik"
+      },
+      {
+        "name": "Garanti",
+        "value": "2 yıl"
+      },
+      {
+        "name": "Ürün kodu",
+        "value": "TK-1231"
+      }
+    ],
+    "rating": 5,
+    "reviewCount": 5,
+    "tags": [
+      "model-x-accessories",
+      "model-x",
+      "hitch"
+    ],
+    "isNew": false,
+    "isFeatured": false,
+    "createdAt": "2025-07-31T09:00:00.000Z"
+  },
+  {
+    "id": "p035",
+    "title": "Model X Bisiklet Taşıyıcı",
+    "slug": "model-x-bisiklet-tasiyici",
+    "description": "Çeki demirine takılan, eğilebilen ikili bisiklet taşıyıcı.",
+    "price": 24900,
+    "currency": "TRY",
+    "images": [
+      "/images/products/rack-black.svg",
+      "/images/products/rack-black-dark.svg",
+      "/images/products/rack-black-detail.svg"
+    ],
+    "categoryId": "model-x-accessories",
+    "collectionId": "model-x",
+    "inStock": true,
+    "stockCount": 62,
+    "specs": [
+      {
+        "name": "Malzeme",
+        "value": "Termoplastik ve çelik"
+      },
+      {
+        "name": "Garanti",
+        "value": "2 yıl"
+      },
+      {
+        "name": "Ürün kodu",
+        "value": "TK-1238"
+      }
+    ],
+    "rating": 3,
+    "reviewCount": 5,
+    "tags": [
+      "model-x-accessories",
+      "model-x",
+      "rack"
+    ],
+    "isNew": false,
+    "isFeatured": false,
+    "createdAt": "2025-11-01T09:00:00.000Z"
+  },
+  {
+    "id": "p036",
+    "title": "Model X Koltuk Arkası Koruma",
+    "slug": "model-x-koltuk-arkasi-koruma",
+    "description": "Tablet cepli, çocuk ayaklarına karşı koltuk koruması.",
+    "price": 1950,
+    "originalPrice": 2240,
+    "currency": "TRY",
+    "images": [
+      "/images/products/organizer-black.svg",
+      "/images/products/organizer-black-dark.svg",
+      "/images/products/organizer-black-detail.svg"
+    ],
+    "categoryId": "model-x-accessories",
+    "collectionId": "model-x",
+    "inStock": true,
+    "stockCount": 26,
+    "specs": [
+      {
+        "name": "Malzeme",
+        "value": "Termoplastik ve çelik"
+      },
+      {
+        "name": "Garanti",
+        "value": "2 yıl"
+      },
+      {
+        "name": "Ürün kodu",
+        "value": "TK-1245"
+      }
+    ],
+    "rating": 5,
+    "reviewCount": 1,
+    "tags": [
+      "model-x-accessories",
+      "model-x",
+      "organizer",
+      "indirim"
+    ],
+    "isNew": false,
+    "isFeatured": true,
+    "createdAt": "2025-05-10T09:00:00.000Z"
+  },
+  {
+    "id": "p037",
+    "title": "Model X Çocuk Koltuğu Altlığı",
+    "slug": "model-x-cocuk-koltugu-altligi",
+    "description": "Döşemede iz kalmasını önleyen kaymaz altlık.",
+    "price": 1790,
+    "currency": "TRY",
+    "images": [
+      "/images/products/petliner-black.svg",
+      "/images/products/petliner-black-dark.svg",
+      "/images/products/petliner-black-detail.svg"
+    ],
+    "categoryId": "model-x-accessories",
+    "collectionId": "model-x",
+    "inStock": true,
+    "stockCount": 66,
+    "specs": [
+      {
+        "name": "Malzeme",
+        "value": "Termoplastik ve çelik"
+      },
+      {
+        "name": "Garanti",
+        "value": "2 yıl"
+      },
+      {
+        "name": "Ürün kodu",
+        "value": "TK-1252"
+      }
+    ],
+    "rating": 2,
+    "reviewCount": 2,
+    "tags": [
+      "model-x-accessories",
+      "model-x",
+      "petliner"
+    ],
+    "isNew": false,
+    "isFeatured": false,
+    "createdAt": "2025-10-25T09:00:00.000Z"
+  },
+  {
+    "id": "p038",
+    "title": "Model Y Her Mevsim Paspas Seti",
+    "slug": "model-y-her-mevsim-paspas-seti",
+    "description": "Kar, çamur ve suya karşı yüksek kenarlı paspas seti.",
+    "price": 7200,
+    "currency": "TRY",
+    "images": [
+      "/images/products/mat-black.svg",
+      "/images/products/mat-black-dark.svg",
+      "/images/products/mat-black-detail.svg"
+    ],
+    "categoryId": "model-y-accessories",
+    "collectionId": "model-y",
+    "inStock": true,
+    "stockCount": 44,
+    "specs": [
+      {
+        "name": "Malzeme",
+        "value": "Termoplastik ve çelik"
+      },
+      {
+        "name": "Garanti",
+        "value": "2 yıl"
+      },
+      {
+        "name": "Ürün kodu",
+        "value": "TK-1259"
+      }
+    ],
+    "rating": 3,
+    "reviewCount": 3,
+    "tags": [
+      "model-y-accessories",
+      "model-y",
+      "mat"
+    ],
+    "isNew": false,
+    "isFeatured": false,
+    "createdAt": "2025-07-22T09:00:00.000Z"
+  },
+  {
+    "id": "p039",
+    "title": "Model Y Bagaj Havuzu",
+    "slug": "model-y-bagaj-havuzu",
+    "description": "Alt bölmeye kolay erişim için katlanan bagaj havuzu.",
+    "price": 4950,
+    "currency": "TRY",
+    "images": [
+      "/images/products/liner-black.svg",
+      "/images/products/liner-black-dark.svg",
+      "/images/products/liner-black-detail.svg"
+    ],
+    "categoryId": "model-y-accessories",
+    "collectionId": "model-y",
+    "inStock": false,
+    "stockCount": 0,
+    "specs": [
+      {
+        "name": "Malzeme",
+        "value": "Termoplastik ve çelik"
+      },
+      {
+        "name": "Garanti",
+        "value": "2 yıl"
+      },
+      {
+        "name": "Ürün kodu",
+        "value": "TK-1266"
+      }
+    ],
+    "rating": 5,
+    "reviewCount": 3,
+    "tags": [
+      "model-y-accessories",
+      "model-y",
+      "liner"
+    ],
+    "isNew": false,
+    "isFeatured": false,
+    "createdAt": "2025-09-19T09:00:00.000Z"
+  },
+  {
+    "id": "p040",
+    "title": "Model Y Cam Tavan Güneşliği",
+    "slug": "model-y-cam-tavan-gunesligi",
+    "description": "Cam tavanın tamamını kaplayan ısı kesici güneşlik.",
+    "price": 4200,
+    "originalPrice": 4780,
+    "currency": "TRY",
+    "images": [
+      "/images/products/sunshade-graphite.svg",
+      "/images/products/sunshade-graphite-dark.svg",
+      "/images/products/sunshade-graphite-detail.svg"
+    ],
+    "categoryId": "model-y-accessories",
+    "collectionId": "model-y",
+    "inStock": true,
+    "stockCount": 26,
+    "specs": [
+      {
+        "name": "Malzeme",
+        "value": "Termoplastik ve çelik"
+      },
+      {
+        "name": "Garanti",
+        "value": "2 yıl"
+      },
+      {
+        "name": "Ürün kodu",
+        "value": "TK-1273"
+      }
+    ],
+    "rating": 5,
+    "reviewCount": 3,
+    "tags": [
+      "model-y-accessories",
+      "model-y",
+      "sunshade",
+      "indirim"
+    ],
+    "isNew": false,
+    "isFeatured": true,
+    "createdAt": "2025-05-15T09:00:00.000Z"
+  },
+  {
+    "id": "p041",
+    "title": "Model Y Tavan Taşıyıcı",
+    "slug": "model-y-tavan-tasiyici",
+    "description": "Rüzgâr sesini azaltan profilli, kilitli taşıyıcı.",
+    "price": 18900,
+    "currency": "TRY",
+    "images": [
+      "/images/products/rack-black.svg",
+      "/images/products/rack-black-dark.svg",
+      "/images/products/rack-black-detail.svg"
+    ],
+    "categoryId": "model-y-accessories",
+    "collectionId": "model-y",
+    "inStock": true,
+    "stockCount": 70,
+    "specs": [
+      {
+        "name": "Malzeme",
+        "value": "Termoplastik ve çelik"
+      },
+      {
+        "name": "Garanti",
+        "value": "2 yıl"
+      },
+      {
+        "name": "Ürün kodu",
+        "value": "TK-1280"
+      }
+    ],
+    "rating": 3,
+    "reviewCount": 5,
+    "tags": [
+      "model-y-accessories",
+      "model-y",
+      "rack"
+    ],
+    "isNew": false,
+    "isFeatured": false,
+    "createdAt": "2025-12-08T09:00:00.000Z"
+  },
+  {
+    "id": "p042",
+    "title": "Model Y Bagaj Perdesi",
+    "slug": "model-y-bagaj-perdesi",
+    "description": "Bagajdaki eşyayı gözden saklayan katlanır perde.",
+    "price": 6400,
+    "currency": "TRY",
+    "images": [
+      "/images/products/cover-black.svg",
+      "/images/products/cover-black-dark.svg",
+      "/images/products/cover-black-detail.svg"
+    ],
+    "categoryId": "model-y-accessories",
+    "collectionId": "model-y",
+    "inStock": true,
+    "stockCount": 90,
+    "specs": [
+      {
+        "name": "Malzeme",
+        "value": "Termoplastik ve çelik"
+      },
+      {
+        "name": "Garanti",
+        "value": "2 yıl"
+      },
+      {
+        "name": "Ürün kodu",
+        "value": "TK-1287"
+      }
+    ],
+    "rating": 3,
+    "reviewCount": 5,
+    "tags": [
+      "model-y-accessories",
+      "model-y",
+      "cover"
+    ],
+    "isNew": false,
+    "isFeatured": false,
+    "createdAt": "2026-03-19T09:00:00.000Z"
+  },
+  {
+    "id": "p043",
+    "title": "Model Y Evcil Hayvan Örtüsü",
+    "slug": "model-y-evcil-hayvan-ortusu",
+    "description": "Hamak tipi, su geçirmez arka koltuk örtüsü.",
+    "price": 4900,
+    "originalPrice": 5630,
+    "currency": "TRY",
+    "images": [
+      "/images/products/petliner-graphite.svg",
+      "/images/products/petliner-graphite-dark.svg",
+      "/images/products/petliner-graphite-detail.svg"
+    ],
+    "categoryId": "model-y-accessories",
+    "collectionId": "model-y",
+    "inStock": true,
+    "stockCount": 35,
+    "specs": [
+      {
+        "name": "Malzeme",
+        "value": "Termoplastik ve çelik"
+      },
+      {
+        "name": "Garanti",
+        "value": "2 yıl"
+      },
+      {
+        "name": "Ürün kodu",
+        "value": "TK-1294"
+      }
+    ],
+    "rating": 5,
+    "reviewCount": 5,
+    "tags": [
+      "model-y-accessories",
+      "model-y",
+      "petliner",
+      "indirim"
+    ],
+    "isNew": false,
+    "isFeatured": false,
+    "createdAt": "2025-06-16T09:00:00.000Z"
+  },
+  {
+    "id": "p044",
+    "title": "Model Y Çamurluk Seti",
+    "slug": "model-y-camurluk-seti",
+    "description": "Kış yolları için geniş yüzeyli çamurluk seti.",
+    "price": 2050,
+    "currency": "TRY",
+    "images": [
+      "/images/products/flap-black.svg",
+      "/images/products/flap-black-dark.svg",
+      "/images/products/flap-black-detail.svg"
+    ],
+    "categoryId": "model-y-accessories",
+    "collectionId": "model-y",
+    "inStock": true,
+    "stockCount": 121,
+    "specs": [
+      {
+        "name": "Malzeme",
+        "value": "Termoplastik ve çelik"
+      },
+      {
+        "name": "Garanti",
+        "value": "2 yıl"
+      },
+      {
+        "name": "Ürün kodu",
+        "value": "TK-1301"
+      }
+    ],
+    "rating": 5,
+    "reviewCount": 2,
+    "tags": [
+      "model-y-accessories",
+      "model-y",
+      "flap"
+    ],
+    "isNew": false,
+    "isFeatured": false,
+    "createdAt": "2026-08-23T09:00:00.000Z"
+  },
+  {
+    "id": "p045",
+    "title": "Model Y Çeki Demiri",
+    "slug": "model-y-ceki-demiri",
+    "description": "Çıkarılabilir topuzlu, 1.600 kg kapasiteli çeki demiri.",
+    "price": 34900,
+    "currency": "TRY",
+    "images": [
+      "/images/products/hitch-graphite.svg",
+      "/images/products/hitch-graphite-dark.svg",
+      "/images/products/hitch-graphite-detail.svg"
+    ],
+    "categoryId": "model-y-accessories",
+    "collectionId": "model-y",
+    "inStock": true,
+    "stockCount": 131,
+    "specs": [
+      {
+        "name": "Malzeme",
+        "value": "Termoplastik ve çelik"
+      },
+      {
+        "name": "Garanti",
+        "value": "2 yıl"
+      },
+      {
+        "name": "Ürün kodu",
+        "value": "TK-1308"
+      }
+    ],
+    "rating": 5,
+    "reviewCount": 3,
+    "tags": [
+      "model-y-accessories",
+      "model-y",
+      "hitch"
+    ],
+    "isNew": true,
+    "isFeatured": false,
+    "createdAt": "2026-10-17T09:00:00.000Z"
+  },
+  {
+    "id": "p046",
+    "title": "Model Y Yan Bölme Kutusu",
+    "slug": "model-y-yan-bolme-kutusu",
+    "description": "Bagaj yan boşluklarını kapaklı kutuya çevirir.",
+    "price": 1650,
+    "currency": "TRY",
+    "images": [
+      "/images/products/organizer-black.svg",
+      "/images/products/organizer-black-dark.svg",
+      "/images/products/organizer-black-detail.svg"
+    ],
+    "categoryId": "model-y-accessories",
+    "collectionId": "model-y",
+    "inStock": true,
+    "stockCount": 103,
+    "specs": [
+      {
+        "name": "Malzeme",
+        "value": "Termoplastik ve çelik"
+      },
+      {
+        "name": "Garanti",
+        "value": "2 yıl"
+      },
+      {
+        "name": "Ürün kodu",
+        "value": "TK-1315"
+      }
+    ],
+    "rating": 4,
+    "reviewCount": 3,
+    "tags": [
+      "model-y-accessories",
+      "model-y",
+      "organizer"
+    ],
+    "isNew": false,
+    "isFeatured": false,
+    "createdAt": "2026-05-02T09:00:00.000Z"
+  },
+  {
+    "id": "p047",
+    "title": "Model Y 20\" Jant Seti",
+    "slug": "model-y-20-jant-seti",
+    "description": "Hafif alaşımlı, basınç sensörlü dörtlü jant seti.",
+    "price": 98000,
+    "originalPrice": 110500,
+    "currency": "TRY",
+    "images": [
+      "/images/products/wheel-graphite.svg",
+      "/images/products/wheel-silver.svg",
+      "/images/products/wheel-graphite-dark.svg",
+      "/images/products/wheel-graphite-detail.svg"
+    ],
+    "categoryId": "model-y-accessories",
+    "collectionId": "model-y",
+    "inStock": true,
+    "stockCount": 133,
+    "specs": [
+      {
+        "name": "Malzeme",
+        "value": "Termoplastik ve çelik"
+      },
+      {
+        "name": "Garanti",
+        "value": "2 yıl"
+      },
+      {
+        "name": "Ürün kodu",
+        "value": "TK-1322"
+      }
+    ],
+    "options": [
+      {
+        "name": "Renk",
+        "values": [
+          "Grafit",
+          "Gümüş"
+        ]
+      }
+    ],
+    "rating": 3,
+    "reviewCount": 1,
+    "tags": [
+      "model-y-accessories",
+      "model-y",
+      "wheel",
+      "indirim"
+    ],
+    "isNew": true,
+    "isFeatured": true,
+    "createdAt": "2026-10-20T09:00:00.000Z"
+  },
+  {
+    "id": "p048",
+    "title": "Model Y Şişme Yatak",
+    "slug": "model-y-sisme-yatak",
+    "description": "Arka koltuklar katlandığında düz uyku alanı sağlar.",
+    "price": 8900,
+    "currency": "TRY",
+    "images": [
+      "/images/products/bed-graphite.svg",
+      "/images/products/bed-graphite-dark.svg",
+      "/images/products/bed-graphite-detail.svg"
+    ],
+    "categoryId": "model-y-accessories",
+    "collectionId": "model-y",
+    "inStock": true,
+    "stockCount": 73,
+    "specs": [
+      {
+        "name": "Malzeme",
+        "value": "Termoplastik ve çelik"
+      },
+      {
+        "name": "Garanti",
+        "value": "2 yıl"
+      },
+      {
+        "name": "Ürün kodu",
+        "value": "TK-1329"
+      }
+    ],
+    "rating": 5,
+    "reviewCount": 1,
+    "tags": [
+      "model-y-accessories",
+      "model-y",
+      "bed"
+    ],
+    "isNew": false,
+    "isFeatured": false,
+    "createdAt": "2025-12-04T09:00:00.000Z"
+  },
+  {
+    "id": "p049",
+    "title": "Cybertruck Kasa Çadırı",
+    "slug": "cybertruck-kasa-cadiri",
+    "description": "Kasaya bağlanan, iki kişilik dört mevsim çadır.",
+    "price": 62000,
+    "currency": "TRY",
+    "images": [
+      "/images/products/tent-sand.svg",
+      "/images/products/tent-sand-dark.svg",
+      "/images/products/tent-sand-detail.svg"
+    ],
+    "categoryId": "cybertruck-accessories",
+    "collectionId": "cybertruck",
+    "inStock": true,
+    "stockCount": 85,
+    "specs": [
+      {
+        "name": "Malzeme",
+        "value": "Termoplastik ve çelik"
+      },
+      {
+        "name": "Garanti",
+        "value": "2 yıl"
+      },
+      {
+        "name": "Ürün kodu",
+        "value": "TK-1336"
+      }
+    ],
+    "rating": 5,
+    "reviewCount": 1,
+    "tags": [
+      "cybertruck-accessories",
+      "cybertruck",
+      "tent"
+    ],
+    "isNew": false,
+    "isFeatured": false,
+    "createdAt": "2026-02-01T09:00:00.000Z"
+  },
+  {
+    "id": "p050",
+    "title": "Cybertruck Tavan Barları",
+    "slug": "cybertruck-tavan-barlari",
+    "description": "Kürek, kano ve çanta için yük barları.",
+    "price": 21900,
+    "originalPrice": 28850,
+    "currency": "TRY",
+    "images": [
+      "/images/products/rack-black.svg",
+      "/images/products/rack-black-dark.svg",
+      "/images/products/rack-black-detail.svg"
+    ],
+    "categoryId": "cybertruck-accessories",
+    "collectionId": "cybertruck",
+    "inStock": false,
+    "stockCount": 0,
+    "specs": [
+      {
+        "name": "Malzeme",
+        "value": "Termoplastik ve çelik"
+      },
+      {
+        "name": "Garanti",
+        "value": "2 yıl"
+      },
+      {
+        "name": "Ürün kodu",
+        "value": "TK-1343"
+      }
+    ],
+    "rating": 4,
+    "reviewCount": 3,
+    "tags": [
+      "cybertruck-accessories",
+      "cybertruck",
+      "rack",
+      "indirim"
+    ],
+    "isNew": false,
+    "isFeatured": true,
+    "createdAt": "2025-03-01T09:00:00.000Z"
+  },
+  {
+    "id": "p051",
+    "title": "Cybertruck Kasa Bölücü",
+    "slug": "cybertruck-kasa-bolucu",
+    "description": "Yükün kaymasını önleyen L raylı bölücü.",
+    "price": 11900,
+    "currency": "TRY",
+    "images": [
+      "/images/products/organizer-graphite.svg",
+      "/images/products/organizer-graphite-dark.svg",
+      "/images/products/organizer-graphite-detail.svg"
+    ],
+    "categoryId": "cybertruck-accessories",
+    "collectionId": "cybertruck",
+    "inStock": true,
+    "stockCount": 134,
+    "specs": [
+      {
+        "name": "Malzeme",
+        "value": "Termoplastik ve çelik"
+      },
+      {
+        "name": "Garanti",
+        "value": "2 yıl"
+      },
+      {
+        "name": "Ürün kodu",
+        "value": "TK-1350"
+      }
+    ],
+    "rating": 5,
+    "reviewCount": 2,
+    "tags": [
+      "cybertruck-accessories",
+      "cybertruck",
+      "organizer"
+    ],
+    "isNew": true,
+    "isFeatured": false,
+    "createdAt": "2026-10-17T09:00:00.000Z"
+  },
+  {
+    "id": "p052",
+    "title": "Cybertruck Paspas Seti",
+    "slug": "cybertruck-paspas-seti",
+    "description": "Derin kanallı, hortumla yıkanabilen paspaslar.",
+    "price": 8900,
+    "currency": "TRY",
+    "images": [
+      "/images/products/mat-black.svg",
+      "/images/products/mat-black-dark.svg",
+      "/images/products/mat-black-detail.svg"
+    ],
+    "categoryId": "cybertruck-accessories",
+    "collectionId": "cybertruck",
+    "inStock": true,
+    "stockCount": 85,
+    "specs": [
+      {
+        "name": "Malzeme",
+        "value": "Termoplastik ve çelik"
+      },
+      {
+        "name": "Garanti",
+        "value": "2 yıl"
+      },
+      {
+        "name": "Ürün kodu",
+        "value": "TK-1357"
+      }
+    ],
+    "rating": 4,
+    "reviewCount": 2,
+    "tags": [
+      "cybertruck-accessories",
+      "cybertruck",
+      "mat"
+    ],
+    "isNew": false,
+    "isFeatured": false,
+    "createdAt": "2026-01-27T09:00:00.000Z"
+  },
+  {
+    "id": "p053",
+    "title": "Cybertruck Yedek Lastik Kiti",
+    "slug": "cybertruck-yedek-lastik-kiti",
+    "description": "35 inç arazi lastiği, kriko ve bijon anahtarıyla birlikte.",
+    "price": 49900,
+    "currency": "TRY",
+    "images": [
+      "/images/products/wheel-black.svg",
+      "/images/products/wheel-black-dark.svg",
+      "/images/products/wheel-black-detail.svg"
+    ],
+    "categoryId": "cybertruck-accessories",
+    "collectionId": "cybertruck",
+    "inStock": false,
+    "stockCount": 0,
+    "specs": [
+      {
+        "name": "Malzeme",
+        "value": "Termoplastik ve çelik"
+      },
+      {
+        "name": "Garanti",
+        "value": "2 yıl"
+      },
+      {
+        "name": "Ürün kodu",
+        "value": "TK-1364"
+      }
+    ],
+    "rating": 4,
+    "reviewCount": 2,
+    "tags": [
+      "cybertruck-accessories",
+      "cybertruck",
+      "wheel"
+    ],
+    "isNew": false,
+    "isFeatured": false,
+    "createdAt": "2025-10-22T09:00:00.000Z"
+  },
+  {
+    "id": "p054",
+    "title": "Cybertruck Işık Barı",
+    "slug": "cybertruck-isik-bari",
+    "description": "Tavan hattına oturan yüksek verimli LED bar.",
+    "price": 32900,
+    "originalPrice": 37200,
+    "currency": "TRY",
+    "images": [
+      "/images/products/lightbar-white.svg",
+      "/images/products/lightbar-white-dark.svg",
+      "/images/products/lightbar-white-detail.svg"
+    ],
+    "categoryId": "cybertruck-accessories",
+    "collectionId": "cybertruck",
+    "inStock": true,
+    "stockCount": 21,
+    "specs": [
+      {
+        "name": "Malzeme",
+        "value": "Termoplastik ve çelik"
+      },
+      {
+        "name": "Garanti",
+        "value": "2 yıl"
+      },
+      {
+        "name": "Ürün kodu",
+        "value": "TK-1371"
+      }
+    ],
+    "rating": 4,
+    "reviewCount": 1,
+    "tags": [
+      "cybertruck-accessories",
+      "cybertruck",
+      "lightbar",
+      "indirim"
+    ],
+    "isNew": false,
+    "isFeatured": true,
+    "createdAt": "2025-04-22T09:00:00.000Z"
+  },
+  {
+    "id": "p055",
+    "title": "Cybertruck Kasa Matı",
+    "slug": "cybertruck-kasa-mati",
+    "description": "Darbe emici kauçuktan kaymaz kasa matı.",
+    "price": 9800,
+    "currency": "TRY",
+    "images": [
+      "/images/products/liner-black.svg",
+      "/images/products/liner-black-dark.svg",
+      "/images/products/liner-black-detail.svg"
+    ],
+    "categoryId": "cybertruck-accessories",
+    "collectionId": "cybertruck",
+    "inStock": true,
+    "stockCount": 133,
+    "specs": [
+      {
+        "name": "Malzeme",
+        "value": "Termoplastik ve çelik"
+      },
+      {
+        "name": "Garanti",
+        "value": "2 yıl"
+      },
+      {
+        "name": "Ürün kodu",
+        "value": "TK-1378"
+      }
+    ],
+    "rating": 5,
+    "reviewCount": 5,
+    "tags": [
+      "cybertruck-accessories",
+      "cybertruck",
+      "liner"
+    ],
+    "isNew": true,
+    "isFeatured": false,
+    "createdAt": "2026-10-06T09:00:00.000Z"
+  },
+  {
+    "id": "p056",
+    "title": "Cybertruck Kamp Mutfağı",
+    "slug": "cybertruck-kamp-mutfagi",
+    "description": "Kasadan çıkan tezgâh, ocak ve kesme tahtası modülü.",
+    "price": 74500,
+    "originalPrice": 84490,
+    "currency": "TRY",
+    "images": [
+      "/images/products/cooler-silver.svg",
+      "/images/products/cooler-silver-dark.svg",
+      "/images/products/cooler-silver-detail.svg"
+    ],
+    "categoryId": "cybertruck-accessories",
+    "collectionId": "cybertruck",
+    "inStock": true,
+    "stockCount": 142,
+    "specs": [
+      {
+        "name": "Malzeme",
+        "value": "Termoplastik ve çelik"
+      },
+      {
+        "name": "Garanti",
+        "value": "2 yıl"
+      },
+      {
+        "name": "Ürün kodu",
+        "value": "TK-1385"
+      }
+    ],
+    "rating": 4,
+    "reviewCount": 2,
+    "tags": [
+      "cybertruck-accessories",
+      "cybertruck",
+      "cooler",
+      "indirim"
+    ],
+    "isNew": true,
+    "isFeatured": true,
+    "createdAt": "2026-11-23T09:00:00.000Z"
+  },
+  {
+    "id": "p057",
+    "title": "Cybertruck Model Araç 1:18",
+    "slug": "cybertruck-model-arac-1-18",
+    "description": "Açılan kapakları olan koleksiyonluk metal model.",
+    "price": 9900,
+    "originalPrice": 11290,
+    "currency": "TRY",
+    "images": [
+      "/images/products/toycar-silver.svg",
+      "/images/products/toycar-silver-dark.svg",
+      "/images/products/toycar-silver-detail.svg"
+    ],
+    "categoryId": "cybertruck-accessories",
+    "collectionId": "cybertruck",
+    "inStock": true,
+    "stockCount": 11,
+    "specs": [
+      {
+        "name": "Malzeme",
+        "value": "Termoplastik ve çelik"
+      },
+      {
+        "name": "Garanti",
+        "value": "2 yıl"
+      },
+      {
+        "name": "Ürün kodu",
+        "value": "TK-1392"
+      }
+    ],
+    "rating": 3,
+    "reviewCount": 3,
+    "tags": [
+      "cybertruck-accessories",
+      "cybertruck",
+      "toycar",
+      "indirim"
+    ],
+    "isNew": false,
+    "isFeatured": true,
+    "createdAt": "2025-02-16T09:00:00.000Z"
+  },
+  {
+    "id": "p058",
+    "title": "Klasik Logo Kapüşonlu",
+    "slug": "klasik-logo-kapusonlu",
+    "description": "Kalın pamuklu kumaş, kanguru cep ve rahat kalıp.",
+    "price": 3450,
+    "currency": "TRY",
+    "images": [
+      "/images/products/hoodie-black.svg",
+      "/images/products/hoodie-graphite.svg",
+      "/images/products/hoodie-white.svg",
+      "/images/products/hoodie-black-dark.svg",
+      "/images/products/hoodie-black-detail.svg"
+    ],
+    "categoryId": "apparel",
+    "collectionId": "tesla-apparel",
+    "inStock": true,
+    "stockCount": 83,
+    "specs": [
+      {
+        "name": "Malzeme",
+        "value": "%100 pamuk karışımı"
+      },
+      {
+        "name": "Garanti",
+        "value": "30 gün değişim"
+      },
+      {
+        "name": "Ürün kodu",
+        "value": "TK-1399"
+      }
+    ],
+    "options": [
+      {
+        "name": "Renk",
+        "values": [
+          "Siyah",
+          "Grafit",
+          "Beyaz"
+        ]
+      },
+      {
+        "name": "Beden",
+        "values": [
+          "XS",
+          "S",
+          "M",
+          "L",
+          "XL",
+          "XXL"
+        ]
+      }
+    ],
+    "rating": 3,
+    "reviewCount": 3,
+    "tags": [
+      "apparel",
+      "tesla-apparel",
+      "hoodie"
+    ],
+    "isNew": false,
+    "isFeatured": false,
+    "createdAt": "2026-02-15T09:00:00.000Z"
+  },
+  {
+    "id": "p059",
+    "title": "Fermuarlı Sweatshirt",
+    "slug": "fermuarli-sweatshirt",
+    "description": "Çift yönlü fermuarlı, içi şardonlu sweatshirt.",
+    "price": 3790,
+    "currency": "TRY",
+    "images": [
+      "/images/products/hoodie-graphite.svg",
+      "/images/products/hoodie-blue.svg",
+      "/images/products/hoodie-graphite-dark.svg",
+      "/images/products/hoodie-graphite-detail.svg"
+    ],
+    "categoryId": "apparel",
+    "collectionId": "tesla-apparel",
+    "inStock": false,
+    "stockCount": 0,
+    "specs": [
+      {
+        "name": "Malzeme",
+        "value": "%100 pamuk karışımı"
+      },
+      {
+        "name": "Garanti",
+        "value": "30 gün değişim"
+      },
+      {
+        "name": "Ürün kodu",
+        "value": "TK-1406"
+      }
+    ],
+    "options": [
+      {
+        "name": "Renk",
+        "values": [
+          "Grafit",
+          "Mavi"
+        ]
+      },
+      {
+        "name": "Beden",
+        "values": [
+          "XS",
+          "S",
+          "M",
+          "L",
+          "XL",
+          "XXL"
+        ]
+      }
+    ],
+    "rating": 3,
+    "reviewCount": 2,
+    "tags": [
+      "apparel",
+      "tesla-apparel",
+      "hoodie"
+    ],
+    "isNew": false,
+    "isFeatured": false,
+    "createdAt": "2026-02-22T09:00:00.000Z"
+  },
+  {
+    "id": "p060",
+    "title": "Minimal Tişört",
+    "slug": "minimal-tisort",
+    "description": "Yumuşak penye kumaştan, göğüs baskılı tişört.",
+    "price": 1190,
+    "currency": "TRY",
+    "images": [
+      "/images/products/tshirt-black.svg",
+      "/images/products/tshirt-white.svg",
+      "/images/products/tshirt-red.svg",
+      "/images/products/tshirt-black-dark.svg",
+      "/images/products/tshirt-black-detail.svg"
+    ],
+    "categoryId": "apparel",
+    "collectionId": "tesla-apparel",
+    "inStock": true,
+    "stockCount": 114,
+    "specs": [
+      {
+        "name": "Malzeme",
+        "value": "%100 pamuk karışımı"
+      },
+      {
+        "name": "Garanti",
+        "value": "30 gün değişim"
+      },
+      {
+        "name": "Ürün kodu",
+        "value": "TK-1413"
+      }
+    ],
+    "options": [
+      {
+        "name": "Renk",
+        "values": [
+          "Siyah",
+          "Beyaz",
+          "Kırmızı"
+        ]
+      },
+      {
+        "name": "Beden",
+        "values": [
+          "XS",
+          "S",
+          "M",
+          "L",
+          "XL",
+          "XXL"
+        ]
+      }
+    ],
+    "rating": 2,
+    "reviewCount": 3,
+    "tags": [
+      "apparel",
+      "tesla-apparel",
+      "tshirt"
+    ],
+    "isNew": false,
+    "isFeatured": false,
+    "createdAt": "2026-06-18T09:00:00.000Z"
+  },
+  {
+    "id": "p061",
+    "title": "Kadın Relax Tişört",
+    "slug": "kadin-relax-tisort",
+    "description": "Düşük omuzlu, organik pamuklu kadın tişörtü.",
+    "price": 1190,
+    "currency": "TRY",
+    "images": [
+      "/images/products/tshirt-white.svg",
+      "/images/products/tshirt-sand.svg",
+      "/images/products/tshirt-white-dark.svg",
+      "/images/products/tshirt-white-detail.svg"
+    ],
+    "categoryId": "apparel",
+    "collectionId": "tesla-apparel",
+    "inStock": true,
+    "stockCount": 140,
+    "specs": [
+      {
+        "name": "Malzeme",
+        "value": "%100 pamuk karışımı"
+      },
+      {
+        "name": "Garanti",
+        "value": "30 gün değişim"
+      },
+      {
+        "name": "Ürün kodu",
+        "value": "TK-1420"
+      }
+    ],
+    "options": [
+      {
+        "name": "Renk",
+        "values": [
+          "Beyaz",
+          "Kum"
+        ]
+      },
+      {
+        "name": "Beden",
+        "values": [
+          "XS",
+          "S",
+          "M",
+          "L",
+          "XL",
+          "XXL"
+        ]
+      }
+    ],
+    "rating": 2,
+    "reviewCount": 2,
+    "tags": [
+      "apparel",
+      "tesla-apparel",
+      "tshirt"
+    ],
+    "isNew": true,
+    "isFeatured": false,
+    "createdAt": "2026-11-04T09:00:00.000Z"
+  },
+  {
+    "id": "p062",
+    "title": "Baykuş Baskılı Tişört",
+    "slug": "baykus-baskili-tisort",
+    "description": "Geometrik baykuş çizimli, yıkanmış görünümlü tişört.",
+    "price": 1290,
+    "currency": "TRY",
+    "images": [
+      "/images/products/tshirt-graphite.svg",
+      "/images/products/tshirt-graphite-dark.svg",
+      "/images/products/tshirt-graphite-detail.svg"
+    ],
+    "categoryId": "apparel",
+    "collectionId": "cybertruck",
+    "inStock": true,
+    "stockCount": 22,
+    "specs": [
+      {
+        "name": "Malzeme",
+        "value": "%100 pamuk karışımı"
+      },
+      {
+        "name": "Garanti",
+        "value": "30 gün değişim"
+      },
+      {
+        "name": "Ürün kodu",
+        "value": "TK-1427"
+      }
+    ],
+    "options": [
+      {
+        "name": "Beden",
+        "values": [
+          "XS",
+          "S",
+          "M",
+          "L",
+          "XL",
+          "XXL"
+        ]
+      }
+    ],
+    "rating": 5,
+    "reviewCount": 3,
+    "tags": [
+      "apparel",
+      "cybertruck",
+      "tshirt"
+    ],
+    "isNew": false,
+    "isFeatured": false,
+    "createdAt": "2025-04-08T09:00:00.000Z"
+  },
+  {
+    "id": "p063",
+    "title": "Uzun Kollu Teknik Üst",
+    "slug": "uzun-kollu-teknik-ust",
+    "description": "Nem uzaklaştıran, dikişsiz omuzlu teknik üst.",
+    "price": 1890,
+    "currency": "TRY",
+    "images": [
+      "/images/products/longsleeve-black.svg",
+      "/images/products/longsleeve-blue.svg",
+      "/images/products/longsleeve-black-dark.svg",
+      "/images/products/longsleeve-black-detail.svg"
+    ],
+    "categoryId": "apparel",
+    "collectionId": "tesla-apparel",
+    "inStock": true,
+    "stockCount": 73,
+    "specs": [
+      {
+        "name": "Malzeme",
+        "value": "%100 pamuk karışımı"
+      },
+      {
+        "name": "Garanti",
+        "value": "30 gün değişim"
+      },
+      {
+        "name": "Ürün kodu",
+        "value": "TK-1434"
+      }
+    ],
+    "options": [
+      {
+        "name": "Renk",
+        "values": [
+          "Siyah",
+          "Mavi"
+        ]
+      },
+      {
+        "name": "Beden",
+        "values": [
+          "XS",
+          "S",
+          "M",
+          "L",
+          "XL",
+          "XXL"
+        ]
+      }
+    ],
+    "rating": 5,
+    "reviewCount": 5,
+    "tags": [
+      "apparel",
+      "tesla-apparel",
+      "longsleeve"
+    ],
+    "isNew": false,
+    "isFeatured": false,
+    "createdAt": "2026-01-07T09:00:00.000Z"
+  },
+  {
+    "id": "p064",
+    "title": "Kapitone Ceket",
+    "slug": "kapitone-ceket",
+    "description": "Hafif dolgulu, rüzgâr kesen gündelik ceket.",
+    "price": 7900,
+    "currency": "TRY",
+    "images": [
+      "/images/products/jacket-black.svg",
+      "/images/products/jacket-sand.svg",
+      "/images/products/jacket-black-dark.svg",
+      "/images/products/jacket-black-detail.svg"
+    ],
+    "categoryId": "apparel",
+    "collectionId": "tesla-apparel",
+    "inStock": false,
+    "stockCount": 0,
+    "specs": [
+      {
+        "name": "Malzeme",
+        "value": "%100 pamuk karışımı"
+      },
+      {
+        "name": "Garanti",
+        "value": "30 gün değişim"
+      },
+      {
+        "name": "Ürün kodu",
+        "value": "TK-1441"
+      }
+    ],
+    "options": [
+      {
+        "name": "Renk",
+        "values": [
+          "Siyah",
+          "Kum"
+        ]
+      },
+      {
+        "name": "Beden",
+        "values": [
+          "XS",
+          "S",
+          "M",
+          "L",
+          "XL",
+          "XXL"
+        ]
+      }
+    ],
+    "rating": 5,
+    "reviewCount": 5,
+    "tags": [
+      "apparel",
+      "tesla-apparel",
+      "jacket"
+    ],
+    "isNew": false,
+    "isFeatured": false,
+    "createdAt": "2025-06-16T09:00:00.000Z"
+  },
+  {
+    "id": "p065",
+    "title": "Pist Ceketi",
+    "slug": "pist-ceketi",
+    "description": "Roadster esintili, dik yakalı yarış ceketi.",
+    "price": 8900,
+    "currency": "TRY",
+    "images": [
+      "/images/products/jacket-red.svg",
+      "/images/products/jacket-black.svg",
+      "/images/products/jacket-red-dark.svg",
+      "/images/products/jacket-red-detail.svg"
+    ],
+    "categoryId": "apparel",
+    "collectionId": "roadster",
+    "inStock": true,
+    "stockCount": 80,
+    "specs": [
+      {
+        "name": "Malzeme",
+        "value": "%100 pamuk karışımı"
+      },
+      {
+        "name": "Garanti",
+        "value": "30 gün değişim"
+      },
+      {
+        "name": "Ürün kodu",
+        "value": "TK-1448"
+      }
+    ],
+    "options": [
+      {
+        "name": "Renk",
+        "values": [
+          "Kırmızı",
+          "Siyah"
+        ]
+      },
+      {
+        "name": "Beden",
+        "values": [
+          "XS",
+          "S",
+          "M",
+          "L",
+          "XL",
+          "XXL"
+        ]
+      }
+    ],
+    "rating": 2,
+    "reviewCount": 1,
+    "tags": [
+      "apparel",
+      "roadster",
+      "jacket"
+    ],
+    "isNew": false,
+    "isFeatured": false,
+    "createdAt": "2026-01-20T09:00:00.000Z"
+  },
+  {
+    "id": "p066",
+    "title": "Çocuk Kapüşonlu",
+    "slug": "cocuk-kapusonlu",
+    "description": "Esnek ribanalı, yumuşak iç yüzeyli çocuk sweatshirtü.",
+    "price": 1990,
+    "currency": "TRY",
+    "images": [
+      "/images/products/hoodie-red.svg",
+      "/images/products/hoodie-blue.svg",
+      "/images/products/hoodie-red-dark.svg",
+      "/images/products/hoodie-red-detail.svg"
+    ],
+    "categoryId": "apparel",
+    "collectionId": "tesla-apparel",
+    "inStock": true,
+    "stockCount": 80,
+    "specs": [
+      {
+        "name": "Malzeme",
+        "value": "%100 pamuk karışımı"
+      },
+      {
+        "name": "Garanti",
+        "value": "30 gün değişim"
+      },
+      {
+        "name": "Ürün kodu",
+        "value": "TK-1455"
+      }
+    ],
+    "options": [
+      {
+        "name": "Renk",
+        "values": [
+          "Kırmızı",
+          "Mavi"
+        ]
+      },
+      {
+        "name": "Yaş",
+        "values": [
+          "2 Yaş",
+          "4 Yaş",
+          "6 Yaş",
+          "8 Yaş"
+        ]
+      }
+    ],
+    "rating": 3,
+    "reviewCount": 3,
+    "tags": [
+      "apparel",
+      "tesla-apparel",
+      "hoodie"
+    ],
+    "isNew": false,
+    "isFeatured": false,
+    "createdAt": "2026-01-15T09:00:00.000Z"
+  },
+  {
+    "id": "p067",
+    "title": "Çocuk Roket Tişörtü",
+    "slug": "cocuk-roket-tisortu",
+    "description": "Karanlıkta parlayan baskılı çocuk tişörtü.",
+    "price": 790,
+    "currency": "TRY",
+    "images": [
+      "/images/products/tshirt-blue.svg",
+      "/images/products/tshirt-blue-dark.svg",
+      "/images/products/tshirt-blue-detail.svg"
+    ],
+    "categoryId": "apparel",
+    "collectionId": "roadster",
+    "inStock": false,
+    "stockCount": 0,
+    "specs": [
+      {
+        "name": "Malzeme",
+        "value": "%100 pamuk karışımı"
+      },
+      {
+        "name": "Garanti",
+        "value": "30 gün değişim"
+      },
+      {
+        "name": "Ürün kodu",
+        "value": "TK-1462"
+      }
+    ],
+    "options": [
+      {
+        "name": "Yaş",
+        "values": [
+          "2 Yaş",
+          "4 Yaş",
+          "6 Yaş",
+          "8 Yaş"
+        ]
+      }
+    ],
+    "rating": 5,
+    "reviewCount": 5,
+    "tags": [
+      "apparel",
+      "roadster",
+      "tshirt"
+    ],
+    "isNew": false,
+    "isFeatured": false,
+    "createdAt": "2025-08-28T09:00:00.000Z"
+  },
+  {
+    "id": "p068",
+    "title": "Örme Bere",
+    "slug": "orme-bere",
+    "description": "Çift katlı, kaşındırmayan örme bere.",
+    "price": 890,
+    "currency": "TRY",
+    "images": [
+      "/images/products/beanie-black.svg",
+      "/images/products/beanie-graphite.svg",
+      "/images/products/beanie-red.svg",
+      "/images/products/beanie-black-dark.svg",
+      "/images/products/beanie-black-detail.svg"
+    ],
+    "categoryId": "apparel",
+    "collectionId": "tesla-apparel",
+    "inStock": true,
+    "stockCount": 82,
+    "specs": [
+      {
+        "name": "Malzeme",
+        "value": "%100 pamuk karışımı"
+      },
+      {
+        "name": "Garanti",
+        "value": "30 gün değişim"
+      },
+      {
+        "name": "Ürün kodu",
+        "value": "TK-1469"
+      }
+    ],
+    "options": [
+      {
+        "name": "Renk",
+        "values": [
+          "Siyah",
+          "Grafit",
+          "Kırmızı"
+        ]
+      }
+    ],
+    "rating": 5,
+    "reviewCount": 3,
+    "tags": [
+      "apparel",
+      "tesla-apparel",
+      "beanie"
+    ],
+    "isNew": false,
+    "isFeatured": false,
+    "createdAt": "2026-02-06T09:00:00.000Z"
+  },
+  {
+    "id": "p069",
+    "title": "Kavisli Şapka",
+    "slug": "kavisli-sapka",
+    "description": "Ayarlanabilir arka bantlı, işlemeli şapka.",
+    "price": 990,
+    "originalPrice": 1140,
+    "currency": "TRY",
+    "images": [
+      "/images/products/cap-black.svg",
+      "/images/products/cap-white.svg",
+      "/images/products/cap-black-dark.svg",
+      "/images/products/cap-black-detail.svg"
+    ],
+    "categoryId": "apparel",
+    "collectionId": "tesla-apparel",
+    "inStock": true,
+    "stockCount": 29,
+    "specs": [
+      {
+        "name": "Malzeme",
+        "value": "%100 pamuk karışımı"
+      },
+      {
+        "name": "Garanti",
+        "value": "30 gün değişim"
+      },
+      {
+        "name": "Ürün kodu",
+        "value": "TK-1476"
+      }
+    ],
+    "options": [
+      {
+        "name": "Renk",
+        "values": [
+          "Siyah",
+          "Beyaz"
+        ]
+      }
+    ],
+    "rating": 5,
+    "reviewCount": 2,
+    "tags": [
+      "apparel",
+      "tesla-apparel",
+      "cap",
+      "indirim"
+    ],
+    "isNew": false,
+    "isFeatured": true,
+    "createdAt": "2025-05-07T09:00:00.000Z"
+  },
+  {
+    "id": "p070",
+    "title": "Günlük Çorap 3'lü",
+    "slug": "gunluk-corap-3-lu",
+    "description": "Topuk ve burnu güçlendirilmiş üç çift çorap.",
+    "price": 590,
+    "currency": "TRY",
+    "images": [
+      "/images/products/socks-black.svg",
+      "/images/products/socks-white.svg",
+      "/images/products/socks-black-dark.svg",
+      "/images/products/socks-black-detail.svg"
+    ],
+    "categoryId": "apparel",
+    "collectionId": "tesla-apparel",
+    "inStock": false,
+    "stockCount": 0,
+    "specs": [
+      {
+        "name": "Malzeme",
+        "value": "%100 pamuk karışımı"
+      },
+      {
+        "name": "Garanti",
+        "value": "30 gün değişim"
+      },
+      {
+        "name": "Ürün kodu",
+        "value": "TK-1483"
+      }
+    ],
+    "options": [
+      {
+        "name": "Renk",
+        "values": [
+          "Siyah",
+          "Beyaz"
+        ]
+      },
+      {
+        "name": "Numara",
+        "values": [
+          "36-40",
+          "41-45"
+        ]
+      }
+    ],
+    "rating": 2,
+    "reviewCount": 1,
+    "tags": [
+      "apparel",
+      "tesla-apparel",
+      "socks"
+    ],
+    "isNew": true,
+    "isFeatured": false,
+    "createdAt": "2026-09-05T09:00:00.000Z"
+  },
+  {
+    "id": "p071",
+    "title": "Çelik Termos 750 ml",
+    "slug": "celik-termos-750-ml",
+    "description": "Köşeli gövdeli, 12 saat sıcak tutan çelik termos.",
+    "price": 1690,
+    "originalPrice": 1940,
+    "currency": "TRY",
+    "images": [
+      "/images/products/bottle-silver.svg",
+      "/images/products/bottle-black.svg",
+      "/images/products/bottle-silver-dark.svg",
+      "/images/products/bottle-silver-detail.svg"
+    ],
+    "categoryId": "lifestyle",
+    "collectionId": "cybertruck",
+    "inStock": true,
+    "stockCount": 37,
+    "specs": [
+      {
+        "name": "Malzeme",
+        "value": "Karışık malzeme"
+      },
+      {
+        "name": "Garanti",
+        "value": "2 yıl"
+      },
+      {
+        "name": "Ürün kodu",
+        "value": "TK-1490"
+      }
+    ],
+    "options": [
+      {
+        "name": "Renk",
+        "values": [
+          "Gümüş",
+          "Siyah"
+        ]
+      }
+    ],
+    "rating": 3,
+    "reviewCount": 4,
+    "tags": [
+      "lifestyle",
+      "cybertruck",
+      "bottle",
+      "indirim"
+    ],
+    "isNew": false,
+    "isFeatured": false,
+    "createdAt": "2025-06-15T09:00:00.000Z"
+  },
+  {
+    "id": "p072",
+    "title": "Seyahat Kupası",
+    "slug": "seyahat-kupasi",
+    "description": "Sızdırmaz kapaklı, araç bardaklığına uyan kupa.",
+    "price": 1190,
+    "currency": "TRY",
+    "images": [
+      "/images/products/mug-black.svg",
+      "/images/products/mug-white.svg",
+      "/images/products/mug-red.svg",
+      "/images/products/mug-black-dark.svg",
+      "/images/products/mug-black-detail.svg"
+    ],
+    "categoryId": "lifestyle",
+    "collectionId": "tesla-apparel",
+    "inStock": true,
+    "stockCount": 70,
+    "specs": [
+      {
+        "name": "Malzeme",
+        "value": "Karışık malzeme"
+      },
+      {
+        "name": "Garanti",
+        "value": "2 yıl"
+      },
+      {
+        "name": "Ürün kodu",
+        "value": "TK-1497"
+      }
+    ],
+    "options": [
+      {
+        "name": "Renk",
+        "values": [
+          "Siyah",
+          "Beyaz",
+          "Kırmızı"
+        ]
+      }
+    ],
+    "rating": 5,
+    "reviewCount": 3,
+    "tags": [
+      "lifestyle",
+      "tesla-apparel",
+      "mug"
+    ],
+    "isNew": false,
+    "isFeatured": false,
+    "createdAt": "2025-12-02T09:00:00.000Z"
+  },
+  {
+    "id": "p073",
+    "title": "Seramik Kahve Kupası",
+    "slug": "seramik-kahve-kupasi",
+    "description": "Mat sırlı, 350 ml seramik kupa.",
+    "price": 690,
+    "currency": "TRY",
+    "images": [
+      "/images/products/mug-graphite.svg",
+      "/images/products/mug-graphite-dark.svg",
+      "/images/products/mug-graphite-detail.svg"
+    ],
+    "categoryId": "lifestyle",
+    "collectionId": "model-s",
+    "inStock": true,
+    "stockCount": 70,
+    "specs": [
+      {
+        "name": "Malzeme",
+        "value": "Karışık malzeme"
+      },
+      {
+        "name": "Garanti",
+        "value": "2 yıl"
+      },
+      {
+        "name": "Ürün kodu",
+        "value": "TK-1504"
+      }
+    ],
+    "rating": 4,
+    "reviewCount": 3,
+    "tags": [
+      "lifestyle",
+      "model-s",
+      "mug"
+    ],
+    "isNew": false,
+    "isFeatured": false,
+    "createdAt": "2025-11-18T09:00:00.000Z"
+  },
+  {
+    "id": "p074",
+    "title": "Masaüstü Şarj İstasyonu",
+    "slug": "masaustu-sarj-istasyonu",
+    "description": "Telefon kablonuzu saklayan minyatür istasyon.",
+    "price": 1890,
+    "originalPrice": 2170,
+    "currency": "TRY",
+    "images": [
+      "/images/products/desktopcharger-white.svg",
+      "/images/products/desktopcharger-red.svg",
+      "/images/products/desktopcharger-white-dark.svg",
+      "/images/products/desktopcharger-white-detail.svg"
+    ],
+    "categoryId": "lifestyle",
+    "collectionId": "tesla-energy",
+    "inStock": false,
+    "stockCount": 0,
+    "specs": [
+      {
+        "name": "Malzeme",
+        "value": "Karışık malzeme"
+      },
+      {
+        "name": "Garanti",
+        "value": "2 yıl"
+      },
+      {
+        "name": "Ürün kodu",
+        "value": "TK-1511"
+      }
+    ],
+    "options": [
+      {
+        "name": "Renk",
+        "values": [
+          "Beyaz",
+          "Kırmızı"
+        ]
+      }
+    ],
+    "rating": 5,
+    "reviewCount": 4,
+    "tags": [
+      "lifestyle",
+      "tesla-energy",
+      "desktopcharger",
+      "indirim"
+    ],
+    "isNew": false,
+    "isFeatured": false,
+    "createdAt": "2025-03-30T09:00:00.000Z"
+  },
+  {
+    "id": "p075",
+    "title": "Kablosuz Powerbank 10.000 mAh",
+    "slug": "kablosuz-powerbank-10-000-mah",
+    "description": "Manyetik tutuşlu, hızlı şarj destekli powerbank.",
+    "price": 2790,
+    "currency": "TRY",
+    "images": [
+      "/images/products/powerbank-white.svg",
+      "/images/products/powerbank-black.svg",
+      "/images/products/powerbank-white-dark.svg",
+      "/images/products/powerbank-white-detail.svg"
+    ],
+    "categoryId": "lifestyle",
+    "collectionId": "tesla-energy",
+    "inStock": false,
+    "stockCount": 0,
+    "specs": [
+      {
+        "name": "Malzeme",
+        "value": "Karışık malzeme"
+      },
+      {
+        "name": "Garanti",
+        "value": "2 yıl"
+      },
+      {
+        "name": "Ürün kodu",
+        "value": "TK-1518"
+      }
+    ],
+    "options": [
+      {
+        "name": "Renk",
+        "values": [
+          "Beyaz",
+          "Siyah"
+        ]
+      }
+    ],
+    "rating": 3,
+    "reviewCount": 4,
+    "tags": [
+      "lifestyle",
+      "tesla-energy",
+      "powerbank"
+    ],
+    "isNew": false,
+    "isFeatured": false,
+    "createdAt": "2026-08-06T09:00:00.000Z"
+  },
+  {
+    "id": "p076",
+    "title": "Roadster Model Araç 1:18",
+    "slug": "roadster-model-arac-1-18",
+    "description": "Elde boyanmış, döner tekerli koleksiyon modeli.",
+    "price": 8900,
+    "originalPrice": 10300,
+    "currency": "TRY",
+    "images": [
+      "/images/products/toycar-red.svg",
+      "/images/products/toycar-red-dark.svg",
+      "/images/products/toycar-red-detail.svg"
+    ],
+    "categoryId": "lifestyle",
+    "collectionId": "roadster",
+    "inStock": true,
+    "stockCount": 32,
+    "specs": [
+      {
+        "name": "Malzeme",
+        "value": "Karışık malzeme"
+      },
+      {
+        "name": "Garanti",
+        "value": "2 yıl"
+      },
+      {
+        "name": "Ürün kodu",
+        "value": "TK-1525"
+      }
+    ],
+    "rating": 2,
+    "reviewCount": 3,
+    "tags": [
+      "lifestyle",
+      "roadster",
+      "toycar",
+      "indirim"
+    ],
+    "isNew": false,
+    "isFeatured": false,
+    "createdAt": "2025-06-12T09:00:00.000Z"
+  },
+  {
+    "id": "p077",
+    "title": "Model S Çocuk Arabası",
+    "slug": "model-s-cocuk-arabasi",
+    "description": "Işıkları ve kornası çalışan akülü çocuk arabası.",
+    "price": 24900,
+    "currency": "TRY",
+    "images": [
+      "/images/products/toycar-blue.svg",
+      "/images/products/toycar-white.svg",
+      "/images/products/toycar-blue-dark.svg",
+      "/images/products/toycar-blue-detail.svg"
+    ],
+    "categoryId": "lifestyle",
+    "collectionId": "model-s",
+    "inStock": true,
+    "stockCount": 121,
+    "specs": [
+      {
+        "name": "Malzeme",
+        "value": "Karışık malzeme"
+      },
+      {
+        "name": "Garanti",
+        "value": "2 yıl"
+      },
+      {
+        "name": "Ürün kodu",
+        "value": "TK-1532"
+      }
+    ],
+    "options": [
+      {
+        "name": "Renk",
+        "values": [
+          "Mavi",
+          "Beyaz"
+        ]
+      }
+    ],
+    "rating": 2,
+    "reviewCount": 1,
+    "tags": [
+      "lifestyle",
+      "model-s",
+      "toycar"
+    ],
+    "isNew": true,
+    "isFeatured": false,
+    "createdAt": "2026-08-25T09:00:00.000Z"
+  },
+  {
+    "id": "p078",
+    "title": "Model 3 Model Araç 1:43",
+    "slug": "model-3-model-arac-1-43",
+    "description": "Vitrin kutulu küçük ölçek model.",
+    "price": 1990,
+    "currency": "TRY",
+    "images": [
+      "/images/products/toycar-white.svg",
+      "/images/products/toycar-graphite.svg",
+      "/images/products/toycar-white-dark.svg",
+      "/images/products/toycar-white-detail.svg"
+    ],
+    "categoryId": "lifestyle",
+    "collectionId": "model-3",
+    "inStock": false,
+    "stockCount": 0,
+    "specs": [
+      {
+        "name": "Malzeme",
+        "value": "Karışık malzeme"
+      },
+      {
+        "name": "Garanti",
+        "value": "2 yıl"
+      },
+      {
+        "name": "Ürün kodu",
+        "value": "TK-1539"
+      }
+    ],
+    "options": [
+      {
+        "name": "Renk",
+        "values": [
+          "Beyaz",
+          "Grafit"
+        ]
+      }
+    ],
+    "rating": 5,
+    "reviewCount": 3,
+    "tags": [
+      "lifestyle",
+      "model-3",
+      "toycar"
+    ],
+    "isNew": false,
+    "isFeatured": false,
+    "createdAt": "2026-02-15T09:00:00.000Z"
+  },
+  {
+    "id": "p079",
+    "title": "Hafta Sonu Çantası",
+    "slug": "hafta-sonu-cantasi",
+    "description": "Bagaj ölçülerine göre tasarlanmış 40 litrelik çanta.",
+    "price": 5900,
+    "currency": "TRY",
+    "images": [
+      "/images/products/bag-black.svg",
+      "/images/products/bag-sand.svg",
+      "/images/products/bag-black-dark.svg",
+      "/images/products/bag-black-detail.svg"
+    ],
+    "categoryId": "lifestyle",
+    "collectionId": "model-x",
+    "inStock": true,
+    "stockCount": 105,
+    "specs": [
+      {
+        "name": "Malzeme",
+        "value": "Karışık malzeme"
+      },
+      {
+        "name": "Garanti",
+        "value": "2 yıl"
+      },
+      {
+        "name": "Ürün kodu",
+        "value": "TK-1546"
+      }
+    ],
+    "options": [
+      {
+        "name": "Renk",
+        "values": [
+          "Siyah",
+          "Kum"
+        ]
+      }
+    ],
+    "rating": 5,
+    "reviewCount": 5,
+    "tags": [
+      "lifestyle",
+      "model-x",
+      "bag"
+    ],
+    "isNew": false,
+    "isFeatured": false,
+    "createdAt": "2026-06-01T09:00:00.000Z"
+  },
+  {
+    "id": "p080",
+    "title": "Sırt Çantası 22 L",
+    "slug": "sirt-cantasi-22-l",
+    "description": "Dizüstü bölmeli, su itici günlük sırt çantası.",
+    "price": 4900,
+    "currency": "TRY",
+    "images": [
+      "/images/products/backpack-black.svg",
+      "/images/products/backpack-graphite.svg",
+      "/images/products/backpack-black-dark.svg",
+      "/images/products/backpack-black-detail.svg"
+    ],
+    "categoryId": "lifestyle",
+    "collectionId": "model-y",
+    "inStock": true,
+    "stockCount": 64,
+    "specs": [
+      {
+        "name": "Malzeme",
+        "value": "Karışık malzeme"
+      },
+      {
+        "name": "Garanti",
+        "value": "2 yıl"
+      },
+      {
+        "name": "Ürün kodu",
+        "value": "TK-1553"
+      }
+    ],
+    "options": [
+      {
+        "name": "Renk",
+        "values": [
+          "Siyah",
+          "Grafit"
+        ]
+      }
+    ],
+    "rating": 3,
+    "reviewCount": 2,
+    "tags": [
+      "lifestyle",
+      "model-y",
+      "backpack"
+    ],
+    "isNew": false,
+    "isFeatured": false,
+    "createdAt": "2025-10-27T09:00:00.000Z"
+  },
+  {
+    "id": "p081",
+    "title": "Şimşek Karaf",
+    "slug": "simsek-karaf",
+    "description": "Şimşek biçimli, el üfleme cam karaf.",
+    "price": 4250,
+    "currency": "TRY",
+    "images": [
+      "/images/products/decanter-glass.svg",
+      "/images/products/decanter-glass-dark.svg",
+      "/images/products/decanter-glass-detail.svg"
+    ],
+    "categoryId": "lifestyle",
+    "collectionId": "tesla-energy",
+    "inStock": true,
+    "stockCount": 5,
+    "specs": [
+      {
+        "name": "Malzeme",
+        "value": "Karışık malzeme"
+      },
+      {
+        "name": "Garanti",
+        "value": "2 yıl"
+      },
+      {
+        "name": "Ürün kodu",
+        "value": "TK-1560"
+      }
+    ],
+    "rating": 4,
+    "reviewCount": 4,
+    "tags": [
+      "lifestyle",
+      "tesla-energy",
+      "decanter"
+    ],
+    "isNew": true,
+    "isFeatured": false,
+    "createdAt": "2026-11-27T09:00:00.000Z"
+  },
+  {
+    "id": "p082",
+    "title": "Metal Düdük",
+    "slug": "metal-duduk",
+    "description": "Kılıflı, tıbbi çelikten koleksiyon düdüğü.",
+    "price": 1450,
+    "currency": "TRY",
+    "images": [
+      "/images/products/whistle-silver.svg",
+      "/images/products/whistle-silver-dark.svg",
+      "/images/products/whistle-silver-detail.svg"
+    ],
+    "categoryId": "lifestyle",
+    "collectionId": "cybertruck",
+    "inStock": true,
+    "stockCount": 100,
+    "specs": [
+      {
+        "name": "Malzeme",
+        "value": "Karışık malzeme"
+      },
+      {
+        "name": "Garanti",
+        "value": "2 yıl"
+      },
+      {
+        "name": "Ürün kodu",
+        "value": "TK-1567"
+      }
+    ],
+    "rating": 5,
+    "reviewCount": 3,
+    "tags": [
+      "lifestyle",
+      "cybertruck",
+      "whistle"
+    ],
+    "isNew": false,
+    "isFeatured": false,
+    "createdAt": "2026-05-02T09:00:00.000Z"
+  },
+  {
+    "id": "p083",
+    "title": "Anahtar Kart Bilekliği",
+    "slug": "anahtar-kart-bilekligi",
+    "description": "Spor yaparken aracı açan silikon bileklik.",
+    "price": 890,
+    "currency": "TRY",
+    "images": [
+      "/images/products/band-black.svg",
+      "/images/products/band-red.svg",
+      "/images/products/band-black-dark.svg",
+      "/images/products/band-black-detail.svg"
+    ],
+    "categoryId": "lifestyle",
+    "collectionId": "model-3",
+    "inStock": true,
+    "stockCount": 81,
+    "specs": [
+      {
+        "name": "Malzeme",
+        "value": "Karışık malzeme"
+      },
+      {
+        "name": "Garanti",
+        "value": "2 yıl"
+      },
+      {
+        "name": "Ürün kodu",
+        "value": "TK-1574"
+      }
+    ],
+    "options": [
+      {
+        "name": "Renk",
+        "values": [
+          "Siyah",
+          "Kırmızı"
+        ]
+      }
+    ],
+    "rating": 5,
+    "reviewCount": 5,
+    "tags": [
+      "lifestyle",
+      "model-3",
+      "band"
+    ],
+    "isNew": false,
+    "isFeatured": false,
+    "createdAt": "2026-02-06T09:00:00.000Z"
+  },
+  {
+    "id": "p084",
+    "title": "Tasarım Şemsiye",
+    "slug": "tasarim-semsiye",
+    "description": "Ters kapanan, rüzgâra dayanıklı şemsiye.",
+    "price": 1590,
+    "currency": "TRY",
+    "images": [
+      "/images/products/umbrella-black.svg",
+      "/images/products/umbrella-black-dark.svg",
+      "/images/products/umbrella-black-detail.svg"
+    ],
+    "categoryId": "lifestyle",
+    "collectionId": "model-s",
+    "inStock": true,
+    "stockCount": 6,
+    "specs": [
+      {
+        "name": "Malzeme",
+        "value": "Karışık malzeme"
+      },
+      {
+        "name": "Garanti",
+        "value": "2 yıl"
+      },
+      {
+        "name": "Ürün kodu",
+        "value": "TK-1581"
+      }
+    ],
+    "rating": 4,
+    "reviewCount": 2,
+    "tags": [
+      "lifestyle",
+      "model-s",
+      "umbrella"
+    ],
+    "isNew": false,
+    "isFeatured": false,
+    "createdAt": "2025-01-27T09:00:00.000Z"
+  },
+  {
+    "id": "p085",
+    "title": "Roadster Anahtarlık",
+    "slug": "roadster-anahtarlik",
+    "description": "Araç siluetinde döküm metal anahtarlık.",
+    "price": 650,
+    "currency": "TRY",
+    "images": [
+      "/images/products/keychain-red.svg",
+      "/images/products/keychain-silver.svg",
+      "/images/products/keychain-red-dark.svg",
+      "/images/products/keychain-red-detail.svg"
+    ],
+    "categoryId": "lifestyle",
+    "collectionId": "roadster",
+    "inStock": true,
+    "stockCount": 54,
+    "specs": [
+      {
+        "name": "Malzeme",
+        "value": "Karışık malzeme"
+      },
+      {
+        "name": "Garanti",
+        "value": "2 yıl"
+      },
+      {
+        "name": "Ürün kodu",
+        "value": "TK-1588"
+      }
+    ],
+    "options": [
+      {
+        "name": "Renk",
+        "values": [
+          "Kırmızı",
+          "Gümüş"
+        ]
+      }
+    ],
+    "rating": 5,
+    "reviewCount": 3,
+    "tags": [
+      "lifestyle",
+      "roadster",
+      "keychain"
+    ],
+    "isNew": false,
+    "isFeatured": false,
+    "createdAt": "2025-09-01T09:00:00.000Z"
+  },
+  {
+    "id": "p086",
+    "title": "Roadster Poster",
+    "slug": "roadster-poster",
+    "description": "Mat kâğıda baskı, 50 x 70 cm teknik çizim poster.",
+    "price": 750,
+    "currency": "TRY",
+    "images": [
+      "/images/products/poster-red.svg",
+      "/images/products/poster-red-dark.svg",
+      "/images/products/poster-red-detail.svg"
+    ],
+    "categoryId": "lifestyle",
+    "collectionId": "roadster",
+    "inStock": true,
+    "stockCount": 96,
+    "specs": [
+      {
+        "name": "Malzeme",
+        "value": "Karışık malzeme"
+      },
+      {
+        "name": "Garanti",
+        "value": "2 yıl"
+      },
+      {
+        "name": "Ürün kodu",
+        "value": "TK-1595"
+      }
+    ],
+    "rating": 4,
+    "reviewCount": 3,
+    "tags": [
+      "lifestyle",
+      "roadster",
+      "poster"
+    ],
+    "isNew": false,
+    "isFeatured": false,
+    "createdAt": "2026-05-01T09:00:00.000Z"
+  },
+  {
+    "id": "p087",
+    "title": "Kabin Hava Filtresi",
+    "slug": "kabin-hava-filtresi",
+    "description": "Polen ve kokuyu azaltan aktif karbonlu ikili filtre.",
+    "price": 1750,
+    "originalPrice": 1980,
+    "currency": "TRY",
+    "images": [
+      "/images/products/filter-white.svg",
+      "/images/products/filter-white-dark.svg",
+      "/images/products/filter-white-detail.svg"
+    ],
+    "categoryId": "parts",
+    "collectionId": "model-3",
+    "inStock": true,
+    "stockCount": 141,
+    "specs": [
+      {
+        "name": "Malzeme",
+        "value": "OEM eşdeğeri"
+      },
+      {
+        "name": "Garanti",
+        "value": "2 yıl"
+      },
+      {
+        "name": "Ürün kodu",
+        "value": "TK-1602"
+      }
+    ],
+    "rating": 4,
+    "reviewCount": 4,
+    "tags": [
+      "parts",
+      "model-3",
+      "filter",
+      "indirim"
+    ],
+    "isNew": true,
+    "isFeatured": true,
+    "createdAt": "2026-11-15T09:00:00.000Z"
+  },
+  {
+    "id": "p088",
+    "title": "HEPA Filtre",
+    "slug": "hepa-filtre",
+    "description": "Geniş yüzeyli, yüksek verimli kabin filtresi.",
+    "price": 3900,
+    "currency": "TRY",
+    "images": [
+      "/images/products/filter-white.svg",
+      "/images/products/filter-white-dark.svg",
+      "/images/products/filter-white-detail.svg"
+    ],
+    "categoryId": "parts",
+    "collectionId": "model-y",
+    "inStock": true,
+    "stockCount": 143,
+    "specs": [
+      {
+        "name": "Malzeme",
+        "value": "OEM eşdeğeri"
+      },
+      {
+        "name": "Garanti",
+        "value": "2 yıl"
+      },
+      {
+        "name": "Ürün kodu",
+        "value": "TK-1609"
+      }
+    ],
+    "rating": 5,
+    "reviewCount": 3,
+    "tags": [
+      "parts",
+      "model-y",
+      "filter"
+    ],
+    "isNew": false,
+    "isFeatured": false,
+    "createdAt": "2025-01-02T09:00:00.000Z"
+  },
+  {
+    "id": "p089",
+    "title": "Silecek Takımı",
+    "slug": "silecek-takimi",
+    "description": "Kauçuk karışımı yenilenmiş çift silecek.",
+    "price": 1690,
+    "currency": "TRY",
+    "images": [
+      "/images/products/wiper-black.svg",
+      "/images/products/wiper-black-dark.svg",
+      "/images/products/wiper-black-detail.svg"
+    ],
+    "categoryId": "parts",
+    "collectionId": "model-y",
+    "inStock": true,
+    "stockCount": 51,
+    "specs": [
+      {
+        "name": "Malzeme",
+        "value": "OEM eşdeğeri"
+      },
+      {
+        "name": "Garanti",
+        "value": "2 yıl"
+      },
+      {
+        "name": "Ürün kodu",
+        "value": "TK-1616"
+      }
+    ],
+    "rating": 5,
+    "reviewCount": 5,
+    "tags": [
+      "parts",
+      "model-y",
+      "wiper"
+    ],
+    "isNew": false,
+    "isFeatured": false,
+    "createdAt": "2025-08-27T09:00:00.000Z"
+  },
+  {
+    "id": "p090",
+    "title": "Arka Silecek",
+    "slug": "arka-silecek",
+    "description": "Kolay takılan arka cam sileceği.",
+    "price": 790,
+    "currency": "TRY",
+    "images": [
+      "/images/products/wiper-black.svg",
+      "/images/products/wiper-black-dark.svg",
+      "/images/products/wiper-black-detail.svg"
+    ],
+    "categoryId": "parts",
+    "collectionId": "model-x",
+    "inStock": true,
+    "stockCount": 35,
+    "specs": [
+      {
+        "name": "Malzeme",
+        "value": "OEM eşdeğeri"
+      },
+      {
+        "name": "Garanti",
+        "value": "2 yıl"
+      },
+      {
+        "name": "Ürün kodu",
+        "value": "TK-1623"
+      }
+    ],
+    "rating": 4,
+    "reviewCount": 1,
+    "tags": [
+      "parts",
+      "model-x",
+      "wiper"
+    ],
+    "isNew": false,
+    "isFeatured": false,
+    "createdAt": "2025-06-30T09:00:00.000Z"
+  },
+  {
+    "id": "p091",
+    "title": "Aero Jant Kapağı 4'lü",
+    "slug": "aero-jant-kapagi-4-lu",
+    "description": "Sürtünmeyi azaltan 18 inç jant kapağı seti.",
+    "price": 5200,
+    "currency": "TRY",
+    "images": [
+      "/images/products/wheel-black.svg",
+      "/images/products/wheel-black-dark.svg",
+      "/images/products/wheel-black-detail.svg"
+    ],
+    "categoryId": "parts",
+    "collectionId": "model-3",
+    "inStock": true,
+    "stockCount": 81,
+    "specs": [
+      {
+        "name": "Malzeme",
+        "value": "OEM eşdeğeri"
+      },
+      {
+        "name": "Garanti",
+        "value": "2 yıl"
+      },
+      {
+        "name": "Ürün kodu",
+        "value": "TK-1630"
+      }
+    ],
+    "rating": 4,
+    "reviewCount": 3,
+    "tags": [
+      "parts",
+      "model-3",
+      "wheel"
+    ],
+    "isNew": false,
+    "isFeatured": false,
+    "createdAt": "2026-02-13T09:00:00.000Z"
+  },
+  {
+    "id": "p092",
+    "title": "Bijon Kapağı Seti",
+    "slug": "bijon-kapagi-seti",
+    "description": "Orta kapak ve sökme aparatıyla bijon kapakları.",
+    "price": 990,
+    "currency": "TRY",
+    "images": [
+      "/images/products/lugnut-silver.svg",
+      "/images/products/lugnut-black.svg",
+      "/images/products/lugnut-silver-dark.svg",
+      "/images/products/lugnut-silver-detail.svg"
+    ],
+    "categoryId": "parts",
+    "collectionId": "model-s",
+    "inStock": true,
+    "stockCount": 5,
+    "specs": [
+      {
+        "name": "Malzeme",
+        "value": "OEM eşdeğeri"
+      },
+      {
+        "name": "Garanti",
+        "value": "2 yıl"
+      },
+      {
+        "name": "Ürün kodu",
+        "value": "TK-1637"
+      }
+    ],
+    "options": [
+      {
+        "name": "Renk",
+        "values": [
+          "Gümüş",
+          "Siyah"
+        ]
+      }
+    ],
+    "rating": 4,
+    "reviewCount": 1,
+    "tags": [
+      "parts",
+      "model-s",
+      "lugnut"
+    ],
+    "isNew": false,
+    "isFeatured": false,
+    "createdAt": "2025-01-09T09:00:00.000Z"
+  },
+  {
+    "id": "p093",
+    "title": "Boya Rötuş Kalemi",
+    "slug": "boya-rotus-kalemi",
+    "description": "Küçük çizikler için astar ve vernikli rötuş seti.",
+    "price": 1290,
+    "currency": "TRY",
+    "images": [
+      "/images/products/paint-red.svg",
+      "/images/products/paint-white.svg",
+      "/images/products/paint-blue.svg",
+      "/images/products/paint-red-dark.svg",
+      "/images/products/paint-red-detail.svg"
+    ],
+    "categoryId": "parts",
+    "collectionId": "model-3",
+    "inStock": true,
+    "stockCount": 58,
+    "specs": [
+      {
+        "name": "Malzeme",
+        "value": "OEM eşdeğeri"
+      },
+      {
+        "name": "Garanti",
+        "value": "2 yıl"
+      },
+      {
+        "name": "Ürün kodu",
+        "value": "TK-1644"
+      }
+    ],
+    "options": [
+      {
+        "name": "Renk",
+        "values": [
+          "Kırmızı",
+          "Beyaz",
+          "Mavi"
+        ]
+      }
+    ],
+    "rating": 4,
+    "reviewCount": 2,
+    "tags": [
+      "parts",
+      "model-3",
+      "paint"
+    ],
+    "isNew": false,
+    "isFeatured": false,
+    "createdAt": "2025-10-19T09:00:00.000Z"
+  },
+  {
+    "id": "p094",
+    "title": "Lastik Tamir Kiti",
+    "slug": "lastik-tamir-kiti",
+    "description": "Kompresör ve dolgu sıvısıyla acil durum kiti.",
+    "price": 3450,
+    "currency": "TRY",
+    "images": [
+      "/images/products/toolkit-black.svg",
+      "/images/products/toolkit-black-dark.svg",
+      "/images/products/toolkit-black-detail.svg"
+    ],
+    "categoryId": "parts",
+    "collectionId": "model-y",
+    "inStock": true,
+    "stockCount": 125,
+    "specs": [
+      {
+        "name": "Malzeme",
+        "value": "OEM eşdeğeri"
+      },
+      {
+        "name": "Garanti",
+        "value": "2 yıl"
+      },
+      {
+        "name": "Ürün kodu",
+        "value": "TK-1651"
+      }
+    ],
+    "rating": 5,
+    "reviewCount": 4,
+    "tags": [
+      "parts",
+      "model-y",
+      "toolkit"
+    ],
+    "isNew": true,
+    "isFeatured": false,
+    "createdAt": "2026-09-24T09:00:00.000Z"
+  },
+  {
+    "id": "p095",
+    "title": "12V Akü",
+    "slug": "12v-aku",
+    "description": "Destek sistemi için bakım gerektirmeyen akü.",
+    "price": 7900,
+    "originalPrice": 8970,
+    "currency": "TRY",
+    "images": [
+      "/images/products/battery12-black.svg",
+      "/images/products/battery12-black-dark.svg",
+      "/images/products/battery12-black-detail.svg"
+    ],
+    "categoryId": "parts",
+    "collectionId": "model-s",
+    "inStock": false,
+    "stockCount": 0,
+    "specs": [
+      {
+        "name": "Malzeme",
+        "value": "OEM eşdeğeri"
+      },
+      {
+        "name": "Garanti",
+        "value": "2 yıl"
+      },
+      {
+        "name": "Ürün kodu",
+        "value": "TK-1658"
+      }
+    ],
+    "rating": 2,
+    "reviewCount": 4,
+    "tags": [
+      "parts",
+      "model-s",
+      "battery12",
+      "indirim"
+    ],
+    "isNew": false,
+    "isFeatured": true,
+    "createdAt": "2025-02-07T09:00:00.000Z"
+  },
+  {
+    "id": "p096",
+    "title": "Anahtar Kart 2'li",
+    "slug": "anahtar-kart-2-li",
+    "description": "Araca tanıtılabilen iki yedek anahtar kart.",
+    "price": 1650,
+    "currency": "TRY",
+    "images": [
+      "/images/products/keycard-black.svg",
+      "/images/products/keycard-black-dark.svg",
+      "/images/products/keycard-black-detail.svg"
+    ],
+    "categoryId": "parts",
+    "collectionId": "model-3",
+    "inStock": false,
+    "stockCount": 0,
+    "specs": [
+      {
+        "name": "Malzeme",
+        "value": "OEM eşdeğeri"
+      },
+      {
+        "name": "Garanti",
+        "value": "2 yıl"
+      },
+      {
+        "name": "Ürün kodu",
+        "value": "TK-1665"
+      }
+    ],
+    "rating": 5,
+    "reviewCount": 1,
+    "tags": [
+      "parts",
+      "model-3",
+      "keycard"
+    ],
+    "isNew": true,
+    "isFeatured": false,
+    "createdAt": "2026-11-19T09:00:00.000Z"
+  },
+  {
+    "id": "p097",
+    "title": "Uzaktan Kumanda Anahtar",
+    "slug": "uzaktan-kumanda-anahtar",
+    "description": "Kapı ve bagaj kontrolü için kumanda.",
+    "price": 6900,
+    "currency": "TRY",
+    "images": [
+      "/images/products/keyfob-black.svg",
+      "/images/products/keyfob-white.svg",
+      "/images/products/keyfob-black-dark.svg",
+      "/images/products/keyfob-black-detail.svg"
+    ],
+    "categoryId": "parts",
+    "collectionId": "model-x",
+    "inStock": true,
+    "stockCount": 41,
+    "specs": [
+      {
+        "name": "Malzeme",
+        "value": "OEM eşdeğeri"
+      },
+      {
+        "name": "Garanti",
+        "value": "2 yıl"
+      },
+      {
+        "name": "Ürün kodu",
+        "value": "TK-1672"
+      }
+    ],
+    "options": [
+      {
+        "name": "Renk",
+        "values": [
+          "Siyah",
+          "Beyaz"
+        ]
+      }
+    ],
+    "rating": 4,
+    "reviewCount": 4,
+    "tags": [
+      "parts",
+      "model-x",
+      "keyfob"
+    ],
+    "isNew": false,
+    "isFeatured": false,
+    "createdAt": "2025-07-07T09:00:00.000Z"
+  },
+  {
+    "id": "p098",
+    "title": "Ev Bataryası 13,5 kWh",
+    "slug": "ev-bataryasi-13-5-kwh",
+    "description": "Elektrik kesintisinde evinizi besleyen duvar tipi batarya.",
+    "price": 389000,
+    "currency": "TRY",
+    "images": [
+      "/images/products/battery-white.svg",
+      "/images/products/battery-white-dark.svg",
+      "/images/products/battery-white-detail.svg"
+    ],
+    "categoryId": "energy",
+    "collectionId": "tesla-energy",
+    "inStock": true,
+    "stockCount": 81,
+    "specs": [
+      {
+        "name": "Malzeme",
+        "value": "Alüminyum gövde"
+      },
+      {
+        "name": "Garanti",
+        "value": "10 yıl"
+      },
+      {
+        "name": "Ürün kodu",
+        "value": "TK-1679"
+      }
+    ],
+    "options": [
+      {
+        "name": "Montaj",
+        "values": [
+          "Duvar",
+          "Zemin"
+        ]
+      }
+    ],
+    "rating": 4,
+    "reviewCount": 3,
+    "tags": [
+      "energy",
+      "tesla-energy",
+      "battery"
+    ],
+    "isNew": false,
+    "isFeatured": false,
+    "createdAt": "2026-01-13T09:00:00.000Z"
+  },
+  {
+    "id": "p099",
+    "title": "Batarya Genişletme Modülü",
+    "slug": "batarya-genisletme-modulu",
+    "description": "Mevcut ev bataryasına kapasite ekleyen modül.",
+    "price": 249000,
+    "currency": "TRY",
+    "images": [
+      "/images/products/battery-graphite.svg",
+      "/images/products/battery-graphite-dark.svg",
+      "/images/products/battery-graphite-detail.svg"
+    ],
+    "categoryId": "energy",
+    "collectionId": "tesla-energy",
+    "inStock": true,
+    "stockCount": 62,
+    "specs": [
+      {
+        "name": "Malzeme",
+        "value": "Alüminyum gövde"
+      },
+      {
+        "name": "Garanti",
+        "value": "10 yıl"
+      },
+      {
+        "name": "Ürün kodu",
+        "value": "TK-1686"
+      }
+    ],
+    "rating": 4,
+    "reviewCount": 5,
+    "tags": [
+      "energy",
+      "tesla-energy",
+      "battery"
+    ],
+    "isNew": false,
+    "isFeatured": false,
+    "createdAt": "2025-10-05T09:00:00.000Z"
+  },
+  {
+    "id": "p100",
+    "title": "Enerji Yönetim Paneli",
+    "slug": "enerji-yonetim-paneli",
+    "description": "Şebeke, güneş ve batarya akışını yöneten panel.",
+    "price": 58900,
+    "currency": "TRY",
+    "images": [
+      "/images/products/gateway-white.svg",
+      "/images/products/gateway-white-dark.svg",
+      "/images/products/gateway-white-detail.svg"
+    ],
+    "categoryId": "energy",
+    "collectionId": "tesla-energy",
+    "inStock": true,
+    "stockCount": 129,
+    "specs": [
+      {
+        "name": "Malzeme",
+        "value": "Alüminyum gövde"
+      },
+      {
+        "name": "Garanti",
+        "value": "10 yıl"
+      },
+      {
+        "name": "Ürün kodu",
+        "value": "TK-1693"
+      }
+    ],
+    "rating": 5,
+    "reviewCount": 3,
+    "tags": [
+      "energy",
+      "tesla-energy",
+      "gateway"
+    ],
+    "isNew": true,
+    "isFeatured": false,
+    "createdAt": "2026-10-06T09:00:00.000Z"
+  },
+  {
+    "id": "p101",
+    "title": "Güneş Paneli 420 W",
+    "slug": "gunes-paneli-420-w",
+    "description": "Çerçevesiz görünümlü, yarım hücreli güneş paneli.",
+    "price": 9800,
+    "currency": "TRY",
+    "images": [
+      "/images/products/solar-black.svg",
+      "/images/products/solar-black-dark.svg",
+      "/images/products/solar-black-detail.svg"
+    ],
+    "categoryId": "energy",
+    "collectionId": "tesla-energy",
+    "inStock": true,
+    "stockCount": 110,
+    "specs": [
+      {
+        "name": "Malzeme",
+        "value": "Alüminyum gövde"
+      },
+      {
+        "name": "Garanti",
+        "value": "10 yıl"
+      },
+      {
+        "name": "Ürün kodu",
+        "value": "TK-1700"
+      }
+    ],
+    "rating": 5,
+    "reviewCount": 3,
+    "tags": [
+      "energy",
+      "tesla-energy",
+      "solar"
+    ],
+    "isNew": false,
+    "isFeatured": false,
+    "createdAt": "2026-06-11T09:00:00.000Z"
+  },
+  {
+    "id": "p102",
+    "title": "Güneş Çatı Karosu",
+    "slug": "gunes-cati-karosu",
+    "description": "Kiremit görünümlü, temperli cam güneş karosu.",
+    "price": 4200,
+    "currency": "TRY",
+    "images": [
+      "/images/products/solar-graphite.svg",
+      "/images/products/solar-graphite-dark.svg",
+      "/images/products/solar-graphite-detail.svg"
+    ],
+    "categoryId": "energy",
+    "collectionId": "tesla-energy",
+    "inStock": true,
+    "stockCount": 110,
+    "specs": [
+      {
+        "name": "Malzeme",
+        "value": "Alüminyum gövde"
+      },
+      {
+        "name": "Garanti",
+        "value": "10 yıl"
+      },
+      {
+        "name": "Ürün kodu",
+        "value": "TK-1707"
+      }
+    ],
+    "rating": 2,
+    "reviewCount": 4,
+    "tags": [
+      "energy",
+      "tesla-energy",
+      "solar"
+    ],
+    "isNew": false,
+    "isFeatured": false,
+    "createdAt": "2026-06-27T09:00:00.000Z"
+  },
+  {
+    "id": "p103",
+    "title": "Hibrit İnverter 10 kW",
+    "slug": "hibrit-inverter-10-kw",
+    "description": "Dört girişli, sessiz çalışan hibrit inverter.",
+    "price": 84500,
+    "currency": "TRY",
+    "images": [
+      "/images/products/gateway-graphite.svg",
+      "/images/products/gateway-graphite-dark.svg",
+      "/images/products/gateway-graphite-detail.svg"
+    ],
+    "categoryId": "energy",
+    "collectionId": "tesla-energy",
+    "inStock": true,
+    "stockCount": 51,
+    "specs": [
+      {
+        "name": "Malzeme",
+        "value": "Alüminyum gövde"
+      },
+      {
+        "name": "Garanti",
+        "value": "10 yıl"
+      },
+      {
+        "name": "Ürün kodu",
+        "value": "TK-1714"
+      }
+    ],
+    "options": [
+      {
+        "name": "Güç",
+        "values": [
+          "5 kW",
+          "10 kW"
+        ]
+      }
+    ],
+    "rating": 2,
+    "reviewCount": 3,
+    "tags": [
+      "energy",
+      "tesla-energy",
+      "gateway"
+    ],
+    "isNew": false,
+    "isFeatured": false,
+    "createdAt": "2025-08-20T09:00:00.000Z"
+  },
+  {
+    "id": "p104",
+    "title": "Taşınabilir Güneş Paneli",
+    "slug": "tasinabilir-gunes-paneli",
+    "description": "Katlanabilir, kamp için 200 W güneş paneli.",
+    "price": 16900,
+    "originalPrice": 19520,
+    "currency": "TRY",
+    "images": [
+      "/images/products/solar-blue.svg",
+      "/images/products/solar-blue-dark.svg",
+      "/images/products/solar-blue-detail.svg"
+    ],
+    "categoryId": "energy",
+    "collectionId": "tesla-energy",
+    "inStock": true,
+    "stockCount": 12,
+    "specs": [
+      {
+        "name": "Malzeme",
+        "value": "Alüminyum gövde"
+      },
+      {
+        "name": "Garanti",
+        "value": "10 yıl"
+      },
+      {
+        "name": "Ürün kodu",
+        "value": "TK-1721"
+      }
+    ],
+    "rating": 2,
+    "reviewCount": 4,
+    "tags": [
+      "energy",
+      "tesla-energy",
+      "solar",
+      "indirim"
+    ],
+    "isNew": false,
+    "isFeatured": true,
+    "createdAt": "2025-02-19T09:00:00.000Z"
+  },
+  {
+    "id": "p105",
+    "title": "Taşınabilir Güç İstasyonu",
+    "slug": "tasinabilir-guc-istasyonu",
+    "description": "2 kWh kapasiteli, tekerlekli güç kaynağı.",
+    "price": 42900,
+    "currency": "TRY",
+    "images": [
+      "/images/products/powerbank-graphite.svg",
+      "/images/products/powerbank-graphite-dark.svg",
+      "/images/products/powerbank-graphite-detail.svg"
+    ],
+    "categoryId": "energy",
+    "collectionId": "tesla-energy",
+    "inStock": true,
+    "stockCount": 71,
+    "specs": [
+      {
+        "name": "Malzeme",
+        "value": "Alüminyum gövde"
+      },
+      {
+        "name": "Garanti",
+        "value": "10 yıl"
+      },
+      {
+        "name": "Ürün kodu",
+        "value": "TK-1728"
+      }
+    ],
+    "rating": 4,
+    "reviewCount": 2,
+    "tags": [
+      "energy",
+      "tesla-energy",
+      "powerbank"
+    ],
+    "isNew": false,
+    "isFeatured": false,
+    "createdAt": "2025-11-21T09:00:00.000Z"
+  }
+]

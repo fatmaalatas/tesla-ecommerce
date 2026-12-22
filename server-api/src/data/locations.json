@@ -1,0 +1,83 @@
+[
+  {
+    "id": "kanyon",
+    "name": "Tesla Kanyon",
+    "city": "İstanbul",
+    "district": "Levent",
+    "type": "store",
+    "address": "Levent, Beşiktaş/İstanbul",
+    "hours": "Her gün 10:00 - 22:00"
+  },
+  {
+    "id": "istinyepark",
+    "name": "Tesla İstinyePark",
+    "city": "İstanbul",
+    "district": "Sarıyer",
+    "type": "store",
+    "address": "İstinye, Sarıyer/İstanbul",
+    "hours": "Her gün 10:00 - 22:00"
+  },
+  {
+    "id": "akasya",
+    "name": "Tesla Akasya",
+    "city": "İstanbul",
+    "district": "Üsküdar",
+    "type": "store",
+    "address": "Acıbadem, Üsküdar/İstanbul",
+    "hours": "Her gün 10:00 - 22:00"
+  },
+  {
+    "id": "tuzla",
+    "name": "Tesla Tuzla Servis",
+    "city": "İstanbul",
+    "district": "Tuzla",
+    "type": "service",
+    "address": "Orhanlı, Tuzla/İstanbul",
+    "hours": "Pzt - Cum 09:00 - 18:00"
+  },
+  {
+    "id": "ankara",
+    "name": "Ankara Servis (örnek)",
+    "city": "Ankara",
+    "district": "Çankaya",
+    "type": "service",
+    "address": "Çankaya/Ankara",
+    "hours": "Pzt - Cum 09:00 - 18:00"
+  },
+  {
+    "id": "ankara-hizli",
+    "name": "Ankara Hızlı Şarj (örnek)",
+    "city": "Ankara",
+    "district": "Gölbaşı",
+    "type": "charger",
+    "address": "Gölbaşı/Ankara",
+    "hours": "7/24 açık"
+  },
+  {
+    "id": "bolu-hizli",
+    "name": "Bolu Hızlı Şarj (örnek)",
+    "city": "Bolu",
+    "district": "Merkez",
+    "type": "charger",
+    "address": "Merkez/Bolu",
+    "hours": "7/24 açık"
+  },
+  {
+    "id": "izmir",
+    "name": "İzmir Mağaza (örnek)",
+    "city": "İzmir",
+    "district": "Bayraklı",
+    "type": "store",
+    "address": "Bayraklı/İzmir",
+    "hours": "Her gün 10:00 - 22:00"
+  },
+  {
+    "id": "izmir-hizli",
+    "name": "İzmir Hızlı Şarj (örnek)",
+    "city": "İzmir",
+    "district": "Bornova",
+    "type": "charger",
+    "address": "Bornova/İzmir",
+    "hours": "7/24 açık"
+  }
+]

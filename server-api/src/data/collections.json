@@ -1,0 +1,74 @@
+[
+  {
+    "id": "model-s",
+    "name": "Model S",
+    "slug": "model-s",
+    "description": "Amiral gemisi sedan için seçilmiş ürünler.",
+    "bannerImage": "/images/collections/model-s.svg",
+    "productCount": 13,
+    "featured": false
+  },
+  {
+    "id": "model-3",
+    "name": "Model 3",
+    "slug": "model-3",
+    "description": "Günlük sürüşü kolaylaştıran Model 3 serisi.",
+    "bannerImage": "/images/collections/model-3.svg",
+    "productCount": 17,
+    "featured": true
+  },
+  {
+    "id": "model-x",
+    "name": "Model X",
+    "slug": "model-x",
+    "description": "Geniş aileler ve uzun yollar için Model X serisi.",
+    "bannerImage": "/images/collections/model-x.svg",
+    "productCount": 11,
+    "featured": false
+  },
+  {
+    "id": "model-y",
+    "name": "Model Y",
+    "slug": "model-y",
+    "description": "Çok yönlü SUV için saklama ve koruma ürünleri.",
+    "bannerImage": "/images/collections/model-y.svg",
+    "productCount": 15,
+    "featured": true
+  },
+  {
+    "id": "cybertruck",
+    "name": "Cybertruck",
+    "slug": "cybertruck",
+    "description": "Zorlu koşullar için dayanıklı ekipman.",
+    "bannerImage": "/images/collections/cybertruck.svg",
+    "productCount": 12,
+    "featured": true
+  },
+  {
+    "id": "roadster",
+    "name": "Roadster",
+    "slug": "roadster",
+    "description": "Performans tutkunları için koleksiyon ürünleri.",
+    "bannerImage": "/images/collections/roadster.svg",
+    "productCount": 5,
+    "featured": false
+  },
+  {
+    "id": "tesla-energy",
+    "name": "Tesla Energy",
+    "slug": "tesla-energy",
+    "description": "Üret, depola, kullan: ev enerjisi serisi.",
+    "bannerImage": "/images/collections/tesla-energy.svg",
+    "productCount": 21,
+    "featured": true
+  },
+  {
+    "id": "tesla-apparel",
+    "name": "Tesla Apparel",
+    "slug": "tesla-apparel",
+    "description": "Sade çizgiler, rahat kesimler.",
+    "bannerImage": "/images/collections/tesla-apparel.svg",
+    "productCount": 11,
+    "featured": false
+  }
+]

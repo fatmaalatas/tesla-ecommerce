@@ -1,0 +1,303 @@
+[
+  {
+    "id": "model-y",
+    "name": "Model Y",
+    "kind": "vehicle",
+    "body": "suv",
+    "tagline": "Herkes için yer, her yol için güç",
+    "description": "Beş yetişkine rahat alan, geniş bagaj ve günlük kullanıma uygun menzil sunan orta boy SUV.",
+    "basePrice": 2390000,
+    "colors": [
+      "white",
+      "black",
+      "blue",
+      "red",
+      "graphite"
+    ],
+    "specs": [
+      {
+        "name": "Menzil",
+        "value": "565 km"
+      },
+      {
+        "name": "0-100 km/s",
+        "value": "5,0 sn"
+      },
+      {
+        "name": "Azami hız",
+        "value": "217 km/s"
+      },
+      {
+        "name": "Koltuk",
+        "value": "5"
+      },
+      {
+        "name": "Bagaj",
+        "value": "2.100 L"
+      }
+    ],
+    "slug": "model-y",
+    "image": "/images/vehicles/model-y.svg",
+    "sceneImage": "/images/scenes/model-y.svg"
+  },
+  {
+    "id": "model-3",
+    "name": "Model 3",
+    "kind": "vehicle",
+    "body": "sedan",
+    "tagline": "Sade, sessiz ve çevik",
+    "description": "Düşük sürtünmeli gövdesi ve sade kabiniyle verimliliği öne çıkaran sedan.",
+    "basePrice": 2190000,
+    "colors": [
+      "white",
+      "black",
+      "blue",
+      "red",
+      "graphite"
+    ],
+    "specs": [
+      {
+        "name": "Menzil",
+        "value": "629 km"
+      },
+      {
+        "name": "0-100 km/s",
+        "value": "4,4 sn"
+      },
+      {
+        "name": "Azami hız",
+        "value": "201 km/s"
+      },
+      {
+        "name": "Koltuk",
+        "value": "5"
+      },
+      {
+        "name": "Bagaj",
+        "value": "682 L"
+      }
+    ],
+    "slug": "model-3",
+    "image": "/images/vehicles/model-3.svg",
+    "sceneImage": "/images/scenes/model-3.svg"
+  },
+  {
+    "id": "model-s",
+    "name": "Model S",
+    "kind": "vehicle",
+    "body": "sedan",
+    "tagline": "Uzun yolun amiral gemisi",
+    "description": "Uzun menzil, yüksek performans ve ferah bir kabini birleştiren büyük sedan.",
+    "basePrice": 5490000,
+    "colors": [
+      "white",
+      "black",
+      "red",
+      "silver"
+    ],
+    "specs": [
+      {
+        "name": "Menzil",
+        "value": "634 km"
+      },
+      {
+        "name": "0-100 km/s",
+        "value": "3,2 sn"
+      },
+      {
+        "name": "Azami hız",
+        "value": "250 km/s"
+      },
+      {
+        "name": "Koltuk",
+        "value": "5"
+      },
+      {
+        "name": "Bagaj",
+        "value": "793 L"
+      }
+    ],
+    "slug": "model-s",
+    "image": "/images/vehicles/model-s.svg",
+    "sceneImage": "/images/scenes/model-s.svg"
+  },
+  {
+    "id": "model-x",
+    "name": "Model X",
+    "kind": "vehicle",
+    "body": "suv",
+    "tagline": "Ailenin tamamı için",
+    "description": "Yedi kişiye kadar koltuk düzeni ve yüksek çekme kapasitesi sunan büyük SUV.",
+    "basePrice": 5990000,
+    "colors": [
+      "white",
+      "black",
+      "blue",
+      "silver"
+    ],
+    "specs": [
+      {
+        "name": "Menzil",
+        "value": "576 km"
+      },
+      {
+        "name": "0-100 km/s",
+        "value": "3,9 sn"
+      },
+      {
+        "name": "Azami hız",
+        "value": "250 km/s"
+      },
+      {
+        "name": "Koltuk",
+        "value": "7"
+      },
+      {
+        "name": "Bagaj",
+        "value": "2.614 L"
+      }
+    ],
+    "slug": "model-x",
+    "image": "/images/vehicles/model-x.svg",
+    "sceneImage": "/images/scenes/model-x.svg"
+  },
+  {
+    "id": "cybertruck",
+    "name": "Cybertruck",
+    "kind": "vehicle",
+    "body": "truck",
+    "tagline": "Köşeli, dayanıklı, kullanışlı",
+    "description": "Çelik gövdesi ve kapanabilen kasasıyla iş ve macera için tasarlanmış pikap.",
+    "basePrice": 6490000,
+    "colors": [
+      "silver",
+      "black"
+    ],
+    "specs": [
+      {
+        "name": "Menzil",
+        "value": "547 km"
+      },
+      {
+        "name": "0-100 km/s",
+        "value": "4,3 sn"
+      },
+      {
+        "name": "Azami hız",
+        "value": "180 km/s"
+      },
+      {
+        "name": "Koltuk",
+        "value": "5"
+      },
+      {
+        "name": "Çekme",
+        "value": "4.990 kg"
+      }
+    ],
+    "slug": "cybertruck",
+    "image": "/images/vehicles/cybertruck.svg",
+    "sceneImage": "/images/scenes/cybertruck.svg"
+  },
+  {
+    "id": "roadster",
+    "name": "Roadster",
+    "kind": "vehicle",
+    "body": "roadster",
+    "tagline": "Hız için çizildi",
+    "description": "Çıkarılabilir cam tavanlı, dört koltuklu elektrikli spor otomobil konsepti.",
+    "basePrice": 9900000,
+    "colors": [
+      "red",
+      "white",
+      "black"
+    ],
+    "specs": [
+      {
+        "name": "Menzil",
+        "value": "1.000 km (hedef)"
+      },
+      {
+        "name": "0-100 km/s",
+        "value": "2,1 sn (hedef)"
+      },
+      {
+        "name": "Azami hız",
+        "value": "400 km/s (hedef)"
+      },
+      {
+        "name": "Koltuk",
+        "value": "4"
+      }
+    ],
+    "slug": "roadster",
+    "image": "/images/vehicles/roadster.svg",
+    "sceneImage": "/images/scenes/roadster.svg"
+  },
+  {
+    "id": "powerwall",
+    "name": "Powerwall",
+    "kind": "energy",
+    "body": "battery",
+    "tagline": "Kesintide bile ışıklar açık",
+    "description": "Güneşten veya şebekeden gelen enerjiyi depolayan, kesintide otomatik devreye giren ev bataryası.",
+    "basePrice": 389000,
+    "colors": [
+      "white"
+    ],
+    "specs": [
+      {
+        "name": "Kapasite",
+        "value": "13,5 kWh"
+      },
+      {
+        "name": "Sürekli güç",
+        "value": "11,5 kW"
+      },
+      {
+        "name": "Garanti",
+        "value": "10 yıl"
+      },
+      {
+        "name": "Montaj",
+        "value": "Duvar / zemin"
+      }
+    ],
+    "slug": "powerwall",
+    "image": "/images/vehicles/powerwall.svg",
+    "sceneImage": "/images/scenes/powerwall.svg"
+  },
+  {
+    "id": "megapack",
+    "name": "Megapack",
+    "kind": "energy",
+    "body": "battery",
+    "tagline": "Şebeke ölçeğinde depolama",
+    "description": "Santral ve işletmeler için konteyner tipi enerji depolama çözümü.",
+    "basePrice": 0,
+    "colors": [
+      "white"
+    ],
+    "specs": [
+      {
+        "name": "Kapasite",
+        "value": "3,9 MWh"
+      },
+      {
+        "name": "Güç",
+        "value": "1,9 MW"
+      },
+      {
+        "name": "Kurulum",
+        "value": "Hazır modül"
+      },
+      {
+        "name": "Kullanım",
+        "value": "Ticari"
+      }
+    ],
+    "slug": "megapack",
+    "image": "/images/vehicles/megapack.svg",
+    "sceneImage": "/images/scenes/megapack.svg"
+  }
+]

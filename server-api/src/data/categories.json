@@ -1,0 +1,102 @@
+[
+  {
+    "id": "charging",
+    "name": "Şarj",
+    "slug": "charging",
+    "description": "Evde ve yolda şarj çözümleri.",
+    "image": "/images/categories/charging.svg",
+    "icon": "charger",
+    "productCount": 10,
+    "featured": true
+  },
+  {
+    "id": "model-s-accessories",
+    "name": "Model S Aksesuarları",
+    "slug": "model-s-accessories",
+    "description": "Model S için tam uyumlu iç ve dış aksesuarlar.",
+    "image": "/images/categories/model-s-accessories.svg",
+    "icon": "mat",
+    "productCount": 8,
+    "featured": false
+  },
+  {
+    "id": "model-3-accessories",
+    "name": "Model 3 Aksesuarları",
+    "slug": "model-3-accessories",
+    "description": "Model 3 için koruma, saklama ve konfor ürünleri.",
+    "image": "/images/categories/model-3-accessories.svg",
+    "icon": "sunshade",
+    "productCount": 11,
+    "featured": true
+  },
+  {
+    "id": "model-x-accessories",
+    "name": "Model X Aksesuarları",
+    "slug": "model-x-accessories",
+    "description": "Model X için aile ve yolculuk aksesuarları.",
+    "image": "/images/categories/model-x-accessories.svg",
+    "icon": "organizer",
+    "productCount": 8,
+    "featured": false
+  },
+  {
+    "id": "model-y-accessories",
+    "name": "Model Y Aksesuarları",
+    "slug": "model-y-accessories",
+    "description": "Model Y için paspas, bagaj ve taşıma ürünleri.",
+    "image": "/images/categories/model-y-accessories.svg",
+    "icon": "rack",
+    "productCount": 11,
+    "featured": true
+  },
+  {
+    "id": "cybertruck-accessories",
+    "name": "Cybertruck Aksesuarları",
+    "slug": "cybertruck-accessories",
+    "description": "Cybertruck için kasa ve arazi ekipmanları.",
+    "image": "/images/categories/cybertruck-accessories.svg",
+    "icon": "tent",
+    "productCount": 9,
+    "featured": false
+  },
+  {
+    "id": "apparel",
+    "name": "Giyim",
+    "slug": "apparel",
+    "description": "Kadın, erkek ve çocuk giyim ürünleri.",
+    "image": "/images/categories/apparel.svg",
+    "icon": "hoodie",
+    "productCount": 13,
+    "featured": true
+  },
+  {
+    "id": "lifestyle",
+    "name": "Yaşam Tarzı",
+    "slug": "lifestyle",
+    "description": "Ev, ofis ve seyahat için tasarım ürünleri.",
+    "image": "/images/categories/lifestyle.svg",
+    "icon": "bottle",
+    "productCount": 16,
+    "featured": true
+  },
+  {
+    "id": "parts",
+    "name": "Yedek Parça",
+    "slug": "parts",
+    "description": "Bakım ve değişim parçaları.",
+    "image": "/images/categories/parts.svg",
+    "icon": "wheel",
+    "productCount": 11,
+    "featured": false
+  },
+  {
+    "id": "energy",
+    "name": "Enerji",
+    "slug": "energy",
+    "description": "Ev tipi enerji depolama ve güneş ürünleri.",
+    "image": "/images/categories/energy.svg",
+    "icon": "battery",
+    "productCount": 8,
+    "featured": true
+  }
+]
