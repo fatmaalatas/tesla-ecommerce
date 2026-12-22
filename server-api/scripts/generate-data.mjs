@@ -232,8 +232,9 @@ const reviews = []
 for (const product of products) {
   const count = 1 + Math.floor(hash(product.slug + 'rc') * 5)
   for (let i = 0; i < count; i++) {
-    const [rating, title, comment] = REVIEWS[Math.floor(hash(`${product.slug}r${i}`) * REVIEWS.length)]
-    const who = Math.floor(hash(`${product.slug}n${i}`) * NAMES.length)
+    const [rating, title, comment] = REVIEWS[(Math.floor(hash(product.slug + 'r') * REVIEWS.length) + i * 3) % REVIEWS.length]
+    // Aynı ürüne aynı kişi veya aynı metin iki kez düşmesin diye sabit adımla ilerlenir.
+    const who = (Math.floor(hash(product.slug + 'n') * NAMES.length) + i * 3) % NAMES.length
     reviews.push({
       id: `r-${product.id}-${i + 1}`,
       productId: product.id,
@@ -242,8 +243,8 @@ for (const product of products) {
       rating,
       title,
       comment,
-      verifiedPurchase: hash(`${product.slug}v${i}`) < 0.7,
-      createdAt: new Date(Date.UTC(2026, 0, 1 + Math.floor(hash(`${product.slug}c${i}`) * 340), 12)).toISOString()
+      verifiedPurchase: hash(`${i}v${product.slug}`) < 0.7,
+      createdAt: new Date(Date.UTC(2026, 0, 1 + Math.floor(hash(`${i}c${product.slug}`) * 340), 12)).toISOString()
     })
   }
   const own = reviews.filter(r => r.productId === product.id)
