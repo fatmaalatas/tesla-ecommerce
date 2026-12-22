@@ -8,7 +8,7 @@ defineProps<{ blocks: StoryBlock[], theme: 'light' | 'dark', brochure?: boolean 
   <div :class="['model-story', theme, { brochure }]">
     <template v-for="(block, i) in blocks" :key="i">
       <StatRow v-if="block.type === 'stats'" :items="block.items" />
-      <StoryMedia v-else-if="block.type === 'media'" :id="block.id" :title="block.title" :text="block.text" :image="block.image" :video="block.video" :alt="block.alt" :shape="block.shape" :layout="block.layout" :items="block.items" :actions="block.actions" />
+      <StoryMedia v-else-if="block.type === 'media'" :id="block.id" :title="block.title" :text="block.text" :image="block.image" :video="block.video" :alt="block.alt" :shape="block.shape" :layout="block.layout" :items="block.items" :stats="block.stats" :actions="block.actions" />
       <UpdatesForm v-else-if="block.type === 'updates'" :id="block.id" :title="block.title" />
       <ol v-else-if="block.type === 'notes'" class="story-inner notes"><li v-for="note in block.items" :key="note">{{ note }}</li></ol>
       <StorySplit v-else-if="block.type === 'split'" :title="block.title" :text="block.text" :image="block.image" :video="block.video" :reverse="block.reverse" />
@@ -19,7 +19,7 @@ defineProps<{ blocks: StoryBlock[], theme: 'light' | 'dark', brochure?: boolean 
         <div class="reveal"><h2>{{ block.title }}</h2><p class="lead">{{ block.text }}</p><ul><li v-for="item in block.items" :key="item.title"><strong>{{ item.title }}</strong>{{ item.text }}</li></ul></div>
         <EnergyAppPreview :title="block.title" />
       </section>
-      <section v-else class="story-inner two reveal"><h2>{{ block.title }}</h2><p>{{ block.text }}</p></section>
+      <section v-else :class="['story-inner', 'two', 'reveal', { large: block.large }]"><h2>{{ block.title }}</h2><p>{{ block.text }}</p></section>
     </template>
   </div>
 </template>
@@ -30,7 +30,7 @@ defineProps<{ blocks: StoryBlock[], theme: 'light' | 'dark', brochure?: boolean 
 .model-story > .stat-row:first-child { margin-bottom: -88px; }
 .dark > .stat-row { border-bottom: 1px solid var(--story-line); }
 .model-story :deep(.story-inner) { width: 100%; padding-inline: clamp(20px, 11.2vw, 168px); }
-.model-story :deep(h2) { font-size: clamp(30px, 3.34vw, 48px); font-weight: 500; line-height: 1.17; letter-spacing: -0.02em; }
+.model-story :deep(h2) { font-size: clamp(28px, 3.34vw, 48px); font-weight: 500; line-height: 1.17; letter-spacing: -0.02em; }
 .model-story :deep(h3) { font-size: clamp(24px, 2.36vw, 34px); font-weight: 500; line-height: 1.3; letter-spacing: -0.02em; }
 .model-story :deep(.lead), .model-story :deep(.columns p) { margin-top: 4px; color: var(--story-muted); font-size: clamp(17px, 1.4vw, 20px); line-height: 1.4; }
 .model-story :deep(.story-banner h2), .two h2 { font-size: clamp(26px, 1.95vw, 32px); line-height: 1.28; }
@@ -40,6 +40,8 @@ defineProps<{ blocks: StoryBlock[], theme: 'light' | 'dark', brochure?: boolean 
 .model-story > [id] { scroll-margin-top: 80px; }
 .notes { margin-bottom: 0; color: var(--story-muted); font-size: 12px; font-weight: 500; line-height: 18px; list-style: decimal inside; }
 .two { display: grid; grid-template-columns: minmax(0, 427fr) minmax(0, 652fr); gap: 24px; } .two p { color: var(--story-muted); line-height: 20px; }
+.model-story .two.large h2 { font-size: clamp(28px, 3.34vw, 48px); line-height: 1.17; } .two.large p { font-size: clamp(17px, 1.4vw, 20px); line-height: 1.4; }
+.dark :deep(.cards > div) { background: #17181a; } .dark :deep(.updates-form > p) { color: var(--story-muted); }
 .app { display: grid; grid-template-columns: minmax(0, 1fr) auto; gap: 64px; align-items: center; } .app > .phone { margin-right: clamp(0px, 6vw, 96px); }
 .app ul { display: grid; gap: 20px; margin-top: 32px; list-style: none; padding: 0; max-width: 480px; } .app li { padding-top: 16px; border-top: 1px solid var(--story-line); color: var(--story-muted); line-height: 20px; } .app strong { display: block; margin-bottom: 4px; color: var(--story-ink); font-weight: 500; }
 /* Bölümler ekrana girerken yumuşakça belirir; desteklemeyen tarayıcıda doğrudan görünür. */
