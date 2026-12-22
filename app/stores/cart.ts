@@ -1,131 +1,115 @@
 import { defineStore } from 'pinia'
-import { ref, computed } from 'vue'
-import type { Product, CartItem, CartItemOption } from '~~/types'
+import { computed, ref } from 'vue'
+import type { Campaign, CartItem, CartItemOption, Product, ShippingMethodId } from '~~/types'
+import { calculateTotals, cartItemId, mergeCarts } from '~/utils/cart'
 
-const CART_STORAGE_KEY = 'tesla_ecommerce_cart'
+const STORAGE_KEY = 'volta-cart'
+interface StoredCart { owner: string | null, items: CartItem[], campaign: Campaign | null }
 
 export const useCartStore = defineStore('cart', () => {
-  // State
   const items = ref<CartItem[]>([])
+  const campaign = ref<Campaign | null>(null)
+  const shippingMethod = ref<ShippingMethodId>('standard')
+  const isHydrated = ref(false)
+  let owner: string | null = null
 
-  // Initialize from localStorage if on client
-  if (import.meta.client) {
+  const totalItems = computed(() => items.value.reduce((sum, i) => sum + i.quantity, 0))
+  const totals = computed(() => calculateTotals(items.value, campaign.value, shippingMethod.value))
+
+  function hydrate(): void {
+    if (isHydrated.value || import.meta.server) return
+    isHydrated.value = true
     try {
-      const savedCart = localStorage.getItem(CART_STORAGE_KEY)
-      if (savedCart) {
-        const parsed = JSON.parse(savedCart)
-        if (Array.isArray(parsed)) {
-          items.value = parsed
-        }
+      const saved = JSON.parse(localStorage.getItem(STORAGE_KEY) ?? 'null') as StoredCart | null
+      if (saved && Array.isArray(saved.items)) {
+        items.value = saved.items
+        campaign.value = saved.campaign
+        owner = saved.owner
       }
+    } catch { /* Bozuk kayıt boş sepet sayılır. */ }
+  }
+
+  function persist(): void {
+    if (import.meta.server) return
+    localStorage.setItem(STORAGE_KEY, JSON.stringify({ owner, items: items.value, campaign: campaign.value } satisfies StoredCart))
+    if (owner) {
+      useNuxtApp().$backend
+        .saveCart(owner, { items: items.value, couponCode: campaign.value?.code ?? null })
+        .catch(() => useUiStore().notify('Sepet hesabınıza kaydedilemedi.', 'error'))
+    }
+  }
+
+  /** Girişte misafir sepetini hesaptakiyle birleştirir; çıkışta yerel sepeti temizler. */
+  async function syncUser(uid: string | null): Promise<void> {
+    hydrate()
+    if (uid === null) {
+      if (owner !== null) {
+        owner = null
+        items.value = []
+        campaign.value = null
+        persist()
+      }
+      return
+    }
+    try {
+      const remote = await useNuxtApp().$backend.getCart(uid)
+      const guestItems = owner === null ? items.value : []
+      items.value = remote ? mergeCarts(remote.items, guestItems) : items.value
+      owner = uid
+      persist()
     } catch {
-      // Ignore storage read errors
+      useUiStore().notify('Hesabınızdaki sepet yüklenemedi.', 'error')
     }
   }
 
-  // Persistence helper
-  function saveCart() {
-    if (import.meta.client) {
-      try {
-        localStorage.setItem(CART_STORAGE_KEY, JSON.stringify(items.value))
-      } catch {
-        // Ignore storage write errors
-      }
-    }
-  }
-
-  // Getters / Computed
-  const totalItems = computed(() => {
-    return items.value.reduce((sum, item) => sum + item.quantity, 0)
-  })
-
-  const subtotal = computed(() => {
-    return items.value.reduce((sum, item) => sum + item.price * item.quantity, 0)
-  })
-
-  const shippingCost = computed(() => {
-    // 10.000 TL ve üzeri alışverişlerde kargo ücretsiz, sepet boşsa 0
-    if (subtotal.value === 0 || subtotal.value >= 10000) {
-      return 0
-    }
-    return 250
-  })
-
-  const totalPrice = computed(() => {
-    return subtotal.value + shippingCost.value
-  })
-
-  // Helper to generate unique cart item ID considering options
-  function getCartItemId(productId: string, selectedOptions?: CartItemOption[]): string {
-    if (!selectedOptions || selectedOptions.length === 0) {
-      return productId
-    }
-    const sorted = [...selectedOptions].sort((a, b) => a.name.localeCompare(b.name))
-    const optsKey = sorted.map(o => `${o.name}=${o.value}`).join('&')
-    return `${productId}__${optsKey}`
-  }
-
-  // Actions
-  function addToCart(product: Product, quantity = 1, selectedOptions?: CartItemOption[]) {
-    const cartItemId = getCartItemId(product.id, selectedOptions)
-    const existingIndex = items.value.findIndex(item => item.id === cartItemId)
-
-    const effectivePrice = product.price
-
-    if (existingIndex > -1) {
-      const existing = items.value[existingIndex]
-      if (existing) {
-        existing.quantity += quantity
-        existing.total = existing.price * existing.quantity
-      }
+  function add(product: Product, quantity = 1, selectedOptions: CartItemOption[] = []): boolean {
+    hydrate()
+    const id = cartItemId(product.id, selectedOptions)
+    const existing = items.value.find(i => i.id === id)
+    const next = (existing?.quantity ?? 0) + quantity
+    if (next > product.stockCount) return false
+    if (existing) {
+      existing.quantity = next
+      existing.total = existing.price * next
     } else {
-      const newItem: CartItem = {
-        id: cartItemId,
-        productId: product.id,
-        product,
-        quantity,
-        selectedOptions,
-        price: effectivePrice,
-        total: effectivePrice * quantity,
-      }
-      items.value.push(newItem)
+      const color = selectedOptions.find(o => o.name === 'Renk')?.value
+      const colorIndex = product.options?.find(o => o.name === 'Renk')?.values.indexOf(color ?? '') ?? 0
+      items.value.push({
+        id, productId: product.id, product, quantity, selectedOptions,
+        image: product.images[Math.max(0, colorIndex)] ?? '',
+        price: product.price,
+        total: product.price * quantity
+      })
     }
-
-    saveCart()
+    persist()
+    return true
   }
 
-  function removeFromCart(cartItemId: string) {
-    items.value = items.value.filter(item => item.id !== cartItemId)
-    saveCart()
+  function updateQuantity(id: string, quantity: number): void {
+    const item = items.value.find(i => i.id === id)
+    if (!item) return
+    if (quantity <= 0) return remove(id)
+    item.quantity = Math.min(quantity, item.product.stockCount)
+    item.total = item.price * item.quantity
+    persist()
   }
 
-  function updateQuantity(cartItemId: string, quantity: number) {
-    const item = items.value.find(i => i.id === cartItemId)
-    if (item) {
-      if (quantity <= 0) {
-        removeFromCart(cartItemId)
-      } else {
-        item.quantity = quantity
-        item.total = item.price * item.quantity
-        saveCart()
-      }
-    }
+  function remove(id: string): void {
+    items.value = items.value.filter(i => i.id !== id)
+    persist()
   }
 
-  function clearCart() {
+  function setCampaign(value: Campaign | null): void {
+    campaign.value = value
+    persist()
+  }
+
+  function clear(): void {
     items.value = []
-    saveCart()
+    campaign.value = null
+    shippingMethod.value = 'standard'
+    persist()
   }
 
-  return {
-    items,
-    totalItems,
-    subtotal,
-    shippingCost,
-    totalPrice,
-    addToCart,
-    removeFromCart,
-    updateQuantity,
-    clearCart,
-  }
+  return { items, campaign, shippingMethod, isHydrated, totalItems, totals, hydrate, syncUser, add, updateQuantity, remove, setCampaign, clear }
 })
