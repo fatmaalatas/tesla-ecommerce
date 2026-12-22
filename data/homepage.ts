@@ -2,7 +2,8 @@ import { sectionId } from '~/utils/format'
 import { vehicleImage } from '~/utils/vehicles'
 
 export interface NavLink { label: string, href: string }
-export interface NavCard { label: string, image: string, links: NavLink[] }
+/** `href` verilen kartın tamamı bağlantıdır; altında ayrıca bağlantı bulunmaz. */
+export interface NavCard { label: string, image: string, href?: string, links?: NavLink[] }
 /** Bağlantısı olmayan sütun başlığı düz metin olarak yazılır. */
 export interface NavColumn { label: string, href?: string, links: NavLink[] }
 export interface NavGroup { id: string, name: string, links: NavLink[], href?: string, cards?: NavCard[], columns?: NavColumn[] }
@@ -52,19 +53,20 @@ export const navGroups: NavGroup[] = [
     ],
     links: [
       { label: 'Powerwall', href: '/models/powerwall' }, { label: 'Megapack', href: '/models/megapack' },
-      { label: 'Tesla ile Ortaklık Yapın', href: '/contact' }, { label: 'Enerji Ürünleri', href: '/category/energy' }
+      { label: 'Tesla ile Ortaklık Yapın', href: '/contact' }, { label: 'Cihazlar', href: '/category/energy' }, { label: 'Ticari', href: `/contact?konu=${encodeURIComponent('Ticari enerji projesi')}` }
     ]
   },
   {
     id: 'sarj', name: 'Şarj',
     cards: [
-      { label: 'Şarj', image: '/images/stories/garage-charging.webp', links: [{ label: 'Öğren', href: '/charging' }] },
-      { label: 'Evde Şarj', image: '/images/categories/charging.webp', links: [{ label: 'Öğren', href: '/home-charging' }] },
-      { label: 'Supercharger', image: '/images/stories/supercharger.webp', links: [{ label: 'Öğren', href: '/supercharger' }, { label: 'Bul', href: '/locations?type=charger' }] }
+      { label: 'Şarj', image: '/images/menu/charge-port.webp', links: [{ label: 'Öğren', href: '/charging' }] },
+      { label: 'Evde Şarj', image: '/images/menu/wall-charger.webp', links: [{ label: 'Öğren', href: '/home-charging' }] },
+      { label: 'Supercharge', image: '/images/menu/supercharger.webp', links: [{ label: 'Öğren', href: '/supercharger' }, { label: 'Bul', href: '/locations?type=charger' }] },
+      { label: 'İşletmeler İçin Supercharger', image: '/images/menu/supercharger-business.webp', links: [{ label: 'Öğren', href: '/supercharger-for-business' }, { label: 'Sipariş', href: '/supercharger-for-business#siparis' }] }
     ],
     links: [
-      { label: 'Şarj', href: '/charging' }, { label: 'Evde Şarj', href: '/home-charging' }, { label: 'Supercharger', href: '/supercharger' },
-      { label: 'Wall Connector Sahibi Ol', href: '/product/duvar-tipi-sarj-unitesi' }, { label: 'Şarj Ürünleri', href: '/category/charging' }
+      { label: 'Şarj', href: '/charging' }, { label: 'Evde Şarj', href: '/home-charging' }, { label: 'Supercharge', href: '/supercharger' }, { label: 'İşletmeler İçin Supercharger', href: '/supercharger-for-business' },
+      { label: 'Destination Charging', href: '/destination-charging' }, { label: 'Wall Connector Sahibi Ol', href: '/product/duvar-tipi-sarj-unitesi' }
     ]
   },
   exploreGroup([
@@ -74,8 +76,9 @@ export const navGroups: NavGroup[] = [
     { label: 'Mağaza', links: [{ label: 'Ürün ara', href: '/search' }, { label: 'Favorilerim', href: '/account/favorites' }, { label: 'İade ve değişim', href: '/returns' }] }
   ]),
   {
-    // Tesla'daki gibi alt menü açmaz, doğrudan mağazaya gider.
+    // Tesla'daki gibi üzerine gelince iki kategori açılır, tıklanınca mağazaya gider.
     id: 'magaza', name: 'Shop', href: '/shop',
+    cards: [{ label: 'Şarj', image: '/images/menu/wall-charger.webp', href: '/category/charging' }, { label: 'Araç Aksesuarları', image: '/images/menu/wheel.webp', href: '/category/model-y-accessories' }],
     links: [
       { label: 'Mağaza', href: '/shop' }, { label: 'Tüm Ürünler', href: '/search' }, { label: 'Şarj', href: '/category/charging' }, { label: 'Giyim', href: '/category/apparel' },
       { label: 'Yaşam tarzı', href: '/category/lifestyle' }, { label: 'Yedek parça', href: '/category/parts' }, { label: 'Seriler', href: '/collection' }

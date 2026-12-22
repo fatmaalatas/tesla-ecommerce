@@ -11,8 +11,8 @@ const inShop = computed(() => ['/shop', '/category', '/collection', '/product', 
 const groups = computed(() => inShop.value ? shopNavGroups : navGroups)
 const activeGroup = computed(() => groups.value.find(g => g.id === active.value))
 const extraLinks = computed(() => {
-  const inCards = new Set(activeGroup.value?.cards?.flatMap(c => c.links.map(l => l.href)))
-  if (activeGroup.value?.columns) return []
+  const inCards = new Set(activeGroup.value?.cards?.flatMap(c => c.links?.map(l => l.href) ?? []))
+  if (activeGroup.value?.columns || activeGroup.value?.href) return []
   return activeGroup.value?.links.filter(l => !inCards.has(l.href)) ?? []
 })
 
@@ -35,7 +35,7 @@ watch(() => route.fullPath, () => {
       <div class="brand"><TeslaLogo /><NuxtLink v-if="inShop" to="/shop" class="shop">Mağaza</NuxtLink></div>
       <nav class="desktop" aria-label="Ana menü">
         <template v-for="group in groups" :key="group.id">
-          <NuxtLink v-if="group.href" :to="group.href" @mouseenter="active = null">{{ group.name }}</NuxtLink>
+          <NuxtLink v-if="group.href" :to="group.href" :class="{ open: active === group.id }" @mouseenter="active = group.id" @focus="active = group.id" @click="active = null">{{ group.name }}</NuxtLink>
           <button v-else type="button" :aria-expanded="active === group.id" @mouseenter="active = group.id" @click="active = group.id">{{ group.name }}</button>
         </template>
       </nav>
@@ -52,15 +52,15 @@ watch(() => route.fullPath, () => {
     </div>
     <div v-if="activeGroup" class="veil" @mouseenter="active = null" />
     <div v-if="activeGroup" class="mega">
-      <ul v-if="activeGroup.cards" class="cards">
+      <ul v-if="activeGroup.cards" :class="['cards', activeGroup.id, { small: activeGroup.href }]">
         <li v-for="card in activeGroup.cards" :key="card.label">
-          <div class="art"><BaseImage :src="card.image" alt="" /></div>
-          <strong>{{ card.label }}</strong>
-          <div class="card-links"><NuxtLink v-for="link in card.links" :key="link.href" :to="link.href" :aria-label="`${card.label}: ${link.label}`">{{ link.label }}</NuxtLink></div>
+          <NuxtLink v-if="card.href" :to="card.href" class="whole"><span class="art"><BaseImage :src="card.image" alt="" /></span><strong>{{ card.label }}</strong></NuxtLink>
+          <template v-else><NuxtLink :to="card.links?.[0]?.href ?? '/'" class="art" tabindex="-1" aria-hidden="true"><BaseImage :src="card.image" alt="" /></NuxtLink><strong>{{ card.label }}</strong></template>
+          <div v-if="card.links" class="card-links"><NuxtLink v-for="link in card.links" :key="link.href" :to="link.href" :aria-label="`${card.label}: ${link.label}`">{{ link.label }}</NuxtLink></div>
         </li>
       </ul>
       <div v-if="activeGroup.columns" class="columns"><ul v-for="column in activeGroup.columns" :key="column.label"><li><NuxtLink v-if="column.href" :to="column.href">{{ column.label }}</NuxtLink><span v-else>{{ column.label }}</span></li><li v-for="link in column.links" :key="link.href"><NuxtLink :to="link.href">{{ link.label }}</NuxtLink></li></ul></div>
-      <ul v-else :class="['extra', { alone: !activeGroup.cards }]"><li v-for="link in extraLinks" :key="link.href"><NuxtLink :to="link.href">{{ link.label }}</NuxtLink></li></ul>
+      <ul v-else-if="extraLinks.length" :class="['extra', { alone: !activeGroup.cards }]"><li v-for="link in extraLinks" :key="link.href"><NuxtLink :to="link.href">{{ link.label }}</NuxtLink></li></ul>
     </div>
   </header>
 </template>
@@ -72,7 +72,7 @@ watch(() => route.fullPath, () => {
 .shop { color: inherit; text-decoration: none; font-weight: 500; font-size: 15px; padding-left: 14px; border-left: 1px solid currentColor; line-height: 1.1; }
 .desktop { display: flex; }
 .desktop button, .desktop a { background: none; color: inherit; text-decoration: none; border: 0; padding: 6px 16px; border-radius: var(--radius-sm); font-size: 14px; line-height: 20px; font-weight: 500; transition: background-color var(--transition-smooth); }
-.desktop button:hover, .desktop a:hover, .desktop button[aria-expanded='true'] { background: rgb(0 0 0 / 0.06); }
+.desktop button:hover, .desktop a:hover, .desktop button[aria-expanded='true'], .desktop a.open { background: rgb(0 0 0 / 0.06); }
 .tools { grid-column: 3; justify-self: end; display: flex; gap: 4px; }
 .tools > * { position: relative; min-width: 32px; height: 32px; display: grid; place-items: center; background: none; border: 0; border-radius: var(--radius-sm); color: inherit; }
 .tools > *:hover { background: rgb(0 0 0 / 0.06); }
@@ -80,10 +80,12 @@ watch(() => route.fullPath, () => {
 .tools .burger { display: none; padding: 0 12px; font-weight: 500; font-size: 15px; }
 /* Menü açıkken arkadaki sayfa Tesla'daki gibi bulanıklaşır. */
 .veil { position: fixed; inset: var(--nav-height) 0 0; z-index: -1; background: rgb(128 128 128 / 0.42); backdrop-filter: blur(8px); }
-.mega { position: absolute; inset: 100% 0 auto; min-height: 260px; display: flex; justify-content: center; gap: 40px; padding: 24px clamp(16px, 3.6vw, 48px) 40px; background: #fff; }
+.mega { position: absolute; inset: 100% 0 auto; min-height: 260px; display: flex; justify-content: center; gap: 47px; padding: 64px clamp(16px, 3.6vw, 48px) 56px; background: #fff; }
 .cards { flex: 0 1 860px; display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 20px 28px; text-align: center; }
-.art { aspect-ratio: 15 / 8; max-width: 230px; margin: 0 auto 4px; border-radius: var(--radius-sm); overflow: hidden; } .cards strong { font-weight: 500; font-size: 17px; }
-.card-links { display: flex; justify-content: center; gap: 16px; font-size: 14px; }
+.cards.sarj { flex: 0 1 662px; grid-template-columns: repeat(3, minmax(0, 210px)); gap: 24px 16px; } .cards.enerji { flex: 0 1 465px; grid-template-columns: repeat(2, minmax(0, 220px)); gap: 25px; }
+.art { display: block; aspect-ratio: 210 / 118; max-width: 230px; margin: 0 auto 8px; border-radius: var(--radius-sm); overflow: hidden; } .cards strong { display: block; font-weight: 500; font-size: 17px; line-height: 20px; }
+.cards.small { flex: 0 0 auto; grid-template-columns: repeat(2, 181px); gap: 16px; } .small .art { width: 181px; } .whole { display: block; color: inherit; text-decoration: none; } .whole:hover strong { text-decoration: underline; text-underline-offset: 4px; }
+.card-links { display: flex; justify-content: center; gap: 16px; margin-top: 6px; font-size: 14px; line-height: 20px; }
 .card-links a { color: var(--color-muted); text-underline-offset: 4px; } .card-links a:hover { color: var(--color-ink); }
 .extra { flex: 0 0 220px; border-left: 1px solid var(--color-divider); padding-left: 40px; }
 .extra a { display: block; padding: 9px 0; color: inherit; text-decoration: none; font-weight: 500; font-size: 14px; } .extra a:hover { text-decoration: underline; text-underline-offset: 4px; }
