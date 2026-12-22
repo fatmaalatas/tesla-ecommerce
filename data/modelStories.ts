@@ -216,15 +216,15 @@ export const modelStories: Record<string, ModelStory> = {
       { type: 'stats', items: [{ value: '6,7', unit: 'GW', label: 'Batarya Gücü' }, { value: '17,3', unit: 'TWh', label: 'Sağlanan Enerji' }, { value: '142,9', unit: 'Milyon', label: 'Koruma Süresi (Saat)' }] },
       { type: 'tabs', title: "Powerwall'un geçmişi", items: [
         { title: '2015 – Başlangıç', text: 'İlk Powerwall bir evin duvarına asıldı.', image: product('ev-bataryasi-13-5-kwh-2') },
-        { title: '2016 – Powerwall 2', text: 'Kapasite arttı, invertör gövdenin içine girdi.', image: product('ev-bataryasi-13-5-kwh-1') },
-        { title: '2023 – Powerwall 3', text: 'Güneş panelleri doğrudan bataryaya bağlanabilir oldu.', image: '/images/carousel-powerwall.webp' },
-        { title: '2025 – 1 Milyonuncu Kurulum', text: 'Bir milyonuncu ünite bir müşterinin evinde çalışmaya başladı.', image: img('house-palm') }
+        { title: '2017 – Seri Üretim', text: 'Giga Nevada bantlarından düzenli olarak batarya çıkmaya başladı.', image: product('ev-bataryasi-13-5-kwh-1') },
+        { title: '2023 – Yeni Nesil', text: 'Güneş panelleri doğrudan bataryaya bağlanabilir oldu.', image: '/images/carousel-powerwall.webp' },
+        { title: '2025 – 1 Milyon Powerwall Ünitesi', text: 'Bir milyonuncu ünite bir müşterinin evinde çalışmaya başladı.', image: img('house-palm') }
       ] },
       { type: 'text', title: 'Evinize Güç Verin, Paradan Tasarruf Edin', text: 'Powerwall ucuz ya da bedava enerjiyi saklar, pahalı saatte kullanır. Güneş paneliniz olsun olmasın, evin elektriğini ne zaman nereden alacağınıza siz karar verirsiniz.' },
       { type: 'tabs', title: 'Powerwall ile bir gün', items: [
-        { title: 'Gündüz: Üretin', text: 'Paneller güneşi elektriğe çevirir. Önce evin ihtiyacı karşılanır, artan enerji bataryaya gider ve boşa harcanmaz.', ...clip('powerwall-roof') },
-        { title: 'Akşam: Kullanın', text: 'Elektriğin en pahalı olduğu saatlerde ev, gündüz biriktirdiği enerjiyle çalışır. Fatura düşer, konfor aynı kalır.', image: '/images/carousel-powerwall.webp' },
-        { title: 'Kesinti: Devam Edin', text: 'Sokak kararsa da ışıklarınız yanar. Geçiş o kadar hızlıdır ki saatleri yeniden ayarlamanız gerekmez.', image: '/images/scenes/powerwall.webp' }
+        { title: 'Ekstra Enerji Depolayın', text: 'Paneller güneşi elektriğe çevirir. Önce evin ihtiyacı karşılanır, artan enerji bataryaya gider ve boşa harcanmaz.', ...clip('powerwall-roof') },
+        { title: 'Enerji Kullanın', text: 'Elektriğin en pahalı olduğu saatlerde ev, gündüz biriktirdiği enerjiyle çalışır. Fatura düşer, konfor aynı kalır.', image: '/images/carousel-powerwall.webp' },
+        { title: 'Tasarruf Edin ve Kazanın', text: 'Powerwall alışkanlıklarınızı, hava tahminini ve tarifeyi izler; enerjiyi en kazançlı saatte kullanır.', image: '/images/scenes/powerwall.webp' }
       ] },
       { type: 'accordion', title: 'Powerwall ne kazandırır?', items: [
         { title: 'Daha Fazla Güneş Enerjisi Yakalayın', text: 'Yerleşik invertör, panellerden gelen enerjiyi doğrudan eve ve bataryaya yönlendirir. Gün içinde artan üretim, akşam yemeğinizi pişirir.', image: img('roof-aerial') },
@@ -251,7 +251,7 @@ export const modelStories: Record<string, ModelStory> = {
     actions: { primary: { label: 'Güncellemeleri Al', href: '#guncellemeler' }, secondary: { label: 'Ek Bilgi', href: '#sebeke' } },
     heroImages: [{ src: img('video-megapack-crew'), video: '/videos/megapack-crew.mp4', focus: '46% center' }],
     blocks: [
-      { type: 'stats', items: [{ value: '>77', unit: 'GWh', label: 'Dünyada Devrede' }, { value: '99,3', unit: '%', label: 'Çalışır Durumda Kalma¹' }, { value: '', icon: 'globe', label: 'Gerçek Dünyada Test Edilmiş' }] },
+      { type: 'stats', items: [{ value: '>96', unit: 'GWh', label: 'Dünyada Devrede' }, { value: '99,5', unit: '%', label: 'Çalışır Durumda Kalma¹' }, { value: '', icon: 'globe', label: 'Gerçek Dünyada Test Edilmiş' }] },
       { type: 'media', id: 'sebeke', shape: 'strip', title: 'Sürdürülebilir ve Daha Güçlü Bir Şebeke Oluşturma', text: 'Güneş geceleri doğmaz, rüzgâr her saat esmez. Megapack bol olduğu saatte üretilen elektriği saklar, talep yükseldiğinde şebekeye geri verir. Böylece yedekte bekleyen fosil yakıtlı santrallere daha az iş düşer ve kesinti riski azalır.', image: img('megapack-desert'), alt: 'Çölde güneş panellerinin yanında sıralanmış batarya üniteleri' },
       { type: 'media', shape: 'strip', title: 'Endüstriyel Enerji Depolamasında Dönüşüm', text: 'Batarya, güç elektroniği ve soğutma tek kasada birleşir. Birkaç üniteyle başlayan kurulum, aynı parçalarla dev bir santrale büyüyebilir.', image: img('megapack-close'), alt: 'Beyaz batarya ünitelerinin yakından görünümü', items: [
         { title: 'Kolay Kurulum', text: 'Üniteler fabrikadan bağlantıları yapılmış olarak çıkar. Sahada yerine konur, kablosu takılır ve çalışmaya hazır olur. Montaj ve devreye alma boyunca teknik ekip yanınızdadır.' },

@@ -378,6 +378,19 @@ export interface SpecGroup {
   specs: ProductSpec[]
 }
 
+/** Model sayfasındaki sürüm sekmesi. `blocks` verilmezse modelin ana anlatımı ve değerleri gösterilir. */
+export interface ModelTrim {
+  id: string
+  name: string
+  title?: string
+  color?: string
+  note?: string
+  drive: string
+  facts: ProductSpec[]
+  blocks?: StoryBlock[]
+  specGroups?: SpecGroup[]
+}
+
 export interface ModelStory {
   /** Sayfanın zemini: enerji ürünlerinde koyu, araçlarda açık. */
   theme: 'light' | 'dark'

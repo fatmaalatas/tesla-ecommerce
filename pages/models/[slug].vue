@@ -1,6 +1,7 @@
 <script setup lang="ts">
 import type { Vehicle } from '~~/types'
 import { modelStories } from '~/data/modelStories'
+import { modelTrims } from '~/data/modelTrims'
 import { formatPrice } from '~/utils/format'
 import { COLOR_NAMES, vehicleImage } from '~/utils/vehicles'
 
@@ -11,10 +12,23 @@ if (error.value?.statusCode === 404) throw createError({ statusCode: 404, messag
 const isCar = computed(() => vehicle.value?.kind === 'vehicle')
 const color = ref(vehicle.value?.colors[0] ?? 'white')
 const story = modelStories[slug]
+/** Model Y ve Model 3'te sürüm sekmesi, diğer araçlarda renk seçimi gösterilir. */
+const trims = modelTrims[slug] ?? []
+const asked = useRoute().query.trim
+const trimId = ref(trims.find(t => t.id === asked)?.id ?? 'base')
+const trim = computed(() => trims.find(t => t.id === trimId.value))
+function pickTrim(id: string): void {
+  trimId.value = id
+  color.value = trim.value?.color ?? vehicle.value?.colors[0] ?? 'white'
+}
+if (trimId.value !== 'base') pickTrim(trimId.value)
+const facts = computed(() => trim.value?.facts ?? vehicle.value?.specs.slice(0, 3) ?? [])
+const blocks = computed(() => trim.value?.blocks ?? story?.blocks ?? [])
+const specTitle = computed(() => `${trim.value?.title ?? vehicle.value?.name ?? ''} Özellikleri`)
 const [hero, ...moreHeroes] = story?.heroImages ?? []
 const primary = computed(() => story?.actions?.primary ?? (isCar.value ? { label: 'Kendin Tasarla', href: `/design/${slug}` } : { label: 'Bize Ulaşın', href: '/contact' }))
-const secondary = computed(() => story?.actions?.secondary ?? (isCar.value ? { label: 'Test Sürüşü', href: `/drive?model=${slug}` } : { label: 'Enerji Ürünleri', href: '/category/energy' }))
-const specGroups = computed(() => [
+const secondary = computed(() => story?.actions?.secondary ?? (isCar.value ? { label: 'Test sürüşü', href: `/drive?model=${slug}` } : { label: 'Enerji Ürünleri', href: '/category/energy' }))
+const specGroups = computed(() => trim.value?.specGroups ?? [
   { title: isCar.value ? 'Sürüş' : 'Güç', specs: [...(vehicle.value?.specs ?? []), ...(vehicle.value?.basePrice ? [{ name: 'Başlangıç fiyatı', value: formatPrice(vehicle.value.basePrice) }] : [])] },
   ...(story?.specGroups ?? [])
 ])
@@ -22,8 +36,15 @@ const cards = computed(() => [
   { title: 'Kolaylık', text: 'Telefonunuz ve ekranınız bir arada', image: '/images/stories/interior-black.webp', href: '#kolaylik' },
   { title: 'Güvenlik', text: 'Her koltuk için koruma', image: `/images/collections/${slug}.webp`, href: '#guvenlik' },
   { title: 'Garantiler', text: 'Batarya için 8 yıl', image: '/images/campaigns/kis-hazirligi.webp', href: '#ozellikler' },
-  { title: 'Verimlilik', text: 'Az enerjiyle uzun yol', image: '/images/stories/supercharger.webp', href: '#ozellikler' },
-  { title: 'Tasarım', text: 'Sade bir gövde, ferah bir kabin', image: '/images/products/model-y-camurluk-seti-1.webp', href: '#tasarim' }
+  ...(slug === 'model-y'
+    ? [
+        { title: 'Kullanım', text: 'Aile, iş ve hafta sonu için', image: '/images/products/model-y-camurluk-seti-1.webp', href: '#tasarim' },
+        { title: 'Eğlence', text: 'Film, müzik ve oyun', image: '/images/stories/video-touchscreen.webp', href: '#kolaylik' }
+      ]
+    : [
+        { title: 'Verimlilik', text: 'Az enerjiyle uzun yol', image: '/images/stories/supercharger.webp', href: '#ozellikler' },
+        { title: 'Tasarım', text: 'Sade bir gövde, ferah bir kabin', image: '/images/stories/model-3-road.webp', href: '#tasarim' }
+      ])
 ])
 useSeoMeta({ title: () => vehicle.value?.name ?? 'Model', description: () => vehicle.value?.description, ogTitle: () => vehicle.value?.name, ogDescription: () => vehicle.value?.description, ogImage: () => vehicle.value?.sceneImage })
 </script>
@@ -35,10 +56,11 @@ useSeoMeta({ title: () => vehicle.value?.name ?? 'Model', description: () => veh
     <EnergyHero v-if="slug === 'powerwall'" :title="vehicle.name" :subtitle="story?.subtitle" :primary="primary" />
     <HeroBanner v-else overlay :tall="story?.tallHero" :align="slug === 'roadster' ? 'left' : 'top'" :title="vehicle.name" :text="story?.subtitle" :image="hero?.src ?? vehicle.sceneImage" :mobile-image="hero?.mobile" :focus="hero?.focus" :video="hero?.video" :more="moreHeroes" :primary="primary" :secondary="slug === 'roadster' ? undefined : secondary" />
     <nav v-if="!story?.brochure" class="subnav" :aria-label="`${vehicle.name} sayfası`">
-      <strong>{{ vehicle.name }}</strong>
-      <BaseButton :to="primary.href">{{ primary.label }}</BaseButton>
-      <NuxtLink :to="secondary.href">{{ secondary.label }}</NuxtLink>
+      <strong>{{ story?.exploreTitle ?? vehicle.name }}</strong>
+      <BaseButton :to="primary.href">{{ isCar && slug !== 'roadster' ? 'Aracınızı Sipariş Edin' : primary.label }}</BaseButton>
+      <NuxtLink :to="secondary.href">{{ isCar && slug !== 'roadster' ? 'Sürüş Planla' : secondary.label }}</NuxtLink>
       <NuxtLink v-if="isCar" to="/compare" class="wide">Karşılaştır</NuxtLink>
+      <NuxtLink v-if="isCar && slug !== 'roadster'" :to="`/inventory?model=${slug}`" class="wide">Envanteri Keşfedin</NuxtLink>
     </nav>
 
     <template v-if="isCar && story?.exploreTitle">
@@ -51,22 +73,24 @@ useSeoMeta({ title: () => vehicle.value?.name ?? 'Model', description: () => veh
 
       <section class="explore">
         <h2>{{ story.exploreTitle }}</h2>
-        <div class="tabs" role="group" aria-label="Renk seçimi"><button v-for="c in vehicle.colors" :key="c" type="button" :aria-pressed="c === color" @click="color = c">{{ COLOR_NAMES[c] ?? c }}</button></div>
+        <div v-if="trims.length" class="tabs" role="group" aria-label="Sürüm"><button v-for="t in trims" :key="t.id" type="button" :aria-pressed="t.id === trimId" @click="pickTrim(t.id)">{{ t.name }}</button></div>
+        <div v-else class="tabs" role="group" aria-label="Renk seçimi"><button v-for="c in vehicle.colors" :key="c" type="button" :aria-pressed="c === color" @click="color = c">{{ COLOR_NAMES[c] ?? c }}</button></div>
         <NuxtLink to="/compare" class="compare">Modelleri Karşılaştırın</NuxtLink>
         <div class="car"><BaseImage :src="vehicleImage(vehicle.slug, color)" :alt="`${COLOR_NAMES[color]} ${vehicle.name}`" /></div>
         <div class="facts">
-          <strong>{{ vehicle.name }}</strong>
-          <dl><div v-for="s in vehicle.specs.slice(0, 3)" :key="s.name"><dd>{{ s.value }}</dd><dt>{{ s.name }}</dt></div></dl>
+          <strong>{{ trim?.title ?? vehicle.name }}</strong>
+          <dl><div v-for="s in facts" :key="s.name"><dd>{{ s.value }}</dd><dt>{{ s.name }}</dt></div></dl>
         </div>
+        <p v-if="trim?.note" class="trim-note">{{ trim.note }}</p>
       </section>
     </template>
 
-    <ModelStory v-if="story" :blocks="story.blocks" :theme="story.theme" :brochure="story.brochure" />
+    <ModelStory v-if="story" :key="trimId" :blocks="blocks" :theme="story.theme" :brochure="story.brochure" />
     <section v-if="story?.brochure && story.closing" class="cover">
       <BaseImage :src="story.closing?.image ?? vehicle.image" alt="" />
       <div><h2>{{ story.closing.title }}</h2><p>{{ story.closing.text }}</p><BaseButton v-if="story.closing.action" :to="story.closing.action.href">{{ story.closing.action.label }}</BaseButton></div>
     </section>
-    <SpecSheet v-if="!story?.brochure && slug !== 'roadster'" id="ozellikler" :title="`${vehicle.name} Özellikleri`" :groups="specGroups" :image="isCar ? vehicleImage(vehicle.slug, vehicle.colors[0] ?? 'white') : undefined" note="Bu sayfa bir ders ödevidir; değerler tanıtım amaçlıdır, güncel bilgi için üreticinin sitesine bakın." />
+    <SpecSheet v-if="!story?.brochure && slug !== 'roadster'" id="ozellikler" :title="trim ? `${specTitle} ${trim.drive}` : specTitle" :groups="specGroups" :image="isCar ? vehicleImage(vehicle.slug, trims.length ? color : vehicle.colors[0] ?? 'white') : undefined" note="Bu sayfa bir ders ödevidir; değerler tanıtım amaçlıdır, güncel bilgi için üreticinin sitesine bakın." />
     <section v-if="story?.closing && !story.brochure" :class="['closing', story.theme]">
       <div><h2>{{ story.closing.title }}</h2><p>{{ story.closing.text }}</p><div class="actions"><BaseButton :to="primary.href">{{ primary.label }}</BaseButton><BaseButton variant="secondary" :to="secondary.href">{{ secondary.label }}</BaseButton></div></div>
       <span v-if="slug === 'powerwall'" class="unit" aria-hidden="true" />
@@ -89,6 +113,7 @@ dt { color: var(--color-muted); font-size: 14px; line-height: 20px; }
 .tabs { display: inline-flex; flex-wrap: wrap; justify-content: center; gap: 4px; margin: 28px 0 12px; padding: 4px; border-radius: var(--radius); background: rgb(0 0 0 / 0.06); }
 .tabs button { min-width: clamp(96px, 11vw, 150px); height: 44px; padding: 0 16px; border: 0; border-radius: var(--radius-sm); background: none; font-weight: 500; font-size: 17px; color: var(--color-muted); } .tabs [aria-pressed='true'] { background: #fff; color: var(--color-ink); box-shadow: 0 1px 4px rgb(0 0 0 / 0.14); }
 .compare { display: table; margin: 0 auto; font-size: 14px; font-weight: 500; color: var(--color-muted); text-underline-offset: 4px; }
+.trim-note { margin-top: 20px; font-size: 12px; color: var(--color-muted); }
 .car { max-width: 860px; aspect-ratio: 15 / 8; margin: 12px auto 0; }
 .facts { max-width: 1020px; margin: 8px auto 0; display: flex; align-items: center; justify-content: space-between; gap: 32px; text-align: left; } .facts strong { font-size: clamp(30px, 3.4vw, 48px); line-height: 1.17; font-weight: 500; letter-spacing: -0.02em; }
 .facts dl { display: flex; } .facts dl div { display: grid; padding: 0 32px; border-left: 1px solid var(--color-border); } .facts dl div:first-child { border: 0; } .facts dl div:last-child { padding-right: 0; }
