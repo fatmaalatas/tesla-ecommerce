@@ -1,75 +1,80 @@
-# Nuxt Minimal Starter
+# VOLTA: Elektrikli Araç Mağazası
 
-Look at the [Nuxt documentation](https://nuxt.com/docs/getting-started/introduction) to learn more.
+Web Programlama dersi dönem projesi. Nuxt, Vue 3, TypeScript, Pinia, Express ve Firebase ile yazılmış, uçtan uca çalışan bir e-ticaret ön yüzü.
 
-## Setup
+**Hedef site:** Tesla (araç tanıtımı + aksesuar mağazası). Araç, enerji ve mağaza bölümlerini birleştirdiği için sayfa ve akış çeşitliliği yüksektir.
+**Yaklaşım:** Site türü ve sayfa kapsamı örnek alındı; marka, renkler, çizimler, metinler ve ürün verisi bu proje için özgün üretildi. Tesla'ya ait logo, fotoğraf veya metin kullanılmaz. Gerçek satış yapılmaz.
 
-Make sure to install dependencies:
+## Kurulum
 
-```bash
-# npm
-npm install
-
-# pnpm
-pnpm install
-
-# yarn
-yarn install
-
-# bun
-bun install
-```
-
-## Development Server
-
-Start the development server on `http://localhost:3000`:
+Gerekli: Node.js 22 veya üzeri.
 
 ```bash
-# npm
-npm run dev
-
-# pnpm
-pnpm dev
-
-# yarn
-yarn dev
-
-# bun
-bun run dev
+npm install      # server-api bağımlılıklarını da kurar
+npm run api      # 1. terminal: katalog API'si, http://localhost:3001/api
+npm run dev      # 2. terminal: site, http://localhost:3000
 ```
 
-## Production
+`.env` olmadan site **demo modunda** açılır: hesap, sepet ve siparişler yalnızca tarayıcıda (localStorage) tutulur.
 
-Build the application for production:
+### Firebase'i bağlama
+1. Firebase konsolunda proje açın; Authentication > E-posta/Parola ve Cloud Firestore'u etkinleştirin.
+2. `.env.example` dosyasını `.env` olarak kopyalayıp web uygulaması ayarlarını girin.
+3. `firestore.rules` içeriğini Firestore > Rules bölümünde yayınlayın.
+4. `SEED_EMAIL` ve `SEED_PASSWORD` değerlerini belirleyip `npm run seed` ile test kullanıcısı ve örnek sipariş oluşturun.
 
-```bash
-# npm
-npm run build
+## Komutlar
 
-# pnpm
-pnpm build
+| Komut | İşlev |
+| --- | --- |
+| `npm run build` / `npm run generate` | Üretim derlemesi / statik çıktı (`generate` sırasında API açık olmalı) |
+| `npm run typecheck` | Arayüz ve API için strict tip kontrolü |
+| `npm test` | Birim testleri |
+| `npm run test:rules` | Firebase kodu ve güvenlik kuralları, yerel emülatörde (Java 17+) |
+| `npm run images` | SVG görselleri yeniden üretir |
+| `npm --prefix server-api run data` | Örnek JSON kataloğunu yeniden üretir |
 
-# yarn
-yarn build
+## Klasör yapısı
 
-# bun
-bun run build
+Nuxt 4 kullanıldığı için arayüz klasörleri `app/` altındadır.
+
+```text
+app/components/{atoms,molecules,organisms}   Atomic Design katmanları
+app/layouts      Şablonlar: default, auth, checkout, account
+app/pages        Rotalar
+app/stores       Pinia: auth, cart, favorites, catalog, account, ui
+app/composables  useApi, useAuth, useCart, useProducts, useFavorites, useFormValidation, useDebounce, useToast
+app/middleware   auth, guest, cart-not-empty
+app/services     Kullanıcı verisi: ortak arayüz, Firebase ve demo uygulamaları
+app/plugins      firebase.client.ts, session.client.ts
+types            Merkezi tipler (API de aynı dosyayı kullanır)
+server-api       Express API ve src/data/*.json
+tests            Vitest testleri
 ```
 
-Locally preview production build:
+## Sayfalar ve render modları
 
-```bash
-# npm
-npm run preview
+| Mod | Sayfalar | Gerekçe |
+| --- | --- | --- |
+| SSR | `/`, `/shop`, `/category/[slug]`, `/collection`, `/collection/[slug]`, `/product/[id]`, `/search`, `/campaigns`, `/campaigns/[slug]`, `/models/[slug]`, `/design/[slug]`, `/compare`, `/locations` | Arama motorları içeriği görmeli; fiyat, stok ve kampanya değişebilir |
+| SSG | `/about`, `/faq`, `/contact`, `/privacy`, `/returns`, `/terms` | İçerik nadiren değişir, HTML derlemede üretilir |
+| CSR | `/cart`, `/checkout/{address,shipping,payment}`, `/checkout/success/[id]`, `/auth/{login,register,forgot-password}`, `/account` ve alt sayfaları (`orders`, `orders/[id]`, `addresses`, `favorites`, `reviews`), `/drive` | Kullanıcıya özel; sunucu oturumu bilmez. `/drive` tarih listesini kullanıcının gününe göre üretir |
 
-# pnpm
-pnpm preview
+**Pencereler:** mini sepet, mobil menü, mobil filtre, arama, giriş, adres ekle/düzenle, hızlı önizleme, bildirim. **Sistem:** 404 ve genel hata (`app/error.vue`).
 
-# yarn
-yarn preview
+## API uçları (GET)
 
-# bun
-bun run preview
-```
+`/health`, `/products`*, `/products/featured`, `/products/:id`, `/products/:id/related`, `/products/:id/reviews`*, `/categories`, `/categories/:slug`, `/collections`, `/collections/:slug`, `/campaigns`, `/campaigns/:slug`, `/search`*, `/search/suggestions`, `/banners`, `/vehicles`, `/vehicles/:slug`, `/locations`
 
-Check out the [deployment documentation](https://nuxt.com/docs/getting-started/deployment) for more information.
+\* Sayfalama destekler. `/products` ve `/search` ayrıca `category`, `collection`, `minPrice`, `maxPrice`, `inStock`, `discounted`, `sort` alır. Hatalar `{ success, error, message, statusCode }` biçimindedir.
+
+## Firestore koleksiyonları
+
+`users`, `carts`, `favorites`, `addresses`, `orders`, `reviews`. Kullanıcı yalnızca kendi kaydına erişir, rolünü yükseltemez ve verilmiş siparişi değiştiremez; yorumlar herkese açıktır.
+
+## Bilinen eksikler
+
+- Sipariş tutarı istemcide hesaplanır; gerçek bir sitede fiyat ve stok sunucuda doğrulanmalıdır.
+- Ödeme, kargo, iletişim formu ve test sürüşü randevusu simülasyondur.
+- Kullanıcı yorumları, listelerdeki ortalama puanı değiştirmez.
+- Demo modu güvenli bir kimlik sistemi değildir; yalnızca yerel deneme içindir.
