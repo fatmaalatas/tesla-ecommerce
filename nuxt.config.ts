@@ -68,6 +68,9 @@ export default defineNuxtConfig({
     // SSG: nadiren değişen içerik, derleme sırasında HTML üretilir
     '/charging': { prerender: true },
     '/home-charging': { prerender: true },
+    '/supercharger': { prerender: true },
+    '/learn': { prerender: true },
+    '/updates': { prerender: true },
     '/about': { prerender: true },
     '/faq': { prerender: true },
     '/contact': { prerender: true },
