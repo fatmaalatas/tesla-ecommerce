@@ -1,14 +1,14 @@
-# AGENTS.md — Tesla E-Ticaret Klonu Proje Kuralları
+# AGENTS.md — VOLTA E-Ticaret Projesi Kuralları
 
 Bu dosya, projede çalışan tüm yapay zeka kodlama ajanları (Gemini Code Assist, Gemini CLI vb.) ve geliştiriciler için bağlayıcı mimari ve kodlama kurallarını içerir.
 
 ## 1. Proje Kapsamı ve Hedef
-- **Hedef Site:** Tesla (`tesla.com` + `shop.tesla.com` hibrit e-ticaret klonu).
-- **Katalog Yapısı:** En az 100 ürün, 10 kategori (Şarj, Model S/3/X/Y/Cybertruck Aksesuarları, Giyim, Yaşam Tarzı, Yedek Parça, Enerji) ve 8 koleksiyon/seri (Model S, Model 3, Model X, Model Y, Cybertruck, Roadster, Tesla Energy, Tesla Apparel).
+- **Hedef Site:** Tesla (sayfa kapsamı ve akışlar örnek alınır). Marka, renk, çizim ve metinler özgündür: **VOLTA**.
+- **Katalog Yapısı:** En az 100 ürün, 10 kategori (Şarj, Vega/Lyra/Orion/Nova/Titan Aksesuarları, Giyim, Yaşam Tarzı, Yedek Parça, Enerji) ve 8 koleksiyon/seri (Vega, Lyra, Orion, Nova, Titan, Comet, Volta Energy, Volta Apparel).
 - **Telif ve Etik:** Gerçek Tesla API'lerine scraping yapmak, orijinal logo veya telifli ürün görsellerini doğrudan kopyalamak YASAKTIR. Tüm katalog verileri yerel JSON dosyalarında simüle edilir; yer tutucu veya lisanssız görseller kullanılır.
 
 ## 2. Zorunlu Teknoloji Yığını
-- **Framework:** Nuxt 3 (Dosya tabanlı yönlendirme, `layouts/`, `middleware/`, `routeRules`).
+- **Framework:** Nuxt 4 (Nuxt 3'ün devamı; arayüz klasörleri `app/` altındadır; Dosya tabanlı yönlendirme, `layouts/`, `middleware/`, `routeRules`).
 - **UI & Mantık:** Vue 3 **Composition API** (`<script setup lang="ts">`). Options API kullanımı KESİNLİKLE YASAKTIR.
 - **Dil:** TypeScript (`strict: true`). Açık `any` kullanımı YASAKTIR. Tüm merkezi tip ve arayüzler `types/` klasöründe tutulur (en az 12 tip/arayüz).
 - **Durum Yönetimi:** Pinia (`stores/` altında en az 5 store: `auth`, `cart`, `favorites`, `catalog`, `ui`).
@@ -67,3 +67,15 @@ Bileşenler `components/` altında katı bir hiyerarşiyle ayrılır. **Bağıml
 4. **Responsive Tasarım:** Tüm bileşenler mobil, tablet ve masaüstü kırılımlarına uyumlu olmalıdır.
 5. **Doğrulama:** Önerilen her kod değişikliği TypeScript strict kontrollerinden ve `nuxt build` / `nuxt generate` süreçlerinden hatasız geçecek şekilde yazılmalıdır.
 6. **Küçük Adımlar:** Devasa tek seferlik değişiklikler yerine, anlamlı ve test edilebilir küçük parçalar halinde ilerle (en az 50 anlamlı commit hedefi için).
+
+## 7. İsimlendirme
+- Bileşenler PascalCase ve en az iki sözcük (`ProductCard.vue`); temel atomlar `Base` ile başlar.
+- Composable'lar `use` ile, store'lar `use...Store` ile başlar. Tipler tekil PascalCase'dir.
+- Kod İngilizce, arayüz metni ve açıklamalar Türkçedir.
+
+## 8. Yapılmaması Gerekenler
+- Başka bir sitenin logosunu, görselini, ikonunu veya metnini kopyalamak.
+- `any`, Options API, `json-server` kullanmak.
+- Atom veya molecule içinde store, composable veya API çağrısı yapmak.
+- `localStorage` veya oturumu hidrasyondan önce okumak (bkz. `session.client.ts`).
+- Kart numarası, CVC veya parola saklamak; `.env` dosyasını commit etmek.
