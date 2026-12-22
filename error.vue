@@ -17,5 +17,5 @@ useHead({ title: () => missing.value ? 'Sayfa bulunamadı' : 'Bir hata oluştu' 
 </template>
 
 <style scoped>
-.error-page { display: grid; justify-items: center; gap: 16px; text-align: center; padding-block: 80px; } .code { font-size: 72px; font-weight: 700; color: var(--color-accent); }
+.error-page { display: grid; justify-items: center; gap: 16px; text-align: center; padding-block: 80px; } .code { font-size: 72px; font-weight: 600; color: var(--color-accent); }
 </style>
