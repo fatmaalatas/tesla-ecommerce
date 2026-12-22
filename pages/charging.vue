@@ -5,12 +5,12 @@ useSeoMeta({
 })
 const moments = [
   { title: 'Uyurken', text: 'Evdeki prize ya da duvardaki üniteye takın, sabah dolu bataryayla çıkın.', image: '/images/stories/home-charging.webp', link: { label: 'Evde şarj', href: '/home-charging' } },
-  { title: 'Gün İçinde', text: 'Alışveriş veya spor yaparken yakındaki bir istasyonda menzil kazanın.', image: '/images/stories/supercharger.webp', link: { label: 'Şarj noktaları', href: '/locations?type=charger' } },
+  { title: 'Gün İçinde', text: 'Alışveriş veya spor yaparken yakındaki bir istasyonda menzil kazanın.', image: '/images/stories/supercharger.webp', link: { label: 'Supercharger', href: '/supercharger' } },
   { title: 'Yol Gezilerinde', text: 'Otelde ya da restoranda park ettiğiniz süre, şarj süreniz olsun.', image: '/images/scenes/model-x.webp', link: { label: 'Konumlar', href: '/locations' } }
 ]
 const trip = [
-  { title: 'Rotayı Hesaplar', text: 'Hava, eğim ve hızı hesaba katarak varışta ne kadar enerji kalacağını söyler.', image: '/images/products/model-3-ekran-koruyucu-2.webp' },
-  { title: 'Bataryayı Hazırlar', text: 'İstasyona yaklaşırken bataryayı uygun sıcaklığa getirir, molanız kısalır.', ...{ image: '/images/stories/video-touchscreen.webp', video: '/videos/touchscreen.mp4' } },
+  { title: 'Rotayı Optimize Eder', text: 'Hava, eğim ve hızı hesaba katarak varışta ne kadar enerji kalacağını söyler.', image: '/images/products/model-3-ekran-koruyucu-2.webp' },
+  { title: 'Bataryayı Ölçer', text: 'Sürüşünüze bakarak kalan enerjiyi anlık günceller, gerekirse molanızı öne çeker.', ...{ image: '/images/stories/video-touchscreen.webp', video: '/videos/touchscreen.mp4' } },
   { title: 'Şarj Cihazları Önerir', text: 'Yol üzerindeki boş istasyonları gösterir, dolu olanı atlar.', image: '/images/products/model-3-ekran-koruyucu-1.webp' }
 ]
 const reasons = [
@@ -24,6 +24,7 @@ const reasons = [
     <section class="full-hero overlay hero">
       <BaseImage src="/images/stories/supercharger.webp" alt="Hızlı şarj istasyonunda duran elektrikli araç" eager />
       <h1>Şarj</h1>
+      <p class="tagline">İstediğiniz Yere Gidin, Her Yerde Şarj Edin</p>
       <BaseButton variant="secondary" to="/drive">Test sürüşü</BaseButton>
     </section>
 
@@ -37,7 +38,7 @@ const reasons = [
       <article><h2>İstediğiniz Yere Gitme Özgürlüğü</h2><p>Dünya genelinde 80.000’den fazla hızlı şarj noktası var.</p><BaseButton variant="surface" to="/locations?type=charger">Bizi bul</BaseButton></article>
     </section>
 
-    <h2 class="center">Varış Noktanızı Girmeniz Yeterli</h2>
+    <h2 id="rota" class="center">Varış Noktanızı Girmeniz Yeterli</h2>
     <div class="trip"><StoryTabs title="Rota planlama" :items="trip" /></div>
 
     <section v-for="(reason, i) in reasons" :key="reason.title" :class="['inner', 'reason', { reverse: i % 2 }]">
@@ -55,6 +56,7 @@ const reasons = [
 <style scoped>
 .hero { position: relative; height: 100svh; min-height: 520px; display: flex; flex-direction: column; align-items: center; justify-content: space-between; padding: 120px 24px 56px; overflow: hidden; color: #fff; background: var(--color-ink); }
 .hero > .base-image, .last > .base-image { position: absolute; inset: 0; } .hero::after { content: ''; position: absolute; inset: 0; background: linear-gradient(rgb(0 0 0 / 0.62), transparent 46%); } .hero > h1, .hero > .base-button { position: relative; z-index: 1; }
+.hero .tagline { position: relative; z-index: 1; color: #fff; font-weight: 500; text-align: center; } #rota { scroll-margin-top: 80px; }
 h1 { font-size: clamp(28px, 2.8vw, 40px); line-height: 48px; } .hero .base-button { width: 204px; border-color: transparent; }
 h2 { font-size: clamp(24px, 1.95vw, 28px); line-height: 36px; } h3 { font-size: clamp(17px, 1.4vw, 20px); line-height: 28px; } p { font-size: 14px; line-height: 20px; color: var(--color-text-secondary); }
 .inner { padding: 96px clamp(20px, 11.2vw, 168px) 0; } .center { text-align: center; } h2.center { margin: 0 24px 40px; } .charging > h2.center { margin-top: 96px; }

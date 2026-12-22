@@ -1,10 +1,10 @@
 <script setup lang="ts">
 useSeoMeta({ title: 'Hakkımızda', description: 'Tesla’nın elektrikli araç, batarya ve güneş enerjisi çalışmalarına kısa bir bakış. Bu sayfa bir ders ödevidir.', ogTitle: 'Hakkımızda | Tesla', ogDescription: 'Elektrikli araç, batarya ve güneş enerjisi çalışmalarına kısa bir bakış.' })
-const facts = [{ value: '125.000+', label: 'Çalışanlar' }, { value: '1', label: 'Tek Görev' }, { value: '20,4 Mt', label: '2023’te Kaçınılan CO2e Miktarı' }]
+const facts = [{ value: '100.000+', label: 'Çalışanlar' }, { value: '1', label: 'Tek Görev' }, { value: '20,4 Mt', label: '2023’te Kaçınılan CO2e Miktarı' }]
 const energy = [
   { title: 'Solar', text: 'Çatıya düşen güneşi elektriğe çevirin.', image: '/images/collections/tesla-energy.webp' },
   { title: 'Bataryalar', text: 'Üretilen enerjiyi gece için saklayın.', image: '/images/stories/megapack-field.webp' },
-  { title: 'Araçlar', text: 'Saklanan enerjiyle sessizce yol alın.', image: '/images/stories/model-3-road.webp' }
+  { title: 'Elektrikli Araçlar', text: 'Saklanan enerjiyle sessizce yol alın.', image: '/images/stories/model-3-road.webp' }
 ]
 const chapters = [
   { title: 'Acayip Eğlenceli Hale Getirin', text: 'Elektrikli bir araca geçmek fedakârlık gibi hissettirmemeli. Hızlı, güvenli ve kullanması keyifli olduğunda insanlar onu yalnızca çevre için değil, daha iyi olduğu için seçer. Ekrandaki oyunlardan ani hızlanmaya kadar pek çok ayrıntı bu düşünceden doğar.', image: '/images/campaigns/hosgeldin.webp' },
@@ -28,7 +28,7 @@ const chapters = [
       <div class="two"><h3>{{ chapter.title }}</h3><p>{{ chapter.text }}</p></div>
     </section>
 
-    <section class="join"><h2>Bize Katılın</h2><p>Sorularınız ve önerileriniz için yazabilirsiniz.</p><BaseButton to="/contact">Bize Ulaşın</BaseButton></section>
+    <section class="join"><h2>Bize Katılın</h2><p>Temiz enerjiye geçişte pay sahibi olmak isterseniz bize yazın.</p><BaseButton to="/contact">İşleri Gör</BaseButton></section>
     <section class="project">
       <h2>Bu site hakkında</h2>
       <p>Web programlama dersi için hazırlanmış bir arayüz çalışmasıdır; Tesla ile bağlantısı yoktur. Arayüz Nuxt ve Vue ile, katalog servisi Express ile yazıldı; kullanıcı verileri Firebase’de tutulur. Fotoğraf ve videolar özgür lisanslıdır, kaynakları <NuxtLink to="/credits">görsel kaynakları</NuxtLink> sayfasındadır. Tesla adı ve model adları sahiplerine aittir. Harita verisi OpenStreetMap katkıcılarına aittir.</p>
