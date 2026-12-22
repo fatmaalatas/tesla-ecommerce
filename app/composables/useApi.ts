@@ -55,10 +55,20 @@ export function useApi() {
     }
   }
 
-type FetchOptions = Parameters<typeof $fetch>[1]
+  /** useAsyncData içinde kullanılır: veriyi doğrudan döner, hatada durum kodlu istisna atar. */
+  async function fetchData<T>(endpoint: string, query?: Record<string, unknown>): Promise<T> {
+    const response = await request<T>(endpoint, { query })
+    if (!response.success || response.data === undefined) {
+      throw createError({ statusCode: response.statusCode ?? 500, message: response.message ?? 'Veri alınamadı.' })
+    }
+    return response.data
+  }
+
+  type FetchOptions = Parameters<typeof $fetch>[1]
   type FetchBody = NonNullable<FetchOptions>['body']
 
   return {
+    fetchData,
     get: <T = unknown>(endpoint: string, options?: FetchOptions) =>
       request<T>(endpoint, { ...options, method: 'GET' }),
     post: <T = unknown>(endpoint: string, body?: FetchBody, options?: FetchOptions) =>
