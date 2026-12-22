@@ -114,3 +114,10 @@
 - **Çıktı:** Belge Nuxt 3 istediği için proje Nuxt 4.7'den Nuxt 3.21'e, Vue Router 5'ten 4'e geçirildi. `app/` altındaki klasörler, belgedeki önerilen yapıya uygun olarak proje köküne taşındı.
 - **Değerlendirme ve düzeltmeler:** Sayfa ve bileşen kodunda değişiklik gerekmedi; yalnızca ayar dosyaları ve testlerdeki yollar güncellendi. Testler, tip denetimi, `build`, `generate`, temiz kurulum ve gerçek Firebase ile sipariş akışı yeniden denendi.
 - **Öğrenci notu (taslak):** Kullanılan sürüm, gereksinim belgesiyle baştan karşılaştırılmalıydı. `~` kısayolunun ana klasörü göstermesi, taşımayı kolaylaştırdı.
+
+## Kayıt 18 - Randevuların Firebase'e kaydı
+- **Araç:** Claude Code
+- **İstem:** "Bunun Firebase'de olup olmadığını nasıl kontrol edebilirim?" ve ardından "Evet, ekle."
+- **Çıktı:** `appointments` koleksiyonu, güvenlik kuralı, `Appointment` tipi, `AppointmentCard` bileşeni ve `/account/appointments` sayfası eklendi. Randevu için giriş gerekiyor; giriş penceresi açılırken formdaki bilgiler korunuyor.
+- **Değerlendirme ve düzeltmeler:** Önceki sürüm onay ekranını gösteriyor ama randevuyu hiçbir yere yazmıyordu. Yeni kural emülatörde denendikten sonra yayımlandı; akış gerçek veritabanında denendi.
+- **Öğrenci notu (taslak):** Ekranda "hazır" yazması verinin kaydedildiği anlamına gelmiyor; veritabanından da kontrol etmek gerekiyor.

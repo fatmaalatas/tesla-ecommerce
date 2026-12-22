@@ -64,7 +64,7 @@ tests            Vitest testleri
 | --- | --- | --- |
 | SSR | `/`, `/shop`, `/category/[slug]`, `/collection`, `/collection/[slug]`, `/product/[id]`, `/search`, `/campaigns`, `/campaigns/[slug]`, `/models/[slug]`, `/design/[slug]`, `/compare`, `/locations` | Arama motorları içeriği görmeli; fiyat, stok ve kampanya değişebilir |
 | SSG | `/about`, `/faq`, `/contact`, `/privacy`, `/returns`, `/terms`, `/credits` | İçerik nadiren değişir, HTML derlemede üretilir |
-| CSR | `/cart`, `/checkout/{address,shipping,payment}`, `/checkout/success/[id]`, `/auth/{login,register,forgot-password}`, `/account` ve alt sayfaları (`orders`, `orders/[id]`, `addresses`, `favorites`, `reviews`), `/drive` | Kullanıcıya özel; sunucu oturumu bilmez. `/drive` tarih listesini kullanıcının gününe göre üretir |
+| CSR | `/cart`, `/checkout/{address,shipping,payment}`, `/checkout/success/[id]`, `/auth/{login,register,forgot-password}`, `/account` ve alt sayfaları (`orders`, `orders/[id]`, `addresses`, `favorites`, `reviews`, `appointments`), `/drive` | Kullanıcıya özel; sunucu oturumu bilmez. `/drive` tarih listesini kullanıcının gününe göre üretir |
 
 **Pencereler:** mini sepet, mobil menü, mobil filtre, arama, giriş, adres ekle/düzenle, hızlı önizleme, bildirim. **Sistem:** 404 ve genel hata (`error.vue`).
 
@@ -76,11 +76,11 @@ tests            Vitest testleri
 
 ## Firestore koleksiyonları
 
-`users`, `carts`, `favorites`, `addresses`, `orders`, `reviews`. Kullanıcı yalnızca kendi kaydına erişir, rolünü yükseltemez ve verilmiş siparişi değiştiremez; yorumlar herkese açıktır.
+`users`, `carts`, `favorites`, `addresses`, `orders`, `reviews`, `appointments`. Kullanıcı yalnızca kendi kaydına erişir, rolünü yükseltemez ve verilmiş siparişi değiştiremez; test sürüşü randevusunu iptal edebilir ama değiştiremez; yorumlar herkese açıktır.
 
 ## Bilinen eksikler
 
 - Sipariş tutarı istemcide hesaplanır; gerçek bir sitede fiyat ve stok sunucuda doğrulanmalıdır.
-- Ödeme, kargo, iletişim formu ve test sürüşü randevusu simülasyondur.
+- Ödeme, kargo ve iletişim formu simülasyondur. Test sürüşü randevusu hesaba kaydedilir ama mağazaya iletilmez; aynı saatin iki kez alınması engellenmez.
 - Kullanıcı yorumları, listelerdeki ortalama puanı değiştirmez.
 - Demo modu güvenli bir kimlik sistemi değildir; yalnızca yerel deneme içindir.

@@ -13,7 +13,7 @@ Bu dosya, projede çalışan tüm yapay zeka kodlama ajanları (Gemini Code Assi
 - **Dil:** TypeScript (`strict: true`). Açık `any` kullanımı YASAKTIR. Tüm merkezi tip ve arayüzler `types/` klasöründe tutulur (en az 12 tip/arayüz).
 - **Durum Yönetimi:** Pinia (`stores/` altında en az 5 store: `auth`, `cart`, `favorites`, `catalog`, `ui`).
 - **Yerel Katalog API:** Özel yazılmış **Express.js** sunucusu (`server-api/`, yerel `.json` dosyaları). `json-server` gibi hazır araçlar YASAKTIR. En az 12 GET ucu, filtreleme, sıralama, sayfalama ve CORS desteği zorunludur.
-- **Kullanıcı Veritabanı:** Firebase Authentication + Cloud Firestore (`plugins/firebase.client.ts`). En az 4 koleksiyon (`users`, `carts`, `orders`, `favorites`, `addresses`, `reviews`).
+- **Kullanıcı Veritabanı:** Firebase Authentication + Cloud Firestore (`plugins/firebase.client.ts`). En az 4 koleksiyon (`users`, `carts`, `orders`, `favorites`, `addresses`, `reviews`, `appointments`).
 
 ## 3. Atomic Design Mimarisi ve Bağımlılık Kuralları
 Bileşenler `components/` altında katı bir hiyerarşiyle ayrılır. **Bağımlılık yönü yalnızca yukarı doğrudur** (Atom, Molecule'ü; Molecule, Organism'i içe aktaramaz):

@@ -44,6 +44,7 @@ Kaynak: Web Programlama – Dönem Projesi Gereksinim Belgesi.
 - [x] **K. Fotoğraflar:** çizimler özgür lisanslı fotoğraflarla değiştirildi, kaynak sayfası eklendi
 - [x] **L. Firebase:** proje, e-posta ile giriş, Firestore ve kurallar kuruldu; kayıttan siparişe akış gerçek veritabanında denendi
 - [x] **M. Nuxt 3:** sürüm ve klasör yapısı gereksinim belgesine uyduruldu
+- [x] **N. Randevular:** test sürüşü randevuları Firestore'a kaydediliyor, hesapta listeleniyor ve iptal edilebiliyor
 
 ## 3. Öğrencinin yapması gerekenler
 
