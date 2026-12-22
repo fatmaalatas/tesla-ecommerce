@@ -1,24 +1,34 @@
 <script setup lang="ts">
 import type { StoreLocation } from '~~/types'
 
-useSeoMeta({ title: 'Konumlar', description: 'VOLTA mağaza, servis ve hızlı şarj noktaları.', ogTitle: 'Konumlar | VOLTA', ogDescription: 'VOLTA mağaza, servis ve hızlı şarj noktaları.' })
+useSeoMeta({ title: 'Bizi bulun', description: 'Tesla mağaza, servis ve hızlı şarj noktaları.', ogTitle: 'Bizi bulun | Tesla', ogDescription: 'Tesla mağaza, servis ve hızlı şarj noktaları.' })
+const TYPES = [{ value: '', label: 'Tümü' }, { value: 'store', label: 'Mağaza' }, { value: 'service', label: 'Servis' }, { value: 'charger', label: 'Hızlı şarj' }]
 const route = useRoute()
 const router = useRouter()
 const { fetchData } = useApi()
-const type = computed({ get: () => typeof route.query.type === 'string' ? route.query.type : '', set: value => void router.push({ query: value ? { type: value } : {} }) })
-const TYPES = [{ value: '', label: 'Tümü' }, { value: 'store', label: 'Mağaza' }, { value: 'service', label: 'Servis' }, { value: 'charger', label: 'Hızlı şarj' }]
+const type = computed(() => typeof route.query.type === 'string' ? route.query.type : '')
+const selected = ref('')
 const { data, status, error, refresh } = await useAsyncData(() => `locations:${type.value}`, () => fetchData<StoreLocation[]>('/locations', type.value ? { type: type.value } : {}))
 </script>
 
 <template>
-  <div class="container">
-    <h1 class="page-title">Konumlar</h1><div class="type"><BaseSelect v-model="type" :options="TYPES" label="Konum türü" /></div>
-    <ErrorState v-if="error" @retry="refresh()" /><BaseSpinner v-else-if="status === 'pending' && !data" />
-    <EmptyState v-else-if="!data?.length" icon="pin" title="Bu türde konum yok" />
-    <div v-else class="cards"><article v-for="l in data" :key="l.id" class="panel stack"><div><BaseBadge>{{ TYPES.find(t => t.value === l.type)?.label }}</BaseBadge></div><h2>{{ l.name }}</h2><p>{{ l.address }}</p><p class="form-note">{{ l.hours }}</p></article></div>
+  <div class="finder">
+    <div class="list">
+      <h1 class="page-title">Bizi bulun</h1>
+      <div class="types" role="group" aria-label="Konum türü"><button v-for="t in TYPES" :key="t.value" type="button" :aria-pressed="t.value === type" @click="router.push({ query: t.value ? { type: t.value } : {} })">{{ t.label }}</button></div>
+      <ErrorState v-if="error" @retry="refresh()" />
+      <BaseSpinner v-else-if="status === 'pending' && !data" />
+      <EmptyState v-else-if="!data?.length" icon="pin" title="Bu türde konum yok" />
+      <template v-else><LocationOption v-for="l in data" :key="l.id" :location="l" :selected="l.id === selected" @select="selected = l.id" /></template>
+    </div>
+    <div class="map"><StoreMap :locations="data ?? []" :selected="selected" @select="selected = $event" /></div>
   </div>
 </template>
 
 <style scoped>
-.type { max-width: 220px; margin: 20px 0; } .cards { display: grid; grid-template-columns: repeat(auto-fill, minmax(270px, 1fr)); gap: 16px; } h2 { font-size: 18px; }
+.finder { display: grid; grid-template-columns: 400px minmax(0, 1fr); height: calc(100svh - var(--nav-height)); min-height: 560px; }
+.list { display: grid; gap: 12px; align-content: start; padding: 24px; overflow-y: auto; }
+.types { display: flex; flex-wrap: wrap; gap: 8px; margin: 4px 0 8px; } .types button { padding: 8px 14px; border: 0; border-radius: var(--radius-sm); background: var(--color-surface); font-size: 14px; font-weight: 500; } .types [aria-pressed='true'] { background: var(--color-ink); color: #fff; }
+.map { min-height: 380px; } .map > * { border-radius: 0; }
+@media (max-width: 860px) { .finder { grid-template-columns: minmax(0, 1fr); height: auto; } .map { order: -1; height: 380px; } }
 </style>

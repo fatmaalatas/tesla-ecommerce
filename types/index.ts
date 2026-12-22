@@ -1,5 +1,5 @@
 // ==========================================
-// Volta E-Ticaret Klonu - TypeScript Tipleri
+// Tesla E-Ticaret Klonu - TypeScript Tipleri
 // ==========================================
 
 // 1. Product
@@ -250,7 +250,7 @@ export interface SearchSuggestion {
 
 // 14. Araç / enerji ürünü tanıtım verisi
 export type VehicleKind = 'vehicle' | 'energy'
-export type VehicleBody = 'sedan' | 'suv' | 'comet' | 'truck' | 'battery'
+export type VehicleBody = 'sedan' | 'suv' | 'roadster' | 'truck' | 'battery'
 
 export interface Vehicle {
   id: string
@@ -278,6 +278,8 @@ export interface StoreLocation {
   type: LocationType
   address: string
   hours: string
+  lat: number
+  lng: number
 }
 
 // 16. Kargo
