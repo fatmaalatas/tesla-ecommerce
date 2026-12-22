@@ -32,26 +32,50 @@ export default defineNuxtConfig({
       firebaseProjectId: '',
       firebaseStorageBucket: '',
       firebaseMessagingSenderId: '',
-      firebaseAppId: ''
+      firebaseAppId: '',
+      firebaseEmulator: ''
     }
   },
 
+  app: {
+    head: {
+      htmlAttrs: { lang: 'tr' },
+      titleTemplate: title => title ? `${title} | VOLTA` : 'VOLTA',
+      meta: [
+        { name: 'viewport', content: 'width=device-width, initial-scale=1' },
+        { property: 'og:site_name', content: 'VOLTA' },
+        { property: 'og:type', content: 'website' },
+        { property: 'og:locale', content: 'tr_TR' }
+      ],
+      link: [{ rel: 'icon', type: 'image/svg+xml', href: '/favicon.svg' }]
+    },
+    pageTransition: { name: 'page', mode: 'out-in' }
+  },
+
   routeRules: {
+    // SSR: SEO ve güncel katalog verisi
     '/': { ssr: true },
+    '/shop': { ssr: true },
     '/category/**': { ssr: true },
+    '/collection/**': { ssr: true },
     '/product/**': { ssr: true },
     '/search': { ssr: true },
-    '/collection/**': { ssr: true },
-    '/campaigns': { ssr: true },
+    '/campaigns/**': { ssr: true },
+    '/models/**': { ssr: true },
+    '/compare': { ssr: true },
+    '/locations': { ssr: true },
+    // SSG: nadiren değişen içerik, derleme sırasında HTML üretilir
     '/about': { prerender: true },
     '/faq': { prerender: true },
     '/contact': { prerender: true },
     '/privacy': { prerender: true },
     '/returns': { prerender: true },
     '/terms': { prerender: true },
+    // CSR: kullanıcıya özel ya da tarihe bağlı ekranlar
     '/cart': { ssr: false },
-    '/checkout': { ssr: false },
+    '/checkout/**': { ssr: false },
     '/auth/**': { ssr: false },
-    '/account/**': { ssr: false }
+    '/account/**': { ssr: false },
+    '/drive': { ssr: false }
   }
 })
