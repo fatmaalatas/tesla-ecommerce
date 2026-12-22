@@ -80,3 +80,14 @@ b, strong { font-weight: 600; }
 @media (prefers-reduced-motion: reduce) {
   *, *::before, *::after { animation-duration: 0.01ms !important; transition-duration: 0.01ms !important; }
 }
+
+/* Tanıtım sayfaları: tam ekran kapak ve ortalanmış bölümler (İşletmeler İçin Supercharger, Destination Charging). */
+.landing { --story-ink: var(--color-ink); --story-muted: var(--color-muted); --story-line: var(--color-border); padding-bottom: 96px; }
+.landing h1 { font-size: clamp(28px, 2.8vw, 40px); line-height: 1.2; } .landing h2 { font-size: clamp(24px, 1.95vw, 28px); line-height: 36px; font-weight: 500; }
+.landing p { font-size: 14px; line-height: 20px; color: var(--color-text-secondary); } .landing .tag { color: var(--color-muted); font-weight: 500; } .landing .form-error { color: var(--color-danger); }
+.landing-hero { position: relative; height: calc(100svh - var(--nav-height)); min-height: 560px; display: flex; flex-direction: column; align-items: center; justify-content: space-between; padding: 80px 24px 48px; overflow: hidden; color: #fff; background: var(--color-ink); }
+.landing-hero > .base-image { position: absolute; inset: 0; } .landing-hero::after { content: ''; position: absolute; inset: 0; background: linear-gradient(rgb(0 0 0 / 0.62), transparent 46%, rgb(0 0 0 / 0.7)); } .landing-hero > :not(.base-image) { position: relative; z-index: 1; }
+.landing-hero h1 { text-align: center; } .landing-hero dl { display: flex; justify-content: center; gap: 48px; text-align: center; } .landing-hero dd { font-size: 24px; line-height: 32px; font-weight: 500; } .landing-hero dt { font-size: 14px; line-height: 20px; }
+.landing-center { max-width: 640px; margin: 0 auto; padding: 96px 24px 0; text-align: center; } .landing-center h2 + p { margin: 8px 0 20px; } .landing-center .base-button { min-width: 204px; }
+.landing-actions { display: flex; flex-wrap: wrap; justify-content: center; gap: 16px; margin-top: 20px; } .landing-steps { margin-top: 32px; } .landing-steps .story-inner { padding-inline: clamp(20px, 11.2vw, 168px); }
+@media (max-width: 860px) { .landing-center { padding-top: 64px; } .landing-hero { min-height: 520px; padding: 96px 16px 28px; } .landing-hero dl { gap: 20px; } .landing-hero dd { font-size: 18px; line-height: 24px; } .landing-hero dt { font-size: 12px; line-height: 16px; } }

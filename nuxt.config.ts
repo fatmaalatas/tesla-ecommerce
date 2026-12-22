@@ -69,6 +69,8 @@ export default defineNuxtConfig({
     '/charging': { prerender: true },
     '/home-charging': { prerender: true },
     '/supercharger': { prerender: true },
+    '/supercharger-for-business': { prerender: true },
+    '/destination-charging': { prerender: true },
     '/learn': { prerender: true },
     '/updates': { prerender: true },
     '/about': { prerender: true },
