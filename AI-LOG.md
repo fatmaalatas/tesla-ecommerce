@@ -184,3 +184,10 @@
 - **Çıktı:** Gerçek sitenin sayfaları ve menüleri tarayıcıda gezilip başlık, düğme ve bağlantı listesi çıkarıldı. Model Y ve Model 3 sayfalarına Premium ve Performance sekmeleri, `/supercharger`, `/updates` ve `/learn` sayfaları, karşılaştırmaya donanım bölümleri, envantere durum, renk ve sıralama seçimi, test sürüşüne sürüm tercihi, desteğe arama eklendi. Menü bağlantıları ve kısa başlıklar eşleştirildi, logo yazısı keskin köşeli olarak yeniden çizildi.
 - **Değerlendirme ve düzeltmeler:** Başlık, düğme, ürün adı ve teknik değerler aynı tutuldu; uzun açıklamalar aynı konuda yeniden yazıldı. Bir metnin birkaç kelimesini değiştirmek onu özgün yapmaz. Tescilli logonun harf biçimleri kopyalanmadı. Envanterde Premium araçların temel sürüm değerlerini göstermesi, Supercharger kapağında başlığın resmin altında kalması ve kırmızı Model Y kesitinin kesik ucu düzeltildi. Bütün sayfalarda düğmelere basan bir betikle konsol hatası, taşma ve kırık bağlantı arandı; bulunmadı.
 - **Öğrenci notu (taslak):** Sürüm sekmeleri tek bir veri dosyasından geldiği için yeni bir sürüm eklemek bileşen yazmayı gerektirmiyor.
+
+## Kayıt 28 - Şarj ve Shop menüleri
+- **Araç:** Claude Code
+- **İstem:** "Shop'a ve Şarj'a tekrar bak, sitenin en üstünde duran kısım yanlış." (iki ekran görüntüsüyle)
+- **Çıktı:** Gerçek menülerin ölçüleri ve bağlantıları tarayıcıda okundu. Şarj menüsüne beyaz zeminde dört ürün kartı, Shop menüsüne üzerine gelince açılan "Şarj" ve "Araç Aksesuarları" paneli eklendi. Yeni bağlantılar için `/supercharger-for-business` ve `/destination-charging` sayfaları yazıldı.
+- **Değerlendirme ve düzeltmeler:** Önceki kayıtta Shop'un alt menüsü olmadığı yazılmıştı; bu yanlıştı, fareyle üzerine gelmeden bakıldığı için kaçmıştı. Şarj ünitelerinin görselleri proje için çizildi, soket ve jant özgür lisanslı fotoğraflardan kesildi.
+- **Öğrenci notu (taslak):** Bir menüyü karşılaştırırken tıklamak yetmiyor, üzerine gelince ne açıldığına da bakmak gerekiyor.
