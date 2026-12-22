@@ -29,6 +29,24 @@ beforeAll(async () => {
   alice = user!.uid
 })
 
+describe('oturum', () => {
+  it('giriş bittiğinde kullanıcı hazırdır ve bir kez bildirilir', async () => {
+    await backend.logout()
+    await until(() => user === null)
+    let count = 0
+    backend.onAuthChange((next) => { user = next; if (next) count++ })
+    await until(() => user === null)
+    await new Promise(r => setTimeout(r, 200))
+    await backend.login(mail('a'), PASSWORD)
+    expect((user as User | null)?.displayName).toBe('Ayça')
+    await new Promise(r => setTimeout(r, 300))
+    expect(count).toBe(1)
+  })
+  it('yanlış parola reddedilir', async () => {
+    await expect(backend.login(mail('a'), 'yanlis1234')).rejects.toThrow()
+  })
+})
+
 describe('kendi verisi', () => {
   it('sepet, favori, adres, sipariş ve yorum yazıp okur', async () => {
     await backend.saveCart(alice, { items: [], couponCode: 'X' })

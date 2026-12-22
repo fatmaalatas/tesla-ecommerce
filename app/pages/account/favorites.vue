@@ -12,7 +12,9 @@ async function load(): Promise<void> {
   pending.value = true
   const missing = favorites.ids.filter(id => !products.value.some(p => p.id === id))
   const responses = await Promise.all(missing.map(id => get<Product>(`/products/${id}`)))
-  products.value.push(...responses.flatMap(r => r.data ?? []))
+  // Liste yüklenirken yeniden değişmiş olabilir; aynı ürün iki kez eklenmez.
+  const loaded = responses.flatMap(r => r.data ?? [])
+  products.value.push(...loaded.filter(p => !products.value.some(x => x.id === p.id)))
   // Katalogdan kalkmış ürün (404) hata sayılmaz.
   failed.value = responses.some(r => !r.success && r.statusCode !== 404)
   pending.value = false

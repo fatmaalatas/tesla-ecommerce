@@ -1,7 +1,7 @@
 import { initializeApp, type FirebaseOptions } from 'firebase/app'
 import {
   connectAuthEmulator, createUserWithEmailAndPassword, getAuth, onAuthStateChanged,
-  sendPasswordResetEmail, signInWithEmailAndPassword, signOut, updateProfile as updateAuthProfile
+  sendPasswordResetEmail, signInWithEmailAndPassword, signOut, updateProfile as updateAuthProfile, type User as Account
 } from 'firebase/auth'
 import {
   collection, connectFirestoreEmulator, deleteDoc, doc, getDoc, getDocs,
@@ -29,32 +29,45 @@ export function createFirebaseBackend(options: FirebaseOptions, useEmulator: boo
     return user
   }
 
+  async function resolveUser(account: Account): Promise<User> {
+    const email = account.email ?? ''
+    const name = account.displayName ?? email.split('@')[0] ?? ''
+    try {
+      return await loadProfile(account.uid, email, name)
+    } catch {
+      // Profil okunamasa da oturum geçerlidir.
+      return { uid: account.uid, email, displayName: name, role: 'user', createdAt: '' }
+    }
+  }
+
   let notify: (user: User | null) => void = () => {}
+  let isSigningIn = false
+
+  /** Giriş ve kayıt, profil yüklenip bir kez bildirildikten sonra tamamlanmış sayılır. */
+  async function signIn(action: () => Promise<Account>): Promise<void> {
+    isSigningIn = true
+    try {
+      notify(await resolveUser(await action()))
+    } finally {
+      isSigningIn = false
+    }
+  }
 
   return {
     isDemo: false,
     onAuthChange(callback) {
       notify = callback
       onAuthStateChanged(auth, async (account) => {
-        if (!account) return callback(null)
-        const email = account.email ?? ''
-        const name = account.displayName ?? email.split('@')[0] ?? ''
-        try {
-          callback(await loadProfile(account.uid, email, name))
-        } catch {
-          // Profil okunamasa da oturum geçerlidir.
-          callback({ uid: account.uid, email, displayName: name, role: 'user', createdAt: '' })
-        }
+        if (isSigningIn) return
+        callback(account ? await resolveUser(account) : null)
       })
     },
-    async register(name, email, password) {
+    register: (name, email, password) => signIn(async () => {
       const { user } = await createUserWithEmailAndPassword(auth, email, password)
       await updateAuthProfile(user, { displayName: name })
-      const profile: User = { uid: user.uid, email, displayName: name, role: 'user', createdAt: new Date().toISOString() }
-      await setDoc(doc(db, 'users', user.uid), profile)
-      notify(profile)
-    },
-    async login(email, password) { await signInWithEmailAndPassword(auth, email, password) },
+      return user
+    }),
+    login: (email, password) => signIn(async () => (await signInWithEmailAndPassword(auth, email, password)).user),
     logout: () => signOut(auth),
     resetPassword: email => sendPasswordResetEmail(auth, email),
     async updateProfile(user) {

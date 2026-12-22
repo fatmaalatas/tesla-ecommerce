@@ -1,6 +1,8 @@
 const MESSAGES: Record<string, string> = {
   'auth/email-already-in-use': 'Bu e-posta adresiyle bir hesap zaten var.',
   'auth/invalid-credential': 'E-posta veya parola hatalı.',
+  'auth/wrong-password': 'E-posta veya parola hatalı.',
+  'auth/user-not-found': 'E-posta veya parola hatalı.',
   'auth/too-many-requests': 'Çok fazla deneme yapıldı. Biraz sonra tekrar deneyin.',
   'auth/network-request-failed': 'Bağlantı kurulamadı. İnternetinizi kontrol edin.',
   'auth/weak-password': 'Daha güçlü bir parola seçin.'
