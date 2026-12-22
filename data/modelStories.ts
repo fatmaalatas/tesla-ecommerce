@@ -89,8 +89,8 @@ export const modelStories: Record<string, ModelStory> = {
   'model-3': {
     theme: 'light', exploreTitle: "Model 3'ü Keşfedin",
     heroImages: [
-      { src: img('model-3-road'), mobile: img('model-3-road-mobile'), focus: 'center 20%' },
       { src: '/images/scenes/model-3.webp', mobile: '/images/scenes/model-3-mobile.webp', focus: 'center bottom' },
+      { src: img('model-3-road'), mobile: img('model-3-road-mobile'), focus: 'center 60%' },
       { src: img('model-3-dusk'), mobile: img('model-3-dusk-mobile'), focus: 'center 18%' }
     ],
     blocks: [
@@ -113,8 +113,8 @@ export const modelStories: Record<string, ModelStory> = {
   'model-s': {
     theme: 'light', tallHero: true,
     heroImages: [
-      { src: img('model-s-road'), mobile: '/images/scenes/model-s-mobile.webp', focus: 'center 60%' },
-      { src: '/images/scenes/model-s.webp', mobile: img('model-s-road-mobile'), focus: 'center top' }
+      { src: img('model-s-road'), mobile: img('model-s-road-mobile'), focus: 'center 60%' },
+      { src: '/images/scenes/model-s.webp', mobile: '/images/scenes/model-s-mobile.webp', focus: 'center' }
     ],
     blocks: [
       { type: 'stats', items: [{ value: '744', unit: 'km', label: 'Menzil (WLTP)' }, { value: '2,1', unit: 'sn', label: '0-100 km/s' }, { value: '1.020', unit: 'bg', label: 'Azami Güç' }] },
@@ -141,8 +141,8 @@ export const modelStories: Record<string, ModelStory> = {
   'model-x': {
     theme: 'light', tallHero: true,
     heroImages: [
-      { src: img('model-x-road'), mobile: img('model-x-road-mobile'), focus: 'center 60%' },
-      { src: '/images/scenes/model-x.webp', mobile: '/images/scenes/model-x-mobile.webp' }
+      { src: '/images/scenes/model-x.webp', mobile: '/images/scenes/model-x-mobile.webp' },
+      { src: img('model-x-road'), mobile: img('model-x-road-mobile'), focus: 'center 60%' }
     ],
     blocks: [
       { type: 'stats', items: [{ value: '649', unit: 'km', label: 'Menzil (tah.)' }, { value: '2,6', unit: 'sn', label: '0-100 km/s' }, { value: '5', unit: '+', label: 'Koltuklar' }] },
