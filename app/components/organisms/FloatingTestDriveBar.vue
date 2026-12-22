@@ -1,45 +1,12 @@
-<template>
-  <div v-if="route.path !== '/drive'" class="floating-test-drive-bar">
-    <NuxtLink to="/drive?selectedModel=modely" class="test-drive-link">
-      <NavIcon name="steering-wheel" :size="18" color="#3E6AE1" />
-      <span class="label">Test Sürüşü Planlayın</span>
-    </NuxtLink>
-  </div>
-</template>
-
 <script setup lang="ts">
 const route = useRoute()
+const visible = computed(() => route.path === '/' || route.path.startsWith('/models'))
 </script>
 
+<template>
+  <NuxtLink v-if="visible" to="/drive" class="drive-pill"><NavIcon name="steering-wheel" :size="20" /> Test sürüşü</NuxtLink>
+</template>
+
 <style scoped>
-.floating-test-drive-bar {
-  position: fixed;
-  bottom: 0;
-  left: 0;
-  right: 0;
-  height: var(--bottom-bar-height, 54px);
-  background: #FFFFFF;
-  border-top: 1px solid #EAEAEA;
-  z-index: 40;
-  display: flex;
-  align-items: center;
-  justify-content: center;
-}
-
-.test-drive-link {
-  border: 1px solid #D0D1D2;
-  border-radius: 4px;
-  background: #F9F9F9;
-  padding: 7px 28px;
-  display: inline-flex;
-  align-items: center;
-  gap: 8px;
-  text-decoration: none;
-}
-
-.label {
-  color: #171A20;
-  font-size: 14px;
-  font-weight: 500;
-}
+.drive-pill { position: fixed; right: 20px; bottom: 20px; z-index: 40; display: flex; align-items: center; gap: 8px; padding: 12px 20px; border-radius: 999px; background: var(--color-ink); color: #fff; text-decoration: none; font-weight: 600; font-size: 14px; box-shadow: 0 8px 24px rgb(0 0 0 / 0.2); }
 </style>
