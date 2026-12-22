@@ -4,15 +4,12 @@ import { vehicleImage } from '~/utils/vehicles'
 export interface NavLink { label: string, href: string }
 export interface NavCard { label: string, image: string, links: NavLink[] }
 export interface NavColumn extends NavLink { links: NavLink[] }
-export interface NavGroup { id: string, name: string, links: NavLink[], cards?: NavCard[], columns?: NavColumn[] }
+export interface NavGroup { id: string, name: string, links: NavLink[], href?: string, cards?: NavCard[], columns?: NavColumn[] }
 export interface CarouselSlide { title: string, image: string, primaryCta: NavLink, secondaryCta?: NavLink, tag?: string, subtitle?: string }
 
 const model = (label: string, slug: string): NavCard => ({
   label, image: vehicleImage(slug, slug === 'cybertruck' ? 'silver' : slug === 'roadster' ? 'red' : 'white'),
   links: [{ label: 'Ek Bilgi', href: `/models/${slug}` }, { label: 'Şimdi sipariş et', href: `/design/${slug}` }]
-})
-const category = (label: string, slug: string): NavCard => ({
-  label, image: `/images/categories/${slug}.webp`, links: [{ label: 'Ürünleri gör', href: `/category/${slug}` }]
 })
 
 const column = (label: string, slug: string, sections: string[]): NavColumn => ({
@@ -68,12 +65,13 @@ export const navGroups: NavGroup[] = [
     id: 'kesfet', name: 'Keşfet',
     links: [
       { label: 'Hakkımızda', href: '/about' }, { label: 'Mağaza ve servisler', href: '/locations' }, { label: 'Kampanyalar', href: '/campaigns' },
-      { label: 'Destek', href: '/faq' }, { label: 'İletişim', href: '/contact' }, { label: 'İade ve değişim', href: '/returns' }
+      { label: 'Destek', href: '/faq' }, { label: 'İletişim', href: '/contact' }, { label: 'İade ve değişim', href: '/returns' },
+      { label: 'Ürün ara', href: '/search' }, { label: 'Favorilerim', href: '/account/favorites' }
     ]
   },
   {
-    id: 'magaza', name: 'Shop',
-    cards: [category('Şarj', 'charging'), category('Giyim', 'apparel'), category('Yaşam Tarzı', 'lifestyle')],
+    // Tesla'daki gibi alt menü açmaz, doğrudan mağazaya gider.
+    id: 'magaza', name: 'Shop', href: '/shop',
     links: [
       { label: 'Mağaza', href: '/shop' }, { label: 'Tüm Ürünler', href: '/search' }, { label: 'Şarj', href: '/category/charging' }, { label: 'Giyim', href: '/category/apparel' },
       { label: 'Yaşam tarzı', href: '/category/lifestyle' }, { label: 'Yedek parça', href: '/category/parts' }, { label: 'Seriler', href: '/collection' }

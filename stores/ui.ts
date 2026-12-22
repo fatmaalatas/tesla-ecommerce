@@ -2,7 +2,7 @@ import { defineStore } from 'pinia'
 import { ref } from 'vue'
 import type { Product, Toast, ToastType } from '~~/types'
 
-type Overlay = 'cart' | 'menu' | 'search' | 'login' | null
+type Overlay = 'cart' | 'menu' | 'search' | 'login' | 'region' | null
 
 export const useUiStore = defineStore('ui', () => {
   const overlay = ref<Overlay>(null)

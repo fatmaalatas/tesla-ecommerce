@@ -13,6 +13,7 @@
     <MobileMenu />
     <SearchModal />
     <LoginModal />
+    <RegionModal />
     <QuickViewModal />
     <ToastContainer />
   </div>

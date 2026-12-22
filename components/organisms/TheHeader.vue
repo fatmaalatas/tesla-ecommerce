@@ -34,14 +34,19 @@ watch(() => route.fullPath, () => {
     <div class="bar">
       <div class="brand"><TeslaLogo /><NuxtLink v-if="inShop" to="/shop" class="shop">Mağaza</NuxtLink></div>
       <nav class="desktop" aria-label="Ana menü">
-        <button v-for="group in groups" :key="group.id" type="button" :aria-expanded="active === group.id" @mouseenter="active = group.id" @click="active = group.id">{{ group.name }}</button>
+        <template v-for="group in groups" :key="group.id">
+          <NuxtLink v-if="group.href" :to="group.href" @mouseenter="active = null">{{ group.name }}</NuxtLink>
+          <button v-else type="button" :aria-expanded="active === group.id" @mouseenter="active = group.id" @click="active = group.id">{{ group.name }}</button>
+        </template>
       </nav>
       <div class="tools">
-        <button type="button" aria-label="Ara" @click="ui.open('search')"><NavIcon name="search" /></button>
-        <NuxtLink to="/account/favorites" class="wide" aria-label="Favorilerim"><NavIcon name="heart" /></NuxtLink>
-        <NuxtLink v-if="auth.isLoggedIn" to="/account" class="wide" aria-label="Hesabım"><NavIcon name="user" /></NuxtLink>
-        <button v-else type="button" class="wide" aria-label="Giriş yap" @click="ui.open('login')"><NavIcon name="user" /></button>
-        <button type="button" class="cart" :aria-label="`Sepet, ${cart.totalItems} ürün`" @click="ui.open('cart')"><NavIcon name="cart" /><b v-if="cart.totalItems">{{ cart.totalItems }}</b></button>
+        <button v-if="inShop" type="button" aria-label="Ara" @click="ui.open('search')"><NavIcon name="search" :size="24" /></button>
+        <!-- Araç sayfalarında sepet yalnızca doluyken görünür. -->
+        <button v-if="inShop || cart.totalItems" type="button" class="cart" :aria-label="`Sepet, ${cart.totalItems} ürün`" @click="ui.open('cart')"><NavIcon name="cart" :size="24" /><b v-if="cart.totalItems">{{ cart.totalItems }}</b></button>
+        <NuxtLink to="/faq" class="wide" aria-label="Destek" title="Destek"><NavIcon name="help" :size="24" /></NuxtLink>
+        <button type="button" class="wide" aria-label="Bölge ve Dil" title="Bölge ve Dil" @click="ui.open('region')"><NavIcon name="globe" :size="24" /></button>
+        <NuxtLink v-if="auth.isLoggedIn" to="/account" class="wide" aria-label="Hesabım" title="Hesabım"><NavIcon name="account" :size="24" /></NuxtLink>
+        <button v-else type="button" class="wide" aria-label="Giriş yap" title="Hesap" @click="ui.open('login')"><NavIcon name="account" :size="24" /></button>
         <button type="button" class="burger" @click="ui.open('menu')">Menü</button>
       </div>
     </div>
@@ -62,12 +67,12 @@ watch(() => route.fullPath, () => {
 
 <style scoped>
 .site-header { position: sticky; top: 0; z-index: 50; background: #fff; transition: background-color var(--transition-smooth), color var(--transition-smooth); }
-.bar { height: var(--nav-height); display: grid; grid-template-columns: 1fr auto 1fr; align-items: center; gap: 16px; padding: 0 clamp(16px, 3.6vw, 48px); }
+.bar { height: var(--nav-height); display: grid; grid-template-columns: 1fr auto 1fr; align-items: center; gap: 16px; padding: 0 clamp(16px, 4vw, 48px); }
 .brand { display: flex; align-items: center; gap: 14px; }
 .shop { color: inherit; text-decoration: none; font-weight: 500; font-size: 15px; padding-left: 14px; border-left: 1px solid currentColor; line-height: 1.1; }
 .desktop { display: flex; }
-.desktop button { background: none; border: 0; padding: 6px 16px; border-radius: var(--radius-sm); font-size: 14px; line-height: 20px; font-weight: 500; transition: background-color var(--transition-smooth); }
-.desktop button:hover, .desktop button[aria-expanded='true'] { background: rgb(0 0 0 / 0.06); }
+.desktop button, .desktop a { background: none; color: inherit; text-decoration: none; border: 0; padding: 6px 16px; border-radius: var(--radius-sm); font-size: 14px; line-height: 20px; font-weight: 500; transition: background-color var(--transition-smooth); }
+.desktop button:hover, .desktop a:hover, .desktop button[aria-expanded='true'] { background: rgb(0 0 0 / 0.06); }
 .tools { grid-column: 3; justify-self: end; display: flex; gap: 4px; }
 .tools > * { position: relative; min-width: 32px; height: 32px; display: grid; place-items: center; background: none; border: 0; border-radius: var(--radius-sm); color: inherit; }
 .tools > *:hover { background: rgb(0 0 0 / 0.06); }
