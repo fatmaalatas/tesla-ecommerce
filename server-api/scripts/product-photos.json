@@ -1,0 +1,827 @@
+{
+ "p001": {
+  "colors": {
+   "white": "duvar-tipi-sarj-unitesi-1.webp",
+   "black": "duvar-tipi-sarj-unitesi-2.webp"
+  },
+  "extra": [
+   "duvar-tipi-sarj-unitesi-3.webp"
+  ]
+ },
+ "p002": {
+  "colors": {
+   "black": "mobil-sarj-kiti-1.webp"
+  },
+  "extra": [
+   "mobil-sarj-kiti-2.webp"
+  ]
+ },
+ "p003": {
+  "colors": {
+   "black": "tip-2-sarj-kablosu-1.webp"
+  },
+  "extra": [
+   "tip-2-sarj-kablosu-2.webp"
+  ]
+ },
+ "p004": {
+  "colors": {
+   "black": "ccs-hizli-sarj-adaptoru-1.webp"
+  },
+  "extra": [
+   "ccs-hizli-sarj-adaptoru-2.webp"
+  ]
+ },
+ "p005": {
+  "colors": {
+   "white": "schuko-priz-basligi-1.webp"
+  },
+  "extra": [
+   "schuko-priz-basligi-2.webp"
+  ]
+ },
+ "p006": {
+  "colors": {
+   "red": "cee-kirmizi-16a-baslik-1.webp"
+  },
+  "extra": []
+ },
+ "p007": {
+  "colors": {
+   "blue": "cee-mavi-32a-baslik-1.webp"
+  },
+  "extra": []
+ },
+ "p008": {
+  "colors": {
+   "black": "duvar-tipi-sarj-unitesi-2.webp"
+  },
+  "extra": [
+   "sarj-kablosu-duzenleyici-1.webp"
+  ]
+ },
+ "p009": {
+  "colors": {
+   "graphite": "sarj-kablosu-duzenleyici-1.webp"
+  },
+  "extra": [
+   "duvar-tipi-sarj-unitesi-1.webp"
+  ]
+ },
+ "p010": {
+  "colors": {
+   "black": "mobil-kit-tasima-cantasi-1.webp"
+  },
+  "extra": [
+   "mobil-kit-tasima-cantasi-2.webp"
+  ]
+ },
+ "p011": {
+  "colors": {
+   "black": "model-s-her-mevsim-paspas-seti-1.webp"
+  },
+  "extra": [
+   "model-s-her-mevsim-paspas-seti-2.webp"
+  ]
+ },
+ "p012": {
+  "colors": {
+   "black": "model-s-bagaj-havuzu-1.webp"
+  },
+  "extra": [
+   "model-s-bagaj-havuzu-2.webp"
+  ]
+ },
+ "p013": {
+  "colors": {
+   "graphite": "model-s-cam-tavan-gunesligi-1.webp"
+  },
+  "extra": [
+   "model-s-cam-tavan-gunesligi-2.webp"
+  ]
+ },
+ "p014": {
+  "colors": {
+   "graphite": "model-s-arac-ortusu-1.webp",
+   "blue": "model-s-arac-ortusu-2.webp"
+  },
+  "extra": [
+   "model-s-arac-ortusu-3.webp"
+  ]
+ },
+ "p015": {
+  "colors": {
+   "black": "model-s-camurluk-seti-1.webp"
+  },
+  "extra": [
+   "model-s-camurluk-seti-2.webp"
+  ]
+ },
+ "p016": {
+  "colors": {
+   "black": "model-s-on-bagaj-duzenleyici-1.webp"
+  },
+  "extra": [
+   "model-s-on-bagaj-duzenleyici-2.webp"
+  ]
+ },
+ "p017": {
+  "colors": {
+   "silver": "model-s-kapi-esigi-korumasi-1.webp"
+  },
+  "extra": [
+   "model-s-her-mevsim-paspas-seti-2.webp"
+  ]
+ },
+ "p018": {
+  "colors": {
+   "graphite": "model-s-21-kis-jant-seti-1.webp"
+  },
+  "extra": [
+   "model-s-camurluk-seti-2.webp"
+  ]
+ },
+ "p019": {
+  "colors": {
+   "black": "model-3-her-mevsim-paspas-seti-1.webp"
+  },
+  "extra": [
+   "model-3-her-mevsim-paspas-seti-2.webp"
+  ]
+ },
+ "p020": {
+  "colors": {
+   "black": "model-s-on-bagaj-duzenleyici-2.webp"
+  },
+  "extra": [
+   "model-s-bagaj-havuzu-2.webp"
+  ]
+ },
+ "p021": {
+  "colors": {
+   "graphite": "model-3-cam-tavan-gunesligi-1.webp"
+  },
+  "extra": [
+   "model-3-cam-tavan-gunesligi-2.webp"
+  ]
+ },
+ "p022": {
+  "colors": {
+   "black": "model-3-camurluk-seti-1.webp"
+  },
+  "extra": [
+   "model-3-camurluk-seti-2.webp"
+  ]
+ },
+ "p023": {
+  "colors": {
+   "black": "model-3-telefon-sarj-yuzeyi-1.webp"
+  },
+  "extra": [
+   "model-3-telefon-sarj-yuzeyi-2.webp"
+  ]
+ },
+ "p024": {
+  "colors": {
+   "black": "model-3-konsol-duzenleyici-1.webp"
+  },
+  "extra": [
+   "model-3-her-mevsim-paspas-seti-2.webp"
+  ]
+ },
+ "p025": {
+  "colors": {
+   "black": "model-3-tavan-tasiyici-1.webp"
+  },
+  "extra": [
+   "model-3-tavan-tasiyici-2.webp"
+  ]
+ },
+ "p026": {
+  "colors": {
+   "black": "model-3-karbon-spoiler-1.webp"
+  },
+  "extra": [
+   "model-3-karbon-spoiler-2.webp"
+  ]
+ },
+ "p027": {
+  "colors": {
+   "graphite": "model-3-arac-ortusu-1.webp"
+  },
+  "extra": [
+   "model-s-arac-ortusu-1.webp"
+  ]
+ },
+ "p028": {
+  "colors": {
+   "black": "model-3-19-kis-jant-seti-1.webp"
+  },
+  "extra": [
+   "model-3-19-kis-jant-seti-2.webp"
+  ]
+ },
+ "p029": {
+  "colors": {
+   "black": "model-3-ekran-koruyucu-1.webp"
+  },
+  "extra": [
+   "model-3-ekran-koruyucu-2.webp"
+  ]
+ },
+ "p030": {
+  "colors": {
+   "black": "model-s-her-mevsim-paspas-seti-1.webp"
+  },
+  "extra": [
+   "model-x-her-mevsim-paspas-seti-1.webp"
+  ]
+ },
+ "p031": {
+  "colors": {
+   "graphite": "model-x-evcil-hayvan-ortusu-1.webp"
+  },
+  "extra": [
+   "model-x-evcil-hayvan-ortusu-2.webp"
+  ]
+ },
+ "p032": {
+  "colors": {
+   "black": "model-s-bagaj-havuzu-2.webp"
+  },
+  "extra": [
+   "model-x-bagaj-havuzu-1.webp"
+  ]
+ },
+ "p033": {
+  "colors": {
+   "graphite": "model-s-cam-tavan-gunesligi-2.webp"
+  },
+  "extra": [
+   "model-s-cam-tavan-gunesligi-1.webp"
+  ]
+ },
+ "p034": {
+  "colors": {
+   "graphite": "model-x-ceki-demiri-paketi-1.webp"
+  },
+  "extra": [
+   "model-x-ceki-demiri-paketi-2.webp"
+  ]
+ },
+ "p035": {
+  "colors": {
+   "black": "model-x-bisiklet-tasiyici-1.webp"
+  },
+  "extra": [
+   "model-x-bisiklet-tasiyici-2.webp"
+  ]
+ },
+ "p036": {
+  "colors": {
+   "black": "model-x-koltuk-arkasi-koruma-1.webp"
+  },
+  "extra": [
+   "model-x-koltuk-arkasi-koruma-2.webp"
+  ]
+ },
+ "p037": {
+  "colors": {
+   "black": "model-x-koltuk-arkasi-koruma-2.webp"
+  },
+  "extra": [
+   "model-x-koltuk-arkasi-koruma-1.webp"
+  ]
+ },
+ "p038": {
+  "colors": {
+   "black": "model-3-her-mevsim-paspas-seti-1.webp"
+  },
+  "extra": [
+   "model-y-her-mevsim-paspas-seti-1.webp"
+  ]
+ },
+ "p039": {
+  "colors": {
+   "black": "model-x-bagaj-havuzu-1.webp"
+  },
+  "extra": [
+   "model-s-bagaj-havuzu-1.webp"
+  ]
+ },
+ "p040": {
+  "colors": {
+   "graphite": "model-y-cam-tavan-gunesligi-1.webp"
+  },
+  "extra": [
+   "model-y-her-mevsim-paspas-seti-1.webp"
+  ]
+ },
+ "p041": {
+  "colors": {
+   "black": "model-3-tavan-tasiyici-2.webp"
+  },
+  "extra": [
+   "model-3-tavan-tasiyici-1.webp"
+  ]
+ },
+ "p042": {
+  "colors": {
+   "black": "model-s-bagaj-havuzu-2.webp"
+  },
+  "extra": [
+   "model-s-bagaj-havuzu-1.webp"
+  ]
+ },
+ "p043": {
+  "colors": {
+   "graphite": "model-x-evcil-hayvan-ortusu-2.webp"
+  },
+  "extra": [
+   "model-x-evcil-hayvan-ortusu-1.webp"
+  ]
+ },
+ "p044": {
+  "colors": {
+   "black": "model-y-camurluk-seti-1.webp"
+  },
+  "extra": [
+   "model-y-camurluk-seti-2.webp"
+  ]
+ },
+ "p045": {
+  "colors": {
+   "graphite": "model-x-ceki-demiri-paketi-2.webp"
+  },
+  "extra": [
+   "model-x-ceki-demiri-paketi-1.webp"
+  ]
+ },
+ "p046": {
+  "colors": {
+   "black": "model-y-yan-bolme-kutusu-1.webp"
+  },
+  "extra": [
+   "model-s-on-bagaj-duzenleyici-2.webp"
+  ]
+ },
+ "p047": {
+  "colors": {
+   "black": "model-y-camurluk-seti-1.webp",
+   "graphite": "model-s-21-kis-jant-seti-1.webp"
+  },
+  "extra": [
+   "model-3-19-kis-jant-seti-1.webp"
+  ]
+ },
+ "p048": {
+  "colors": {
+   "graphite": "model-y-sisme-yatak-1.webp"
+  },
+  "extra": [
+   "model-y-sisme-yatak-2.webp"
+  ]
+ },
+ "p049": {
+  "colors": {
+   "black": "cybertruck-kasa-cadiri-1.webp"
+  },
+  "extra": [
+   "cybertruck-kasa-cadiri-2.webp"
+  ]
+ },
+ "p050": {
+  "colors": {
+   "black": "cybertruck-tavan-barlari-1.webp"
+  },
+  "extra": [
+   "cybertruck-tavan-barlari-2.webp"
+  ]
+ },
+ "p051": {
+  "colors": {
+   "graphite": "cybertruck-kasa-bolucu-1.webp"
+  },
+  "extra": [
+   "cybertruck-kasa-bolucu-2.webp"
+  ]
+ },
+ "p052": {
+  "colors": {
+   "black": "model-3-her-mevsim-paspas-seti-1.webp"
+  },
+  "extra": [
+   "cybertruck-paspas-seti-1.webp"
+  ]
+ },
+ "p053": {
+  "colors": {
+   "black": "cybertruck-yedek-lastik-kiti-1.webp"
+  },
+  "extra": [
+   "cybertruck-yedek-lastik-kiti-2.webp"
+  ]
+ },
+ "p054": {
+  "colors": {
+   "white": "cybertruck-isik-bari-1.webp"
+  },
+  "extra": [
+   "cybertruck-isik-bari-2.webp"
+  ]
+ },
+ "p055": {
+  "colors": {
+   "black": "cybertruck-kasa-bolucu-2.webp"
+  },
+  "extra": [
+   "cybertruck-kasa-bolucu-1.webp"
+  ]
+ },
+ "p056": {
+  "colors": {
+   "silver": "cybertruck-kamp-mutfagi-1.webp"
+  },
+  "extra": [
+   "cybertruck-kamp-mutfagi-2.webp"
+  ]
+ },
+ "p057": {
+  "colors": {
+   "silver": "cybertruck-model-arac-1-18-1.webp"
+  },
+  "extra": []
+ },
+ "p058": {
+  "colors": {
+   "black": "klasik-kapusonlu-1.webp",
+   "white": "klasik-kapusonlu-2.webp"
+  },
+  "extra": [
+   "klasik-kapusonlu-3.webp"
+  ]
+ },
+ "p059": {
+  "colors": {
+   "brown": "kanguru-cepli-sweatshirt-1.webp",
+   "sand": "kanguru-cepli-sweatshirt-2.webp"
+  },
+  "extra": []
+ },
+ "p060": {
+  "colors": {
+   "white": "minimal-tisort-1.webp",
+   "black": "minimal-tisort-2.webp"
+  },
+  "extra": [
+   "minimal-tisort-3.webp"
+  ]
+ },
+ "p061": {
+  "colors": {
+   "white": "kadin-relax-tisort-1.webp",
+   "graphite": "kadin-relax-tisort-2.webp"
+  },
+  "extra": []
+ },
+ "p062": {
+  "colors": {
+   "white": "yikanmis-pamuk-tisort-1.webp"
+  },
+  "extra": [
+   "minimal-tisort-3.webp"
+  ]
+ },
+ "p063": {
+  "colors": {
+   "black": "uzun-kollu-teknik-ust-1.webp"
+  },
+  "extra": []
+ },
+ "p064": {
+  "colors": {
+   "blue": "gundelik-ceket-1.webp",
+   "orange": "gundelik-ceket-2.webp"
+  },
+  "extra": []
+ },
+ "p065": {
+  "colors": {
+   "black": "pist-ceketi-1.webp"
+  },
+  "extra": [
+   "pist-ceketi-2.webp"
+  ]
+ },
+ "p066": {
+  "colors": {
+   "red": "cocuk-kapusonlu-1.webp",
+   "green": "cocuk-kapusonlu-2.webp"
+  },
+  "extra": []
+ },
+ "p067": {
+  "colors": {
+   "white": "cocuk-pamuklu-tisort-1.webp"
+  },
+  "extra": [
+   "cocuk-pamuklu-tisort-2.webp"
+  ]
+ },
+ "p068": {
+  "colors": {
+   "black": "orme-bere-1.webp",
+   "blue": "orme-bere-2.webp",
+   "green": "orme-bere-3.webp"
+  },
+  "extra": []
+ },
+ "p069": {
+  "colors": {
+   "white": "kavisli-sapka-1.webp",
+   "black": "kavisli-sapka-2.webp",
+   "blue": "kavisli-sapka-3.webp"
+  },
+  "extra": [
+   "kavisli-sapka-4.webp"
+  ]
+ },
+ "p070": {
+  "colors": {
+   "black": "gunluk-corap-3-lu-1.webp",
+   "graphite": "gunluk-corap-3-lu-2.webp",
+   "white": "gunluk-corap-3-lu-3.webp"
+  },
+  "extra": []
+ },
+ "p071": {
+  "colors": {
+   "silver": "celik-termos-750-ml-1.webp",
+   "black": "celik-termos-750-ml-2.webp"
+  },
+  "extra": [
+   "celik-termos-750-ml-3.webp"
+  ]
+ },
+ "p072": {
+  "colors": {
+   "black": "seyahat-kupasi-1.webp",
+   "sand": "seyahat-kupasi-2.webp"
+  },
+  "extra": []
+ },
+ "p073": {
+  "colors": {
+   "black": "seramik-kahve-kupasi-1.webp",
+   "white": "seramik-kahve-kupasi-2.webp"
+  },
+  "extra": [
+   "seramik-kahve-kupasi-3.webp"
+  ]
+ },
+ "p074": {
+  "colors": {
+   "black": "masaustu-sarj-istasyonu-1.webp"
+  },
+  "extra": [
+   "masaustu-sarj-istasyonu-2.webp"
+  ]
+ },
+ "p075": {
+  "colors": {
+   "white": "kablosuz-powerbank-10-000-mah-1.webp",
+   "silver": "kablosuz-powerbank-10-000-mah-2.webp"
+  },
+  "extra": []
+ },
+ "p076": {
+  "colors": {
+   "red": "roadster-model-arac-1-18-1.webp"
+  },
+  "extra": [
+   "roadster-model-arac-1-18-2.webp"
+  ]
+ },
+ "p077": {
+  "colors": {
+   "blue": "model-s-cocuk-arabasi-1.webp"
+  },
+  "extra": []
+ },
+ "p078": {
+  "colors": {
+   "red": "model-3-model-arac-1-43-1.webp"
+  },
+  "extra": []
+ },
+ "p079": {
+  "colors": {
+   "brown": "hafta-sonu-cantasi-1.webp"
+  },
+  "extra": [
+   "hafta-sonu-cantasi-2.webp"
+  ]
+ },
+ "p080": {
+  "colors": {
+   "black": "sirt-cantasi-22-l-1.webp",
+   "graphite": "sirt-cantasi-22-l-2.webp"
+  },
+  "extra": [
+   "sirt-cantasi-22-l-3.webp"
+  ]
+ },
+ "p081": {
+  "colors": {
+   "glass": "cam-karaf-1.webp"
+  },
+  "extra": [
+   "cam-karaf-2.webp",
+   "cam-karaf-3.webp"
+  ]
+ },
+ "p082": {
+  "colors": {
+   "black": "anahtar-kart-bilekligi-1.webp"
+  },
+  "extra": [
+   "anahtar-kart-bilekligi-2.webp"
+  ]
+ },
+ "p083": {
+  "colors": {
+   "black": "tasarim-semsiye-1.webp"
+  },
+  "extra": [
+   "tasarim-semsiye-2.webp"
+  ]
+ },
+ "p084": {
+  "colors": {
+   "silver": "roadster-anahtarlik-1.webp",
+   "red": "roadster-anahtarlik-2.webp"
+  },
+  "extra": []
+ },
+ "p085": {
+  "colors": {
+   "black": "roadster-poster-1.webp"
+  },
+  "extra": [
+   "roadster-poster-2.webp"
+  ]
+ },
+ "p086": {
+  "colors": {
+   "white": "kabin-hava-filtresi-1.webp"
+  },
+  "extra": [
+   "kabin-hava-filtresi-2.webp"
+  ]
+ },
+ "p087": {
+  "colors": {
+   "white": "hepa-filtre-1.webp"
+  },
+  "extra": [
+   "kabin-hava-filtresi-1.webp"
+  ]
+ },
+ "p088": {
+  "colors": {
+   "black": "silecek-takimi-1.webp"
+  },
+  "extra": [
+   "silecek-takimi-2.webp"
+  ]
+ },
+ "p089": {
+  "colors": {
+   "black": "arka-silecek-1.webp"
+  },
+  "extra": [
+   "arka-silecek-2.webp"
+  ]
+ },
+ "p090": {
+  "colors": {
+   "black": "aero-jant-kapagi-4-lu-1.webp"
+  },
+  "extra": [
+   "model-3-19-kis-jant-seti-1.webp"
+  ]
+ },
+ "p091": {
+  "colors": {
+   "silver": "bijon-kapagi-seti-1.webp"
+  },
+  "extra": [
+   "bijon-kapagi-seti-2.webp"
+  ]
+ },
+ "p092": {
+  "colors": {
+   "black": "boya-rotus-kalemi-1.webp"
+  },
+  "extra": [
+   "boya-rotus-kalemi-2.webp"
+  ]
+ },
+ "p093": {
+  "colors": {
+   "black": "lastik-tamir-kiti-1.webp"
+  },
+  "extra": [
+   "lastik-tamir-kiti-2.webp"
+  ]
+ },
+ "p094": {
+  "colors": {
+   "black": "12v-aku-1.webp"
+  },
+  "extra": [
+   "12v-aku-2.webp"
+  ]
+ },
+ "p095": {
+  "colors": {
+   "black": "anahtar-kart-2-li-1.webp"
+  },
+  "extra": [
+   "anahtar-kart-2-li-2.webp"
+  ]
+ },
+ "p096": {
+  "colors": {
+   "black": "uzaktan-kumanda-anahtar-1.webp"
+  },
+  "extra": [
+   "uzaktan-kumanda-anahtar-2.webp"
+  ]
+ },
+ "p097": {
+  "colors": {
+   "white": "ev-bataryasi-13-5-kwh-1.webp"
+  },
+  "extra": [
+   "ev-bataryasi-13-5-kwh-2.webp",
+   "ev-bataryasi-13-5-kwh-3.webp"
+  ]
+ },
+ "p098": {
+  "colors": {
+   "white": "ev-bataryasi-13-5-kwh-2.webp"
+  },
+  "extra": [
+   "batarya-genisletme-modulu-1.webp"
+  ]
+ },
+ "p099": {
+  "colors": {
+   "white": "enerji-yonetim-paneli-1.webp"
+  },
+  "extra": [
+   "enerji-yonetim-paneli-2.webp"
+  ]
+ },
+ "p100": {
+  "colors": {
+   "black": "gunes-paneli-420-w-1.webp"
+  },
+  "extra": [
+   "gunes-paneli-420-w-2.webp"
+  ]
+ },
+ "p101": {
+  "colors": {
+   "graphite": "gunes-cati-karosu-1.webp"
+  },
+  "extra": [
+   "gunes-cati-karosu-2.webp"
+  ]
+ },
+ "p102": {
+  "colors": {
+   "graphite": "enerji-yonetim-paneli-2.webp"
+  },
+  "extra": [
+   "hibrit-inverter-10-kw-1.webp"
+  ]
+ },
+ "p103": {
+  "colors": {
+   "black": "tasinabilir-gunes-paneli-1.webp"
+  },
+  "extra": [
+   "tasinabilir-gunes-paneli-2.webp"
+  ]
+ },
+ "p104": {
+  "colors": {
+   "graphite": "tasinabilir-guc-istasyonu-1.webp"
+  },
+  "extra": [
+   "tasinabilir-guc-istasyonu-2.webp"
+  ]
+ }
+}

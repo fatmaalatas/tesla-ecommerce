@@ -10,7 +10,7 @@
     "categoryId": "model-y-accessories",
     "startDate": "2026-11-15T00:00:00Z",
     "endDate": "2027-12-31T23:59:59Z",
-    "bannerImage": "/images/campaigns/kis-hazirligi.svg"
+    "bannerImage": "/images/campaigns/kis-hazirligi.webp"
   },
   {
     "id": "gardirop",
@@ -23,7 +23,7 @@
     "categoryId": "apparel",
     "startDate": "2026-12-01T00:00:00Z",
     "endDate": "2027-12-31T23:59:59Z",
-    "bannerImage": "/images/campaigns/gardirop.svg"
+    "bannerImage": "/images/campaigns/gardirop.webp"
   },
   {
     "id": "evde-sarj",
@@ -37,7 +37,7 @@
     "categoryId": "charging",
     "startDate": "2026-12-01T00:00:00Z",
     "endDate": "2027-12-31T23:59:59Z",
-    "bannerImage": "/images/campaigns/evde-sarj.svg"
+    "bannerImage": "/images/campaigns/evde-sarj.webp"
   },
   {
     "id": "hosgeldin",
@@ -50,7 +50,7 @@
     "minSpend": 2000,
     "startDate": "2026-01-01T00:00:00Z",
     "endDate": "2027-12-31T23:59:59Z",
-    "bannerImage": "/images/campaigns/hosgeldin.svg"
+    "bannerImage": "/images/campaigns/hosgeldin.webp"
   },
   {
     "id": "yaz-2026",
@@ -63,6 +63,6 @@
     "categoryId": "lifestyle",
     "startDate": "2026-06-01T00:00:00Z",
     "endDate": "2026-08-31T23:59:59Z",
-    "bannerImage": "/images/campaigns/yaz-2026.svg"
+    "bannerImage": "/images/campaigns/yaz-2026.webp"
   }
 ]

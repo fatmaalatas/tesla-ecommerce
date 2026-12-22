@@ -71,6 +71,7 @@ export default defineNuxtConfig({
     '/privacy': { prerender: true },
     '/returns': { prerender: true },
     '/terms': { prerender: true },
+    '/credits': { prerender: true },
     // CSR: kullanıcıya özel ya da tarihe bağlı ekranlar
     '/cart': { ssr: false },
     '/checkout/**': { ssr: false },

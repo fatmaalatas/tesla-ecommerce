@@ -4,7 +4,7 @@
     "name": "Şarj",
     "slug": "charging",
     "description": "Evde ve yolda şarj çözümleri.",
-    "image": "/images/categories/charging.svg",
+    "image": "/images/categories/charging.webp",
     "icon": "charger",
     "productCount": 10,
     "featured": true
@@ -14,7 +14,7 @@
     "name": "Model S Aksesuarları",
     "slug": "model-s-accessories",
     "description": "Model S için tam uyumlu iç ve dış aksesuarlar.",
-    "image": "/images/categories/model-s-accessories.svg",
+    "image": "/images/categories/model-s-accessories.webp",
     "icon": "mat",
     "productCount": 8,
     "featured": false
@@ -24,7 +24,7 @@
     "name": "Model 3 Aksesuarları",
     "slug": "model-3-accessories",
     "description": "Model 3 için koruma, saklama ve konfor ürünleri.",
-    "image": "/images/categories/model-3-accessories.svg",
+    "image": "/images/categories/model-3-accessories.webp",
     "icon": "sunshade",
     "productCount": 11,
     "featured": true
@@ -34,7 +34,7 @@
     "name": "Model X Aksesuarları",
     "slug": "model-x-accessories",
     "description": "Model X için aile ve yolculuk aksesuarları.",
-    "image": "/images/categories/model-x-accessories.svg",
+    "image": "/images/categories/model-x-accessories.webp",
     "icon": "organizer",
     "productCount": 8,
     "featured": false
@@ -44,7 +44,7 @@
     "name": "Model Y Aksesuarları",
     "slug": "model-y-accessories",
     "description": "Model Y için paspas, bagaj ve taşıma ürünleri.",
-    "image": "/images/categories/model-y-accessories.svg",
+    "image": "/images/categories/model-y-accessories.webp",
     "icon": "rack",
     "productCount": 11,
     "featured": true
@@ -54,7 +54,7 @@
     "name": "Cybertruck Aksesuarları",
     "slug": "cybertruck-accessories",
     "description": "Cybertruck için kasa ve arazi ekipmanları.",
-    "image": "/images/categories/cybertruck-accessories.svg",
+    "image": "/images/categories/cybertruck-accessories.webp",
     "icon": "tent",
     "productCount": 9,
     "featured": false
@@ -64,7 +64,7 @@
     "name": "Giyim",
     "slug": "apparel",
     "description": "Kadın, erkek ve çocuk giyim ürünleri.",
-    "image": "/images/categories/apparel.svg",
+    "image": "/images/categories/apparel.webp",
     "icon": "hoodie",
     "productCount": 13,
     "featured": true
@@ -74,7 +74,7 @@
     "name": "Yaşam Tarzı",
     "slug": "lifestyle",
     "description": "Ev, ofis ve seyahat için tasarım ürünleri.",
-    "image": "/images/categories/lifestyle.svg",
+    "image": "/images/categories/lifestyle.webp",
     "icon": "bottle",
     "productCount": 15,
     "featured": true
@@ -84,7 +84,7 @@
     "name": "Yedek Parça",
     "slug": "parts",
     "description": "Bakım ve değişim parçaları.",
-    "image": "/images/categories/parts.svg",
+    "image": "/images/categories/parts.webp",
     "icon": "wheel",
     "productCount": 11,
     "featured": false
@@ -94,7 +94,7 @@
     "name": "Enerji",
     "slug": "energy",
     "description": "Ev tipi enerji depolama ve güneş ürünleri.",
-    "image": "/images/categories/energy.svg",
+    "image": "/images/categories/energy.webp",
     "icon": "battery",
     "productCount": 8,
     "featured": true

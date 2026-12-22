@@ -15,7 +15,7 @@ const { data, status, error, refresh } = await useAsyncData('home', async () => 
 
 <template>
   <div>
-    <HeroBanner title="Model Y" text="Beş kişilik kabin, 565 km menzil" image="/images/hero-model-y.svg" mobile-image="/images/hero-model-y-mobile.svg" :primary="{ label: 'Kendin tasarla', href: '/design/model-y' }" :secondary="{ label: 'Test sürüşü', href: '/drive' }" />
+    <HeroBanner title="Model Y" text="Beş kişilik kabin, 565 km menzil" image="/images/hero-model-y.webp" mobile-image="/images/hero-model-y-mobile.webp" :primary="{ label: 'Kendin tasarla', href: '/design/model-y' }" :secondary="{ label: 'Test sürüşü', href: '/drive' }" />
     <section class="band" aria-label="Modeller"><CardCarousel :slides="vehicleSlides" /></section>
     <section class="promos" aria-label="Keşfet">
       <article v-for="card in promoCards" :key="card.title">

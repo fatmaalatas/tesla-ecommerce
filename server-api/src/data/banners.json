@@ -5,7 +5,7 @@
     "subtitle": "Aracınıza tam uyumlu aksesuarlar.",
     "ctaText": "Aksesuarları Gör",
     "ctaLink": "/category/model-y-accessories",
-    "imageUrl": "/images/campaigns/kis-hazirligi.svg",
+    "imageUrl": "/images/campaigns/kis-hazirligi.webp",
     "position": "hero",
     "order": 1,
     "isActive": true
@@ -16,7 +16,7 @@
     "subtitle": "Güne dolu bataryayla başlayın.",
     "ctaText": "Şarj Ürünleri",
     "ctaLink": "/category/charging",
-    "imageUrl": "/images/campaigns/evde-sarj.svg",
+    "imageUrl": "/images/campaigns/evde-sarj.webp",
     "position": "promo",
     "order": 1,
     "isActive": true
@@ -27,7 +27,7 @@
     "subtitle": "Sade çizgiler, rahat kalıplar.",
     "ctaText": "Giyimi Keşfet",
     "ctaLink": "/category/apparel",
-    "imageUrl": "/images/campaigns/gardirop.svg",
+    "imageUrl": "/images/campaigns/gardirop.webp",
     "position": "promo",
     "order": 2,
     "isActive": true

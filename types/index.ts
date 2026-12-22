@@ -309,3 +309,13 @@ export interface Toast {
   type: ToastType
   message: string
 }
+
+// 19. Fotoğraf kaynağı
+export interface ImageCredit {
+  files: string[]
+  title: string
+  author: string
+  url: string
+  license: string
+  licenseUrl: string
+}

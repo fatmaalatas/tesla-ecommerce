@@ -16,7 +16,7 @@ useSeoMeta({ title: 'Hakkımızda', description: 'Bu site, web programlama dersi
     </section>
     <section class="section">
       <h2 class="section-title">Görseller</h2>
-      <p>Bütün çizimler proje için kodla üretilmiş SVG dosyalarıdır. Tesla adı ve model adları sahiplerine aittir; resmî logo ve fotoğraflar kullanılmamıştır. Harita verisi OpenStreetMap katkıcılarına aittir.</p>
+      <p>Fotoğraflar Unsplash, Wikimedia Commons ve rawpixel üzerinde özgür lisansla paylaşılmıştır; Tesla'nın kendi sitesinden alınmamıştır. Fotoğrafçılar ve lisanslar <NuxtLink to="/credits">görsel kaynakları</NuxtLink> sayfasındadır. Tesla adı ve model adları sahiplerine aittir. Harita verisi OpenStreetMap katkıcılarına aittir.</p>
     </section>
   </article>
 </template>

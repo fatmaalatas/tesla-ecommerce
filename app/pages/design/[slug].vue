@@ -38,7 +38,7 @@ function shiftColor(step: number): void {
     <template v-else-if="vehicle">
       <div class="designer">
         <div class="view">
-          <div class="car"><BaseImage :src="vehicleImage(vehicle.slug, color)" :alt="`${COLOR_NAMES[color]} ${vehicle.name}`" fit="contain" eager /></div>
+          <div class="car"><BaseImage :src="vehicleImage(vehicle.slug, color)" :alt="`${COLOR_NAMES[color]} ${vehicle.name}`" eager /></div>
           <div class="pager">
             <button type="button" aria-label="Önceki renk" @click="shiftColor(-1)"><NavIcon name="chevron-left" :size="18" /></button>
             <span class="dots" aria-hidden="true"><i v-for="c in colors" :key="c" :class="{ on: c === color }" /></span>
@@ -71,7 +71,7 @@ function shiftColor(step: number): void {
 <style scoped>
 .designer { display: grid; grid-template-columns: minmax(0, 1fr) 400px; gap: 48px; padding: 0 48px 56px; }
 .view { position: sticky; top: var(--nav-height); align-self: start; height: calc(100svh - var(--nav-height) - 84px); min-height: 380px; display: flex; flex-direction: column; justify-content: center; gap: 40px; }
-.car { max-width: 980px; width: 100%; margin: 0 auto; }
+.car { width: 100%; flex: 0 1 auto; min-height: 0; aspect-ratio: 16 / 10; border-radius: var(--radius); overflow: hidden; }
 .pager { display: flex; justify-content: center; align-items: center; gap: 14px; } .pager button { width: 38px; height: 38px; display: grid; place-items: center; border: 0; border-radius: var(--radius-sm); background: var(--color-surface); }
 .dots { display: flex; gap: 8px; } .dots i { width: 9px; height: 9px; border-radius: 50%; background: #b8b9bc; } .dots .on { background: var(--color-ink); }
 .options { padding-top: 32px; display: grid; gap: 32px; } .options h1, .lead { text-align: center; } .lead { margin-top: -24px; color: var(--color-text-secondary); }

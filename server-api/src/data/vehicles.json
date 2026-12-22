@@ -10,9 +10,9 @@
     "colors": [
       "white",
       "black",
-      "blue",
       "red",
-      "graphite"
+      "graphite",
+      "silver"
     ],
     "specs": [
       {
@@ -37,8 +37,8 @@
       }
     ],
     "slug": "model-y",
-    "image": "/images/vehicles/model-y.svg",
-    "sceneImage": "/images/scenes/model-y.svg"
+    "image": "/images/vehicles/model-y-white.webp",
+    "sceneImage": "/images/scenes/model-y.webp"
   },
   {
     "id": "model-3",
@@ -78,8 +78,8 @@
       }
     ],
     "slug": "model-3",
-    "image": "/images/vehicles/model-3.svg",
-    "sceneImage": "/images/scenes/model-3.svg"
+    "image": "/images/vehicles/model-3-white.webp",
+    "sceneImage": "/images/scenes/model-3.webp"
   },
   {
     "id": "model-s",
@@ -93,7 +93,8 @@
       "white",
       "black",
       "red",
-      "silver"
+      "blue",
+      "graphite"
     ],
     "specs": [
       {
@@ -118,8 +119,8 @@
       }
     ],
     "slug": "model-s",
-    "image": "/images/vehicles/model-s.svg",
-    "sceneImage": "/images/scenes/model-s.svg"
+    "image": "/images/vehicles/model-s-white.webp",
+    "sceneImage": "/images/scenes/model-s.webp"
   },
   {
     "id": "model-x",
@@ -133,7 +134,8 @@
       "white",
       "black",
       "blue",
-      "silver"
+      "silver",
+      "red"
     ],
     "specs": [
       {
@@ -158,8 +160,8 @@
       }
     ],
     "slug": "model-x",
-    "image": "/images/vehicles/model-x.svg",
-    "sceneImage": "/images/scenes/model-x.svg"
+    "image": "/images/vehicles/model-x-white.webp",
+    "sceneImage": "/images/scenes/model-x.webp"
   },
   {
     "id": "cybertruck",
@@ -196,8 +198,8 @@
       }
     ],
     "slug": "cybertruck",
-    "image": "/images/vehicles/cybertruck.svg",
-    "sceneImage": "/images/scenes/cybertruck.svg"
+    "image": "/images/vehicles/cybertruck-silver.webp",
+    "sceneImage": "/images/scenes/cybertruck.webp"
   },
   {
     "id": "roadster",
@@ -210,7 +212,7 @@
     "colors": [
       "red",
       "white",
-      "black"
+      "graphite"
     ],
     "specs": [
       {
@@ -231,8 +233,8 @@
       }
     ],
     "slug": "roadster",
-    "image": "/images/vehicles/roadster.svg",
-    "sceneImage": "/images/scenes/roadster.svg"
+    "image": "/images/vehicles/roadster-red.webp",
+    "sceneImage": "/images/scenes/roadster.webp"
   },
   {
     "id": "powerwall",
@@ -264,8 +266,8 @@
       }
     ],
     "slug": "powerwall",
-    "image": "/images/vehicles/powerwall.svg",
-    "sceneImage": "/images/scenes/powerwall.svg"
+    "image": "/images/vehicles/powerwall.webp",
+    "sceneImage": "/images/scenes/powerwall.webp"
   },
   {
     "id": "megapack",
@@ -297,7 +299,7 @@
       }
     ],
     "slug": "megapack",
-    "image": "/images/vehicles/megapack.svg",
-    "sceneImage": "/images/scenes/megapack.svg"
+    "image": "/images/vehicles/megapack.webp",
+    "sceneImage": "/images/scenes/megapack.webp"
   }
 ]

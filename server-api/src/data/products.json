@@ -7,10 +7,9 @@
     "price": 21900,
     "currency": "TRY",
     "images": [
-      "/images/products/charger-white.svg",
-      "/images/products/charger-black.svg",
-      "/images/products/charger-white-dark.svg",
-      "/images/products/charger-white-detail.svg"
+      "/images/products/duvar-tipi-sarj-unitesi-1.webp",
+      "/images/products/duvar-tipi-sarj-unitesi-2.webp",
+      "/images/products/duvar-tipi-sarj-unitesi-3.webp"
     ],
     "categoryId": "charging",
     "collectionId": "tesla-energy",
@@ -65,9 +64,8 @@
     "price": 11900,
     "currency": "TRY",
     "images": [
-      "/images/products/cable-black.svg",
-      "/images/products/cable-black-dark.svg",
-      "/images/products/cable-black-detail.svg"
+      "/images/products/mobil-sarj-kiti-1.webp",
+      "/images/products/mobil-sarj-kiti-2.webp"
     ],
     "categoryId": "charging",
     "collectionId": "tesla-energy",
@@ -107,10 +105,8 @@
     "originalPrice": 9590,
     "currency": "TRY",
     "images": [
-      "/images/products/cable-graphite.svg",
-      "/images/products/cable-red.svg",
-      "/images/products/cable-graphite-dark.svg",
-      "/images/products/cable-graphite-detail.svg"
+      "/images/products/tip-2-sarj-kablosu-1.webp",
+      "/images/products/tip-2-sarj-kablosu-2.webp"
     ],
     "categoryId": "charging",
     "collectionId": "tesla-energy",
@@ -131,13 +127,6 @@
       }
     ],
     "options": [
-      {
-        "name": "Renk",
-        "values": [
-          "Grafit",
-          "Kırmızı"
-        ]
-      },
       {
         "name": "Uzunluk",
         "values": [
@@ -166,9 +155,8 @@
     "price": 7900,
     "currency": "TRY",
     "images": [
-      "/images/products/adapter-black.svg",
-      "/images/products/adapter-black-dark.svg",
-      "/images/products/adapter-black-detail.svg"
+      "/images/products/ccs-hizli-sarj-adaptoru-1.webp",
+      "/images/products/ccs-hizli-sarj-adaptoru-2.webp"
     ],
     "categoryId": "charging",
     "collectionId": "tesla-energy",
@@ -207,9 +195,8 @@
     "price": 1690,
     "currency": "TRY",
     "images": [
-      "/images/products/adapter-white.svg",
-      "/images/products/adapter-white-dark.svg",
-      "/images/products/adapter-white-detail.svg"
+      "/images/products/schuko-priz-basligi-1.webp",
+      "/images/products/schuko-priz-basligi-2.webp"
     ],
     "categoryId": "charging",
     "collectionId": "tesla-energy",
@@ -249,9 +236,7 @@
     "originalPrice": 2160,
     "currency": "TRY",
     "images": [
-      "/images/products/adapter-red.svg",
-      "/images/products/adapter-red-dark.svg",
-      "/images/products/adapter-red-detail.svg"
+      "/images/products/cee-kirmizi-16a-baslik-1.webp"
     ],
     "categoryId": "charging",
     "collectionId": "tesla-energy",
@@ -291,9 +276,7 @@
     "price": 1890,
     "currency": "TRY",
     "images": [
-      "/images/products/adapter-blue.svg",
-      "/images/products/adapter-blue-dark.svg",
-      "/images/products/adapter-blue-detail.svg"
+      "/images/products/cee-mavi-32a-baslik-1.webp"
     ],
     "categoryId": "charging",
     "collectionId": "tesla-energy",
@@ -332,10 +315,8 @@
     "price": 1450,
     "currency": "TRY",
     "images": [
-      "/images/products/organizer-black.svg",
-      "/images/products/organizer-white.svg",
-      "/images/products/organizer-black-dark.svg",
-      "/images/products/organizer-black-detail.svg"
+      "/images/products/duvar-tipi-sarj-unitesi-2.webp",
+      "/images/products/sarj-kablosu-duzenleyici-1.webp"
     ],
     "categoryId": "charging",
     "collectionId": "tesla-energy",
@@ -353,15 +334,6 @@
       {
         "name": "Ürün kodu",
         "value": "TK-1049"
-      }
-    ],
-    "options": [
-      {
-        "name": "Renk",
-        "values": [
-          "Siyah",
-          "Beyaz"
-        ]
       }
     ],
     "rating": 2,
@@ -383,9 +355,8 @@
     "price": 14900,
     "currency": "TRY",
     "images": [
-      "/images/products/pedestal-graphite.svg",
-      "/images/products/pedestal-graphite-dark.svg",
-      "/images/products/pedestal-graphite-detail.svg"
+      "/images/products/sarj-kablosu-duzenleyici-1.webp",
+      "/images/products/duvar-tipi-sarj-unitesi-1.webp"
     ],
     "categoryId": "charging",
     "collectionId": "tesla-energy",
@@ -433,9 +404,8 @@
     "price": 1290,
     "currency": "TRY",
     "images": [
-      "/images/products/bag-black.svg",
-      "/images/products/bag-black-dark.svg",
-      "/images/products/bag-black-detail.svg"
+      "/images/products/mobil-kit-tasima-cantasi-1.webp",
+      "/images/products/mobil-kit-tasima-cantasi-2.webp"
     ],
     "categoryId": "charging",
     "collectionId": "tesla-energy",
@@ -474,9 +444,8 @@
     "price": 7900,
     "currency": "TRY",
     "images": [
-      "/images/products/mat-black.svg",
-      "/images/products/mat-black-dark.svg",
-      "/images/products/mat-black-detail.svg"
+      "/images/products/model-s-her-mevsim-paspas-seti-1.webp",
+      "/images/products/model-s-her-mevsim-paspas-seti-2.webp"
     ],
     "categoryId": "model-s-accessories",
     "collectionId": "model-s",
@@ -515,9 +484,8 @@
     "price": 5400,
     "currency": "TRY",
     "images": [
-      "/images/products/liner-black.svg",
-      "/images/products/liner-black-dark.svg",
-      "/images/products/liner-black-detail.svg"
+      "/images/products/model-s-bagaj-havuzu-1.webp",
+      "/images/products/model-s-bagaj-havuzu-2.webp"
     ],
     "categoryId": "model-s-accessories",
     "collectionId": "model-s",
@@ -556,9 +524,8 @@
     "price": 4600,
     "currency": "TRY",
     "images": [
-      "/images/products/sunshade-graphite.svg",
-      "/images/products/sunshade-graphite-dark.svg",
-      "/images/products/sunshade-graphite-detail.svg"
+      "/images/products/model-s-cam-tavan-gunesligi-1.webp",
+      "/images/products/model-s-cam-tavan-gunesligi-2.webp"
     ],
     "categoryId": "model-s-accessories",
     "collectionId": "model-s",
@@ -597,10 +564,9 @@
     "price": 13900,
     "currency": "TRY",
     "images": [
-      "/images/products/cover-graphite.svg",
-      "/images/products/cover-blue.svg",
-      "/images/products/cover-graphite-dark.svg",
-      "/images/products/cover-graphite-detail.svg"
+      "/images/products/model-s-arac-ortusu-1.webp",
+      "/images/products/model-s-arac-ortusu-2.webp",
+      "/images/products/model-s-arac-ortusu-3.webp"
     ],
     "categoryId": "model-s-accessories",
     "collectionId": "model-s",
@@ -648,9 +614,8 @@
     "price": 2350,
     "currency": "TRY",
     "images": [
-      "/images/products/flap-black.svg",
-      "/images/products/flap-black-dark.svg",
-      "/images/products/flap-black-detail.svg"
+      "/images/products/model-s-camurluk-seti-1.webp",
+      "/images/products/model-s-camurluk-seti-2.webp"
     ],
     "categoryId": "model-s-accessories",
     "collectionId": "model-s",
@@ -689,9 +654,8 @@
     "price": 3200,
     "currency": "TRY",
     "images": [
-      "/images/products/organizer-black.svg",
-      "/images/products/organizer-black-dark.svg",
-      "/images/products/organizer-black-detail.svg"
+      "/images/products/model-s-on-bagaj-duzenleyici-1.webp",
+      "/images/products/model-s-on-bagaj-duzenleyici-2.webp"
     ],
     "categoryId": "model-s-accessories",
     "collectionId": "model-s",
@@ -730,9 +694,8 @@
     "price": 2900,
     "currency": "TRY",
     "images": [
-      "/images/products/sill-silver.svg",
-      "/images/products/sill-silver-dark.svg",
-      "/images/products/sill-silver-detail.svg"
+      "/images/products/model-s-kapi-esigi-korumasi-1.webp",
+      "/images/products/model-s-her-mevsim-paspas-seti-2.webp"
     ],
     "categoryId": "model-s-accessories",
     "collectionId": "model-s",
@@ -771,9 +734,8 @@
     "price": 139000,
     "currency": "TRY",
     "images": [
-      "/images/products/wheel-graphite.svg",
-      "/images/products/wheel-graphite-dark.svg",
-      "/images/products/wheel-graphite-detail.svg"
+      "/images/products/model-s-21-kis-jant-seti-1.webp",
+      "/images/products/model-s-camurluk-seti-2.webp"
     ],
     "categoryId": "model-s-accessories",
     "collectionId": "model-s",
@@ -812,9 +774,8 @@
     "price": 6900,
     "currency": "TRY",
     "images": [
-      "/images/products/mat-black.svg",
-      "/images/products/mat-black-dark.svg",
-      "/images/products/mat-black-detail.svg"
+      "/images/products/model-3-her-mevsim-paspas-seti-1.webp",
+      "/images/products/model-3-her-mevsim-paspas-seti-2.webp"
     ],
     "categoryId": "model-3-accessories",
     "collectionId": "model-3",
@@ -853,9 +814,8 @@
     "price": 4700,
     "currency": "TRY",
     "images": [
-      "/images/products/liner-black.svg",
-      "/images/products/liner-black-dark.svg",
-      "/images/products/liner-black-detail.svg"
+      "/images/products/model-s-on-bagaj-duzenleyici-2.webp",
+      "/images/products/model-s-bagaj-havuzu-2.webp"
     ],
     "categoryId": "model-3-accessories",
     "collectionId": "model-3",
@@ -895,9 +855,8 @@
     "originalPrice": 4420,
     "currency": "TRY",
     "images": [
-      "/images/products/sunshade-graphite.svg",
-      "/images/products/sunshade-graphite-dark.svg",
-      "/images/products/sunshade-graphite-detail.svg"
+      "/images/products/model-3-cam-tavan-gunesligi-1.webp",
+      "/images/products/model-3-cam-tavan-gunesligi-2.webp"
     ],
     "categoryId": "model-3-accessories",
     "collectionId": "model-3",
@@ -937,9 +896,8 @@
     "price": 1950,
     "currency": "TRY",
     "images": [
-      "/images/products/flap-black.svg",
-      "/images/products/flap-black-dark.svg",
-      "/images/products/flap-black-detail.svg"
+      "/images/products/model-3-camurluk-seti-1.webp",
+      "/images/products/model-3-camurluk-seti-2.webp"
     ],
     "categoryId": "model-3-accessories",
     "collectionId": "model-3",
@@ -979,9 +937,8 @@
     "originalPrice": 4770,
     "currency": "TRY",
     "images": [
-      "/images/products/phonepad-black.svg",
-      "/images/products/phonepad-black-dark.svg",
-      "/images/products/phonepad-black-detail.svg"
+      "/images/products/model-3-telefon-sarj-yuzeyi-1.webp",
+      "/images/products/model-3-telefon-sarj-yuzeyi-2.webp"
     ],
     "categoryId": "model-3-accessories",
     "collectionId": "model-3",
@@ -1021,10 +978,8 @@
     "price": 1250,
     "currency": "TRY",
     "images": [
-      "/images/products/organizer-black.svg",
-      "/images/products/organizer-white.svg",
-      "/images/products/organizer-black-dark.svg",
-      "/images/products/organizer-black-detail.svg"
+      "/images/products/model-3-konsol-duzenleyici-1.webp",
+      "/images/products/model-3-her-mevsim-paspas-seti-2.webp"
     ],
     "categoryId": "model-3-accessories",
     "collectionId": "model-3",
@@ -1042,15 +997,6 @@
       {
         "name": "Ürün kodu",
         "value": "TK-1161"
-      }
-    ],
-    "options": [
-      {
-        "name": "Renk",
-        "values": [
-          "Siyah",
-          "Beyaz"
-        ]
       }
     ],
     "rating": 5,
@@ -1072,9 +1018,8 @@
     "price": 17900,
     "currency": "TRY",
     "images": [
-      "/images/products/rack-black.svg",
-      "/images/products/rack-black-dark.svg",
-      "/images/products/rack-black-detail.svg"
+      "/images/products/model-3-tavan-tasiyici-1.webp",
+      "/images/products/model-3-tavan-tasiyici-2.webp"
     ],
     "categoryId": "model-3-accessories",
     "collectionId": "model-3",
@@ -1113,9 +1058,8 @@
     "price": 26500,
     "currency": "TRY",
     "images": [
-      "/images/products/spoiler-black.svg",
-      "/images/products/spoiler-black-dark.svg",
-      "/images/products/spoiler-black-detail.svg"
+      "/images/products/model-3-karbon-spoiler-1.webp",
+      "/images/products/model-3-karbon-spoiler-2.webp"
     ],
     "categoryId": "model-3-accessories",
     "collectionId": "model-3",
@@ -1155,9 +1099,8 @@
     "originalPrice": 13950,
     "currency": "TRY",
     "images": [
-      "/images/products/cover-graphite.svg",
-      "/images/products/cover-graphite-dark.svg",
-      "/images/products/cover-graphite-detail.svg"
+      "/images/products/model-3-arac-ortusu-1.webp",
+      "/images/products/model-s-arac-ortusu-1.webp"
     ],
     "categoryId": "model-3-accessories",
     "collectionId": "model-3",
@@ -1197,9 +1140,8 @@
     "price": 89000,
     "currency": "TRY",
     "images": [
-      "/images/products/wheel-silver.svg",
-      "/images/products/wheel-silver-dark.svg",
-      "/images/products/wheel-silver-detail.svg"
+      "/images/products/model-3-19-kis-jant-seti-1.webp",
+      "/images/products/model-3-19-kis-jant-seti-2.webp"
     ],
     "categoryId": "model-3-accessories",
     "collectionId": "model-3",
@@ -1238,9 +1180,8 @@
     "price": 1690,
     "currency": "TRY",
     "images": [
-      "/images/products/screen-black.svg",
-      "/images/products/screen-black-dark.svg",
-      "/images/products/screen-black-detail.svg"
+      "/images/products/model-3-ekran-koruyucu-1.webp",
+      "/images/products/model-3-ekran-koruyucu-2.webp"
     ],
     "categoryId": "model-3-accessories",
     "collectionId": "model-3",
@@ -1279,9 +1220,8 @@
     "price": 9400,
     "currency": "TRY",
     "images": [
-      "/images/products/mat-black.svg",
-      "/images/products/mat-black-dark.svg",
-      "/images/products/mat-black-detail.svg"
+      "/images/products/model-s-her-mevsim-paspas-seti-1.webp",
+      "/images/products/model-x-her-mevsim-paspas-seti-1.webp"
     ],
     "categoryId": "model-x-accessories",
     "collectionId": "model-x",
@@ -1330,9 +1270,8 @@
     "price": 5900,
     "currency": "TRY",
     "images": [
-      "/images/products/petliner-graphite.svg",
-      "/images/products/petliner-graphite-dark.svg",
-      "/images/products/petliner-graphite-detail.svg"
+      "/images/products/model-x-evcil-hayvan-ortusu-1.webp",
+      "/images/products/model-x-evcil-hayvan-ortusu-2.webp"
     ],
     "categoryId": "model-x-accessories",
     "collectionId": "model-x",
@@ -1371,9 +1310,8 @@
     "price": 5600,
     "currency": "TRY",
     "images": [
-      "/images/products/liner-black.svg",
-      "/images/products/liner-black-dark.svg",
-      "/images/products/liner-black-detail.svg"
+      "/images/products/model-s-bagaj-havuzu-2.webp",
+      "/images/products/model-x-bagaj-havuzu-1.webp"
     ],
     "categoryId": "model-x-accessories",
     "collectionId": "model-x",
@@ -1412,9 +1350,8 @@
     "price": 4900,
     "currency": "TRY",
     "images": [
-      "/images/products/sunshade-graphite.svg",
-      "/images/products/sunshade-graphite-dark.svg",
-      "/images/products/sunshade-graphite-detail.svg"
+      "/images/products/model-s-cam-tavan-gunesligi-2.webp",
+      "/images/products/model-s-cam-tavan-gunesligi-1.webp"
     ],
     "categoryId": "model-x-accessories",
     "collectionId": "model-x",
@@ -1453,9 +1390,8 @@
     "price": 38900,
     "currency": "TRY",
     "images": [
-      "/images/products/hitch-graphite.svg",
-      "/images/products/hitch-graphite-dark.svg",
-      "/images/products/hitch-graphite-detail.svg"
+      "/images/products/model-x-ceki-demiri-paketi-1.webp",
+      "/images/products/model-x-ceki-demiri-paketi-2.webp"
     ],
     "categoryId": "model-x-accessories",
     "collectionId": "model-x",
@@ -1494,9 +1430,8 @@
     "price": 24900,
     "currency": "TRY",
     "images": [
-      "/images/products/rack-black.svg",
-      "/images/products/rack-black-dark.svg",
-      "/images/products/rack-black-detail.svg"
+      "/images/products/model-x-bisiklet-tasiyici-1.webp",
+      "/images/products/model-x-bisiklet-tasiyici-2.webp"
     ],
     "categoryId": "model-x-accessories",
     "collectionId": "model-x",
@@ -1536,9 +1471,8 @@
     "originalPrice": 2240,
     "currency": "TRY",
     "images": [
-      "/images/products/organizer-black.svg",
-      "/images/products/organizer-black-dark.svg",
-      "/images/products/organizer-black-detail.svg"
+      "/images/products/model-x-koltuk-arkasi-koruma-1.webp",
+      "/images/products/model-x-koltuk-arkasi-koruma-2.webp"
     ],
     "categoryId": "model-x-accessories",
     "collectionId": "model-x",
@@ -1578,9 +1512,8 @@
     "price": 1790,
     "currency": "TRY",
     "images": [
-      "/images/products/petliner-black.svg",
-      "/images/products/petliner-black-dark.svg",
-      "/images/products/petliner-black-detail.svg"
+      "/images/products/model-x-koltuk-arkasi-koruma-2.webp",
+      "/images/products/model-x-koltuk-arkasi-koruma-1.webp"
     ],
     "categoryId": "model-x-accessories",
     "collectionId": "model-x",
@@ -1619,9 +1552,8 @@
     "price": 7200,
     "currency": "TRY",
     "images": [
-      "/images/products/mat-black.svg",
-      "/images/products/mat-black-dark.svg",
-      "/images/products/mat-black-detail.svg"
+      "/images/products/model-3-her-mevsim-paspas-seti-1.webp",
+      "/images/products/model-y-her-mevsim-paspas-seti-1.webp"
     ],
     "categoryId": "model-y-accessories",
     "collectionId": "model-y",
@@ -1660,9 +1592,8 @@
     "price": 4950,
     "currency": "TRY",
     "images": [
-      "/images/products/liner-black.svg",
-      "/images/products/liner-black-dark.svg",
-      "/images/products/liner-black-detail.svg"
+      "/images/products/model-x-bagaj-havuzu-1.webp",
+      "/images/products/model-s-bagaj-havuzu-1.webp"
     ],
     "categoryId": "model-y-accessories",
     "collectionId": "model-y",
@@ -1702,9 +1633,8 @@
     "originalPrice": 4780,
     "currency": "TRY",
     "images": [
-      "/images/products/sunshade-graphite.svg",
-      "/images/products/sunshade-graphite-dark.svg",
-      "/images/products/sunshade-graphite-detail.svg"
+      "/images/products/model-y-cam-tavan-gunesligi-1.webp",
+      "/images/products/model-y-her-mevsim-paspas-seti-1.webp"
     ],
     "categoryId": "model-y-accessories",
     "collectionId": "model-y",
@@ -1744,9 +1674,8 @@
     "price": 18900,
     "currency": "TRY",
     "images": [
-      "/images/products/rack-black.svg",
-      "/images/products/rack-black-dark.svg",
-      "/images/products/rack-black-detail.svg"
+      "/images/products/model-3-tavan-tasiyici-2.webp",
+      "/images/products/model-3-tavan-tasiyici-1.webp"
     ],
     "categoryId": "model-y-accessories",
     "collectionId": "model-y",
@@ -1785,9 +1714,8 @@
     "price": 6400,
     "currency": "TRY",
     "images": [
-      "/images/products/cover-black.svg",
-      "/images/products/cover-black-dark.svg",
-      "/images/products/cover-black-detail.svg"
+      "/images/products/model-s-bagaj-havuzu-2.webp",
+      "/images/products/model-s-bagaj-havuzu-1.webp"
     ],
     "categoryId": "model-y-accessories",
     "collectionId": "model-y",
@@ -1827,9 +1755,8 @@
     "originalPrice": 5630,
     "currency": "TRY",
     "images": [
-      "/images/products/petliner-graphite.svg",
-      "/images/products/petliner-graphite-dark.svg",
-      "/images/products/petliner-graphite-detail.svg"
+      "/images/products/model-x-evcil-hayvan-ortusu-2.webp",
+      "/images/products/model-x-evcil-hayvan-ortusu-1.webp"
     ],
     "categoryId": "model-y-accessories",
     "collectionId": "model-y",
@@ -1869,9 +1796,8 @@
     "price": 2050,
     "currency": "TRY",
     "images": [
-      "/images/products/flap-black.svg",
-      "/images/products/flap-black-dark.svg",
-      "/images/products/flap-black-detail.svg"
+      "/images/products/model-y-camurluk-seti-1.webp",
+      "/images/products/model-y-camurluk-seti-2.webp"
     ],
     "categoryId": "model-y-accessories",
     "collectionId": "model-y",
@@ -1910,9 +1836,8 @@
     "price": 34900,
     "currency": "TRY",
     "images": [
-      "/images/products/hitch-graphite.svg",
-      "/images/products/hitch-graphite-dark.svg",
-      "/images/products/hitch-graphite-detail.svg"
+      "/images/products/model-x-ceki-demiri-paketi-2.webp",
+      "/images/products/model-x-ceki-demiri-paketi-1.webp"
     ],
     "categoryId": "model-y-accessories",
     "collectionId": "model-y",
@@ -1951,9 +1876,8 @@
     "price": 1650,
     "currency": "TRY",
     "images": [
-      "/images/products/organizer-black.svg",
-      "/images/products/organizer-black-dark.svg",
-      "/images/products/organizer-black-detail.svg"
+      "/images/products/model-y-yan-bolme-kutusu-1.webp",
+      "/images/products/model-s-on-bagaj-duzenleyici-2.webp"
     ],
     "categoryId": "model-y-accessories",
     "collectionId": "model-y",
@@ -1993,10 +1917,9 @@
     "originalPrice": 110500,
     "currency": "TRY",
     "images": [
-      "/images/products/wheel-graphite.svg",
-      "/images/products/wheel-silver.svg",
-      "/images/products/wheel-graphite-dark.svg",
-      "/images/products/wheel-graphite-detail.svg"
+      "/images/products/model-y-camurluk-seti-1.webp",
+      "/images/products/model-s-21-kis-jant-seti-1.webp",
+      "/images/products/model-3-19-kis-jant-seti-1.webp"
     ],
     "categoryId": "model-y-accessories",
     "collectionId": "model-y",
@@ -2020,8 +1943,8 @@
       {
         "name": "Renk",
         "values": [
-          "Grafit",
-          "Gümüş"
+          "Siyah",
+          "Grafit"
         ]
       }
     ],
@@ -2045,9 +1968,8 @@
     "price": 8900,
     "currency": "TRY",
     "images": [
-      "/images/products/bed-graphite.svg",
-      "/images/products/bed-graphite-dark.svg",
-      "/images/products/bed-graphite-detail.svg"
+      "/images/products/model-y-sisme-yatak-1.webp",
+      "/images/products/model-y-sisme-yatak-2.webp"
     ],
     "categoryId": "model-y-accessories",
     "collectionId": "model-y",
@@ -2086,9 +2008,8 @@
     "price": 62000,
     "currency": "TRY",
     "images": [
-      "/images/products/tent-sand.svg",
-      "/images/products/tent-sand-dark.svg",
-      "/images/products/tent-sand-detail.svg"
+      "/images/products/cybertruck-kasa-cadiri-1.webp",
+      "/images/products/cybertruck-kasa-cadiri-2.webp"
     ],
     "categoryId": "cybertruck-accessories",
     "collectionId": "cybertruck",
@@ -2128,9 +2049,8 @@
     "originalPrice": 28850,
     "currency": "TRY",
     "images": [
-      "/images/products/rack-black.svg",
-      "/images/products/rack-black-dark.svg",
-      "/images/products/rack-black-detail.svg"
+      "/images/products/cybertruck-tavan-barlari-1.webp",
+      "/images/products/cybertruck-tavan-barlari-2.webp"
     ],
     "categoryId": "cybertruck-accessories",
     "collectionId": "cybertruck",
@@ -2170,9 +2090,8 @@
     "price": 11900,
     "currency": "TRY",
     "images": [
-      "/images/products/organizer-graphite.svg",
-      "/images/products/organizer-graphite-dark.svg",
-      "/images/products/organizer-graphite-detail.svg"
+      "/images/products/cybertruck-kasa-bolucu-1.webp",
+      "/images/products/cybertruck-kasa-bolucu-2.webp"
     ],
     "categoryId": "cybertruck-accessories",
     "collectionId": "cybertruck",
@@ -2211,9 +2130,8 @@
     "price": 8900,
     "currency": "TRY",
     "images": [
-      "/images/products/mat-black.svg",
-      "/images/products/mat-black-dark.svg",
-      "/images/products/mat-black-detail.svg"
+      "/images/products/model-3-her-mevsim-paspas-seti-1.webp",
+      "/images/products/cybertruck-paspas-seti-1.webp"
     ],
     "categoryId": "cybertruck-accessories",
     "collectionId": "cybertruck",
@@ -2252,9 +2170,8 @@
     "price": 49900,
     "currency": "TRY",
     "images": [
-      "/images/products/wheel-black.svg",
-      "/images/products/wheel-black-dark.svg",
-      "/images/products/wheel-black-detail.svg"
+      "/images/products/cybertruck-yedek-lastik-kiti-1.webp",
+      "/images/products/cybertruck-yedek-lastik-kiti-2.webp"
     ],
     "categoryId": "cybertruck-accessories",
     "collectionId": "cybertruck",
@@ -2294,9 +2211,8 @@
     "originalPrice": 37200,
     "currency": "TRY",
     "images": [
-      "/images/products/lightbar-white.svg",
-      "/images/products/lightbar-white-dark.svg",
-      "/images/products/lightbar-white-detail.svg"
+      "/images/products/cybertruck-isik-bari-1.webp",
+      "/images/products/cybertruck-isik-bari-2.webp"
     ],
     "categoryId": "cybertruck-accessories",
     "collectionId": "cybertruck",
@@ -2336,9 +2252,8 @@
     "price": 9800,
     "currency": "TRY",
     "images": [
-      "/images/products/liner-black.svg",
-      "/images/products/liner-black-dark.svg",
-      "/images/products/liner-black-detail.svg"
+      "/images/products/cybertruck-kasa-bolucu-2.webp",
+      "/images/products/cybertruck-kasa-bolucu-1.webp"
     ],
     "categoryId": "cybertruck-accessories",
     "collectionId": "cybertruck",
@@ -2378,9 +2293,8 @@
     "originalPrice": 84490,
     "currency": "TRY",
     "images": [
-      "/images/products/cooler-silver.svg",
-      "/images/products/cooler-silver-dark.svg",
-      "/images/products/cooler-silver-detail.svg"
+      "/images/products/cybertruck-kamp-mutfagi-1.webp",
+      "/images/products/cybertruck-kamp-mutfagi-2.webp"
     ],
     "categoryId": "cybertruck-accessories",
     "collectionId": "cybertruck",
@@ -2421,9 +2335,7 @@
     "originalPrice": 11290,
     "currency": "TRY",
     "images": [
-      "/images/products/toycar-silver.svg",
-      "/images/products/toycar-silver-dark.svg",
-      "/images/products/toycar-silver-detail.svg"
+      "/images/products/cybertruck-model-arac-1-18-1.webp"
     ],
     "categoryId": "cybertruck-accessories",
     "collectionId": "cybertruck",
@@ -2463,11 +2375,9 @@
     "price": 3450,
     "currency": "TRY",
     "images": [
-      "/images/products/hoodie-black.svg",
-      "/images/products/hoodie-graphite.svg",
-      "/images/products/hoodie-white.svg",
-      "/images/products/hoodie-black-dark.svg",
-      "/images/products/hoodie-black-detail.svg"
+      "/images/products/klasik-kapusonlu-1.webp",
+      "/images/products/klasik-kapusonlu-2.webp",
+      "/images/products/klasik-kapusonlu-3.webp"
     ],
     "categoryId": "apparel",
     "collectionId": "tesla-apparel",
@@ -2492,7 +2402,6 @@
         "name": "Renk",
         "values": [
           "Siyah",
-          "Grafit",
           "Beyaz"
         ]
       },
@@ -2521,21 +2430,19 @@
   },
   {
     "id": "p059",
-    "title": "Fermuarlı Sweatshirt",
-    "slug": "fermuarli-sweatshirt",
-    "description": "Çift yönlü fermuarlı, içi şardonlu sweatshirt.",
+    "title": "Kanguru Cepli Sweatshirt",
+    "slug": "kanguru-cepli-sweatshirt",
+    "description": "Kordonlu kapüşonlu, içi şardonlu sweatshirt.",
     "price": 3790,
     "currency": "TRY",
     "images": [
-      "/images/products/hoodie-graphite.svg",
-      "/images/products/hoodie-blue.svg",
-      "/images/products/hoodie-graphite-dark.svg",
-      "/images/products/hoodie-graphite-detail.svg"
+      "/images/products/kanguru-cepli-sweatshirt-1.webp",
+      "/images/products/kanguru-cepli-sweatshirt-2.webp"
     ],
     "categoryId": "apparel",
     "collectionId": "tesla-apparel",
-    "inStock": false,
-    "stockCount": 0,
+    "inStock": true,
+    "stockCount": 61,
     "specs": [
       {
         "name": "Malzeme",
@@ -2554,8 +2461,8 @@
       {
         "name": "Renk",
         "values": [
-          "Grafit",
-          "Mavi"
+          "Kahverengi",
+          "Kum"
         ]
       },
       {
@@ -2570,8 +2477,8 @@
         ]
       }
     ],
-    "rating": 3,
-    "reviewCount": 2,
+    "rating": 5,
+    "reviewCount": 1,
     "tags": [
       "apparel",
       "tesla-apparel",
@@ -2579,7 +2486,7 @@
     ],
     "isNew": false,
     "isFeatured": false,
-    "createdAt": "2026-02-22T09:00:00.000Z"
+    "createdAt": "2025-10-27T09:00:00.000Z"
   },
   {
     "id": "p060",
@@ -2589,11 +2496,9 @@
     "price": 1190,
     "currency": "TRY",
     "images": [
-      "/images/products/tshirt-black.svg",
-      "/images/products/tshirt-white.svg",
-      "/images/products/tshirt-red.svg",
-      "/images/products/tshirt-black-dark.svg",
-      "/images/products/tshirt-black-detail.svg"
+      "/images/products/minimal-tisort-1.webp",
+      "/images/products/minimal-tisort-2.webp",
+      "/images/products/minimal-tisort-3.webp"
     ],
     "categoryId": "apparel",
     "collectionId": "tesla-apparel",
@@ -2617,9 +2522,8 @@
       {
         "name": "Renk",
         "values": [
-          "Siyah",
           "Beyaz",
-          "Kırmızı"
+          "Siyah"
         ]
       },
       {
@@ -2653,10 +2557,8 @@
     "price": 1190,
     "currency": "TRY",
     "images": [
-      "/images/products/tshirt-white.svg",
-      "/images/products/tshirt-sand.svg",
-      "/images/products/tshirt-white-dark.svg",
-      "/images/products/tshirt-white-detail.svg"
+      "/images/products/kadin-relax-tisort-1.webp",
+      "/images/products/kadin-relax-tisort-2.webp"
     ],
     "categoryId": "apparel",
     "collectionId": "tesla-apparel",
@@ -2681,7 +2583,7 @@
         "name": "Renk",
         "values": [
           "Beyaz",
-          "Kum"
+          "Grafit"
         ]
       },
       {
@@ -2709,20 +2611,20 @@
   },
   {
     "id": "p062",
-    "title": "Dağ Baskılı Tişört",
-    "slug": "dag-baskili-tisort",
-    "description": "Dağ silueti çizimli, yıkanmış görünümlü tişört.",
+    "title": "Yıkanmış Pamuk Tişört",
+    "slug": "yikanmis-pamuk-tisort",
+    "description": "Yıkanmış görünümlü, baskısız pamuklu tişört.",
     "price": 1290,
+    "originalPrice": 1480,
     "currency": "TRY",
     "images": [
-      "/images/products/tshirt-graphite.svg",
-      "/images/products/tshirt-graphite-dark.svg",
-      "/images/products/tshirt-graphite-detail.svg"
+      "/images/products/yikanmis-pamuk-tisort-1.webp",
+      "/images/products/minimal-tisort-3.webp"
     ],
     "categoryId": "apparel",
     "collectionId": "cybertruck",
     "inStock": true,
-    "stockCount": 129,
+    "stockCount": 11,
     "specs": [
       {
         "name": "Malzeme",
@@ -2750,16 +2652,17 @@
         ]
       }
     ],
-    "rating": 3,
-    "reviewCount": 3,
+    "rating": 5,
+    "reviewCount": 1,
     "tags": [
       "apparel",
       "cybertruck",
-      "tshirt"
+      "tshirt",
+      "indirim"
     ],
-    "isNew": true,
-    "isFeatured": false,
-    "createdAt": "2026-09-28T09:00:00.000Z"
+    "isNew": false,
+    "isFeatured": true,
+    "createdAt": "2025-02-07T09:00:00.000Z"
   },
   {
     "id": "p063",
@@ -2769,10 +2672,7 @@
     "price": 1890,
     "currency": "TRY",
     "images": [
-      "/images/products/longsleeve-black.svg",
-      "/images/products/longsleeve-blue.svg",
-      "/images/products/longsleeve-black-dark.svg",
-      "/images/products/longsleeve-black-detail.svg"
+      "/images/products/uzun-kollu-teknik-ust-1.webp"
     ],
     "categoryId": "apparel",
     "collectionId": "tesla-apparel",
@@ -2793,13 +2693,6 @@
       }
     ],
     "options": [
-      {
-        "name": "Renk",
-        "values": [
-          "Siyah",
-          "Mavi"
-        ]
-      },
       {
         "name": "Beden",
         "values": [
@@ -2825,16 +2718,14 @@
   },
   {
     "id": "p064",
-    "title": "Kapitone Ceket",
-    "slug": "kapitone-ceket",
+    "title": "Gündelik Ceket",
+    "slug": "gundelik-ceket",
     "description": "Hafif dolgulu, rüzgâr kesen gündelik ceket.",
     "price": 7900,
     "currency": "TRY",
     "images": [
-      "/images/products/jacket-black.svg",
-      "/images/products/jacket-sand.svg",
-      "/images/products/jacket-black-dark.svg",
-      "/images/products/jacket-black-detail.svg"
+      "/images/products/gundelik-ceket-1.webp",
+      "/images/products/gundelik-ceket-2.webp"
     ],
     "categoryId": "apparel",
     "collectionId": "tesla-apparel",
@@ -2858,8 +2749,8 @@
       {
         "name": "Renk",
         "values": [
-          "Siyah",
-          "Kum"
+          "Mavi",
+          "Turuncu"
         ]
       },
       {
@@ -2883,20 +2774,18 @@
     ],
     "isNew": false,
     "isFeatured": false,
-    "createdAt": "2025-06-16T09:00:00.000Z"
+    "createdAt": "2026-04-30T09:00:00.000Z"
   },
   {
     "id": "p065",
     "title": "Pist Ceketi",
     "slug": "pist-ceketi",
-    "description": "Roadster esintili, dik yakalı yarış ceketi.",
+    "description": "Roadster esintili, çapraz fermuarlı siyah ceket.",
     "price": 8900,
     "currency": "TRY",
     "images": [
-      "/images/products/jacket-red.svg",
-      "/images/products/jacket-black.svg",
-      "/images/products/jacket-red-dark.svg",
-      "/images/products/jacket-red-detail.svg"
+      "/images/products/pist-ceketi-1.webp",
+      "/images/products/pist-ceketi-2.webp"
     ],
     "categoryId": "apparel",
     "collectionId": "roadster",
@@ -2917,13 +2806,6 @@
       }
     ],
     "options": [
-      {
-        "name": "Renk",
-        "values": [
-          "Kırmızı",
-          "Siyah"
-        ]
-      },
       {
         "name": "Beden",
         "values": [
@@ -2955,10 +2837,8 @@
     "price": 1990,
     "currency": "TRY",
     "images": [
-      "/images/products/hoodie-red.svg",
-      "/images/products/hoodie-blue.svg",
-      "/images/products/hoodie-red-dark.svg",
-      "/images/products/hoodie-red-detail.svg"
+      "/images/products/cocuk-kapusonlu-1.webp",
+      "/images/products/cocuk-kapusonlu-2.webp"
     ],
     "categoryId": "apparel",
     "collectionId": "tesla-apparel",
@@ -2983,7 +2863,7 @@
         "name": "Renk",
         "values": [
           "Kırmızı",
-          "Mavi"
+          "Yeşil"
         ]
       },
       {
@@ -3009,20 +2889,19 @@
   },
   {
     "id": "p067",
-    "title": "Çocuk Roket Tişörtü",
-    "slug": "cocuk-roket-tisortu",
-    "description": "Karanlıkta parlayan baskılı çocuk tişörtü.",
+    "title": "Çocuk Pamuklu Tişört",
+    "slug": "cocuk-pamuklu-tisort",
+    "description": "Yumuşak dokulu, düz renk çocuk tişörtü.",
     "price": 790,
     "currency": "TRY",
     "images": [
-      "/images/products/tshirt-blue.svg",
-      "/images/products/tshirt-blue-dark.svg",
-      "/images/products/tshirt-blue-detail.svg"
+      "/images/products/cocuk-pamuklu-tisort-1.webp",
+      "/images/products/cocuk-pamuklu-tisort-2.webp"
     ],
     "categoryId": "apparel",
     "collectionId": "roadster",
-    "inStock": false,
-    "stockCount": 0,
+    "inStock": true,
+    "stockCount": 29,
     "specs": [
       {
         "name": "Malzeme",
@@ -3048,8 +2927,8 @@
         ]
       }
     ],
-    "rating": 5,
-    "reviewCount": 5,
+    "rating": 3,
+    "reviewCount": 2,
     "tags": [
       "apparel",
       "roadster",
@@ -3057,7 +2936,7 @@
     ],
     "isNew": false,
     "isFeatured": false,
-    "createdAt": "2025-08-28T09:00:00.000Z"
+    "createdAt": "2025-04-20T09:00:00.000Z"
   },
   {
     "id": "p068",
@@ -3067,11 +2946,9 @@
     "price": 890,
     "currency": "TRY",
     "images": [
-      "/images/products/beanie-black.svg",
-      "/images/products/beanie-graphite.svg",
-      "/images/products/beanie-red.svg",
-      "/images/products/beanie-black-dark.svg",
-      "/images/products/beanie-black-detail.svg"
+      "/images/products/orme-bere-1.webp",
+      "/images/products/orme-bere-2.webp",
+      "/images/products/orme-bere-3.webp"
     ],
     "categoryId": "apparel",
     "collectionId": "tesla-apparel",
@@ -3096,8 +2973,8 @@
         "name": "Renk",
         "values": [
           "Siyah",
-          "Grafit",
-          "Kırmızı"
+          "Mavi",
+          "Yeşil"
         ]
       }
     ],
@@ -3121,10 +2998,10 @@
     "originalPrice": 1140,
     "currency": "TRY",
     "images": [
-      "/images/products/cap-black.svg",
-      "/images/products/cap-white.svg",
-      "/images/products/cap-black-dark.svg",
-      "/images/products/cap-black-detail.svg"
+      "/images/products/kavisli-sapka-1.webp",
+      "/images/products/kavisli-sapka-2.webp",
+      "/images/products/kavisli-sapka-3.webp",
+      "/images/products/kavisli-sapka-4.webp"
     ],
     "categoryId": "apparel",
     "collectionId": "tesla-apparel",
@@ -3148,8 +3025,9 @@
       {
         "name": "Renk",
         "values": [
+          "Beyaz",
           "Siyah",
-          "Beyaz"
+          "Mavi"
         ]
       }
     ],
@@ -3173,10 +3051,9 @@
     "price": 590,
     "currency": "TRY",
     "images": [
-      "/images/products/socks-black.svg",
-      "/images/products/socks-white.svg",
-      "/images/products/socks-black-dark.svg",
-      "/images/products/socks-black-detail.svg"
+      "/images/products/gunluk-corap-3-lu-1.webp",
+      "/images/products/gunluk-corap-3-lu-2.webp",
+      "/images/products/gunluk-corap-3-lu-3.webp"
     ],
     "categoryId": "apparel",
     "collectionId": "tesla-apparel",
@@ -3201,6 +3078,7 @@
         "name": "Renk",
         "values": [
           "Siyah",
+          "Grafit",
           "Beyaz"
         ]
       },
@@ -3232,10 +3110,9 @@
     "originalPrice": 1940,
     "currency": "TRY",
     "images": [
-      "/images/products/bottle-silver.svg",
-      "/images/products/bottle-black.svg",
-      "/images/products/bottle-silver-dark.svg",
-      "/images/products/bottle-silver-detail.svg"
+      "/images/products/celik-termos-750-ml-1.webp",
+      "/images/products/celik-termos-750-ml-2.webp",
+      "/images/products/celik-termos-750-ml-3.webp"
     ],
     "categoryId": "lifestyle",
     "collectionId": "cybertruck",
@@ -3284,11 +3161,8 @@
     "price": 1190,
     "currency": "TRY",
     "images": [
-      "/images/products/mug-black.svg",
-      "/images/products/mug-white.svg",
-      "/images/products/mug-red.svg",
-      "/images/products/mug-black-dark.svg",
-      "/images/products/mug-black-detail.svg"
+      "/images/products/seyahat-kupasi-1.webp",
+      "/images/products/seyahat-kupasi-2.webp"
     ],
     "categoryId": "lifestyle",
     "collectionId": "tesla-apparel",
@@ -3313,8 +3187,7 @@
         "name": "Renk",
         "values": [
           "Siyah",
-          "Beyaz",
-          "Kırmızı"
+          "Kum"
         ]
       }
     ],
@@ -3337,9 +3210,9 @@
     "price": 690,
     "currency": "TRY",
     "images": [
-      "/images/products/mug-graphite.svg",
-      "/images/products/mug-graphite-dark.svg",
-      "/images/products/mug-graphite-detail.svg"
+      "/images/products/seramik-kahve-kupasi-1.webp",
+      "/images/products/seramik-kahve-kupasi-2.webp",
+      "/images/products/seramik-kahve-kupasi-3.webp"
     ],
     "categoryId": "lifestyle",
     "collectionId": "model-s",
@@ -3357,6 +3230,15 @@
       {
         "name": "Ürün kodu",
         "value": "TK-1504"
+      }
+    ],
+    "options": [
+      {
+        "name": "Renk",
+        "values": [
+          "Siyah",
+          "Beyaz"
+        ]
       }
     ],
     "rating": 4,
@@ -3379,10 +3261,8 @@
     "originalPrice": 2170,
     "currency": "TRY",
     "images": [
-      "/images/products/desktopcharger-white.svg",
-      "/images/products/desktopcharger-red.svg",
-      "/images/products/desktopcharger-white-dark.svg",
-      "/images/products/desktopcharger-white-detail.svg"
+      "/images/products/masaustu-sarj-istasyonu-1.webp",
+      "/images/products/masaustu-sarj-istasyonu-2.webp"
     ],
     "categoryId": "lifestyle",
     "collectionId": "tesla-energy",
@@ -3400,15 +3280,6 @@
       {
         "name": "Ürün kodu",
         "value": "TK-1511"
-      }
-    ],
-    "options": [
-      {
-        "name": "Renk",
-        "values": [
-          "Beyaz",
-          "Kırmızı"
-        ]
       }
     ],
     "rating": 5,
@@ -3431,10 +3302,8 @@
     "price": 2790,
     "currency": "TRY",
     "images": [
-      "/images/products/powerbank-white.svg",
-      "/images/products/powerbank-black.svg",
-      "/images/products/powerbank-white-dark.svg",
-      "/images/products/powerbank-white-detail.svg"
+      "/images/products/kablosuz-powerbank-10-000-mah-1.webp",
+      "/images/products/kablosuz-powerbank-10-000-mah-2.webp"
     ],
     "categoryId": "lifestyle",
     "collectionId": "tesla-energy",
@@ -3459,7 +3328,7 @@
         "name": "Renk",
         "values": [
           "Beyaz",
-          "Siyah"
+          "Gümüş"
         ]
       }
     ],
@@ -3483,9 +3352,8 @@
     "originalPrice": 10300,
     "currency": "TRY",
     "images": [
-      "/images/products/toycar-red.svg",
-      "/images/products/toycar-red-dark.svg",
-      "/images/products/toycar-red-detail.svg"
+      "/images/products/roadster-model-arac-1-18-1.webp",
+      "/images/products/roadster-model-arac-1-18-2.webp"
     ],
     "categoryId": "lifestyle",
     "collectionId": "roadster",
@@ -3525,10 +3393,7 @@
     "price": 24900,
     "currency": "TRY",
     "images": [
-      "/images/products/toycar-blue.svg",
-      "/images/products/toycar-white.svg",
-      "/images/products/toycar-blue-dark.svg",
-      "/images/products/toycar-blue-detail.svg"
+      "/images/products/model-s-cocuk-arabasi-1.webp"
     ],
     "categoryId": "lifestyle",
     "collectionId": "model-s",
@@ -3546,15 +3411,6 @@
       {
         "name": "Ürün kodu",
         "value": "TK-1532"
-      }
-    ],
-    "options": [
-      {
-        "name": "Renk",
-        "values": [
-          "Mavi",
-          "Beyaz"
-        ]
       }
     ],
     "rating": 2,
@@ -3576,10 +3432,7 @@
     "price": 1990,
     "currency": "TRY",
     "images": [
-      "/images/products/toycar-white.svg",
-      "/images/products/toycar-graphite.svg",
-      "/images/products/toycar-white-dark.svg",
-      "/images/products/toycar-white-detail.svg"
+      "/images/products/model-3-model-arac-1-43-1.webp"
     ],
     "categoryId": "lifestyle",
     "collectionId": "model-3",
@@ -3597,15 +3450,6 @@
       {
         "name": "Ürün kodu",
         "value": "TK-1539"
-      }
-    ],
-    "options": [
-      {
-        "name": "Renk",
-        "values": [
-          "Beyaz",
-          "Grafit"
-        ]
       }
     ],
     "rating": 5,
@@ -3627,10 +3471,8 @@
     "price": 5900,
     "currency": "TRY",
     "images": [
-      "/images/products/bag-black.svg",
-      "/images/products/bag-sand.svg",
-      "/images/products/bag-black-dark.svg",
-      "/images/products/bag-black-detail.svg"
+      "/images/products/hafta-sonu-cantasi-1.webp",
+      "/images/products/hafta-sonu-cantasi-2.webp"
     ],
     "categoryId": "lifestyle",
     "collectionId": "model-x",
@@ -3648,15 +3490,6 @@
       {
         "name": "Ürün kodu",
         "value": "TK-1546"
-      }
-    ],
-    "options": [
-      {
-        "name": "Renk",
-        "values": [
-          "Siyah",
-          "Kum"
-        ]
       }
     ],
     "rating": 5,
@@ -3678,10 +3511,9 @@
     "price": 4900,
     "currency": "TRY",
     "images": [
-      "/images/products/backpack-black.svg",
-      "/images/products/backpack-graphite.svg",
-      "/images/products/backpack-black-dark.svg",
-      "/images/products/backpack-black-detail.svg"
+      "/images/products/sirt-cantasi-22-l-1.webp",
+      "/images/products/sirt-cantasi-22-l-2.webp",
+      "/images/products/sirt-cantasi-22-l-3.webp"
     ],
     "categoryId": "lifestyle",
     "collectionId": "model-y",
@@ -3729,9 +3561,9 @@
     "price": 4250,
     "currency": "TRY",
     "images": [
-      "/images/products/decanter-glass.svg",
-      "/images/products/decanter-glass-dark.svg",
-      "/images/products/decanter-glass-detail.svg"
+      "/images/products/cam-karaf-1.webp",
+      "/images/products/cam-karaf-2.webp",
+      "/images/products/cam-karaf-3.webp"
     ],
     "categoryId": "lifestyle",
     "collectionId": "tesla-energy",
@@ -3770,10 +3602,8 @@
     "price": 890,
     "currency": "TRY",
     "images": [
-      "/images/products/band-black.svg",
-      "/images/products/band-red.svg",
-      "/images/products/band-black-dark.svg",
-      "/images/products/band-black-detail.svg"
+      "/images/products/anahtar-kart-bilekligi-1.webp",
+      "/images/products/anahtar-kart-bilekligi-2.webp"
     ],
     "categoryId": "lifestyle",
     "collectionId": "model-3",
@@ -3791,15 +3621,6 @@
       {
         "name": "Ürün kodu",
         "value": "TK-1567"
-      }
-    ],
-    "options": [
-      {
-        "name": "Renk",
-        "values": [
-          "Siyah",
-          "Kırmızı"
-        ]
       }
     ],
     "rating": 5,
@@ -3821,9 +3642,8 @@
     "price": 1590,
     "currency": "TRY",
     "images": [
-      "/images/products/umbrella-black.svg",
-      "/images/products/umbrella-black-dark.svg",
-      "/images/products/umbrella-black-detail.svg"
+      "/images/products/tasarim-semsiye-1.webp",
+      "/images/products/tasarim-semsiye-2.webp"
     ],
     "categoryId": "lifestyle",
     "collectionId": "model-s",
@@ -3862,10 +3682,8 @@
     "price": 650,
     "currency": "TRY",
     "images": [
-      "/images/products/keychain-red.svg",
-      "/images/products/keychain-silver.svg",
-      "/images/products/keychain-red-dark.svg",
-      "/images/products/keychain-red-detail.svg"
+      "/images/products/roadster-anahtarlik-1.webp",
+      "/images/products/roadster-anahtarlik-2.webp"
     ],
     "categoryId": "lifestyle",
     "collectionId": "roadster",
@@ -3889,8 +3707,8 @@
       {
         "name": "Renk",
         "values": [
-          "Kırmızı",
-          "Gümüş"
+          "Gümüş",
+          "Kırmızı"
         ]
       }
     ],
@@ -3909,13 +3727,12 @@
     "id": "p085",
     "title": "Roadster Poster",
     "slug": "roadster-poster",
-    "description": "Mat kâğıda baskı, 50 x 70 cm teknik çizim poster.",
+    "description": "Mat kâğıda baskı, 50 x 70 cm poster.",
     "price": 750,
     "currency": "TRY",
     "images": [
-      "/images/products/poster-red.svg",
-      "/images/products/poster-red-dark.svg",
-      "/images/products/poster-red-detail.svg"
+      "/images/products/roadster-poster-1.webp",
+      "/images/products/roadster-poster-2.webp"
     ],
     "categoryId": "lifestyle",
     "collectionId": "roadster",
@@ -3955,9 +3772,8 @@
     "originalPrice": 1980,
     "currency": "TRY",
     "images": [
-      "/images/products/filter-white.svg",
-      "/images/products/filter-white-dark.svg",
-      "/images/products/filter-white-detail.svg"
+      "/images/products/kabin-hava-filtresi-1.webp",
+      "/images/products/kabin-hava-filtresi-2.webp"
     ],
     "categoryId": "parts",
     "collectionId": "model-3",
@@ -3997,9 +3813,8 @@
     "price": 3900,
     "currency": "TRY",
     "images": [
-      "/images/products/filter-white.svg",
-      "/images/products/filter-white-dark.svg",
-      "/images/products/filter-white-detail.svg"
+      "/images/products/hepa-filtre-1.webp",
+      "/images/products/kabin-hava-filtresi-1.webp"
     ],
     "categoryId": "parts",
     "collectionId": "model-y",
@@ -4038,9 +3853,8 @@
     "price": 1690,
     "currency": "TRY",
     "images": [
-      "/images/products/wiper-black.svg",
-      "/images/products/wiper-black-dark.svg",
-      "/images/products/wiper-black-detail.svg"
+      "/images/products/silecek-takimi-1.webp",
+      "/images/products/silecek-takimi-2.webp"
     ],
     "categoryId": "parts",
     "collectionId": "model-y",
@@ -4079,9 +3893,8 @@
     "price": 790,
     "currency": "TRY",
     "images": [
-      "/images/products/wiper-black.svg",
-      "/images/products/wiper-black-dark.svg",
-      "/images/products/wiper-black-detail.svg"
+      "/images/products/arka-silecek-1.webp",
+      "/images/products/arka-silecek-2.webp"
     ],
     "categoryId": "parts",
     "collectionId": "model-x",
@@ -4120,9 +3933,8 @@
     "price": 5200,
     "currency": "TRY",
     "images": [
-      "/images/products/wheel-black.svg",
-      "/images/products/wheel-black-dark.svg",
-      "/images/products/wheel-black-detail.svg"
+      "/images/products/aero-jant-kapagi-4-lu-1.webp",
+      "/images/products/model-3-19-kis-jant-seti-1.webp"
     ],
     "categoryId": "parts",
     "collectionId": "model-3",
@@ -4161,10 +3973,8 @@
     "price": 990,
     "currency": "TRY",
     "images": [
-      "/images/products/lugnut-silver.svg",
-      "/images/products/lugnut-black.svg",
-      "/images/products/lugnut-silver-dark.svg",
-      "/images/products/lugnut-silver-detail.svg"
+      "/images/products/bijon-kapagi-seti-1.webp",
+      "/images/products/bijon-kapagi-seti-2.webp"
     ],
     "categoryId": "parts",
     "collectionId": "model-s",
@@ -4182,15 +3992,6 @@
       {
         "name": "Ürün kodu",
         "value": "TK-1630"
-      }
-    ],
-    "options": [
-      {
-        "name": "Renk",
-        "values": [
-          "Gümüş",
-          "Siyah"
-        ]
       }
     ],
     "rating": 4,
@@ -4212,11 +4013,8 @@
     "price": 1290,
     "currency": "TRY",
     "images": [
-      "/images/products/paint-red.svg",
-      "/images/products/paint-white.svg",
-      "/images/products/paint-blue.svg",
-      "/images/products/paint-red-dark.svg",
-      "/images/products/paint-red-detail.svg"
+      "/images/products/boya-rotus-kalemi-1.webp",
+      "/images/products/boya-rotus-kalemi-2.webp"
     ],
     "categoryId": "parts",
     "collectionId": "model-3",
@@ -4234,16 +4032,6 @@
       {
         "name": "Ürün kodu",
         "value": "TK-1637"
-      }
-    ],
-    "options": [
-      {
-        "name": "Renk",
-        "values": [
-          "Kırmızı",
-          "Beyaz",
-          "Mavi"
-        ]
       }
     ],
     "rating": 4,
@@ -4265,9 +4053,8 @@
     "price": 3450,
     "currency": "TRY",
     "images": [
-      "/images/products/toolkit-black.svg",
-      "/images/products/toolkit-black-dark.svg",
-      "/images/products/toolkit-black-detail.svg"
+      "/images/products/lastik-tamir-kiti-1.webp",
+      "/images/products/lastik-tamir-kiti-2.webp"
     ],
     "categoryId": "parts",
     "collectionId": "model-y",
@@ -4307,9 +4094,8 @@
     "originalPrice": 8970,
     "currency": "TRY",
     "images": [
-      "/images/products/battery12-black.svg",
-      "/images/products/battery12-black-dark.svg",
-      "/images/products/battery12-black-detail.svg"
+      "/images/products/12v-aku-1.webp",
+      "/images/products/12v-aku-2.webp"
     ],
     "categoryId": "parts",
     "collectionId": "model-s",
@@ -4349,9 +4135,8 @@
     "price": 1650,
     "currency": "TRY",
     "images": [
-      "/images/products/keycard-black.svg",
-      "/images/products/keycard-black-dark.svg",
-      "/images/products/keycard-black-detail.svg"
+      "/images/products/anahtar-kart-2-li-1.webp",
+      "/images/products/anahtar-kart-2-li-2.webp"
     ],
     "categoryId": "parts",
     "collectionId": "model-3",
@@ -4390,10 +4175,8 @@
     "price": 6900,
     "currency": "TRY",
     "images": [
-      "/images/products/keyfob-black.svg",
-      "/images/products/keyfob-white.svg",
-      "/images/products/keyfob-black-dark.svg",
-      "/images/products/keyfob-black-detail.svg"
+      "/images/products/uzaktan-kumanda-anahtar-1.webp",
+      "/images/products/uzaktan-kumanda-anahtar-2.webp"
     ],
     "categoryId": "parts",
     "collectionId": "model-x",
@@ -4411,15 +4194,6 @@
       {
         "name": "Ürün kodu",
         "value": "TK-1665"
-      }
-    ],
-    "options": [
-      {
-        "name": "Renk",
-        "values": [
-          "Siyah",
-          "Beyaz"
-        ]
       }
     ],
     "rating": 4,
@@ -4441,9 +4215,9 @@
     "price": 389000,
     "currency": "TRY",
     "images": [
-      "/images/products/battery-white.svg",
-      "/images/products/battery-white-dark.svg",
-      "/images/products/battery-white-detail.svg"
+      "/images/products/ev-bataryasi-13-5-kwh-1.webp",
+      "/images/products/ev-bataryasi-13-5-kwh-2.webp",
+      "/images/products/ev-bataryasi-13-5-kwh-3.webp"
     ],
     "categoryId": "energy",
     "collectionId": "tesla-energy",
@@ -4491,9 +4265,8 @@
     "price": 249000,
     "currency": "TRY",
     "images": [
-      "/images/products/battery-graphite.svg",
-      "/images/products/battery-graphite-dark.svg",
-      "/images/products/battery-graphite-detail.svg"
+      "/images/products/ev-bataryasi-13-5-kwh-2.webp",
+      "/images/products/batarya-genisletme-modulu-1.webp"
     ],
     "categoryId": "energy",
     "collectionId": "tesla-energy",
@@ -4532,9 +4305,8 @@
     "price": 58900,
     "currency": "TRY",
     "images": [
-      "/images/products/gateway-white.svg",
-      "/images/products/gateway-white-dark.svg",
-      "/images/products/gateway-white-detail.svg"
+      "/images/products/enerji-yonetim-paneli-1.webp",
+      "/images/products/enerji-yonetim-paneli-2.webp"
     ],
     "categoryId": "energy",
     "collectionId": "tesla-energy",
@@ -4573,9 +4345,8 @@
     "price": 9800,
     "currency": "TRY",
     "images": [
-      "/images/products/solar-black.svg",
-      "/images/products/solar-black-dark.svg",
-      "/images/products/solar-black-detail.svg"
+      "/images/products/gunes-paneli-420-w-1.webp",
+      "/images/products/gunes-paneli-420-w-2.webp"
     ],
     "categoryId": "energy",
     "collectionId": "tesla-energy",
@@ -4614,9 +4385,8 @@
     "price": 4200,
     "currency": "TRY",
     "images": [
-      "/images/products/solar-graphite.svg",
-      "/images/products/solar-graphite-dark.svg",
-      "/images/products/solar-graphite-detail.svg"
+      "/images/products/gunes-cati-karosu-1.webp",
+      "/images/products/gunes-cati-karosu-2.webp"
     ],
     "categoryId": "energy",
     "collectionId": "tesla-energy",
@@ -4655,9 +4425,8 @@
     "price": 84500,
     "currency": "TRY",
     "images": [
-      "/images/products/gateway-graphite.svg",
-      "/images/products/gateway-graphite-dark.svg",
-      "/images/products/gateway-graphite-detail.svg"
+      "/images/products/enerji-yonetim-paneli-2.webp",
+      "/images/products/hibrit-inverter-10-kw-1.webp"
     ],
     "categoryId": "energy",
     "collectionId": "tesla-energy",
@@ -4706,9 +4475,8 @@
     "originalPrice": 19520,
     "currency": "TRY",
     "images": [
-      "/images/products/solar-blue.svg",
-      "/images/products/solar-blue-dark.svg",
-      "/images/products/solar-blue-detail.svg"
+      "/images/products/tasinabilir-gunes-paneli-1.webp",
+      "/images/products/tasinabilir-gunes-paneli-2.webp"
     ],
     "categoryId": "energy",
     "collectionId": "tesla-energy",
@@ -4748,9 +4516,8 @@
     "price": 42900,
     "currency": "TRY",
     "images": [
-      "/images/products/powerbank-graphite.svg",
-      "/images/products/powerbank-graphite-dark.svg",
-      "/images/products/powerbank-graphite-detail.svg"
+      "/images/products/tasinabilir-guc-istasyonu-1.webp",
+      "/images/products/tasinabilir-guc-istasyonu-2.webp"
     ],
     "categoryId": "energy",
     "collectionId": "tesla-energy",

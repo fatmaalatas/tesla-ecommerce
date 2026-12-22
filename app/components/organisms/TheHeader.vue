@@ -46,7 +46,7 @@ watch(() => route.fullPath, () => {
     <div v-if="activeGroup" class="mega">
       <ul v-if="activeGroup.cards" class="cards">
         <li v-for="card in activeGroup.cards" :key="card.label">
-          <div class="art"><BaseImage :src="card.image" alt="" fit="contain" /></div>
+          <div class="art"><BaseImage :src="card.image" alt="" /></div>
           <strong>{{ card.label }}</strong>
           <div class="card-links"><NuxtLink v-for="link in card.links" :key="link.href" :to="link.href" :aria-label="`${card.label}: ${link.label}`">{{ link.label }}</NuxtLink></div>
         </li>
@@ -71,7 +71,7 @@ watch(() => route.fullPath, () => {
 .tools .burger { display: none; padding: 0 12px; font-weight: 500; font-size: 15px; }
 .mega { position: absolute; inset: 100% 0 auto; min-height: 260px; display: flex; justify-content: center; gap: 48px; padding: 28px clamp(16px, 3.6vw, 48px) 48px; background: #fff; box-shadow: 0 24px 32px rgb(0 0 0 / 0.08); }
 .cards { flex: 0 1 960px; display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 28px; text-align: center; }
-.art { height: 110px; } .cards strong { font-weight: 600; font-size: 17px; }
+.art { aspect-ratio: 16 / 10; border-radius: var(--radius); overflow: hidden; margin-bottom: 10px; } .cards strong { font-weight: 600; font-size: 17px; }
 .card-links { display: flex; justify-content: center; gap: 16px; font-size: 14px; }
 .card-links a { color: var(--color-muted); text-underline-offset: 4px; } .card-links a:hover { color: var(--color-ink); }
 .extra { flex: 0 0 220px; border-left: 1px solid var(--color-divider); padding-left: 40px; }

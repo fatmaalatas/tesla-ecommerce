@@ -1,14 +1,16 @@
+import { vehicleImage } from '~/utils/vehicles'
+
 export interface NavLink { label: string, href: string }
 export interface NavCard { label: string, image: string, links: NavLink[] }
 export interface NavGroup { id: string, name: string, links: NavLink[], cards?: NavCard[] }
 export interface CarouselSlide { title: string, image: string, primaryCta: NavLink, secondaryCta?: NavLink, tag?: string, subtitle?: string }
 
 const model = (label: string, slug: string): NavCard => ({
-  label, image: `/images/vehicles/${slug}.svg`,
+  label, image: vehicleImage(slug, slug === 'cybertruck' ? 'silver' : slug === 'roadster' ? 'red' : 'white'),
   links: [{ label: 'İncele', href: `/models/${slug}` }, { label: 'Kendin tasarla', href: `/design/${slug}` }]
 })
 const category = (label: string, slug: string): NavCard => ({
-  label, image: `/images/categories/${slug}.svg`, links: [{ label: 'Ürünleri gör', href: `/category/${slug}` }]
+  label, image: `/images/categories/${slug}.webp`, links: [{ label: 'Ürünleri gör', href: `/category/${slug}` }]
 })
 
 /** `links` mobil menüde tamamı, masaüstünde kartlarda yer almayanlar olarak gösterilir. */
@@ -25,8 +27,8 @@ export const navGroups: NavGroup[] = [
   {
     id: 'enerji', name: 'Enerji',
     cards: [
-      { label: 'Powerwall', image: '/images/vehicles/powerwall.svg', links: [{ label: 'İncele', href: '/models/powerwall' }] },
-      { label: 'Megapack', image: '/images/vehicles/megapack.svg', links: [{ label: 'İncele', href: '/models/megapack' }] }
+      { label: 'Powerwall', image: '/images/vehicles/powerwall.webp', links: [{ label: 'İncele', href: '/models/powerwall' }] },
+      { label: 'Megapack', image: '/images/vehicles/megapack.webp', links: [{ label: 'İncele', href: '/models/megapack' }] }
     ],
     links: [
       { label: 'Powerwall', href: '/models/powerwall' }, { label: 'Megapack', href: '/models/megapack' },
@@ -58,26 +60,26 @@ export const navGroups: NavGroup[] = [
 export const footerLinks: NavLink[] = [
   { label: 'Gizlilik', href: '/privacy' }, { label: 'Kullanım koşulları', href: '/terms' }, { label: 'İade', href: '/returns' },
   { label: 'İletişim', href: '/contact' }, { label: 'SSS', href: '/faq' }, { label: 'Hakkımızda', href: '/about' },
-  { label: 'Konumlar', href: '/locations' }, { label: 'Kampanyalar', href: '/campaigns' }
+  { label: 'Konumlar', href: '/locations' }, { label: 'Kampanyalar', href: '/campaigns' }, { label: 'Görsel kaynakları', href: '/credits' }
 ]
 
-const vehicleSlide = (tag: string, title: string, slug: string, image = `/images/scenes/${slug}.svg`): CarouselSlide => ({
+const vehicleSlide = (tag: string, title: string, slug: string, image = `/images/scenes/${slug}.webp`): CarouselSlide => ({
   tag, title, image, primaryCta: { label: 'Kendin tasarla', href: `/design/${slug}` }, secondaryCta: { label: 'İncele', href: `/models/${slug}` }
 })
 export const vehicleSlides: CarouselSlide[] = [
-  vehicleSlide('Orta boy SUV', 'Model Y', 'model-y', '/images/carousel-model-y.svg'),
-  vehicleSlide('Sedan', 'Model 3', 'model-3', '/images/carousel-model-3.svg'),
-  vehicleSlide('Spor otomobil', 'Roadster', 'roadster', '/images/carousel-roadster.svg'),
+  vehicleSlide('Orta boy SUV', 'Model Y', 'model-y', '/images/carousel-model-y.webp'),
+  vehicleSlide('Sedan', 'Model 3', 'model-3', '/images/carousel-model-3.webp'),
+  vehicleSlide('Spor otomobil', 'Roadster', 'roadster', '/images/carousel-roadster.webp'),
   vehicleSlide('Yedi koltuklu SUV', 'Model X', 'model-x'),
   vehicleSlide('Pikap', 'Cybertruck', 'cybertruck')
 ]
 
 export const energySlides: CarouselSlide[] = [
-  { title: 'Powerwall', subtitle: 'Şebeke susar, eviniz çalışır', image: '/images/carousel-powerwall.svg', primaryCta: { label: 'İncele', href: '/models/powerwall' } },
-  { title: 'Megapack', subtitle: 'Santral ölçeğinde depolama', image: '/images/carousel-megapack.svg', primaryCta: { label: 'İncele', href: '/models/megapack' } }
+  { title: 'Powerwall', subtitle: 'Şebeke susar, eviniz çalışır', image: '/images/carousel-powerwall.webp', primaryCta: { label: 'İncele', href: '/models/powerwall' } },
+  { title: 'Megapack', subtitle: 'Santral ölçeğinde depolama', image: '/images/carousel-megapack.webp', primaryCta: { label: 'İncele', href: '/models/megapack' } }
 ]
 
 export const promoCards = [
-  { title: 'Karşılaştır', text: 'Menzil, hız ve fiyatı yan yana görün.', image: '/images/promo-envanter.svg', link: { label: 'Modelleri karşılaştır', href: '/compare' } },
-  { title: 'Tesla Mağaza', text: 'Aksesuar, giyim ve şarj ekipmanları.', image: '/images/promo-shop.svg', link: { label: 'Alışverişe başla', href: '/shop' } }
+  { title: 'Karşılaştır', text: 'Menzil, hız ve fiyatı yan yana görün.', image: '/images/promo-envanter.webp', link: { label: 'Modelleri karşılaştır', href: '/compare' } },
+  { title: 'Tesla Mağaza', text: 'Aksesuar, giyim ve şarj ekipmanları.', image: '/images/promo-shop.webp', link: { label: 'Alışverişe başla', href: '/shop' } }
 ]
