@@ -8,7 +8,7 @@ useSeoMeta({ title: 'Gizlilik politikası', description: 'Hangi bilgileri neden 
     <p class="page-lead">Hangi bilgileri neden tuttuğumuzu burada açıklıyoruz.</p>
     <section class="section">
       <h2 class="section-title">Topladığımız bilgiler</h2>
-      <p>Hesap oluşturduğunuzda ad ve e-posta; alışverişte adres, sepet ve sipariş bilgileri saklanır.</p>
+      <p>Hesap oluşturduğunuzda ad ve e-posta; alışverişte adres, sepet ve sipariş bilgileri saklanır. Test sürüşü randevusunda verdiğiniz ad, e-posta ve telefon hesabınıza kaydedilir; randevuyu iptal ettiğinizde silinir.</p>
     </section>
     <section class="section">
       <h2 class="section-title">Ödeme bilgileri</h2>

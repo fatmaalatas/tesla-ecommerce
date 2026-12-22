@@ -3,7 +3,8 @@ const { user, logout } = useAuth()
 const LINKS = [
   { to: '/account', label: 'Profilim', icon: 'user' }, { to: '/account/orders', label: 'Siparişlerim', icon: 'package' },
   { to: '/account/addresses', label: 'Adreslerim', icon: 'pin' }, { to: '/account/favorites', label: 'Favorilerim', icon: 'heart' },
-  { to: '/account/reviews', label: 'Yorumlarım', icon: 'star' }
+  { to: '/account/reviews', label: 'Yorumlarım', icon: 'star' },
+  { to: '/account/appointments', label: 'Randevularım', icon: 'calendar' }
 ] as const
 
 async function leave(): Promise<void> {

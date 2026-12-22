@@ -1,5 +1,3 @@
-import type { StoreLocation } from '~~/types'
-
 export interface DriveDateOption {
   iso: string
   dayShort: string
@@ -12,8 +10,6 @@ export interface TimeSlot {
   time: string
   available: boolean
 }
-
-export interface DriveBooking { code: string, model: string, location: StoreLocation, date: string, time: string, name: string, email: string }
 
 export const availableTimeSlots: TimeSlot[] = [
   { time: '10:00', available: true },

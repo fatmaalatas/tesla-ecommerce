@@ -1,12 +1,17 @@
 <script setup lang="ts">
-import type { StoreLocation, Vehicle } from '~~/types'
-import { availableTimeSlots, getUpcomingDriveDates, type DriveBooking } from '~/data/testDrive'
+import type { Appointment, StoreLocation, Vehicle } from '~~/types'
+import { availableTimeSlots, getUpcomingDriveDates } from '~/data/testDrive'
+import { formatDate } from '~/utils/format'
 import { email, phone, required } from '~/utils/validators'
 
 useSeoMeta({ title: 'Test sürüşü planla', description: 'Modelinizi, mağazanızı ve saatinizi seçerek test sürüşü randevusu oluşturun.', ogTitle: 'Test sürüşü planla | Tesla', ogDescription: 'Model, mağaza ve saat seçerek test sürüşü planlayın.' })
 
 const route = useRoute()
 const { fetchData } = useApi()
+const auth = useAuthStore()
+const account = useAccountStore()
+const ui = useUiStore()
+const toast = useToast()
 const { data, error, refresh } = await useAsyncData('drive', async () => {
   const [vehicles, stores] = await Promise.all([fetchData<Vehicle[]>('/vehicles', { kind: 'vehicle' }), fetchData<StoreLocation[]>('/locations', { type: 'store' })])
   return { vehicles: vehicles.filter(v => v.slug !== 'roadster'), stores }
@@ -25,16 +30,41 @@ const form = reactive({ name: '', email: '', phone: '' })
 const { errors, touch, validate } = useFormValidation(form, { name: [required('Ad soyad')], email: [required('E-posta'), email], phone: [required('Telefon'), phone] })
 const licensed = ref(false)
 const tried = ref(false)
-const booking = ref<DriveBooking | null>(null)
+const booking = ref<Appointment | null>(null)
+const pending = ref(false)
 
-function submit(): void {
+// Giriş yapan kullanıcının bilgileri boş alanlara yazılır.
+watch(() => auth.user, (user) => {
+  if (!user) return
+  form.name ||= user.displayName
+  form.email ||= user.email
+  form.phone ||= user.phoneNumber ?? ''
+}, { immediate: true })
+
+async function submit(): Promise<void> {
   tried.value = true
   const valid = validate()
   if (!time.value) document.getElementById('saat')?.scrollIntoView({ block: 'center' })
   else if (!valid || !licensed.value) document.getElementById('bilgiler')?.scrollIntoView({ block: 'center' })
-  if (!valid || !licensed.value || !time.value || !model.value || !store.value) return
-  booking.value = { code: `TS-${Date.now().toString(36).toUpperCase()}`, model: model.value.name, location: store.value, date: dateLabel.value, time: time.value, name: form.name, email: form.email }
-  window.scrollTo({ top: 0 })
+  if (!valid || !licensed.value || !time.value || !model.value || !store.value || pending.value) return
+  pending.value = true
+  try {
+    await auth.ready()
+    if (!auth.isLoggedIn) {
+      toast.info('Randevunuzu kaydetmek için giriş yapın, ardından yeniden deneyin.')
+      ui.open('login')
+      return
+    }
+    booking.value = await account.addAppointment({
+      vehicleName: model.value.name, storeName: store.value.name, storeAddress: store.value.address,
+      date: date.value, time: time.value, fullName: form.name.trim(), email: form.email.trim(), phone: form.phone.trim()
+    })
+    window.scrollTo({ top: 0 })
+  } catch {
+    toast.error('Randevu kaydedilemedi. Bağlantınızı kontrol edip tekrar deneyin.')
+  } finally {
+    pending.value = false
+  }
 }
 function restart(): void {
   booking.value = null
@@ -51,9 +81,9 @@ function restart(): void {
       <NavIcon name="check" :size="48" />
       <h1 class="page-title">Randevunuz hazır</h1>
       <p>Randevu kodunuz <strong>{{ booking.code }}</strong></p>
-      <dl><div><dt>Model</dt><dd>{{ booking.model }}</dd></div><div><dt>Mağaza</dt><dd>{{ booking.location.name }}</dd></div><div><dt>Adres</dt><dd>{{ booking.location.address }}</dd></div><div><dt>Zaman</dt><dd>{{ booking.date }}, {{ booking.time }}</dd></div><div><dt>Ad soyad</dt><dd>{{ booking.name }}</dd></div></dl>
-      <p class="form-note">Bu bir ders ödevidir; gerçek bir randevu oluşturulmadı.</p>
-      <div class="actions"><BaseButton to="/">Ana sayfa</BaseButton><BaseButton variant="secondary" @click="restart">Yeni randevu</BaseButton></div>
+      <dl><div><dt>Model</dt><dd>{{ booking.vehicleName }}</dd></div><div><dt>Mağaza</dt><dd>{{ booking.storeName }}</dd></div><div><dt>Adres</dt><dd>{{ booking.storeAddress }}</dd></div><div><dt>Zaman</dt><dd>{{ formatDate(booking.date) }}, {{ booking.time }}</dd></div><div><dt>Ad soyad</dt><dd>{{ booking.fullName }}</dd></div></dl>
+      <p class="form-note">Randevu hesabınıza kaydedildi. Bu bir ders ödevidir; mağazaya iletilmez.</p>
+      <div class="actions"><BaseButton to="/account/appointments">Randevularım</BaseButton><BaseButton variant="secondary" @click="restart">Yeni randevu</BaseButton></div>
     </div>
     <template v-else>
       <form id="randevu" class="drive" novalidate @submit.prevent="submit">
@@ -97,7 +127,7 @@ function restart(): void {
       </form>
       <div class="summary">
         <div><strong>{{ model.name }}</strong><span>{{ dateLabel }}{{ time ? `, ${time}` : '' }} · {{ store?.name }}</span></div>
-        <BaseButton type="submit" form="randevu">Randevu oluştur</BaseButton>
+        <BaseButton type="submit" form="randevu" :loading="pending">Randevu oluştur</BaseButton>
       </div>
     </template>
   </div>
