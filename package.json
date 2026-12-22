@@ -11,7 +11,9 @@
     "typecheck": "nuxt typecheck && npm --prefix server-api run typecheck",
     "test": "vitest run",
     "images": "node scripts/generate-images.mjs",
-    "postinstall": "nuxt prepare && cd server-api && npm install --no-audit --no-fund"
+    "postinstall": "nuxt prepare && cd server-api && npm install --no-audit --no-fund",
+    "test:rules": "npx -y firebase-tools@14 emulators:exec --project demo-volta \"npx vitest run --config vitest.emulator.config.ts\"",
+    "seed": "node --env-file=.env scripts/seed-firebase.mjs"
   },
   "dependencies": {
     "@pinia/nuxt": "^1.0.4",
