@@ -3,14 +3,14 @@ import type { ImageCredit } from '~~/types'
 import rows from '~/data/image-credits.json'
 
 const credits: ImageCredit[] = rows
-const description = 'Sitede kullanılan fotoğrafların sahipleri, kaynak sayfaları ve lisansları.'
+const description = 'Sitede kullanılan fotoğraf ve videoların sahipleri, kaynak sayfaları ve lisansları.'
 useSeoMeta({ title: 'Görsel kaynakları', description, ogTitle: 'Görsel kaynakları | Tesla', ogDescription: description })
 </script>
 
 <template>
   <article class="container">
     <h1 class="page-title">Görsel kaynakları</h1>
-    <p class="page-lead">Sitedeki {{ credits.length }} fotoğrafı paylaşan kişilere teşekkürler. Fotoğraflar kırpıldı ve küçültüldü, araçların arka planı silindi, ana sayfadaki Model Y iki fotoğraftan birleştirildi; CC BY-SA lisanslı olanların bu halleri de aynı lisansla paylaşılır.</p>
+    <p class="page-lead">Sitedeki {{ credits.length }} fotoğraf ve videoyu paylaşan kişilere teşekkürler. Görseller kırpıldı ve küçültüldü, araçların arka planı silindi, ana sayfadaki Model Y iki fotoğraftan birleştirildi; CC BY-SA lisanslı olanların bu halleri de aynı lisansla paylaşılır.</p>
     <p class="form-note">Mağaza ürünlerindeki fotoğraflar temsilîdir, gerçek bir Tesla ürününü göstermeyebilir.</p>
     <ul>
       <li v-for="credit in credits" :key="credit.url">

@@ -2290,71 +2290,11 @@
  },
  {
   "files": [
-   "stories/grid-wind.webp"
-  ],
-  "title": "Pexels fotoğrafı",
-  "author": "Matthias Zomer",
-  "url": "https://www.pexels.com/photo/422217/",
-  "license": "Pexels Lisansı",
-  "licenseUrl": "https://www.pexels.com/license/"
- },
- {
-  "files": [
-   "stories/data-center.webp"
-  ],
-  "title": "Pexels fotoğrafı",
-  "author": "Brett Sayles",
-  "url": "https://www.pexels.com/photo/4508751/",
-  "license": "Pexels Lisansı",
-  "licenseUrl": "https://www.pexels.com/license/"
- },
- {
-  "files": [
-   "stories/driving.webp"
-  ],
-  "title": "Pexels fotoğrafı",
-  "author": "Borys Zaitsev",
-  "url": "https://www.pexels.com/photo/7985589/",
-  "license": "Pexels Lisansı",
-  "licenseUrl": "https://www.pexels.com/license/"
- },
- {
-  "files": [
-   "stories/solar-dunes.webp"
-  ],
-  "title": "Pexels fotoğrafı",
-  "author": "Kindel Media",
-  "url": "https://www.pexels.com/photo/9800107/",
-  "license": "Pexels Lisansı",
-  "licenseUrl": "https://www.pexels.com/license/"
- },
- {
-  "files": [
    "stories/roof-aerial.webp"
   ],
   "title": "Pexels fotoğrafı",
   "author": "Kindel Media",
   "url": "https://www.pexels.com/photo/9875678/",
-  "license": "Pexels Lisansı",
-  "licenseUrl": "https://www.pexels.com/license/"
- },
- {
-  "files": [
-   "stories/substation.webp"
-  ],
-  "title": "Pexels fotoğrafı",
-  "author": "Kindel Media",
-  "url": "https://www.pexels.com/photo/9889066/",
-  "license": "Pexels Lisansı",
-  "licenseUrl": "https://www.pexels.com/license/"
- },
- {
-  "files": [
-   "stories/solar-desert.webp"
-  ],
-  "title": "Pexels fotoğrafı",
-  "author": "Mark Stebnicki",
-  "url": "https://www.pexels.com/photo/11678747/",
   "license": "Pexels Lisansı",
   "licenseUrl": "https://www.pexels.com/license/"
  },
@@ -2370,51 +2310,11 @@
  },
  {
   "files": [
-   "stories/interior-white.webp"
-  ],
-  "title": "Pexels fotoğrafı",
-  "author": "I'm Zion",
-  "url": "https://www.pexels.com/photo/12561394/",
-  "license": "Pexels Lisansı",
-  "licenseUrl": "https://www.pexels.com/license/"
- },
- {
-  "files": [
-   "stories/interior-front.webp"
-  ],
-  "title": "Pexels fotoğrafı",
-  "author": "I'm Zion",
-  "url": "https://www.pexels.com/photo/12561397/",
-  "license": "Pexels Lisansı",
-  "licenseUrl": "https://www.pexels.com/license/"
- },
- {
-  "files": [
    "stories/interior-yoke.webp"
   ],
   "title": "Pexels fotoğrafı",
   "author": "Vladimir Srajber",
   "url": "https://www.pexels.com/photo/17345643/",
-  "license": "Pexels Lisansı",
-  "licenseUrl": "https://www.pexels.com/license/"
- },
- {
-  "files": [
-   "stories/touchscreen-map.webp"
-  ],
-  "title": "Pexels fotoğrafı",
-  "author": "Vladimir Srajber",
-  "url": "https://www.pexels.com/photo/17345653/",
-  "license": "Pexels Lisansı",
-  "licenseUrl": "https://www.pexels.com/license/"
- },
- {
-  "files": [
-   "stories/cockpit-night.webp"
-  ],
-  "title": "Pexels fotoğrafı",
-  "author": "Vladimir Srajber",
-  "url": "https://www.pexels.com/photo/18977345/",
   "license": "Pexels Lisansı",
   "licenseUrl": "https://www.pexels.com/license/"
  },
@@ -2460,16 +2360,6 @@
  },
  {
   "files": [
-   "stories/solar-valley.webp"
-  ],
-  "title": "Pexels fotoğrafı",
-  "author": "Quang Nguyen Vinh",
-  "url": "https://www.pexels.com/photo/35105443/",
-  "license": "Pexels Lisansı",
-  "licenseUrl": "https://www.pexels.com/license/"
- },
- {
-  "files": [
    "stories/house-snow.webp"
   ],
   "title": "Pexels fotoğrafı",
@@ -2485,16 +2375,6 @@
   "title": "Pexels fotoğrafı",
   "author": "ammar abbas",
   "url": "https://www.pexels.com/photo/35736785/",
-  "license": "Pexels Lisansı",
-  "licenseUrl": "https://www.pexels.com/license/"
- },
- {
-  "files": [
-   "stories/battery-cells.webp"
-  ],
-  "title": "Pexels fotoğrafı",
-  "author": "Heru Dharma",
-  "url": "https://www.pexels.com/photo/36594160/",
   "license": "Pexels Lisansı",
   "licenseUrl": "https://www.pexels.com/license/"
  },
@@ -2541,17 +2421,6 @@
  },
  {
   "files": [
-   "stories/megapack-crew.webp",
-   "stories/megapack-crew-mobile.webp"
-  ],
-  "title": "Pexels fotoğrafı",
-  "author": "Harrun Muhammad",
-  "url": "https://www.pexels.com/photo/37198881/",
-  "license": "Pexels Lisansı",
-  "licenseUrl": "https://www.pexels.com/license/"
- },
- {
-  "files": [
    "stories/megapack-desert.webp"
   ],
   "title": "Pexels fotoğrafı; batarya üniteleri proje için çizildi",
@@ -2592,16 +2461,6 @@
  },
  {
   "files": [
-   "stories/megapack-factory.webp"
-  ],
-  "title": "Pexels fotoğrafı",
-  "author": "Kindel Media",
-  "url": "https://www.pexels.com/photo/8486921/",
-  "license": "Pexels Lisansı",
-  "licenseUrl": "https://www.pexels.com/license/"
- },
- {
-  "files": [
    "stories/megapack-service.webp"
   ],
   "title": "Pexels fotoğrafı",
@@ -2624,5 +2483,116 @@
   "url": "https://threejs.org/",
   "license": "Proje çizimi",
   "licenseUrl": "https://github.com/fatmaalatas/tesla-ecommerce"
+ },
+ {
+  "files": [
+   "stories/video-megapack-crew.webp"
+  ],
+  "title": "Pexels videosu",
+  "author": "Tamoor Ahmed",
+  "url": "https://www.pexels.com/video/20653095/",
+  "license": "Pexels Lisansı",
+  "licenseUrl": "https://www.pexels.com/license/"
+ },
+ {
+  "files": [
+   "stories/video-megapack-factory.webp"
+  ],
+  "title": "Pexels videosu",
+  "author": "Usman AbdulrasheedGambo",
+  "url": "https://www.pexels.com/video/32386532/",
+  "license": "Pexels Lisansı",
+  "licenseUrl": "https://www.pexels.com/license/"
+ },
+ {
+  "files": [
+   "stories/video-powerwall-roof.webp"
+  ],
+  "title": "Pexels videosu",
+  "author": "K Enagonio",
+  "url": "https://www.pexels.com/video/15046856/",
+  "license": "Pexels Lisansı",
+  "licenseUrl": "https://www.pexels.com/license/"
+ },
+ {
+  "files": [
+   "stories/video-drive-assist.webp"
+  ],
+  "title": "Pexels videosu",
+  "author": "mygiguser",
+  "url": "https://www.pexels.com/video/32024438/",
+  "license": "Pexels Lisansı",
+  "licenseUrl": "https://www.pexels.com/license/"
+ },
+ {
+  "files": [
+   "stories/video-touchscreen.webp"
+  ],
+  "title": "Pexels videosu",
+  "author": "mygiguser",
+  "url": "https://www.pexels.com/video/32024440/",
+  "license": "Pexels Lisansı",
+  "licenseUrl": "https://www.pexels.com/license/"
+ },
+ {
+  "files": [
+   "stories/video-cabin-open-road.webp",
+   "stories/video-cabin-suburb.webp"
+  ],
+  "title": "Pexels videosu",
+  "author": "mygiguser",
+  "url": "https://www.pexels.com/video/33016018/",
+  "license": "Pexels Lisansı",
+  "licenseUrl": "https://www.pexels.com/license/"
+ },
+ {
+  "files": [
+   "stories/video-night-cabin.webp"
+  ],
+  "title": "Pexels videosu",
+  "author": "Dhruv Jangid",
+  "url": "https://www.pexels.com/video/36518063/",
+  "license": "Pexels Lisansı",
+  "licenseUrl": "https://www.pexels.com/license/"
+ },
+ {
+  "files": [
+   "stories/video-steering.webp"
+  ],
+  "title": "Pexels videosu",
+  "author": "Acres of Film",
+  "url": "https://www.pexels.com/video/39523457/",
+  "license": "Pexels Lisansı",
+  "licenseUrl": "https://www.pexels.com/license/"
+ },
+ {
+  "files": [
+   "stories/video-model-x-front.webp"
+  ],
+  "title": "Pexels videosu",
+  "author": "Foster",
+  "url": "https://www.pexels.com/video/34194673/",
+  "license": "Pexels Lisansı",
+  "licenseUrl": "https://www.pexels.com/license/"
+ },
+ {
+  "files": [
+   "stories/video-megapack-factory.webp"
+  ],
+  "title": "Pexels videosu",
+  "author": "Usman AbdulrasheedGambo",
+  "url": "https://www.pexels.com/video/32386518/",
+  "license": "Pexels Lisansı",
+  "licenseUrl": "https://www.pexels.com/license/"
+ },
+ {
+  "files": [
+   "stories/video-megapack-factory.webp"
+  ],
+  "title": "Pexels videosu",
+  "author": "Usman AbdulrasheedGambo",
+  "url": "https://www.pexels.com/video/32386590/",
+  "license": "Pexels Lisansı",
+  "licenseUrl": "https://www.pexels.com/license/"
  }
 ]
