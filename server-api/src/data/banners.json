@@ -1,35 +1,74 @@
 [
   {
-    "id": "shop-hero",
-    "title": "Yolculuğa hazır",
-    "subtitle": "Aracınıza tam uyumlu aksesuarlar.",
-    "ctaText": "Aksesuarları Gör",
-    "ctaLink": "/category/model-y-accessories",
-    "imageUrl": "/images/campaigns/kis-hazirligi.webp",
+    "id": "shop-wall-connector",
+    "title": "Wall Connector",
+    "subtitle": "Evde şarj etmenin en hızlı yolu",
+    "ctaText": "Şimdi Satın Al",
+    "ctaLink": "/product/duvar-tipi-sarj-unitesi",
+    "imageUrl": "/images/hero-shop.webp",
+    "mobileImageUrl": "/images/hero-shop-mobile.webp",
     "position": "hero",
     "order": 1,
     "isActive": true
   },
   {
-    "id": "shop-promo-sarj",
-    "title": "Evde Şarj",
-    "subtitle": "Güne dolu bataryayla başlayın.",
-    "ctaText": "Şarj Ürünleri",
-    "ctaLink": "/category/charging",
-    "imageUrl": "/images/campaigns/evde-sarj.webp",
+    "id": "shop-portbagaj",
+    "title": "Model Y Portbagaj",
+    "ctaText": "Şimdi Satın Al",
+    "ctaLink": "/product/model-y-tavan-tasiyici",
+    "imageUrl": "/images/carousel-model-y.webp",
+    "position": "hero",
+    "order": 2,
+    "isActive": true
+  },
+  {
+    "id": "shop-model-y",
+    "title": "Model Y Aksesuarları",
+    "ctaText": "Şimdi Satın Al",
+    "ctaLink": "/category/model-y-accessories",
+    "imageUrl": "/images/stories/model-y-road.webp",
     "position": "promo",
     "order": 1,
     "isActive": true
   },
   {
-    "id": "shop-promo-giyim",
-    "title": "Yeni Sezon Giyim",
-    "subtitle": "Sade çizgiler, rahat kalıplar.",
-    "ctaText": "Giyimi Keşfet",
-    "ctaLink": "/category/apparel",
-    "imageUrl": "/images/campaigns/gardirop.webp",
+    "id": "shop-model-3",
+    "title": "Model 3 Aksesuarları",
+    "ctaText": "Şimdi Satın Al",
+    "ctaLink": "/category/model-3-accessories",
+    "imageUrl": "/images/carousel-model-3.webp",
     "position": "promo",
     "order": 2,
+    "isActive": true
+  },
+  {
+    "id": "shop-model-s",
+    "title": "Model S Aksesuarları",
+    "ctaText": "Şimdi Satın Al",
+    "ctaLink": "/category/model-s-accessories",
+    "imageUrl": "/images/stories/model-s-road.webp",
+    "position": "promo",
+    "order": 3,
+    "isActive": true
+  },
+  {
+    "id": "shop-model-x",
+    "title": "Model X Aksesuarları",
+    "ctaText": "Şimdi Satın Al",
+    "ctaLink": "/category/model-x-accessories",
+    "imageUrl": "/images/scenes/model-x.webp",
+    "position": "promo",
+    "order": 4,
+    "isActive": true
+  },
+  {
+    "id": "shop-sarj",
+    "title": "Şarj",
+    "ctaText": "Şimdi Satın Al",
+    "ctaLink": "/category/charging",
+    "imageUrl": "/images/stories/garage-charging.webp",
+    "position": "promo",
+    "order": 5,
     "isActive": true
   }
 ]

@@ -6,6 +6,11 @@
     "description": "Evde ve yolda şarj çözümleri.",
     "image": "/images/categories/charging.webp",
     "icon": "charger",
+    "sections": [
+      "Şarj aletleri",
+      "Adaptörler",
+      "Parçalar"
+    ],
     "productCount": 10,
     "featured": true
   },
@@ -16,6 +21,12 @@
     "description": "Model S için tam uyumlu iç ve dış aksesuarlar.",
     "image": "/images/categories/model-s-accessories.webp",
     "icon": "mat",
+    "sections": [
+      "Yer Paspasları",
+      "İç Mekan",
+      "Dış",
+      "Jantlar ve Lastikler"
+    ],
     "productCount": 8,
     "featured": false
   },
@@ -26,6 +37,12 @@
     "description": "Model 3 için koruma, saklama ve konfor ürünleri.",
     "image": "/images/categories/model-3-accessories.webp",
     "icon": "sunshade",
+    "sections": [
+      "Yer Paspasları",
+      "İç Mekan",
+      "Dış",
+      "Jantlar ve Lastikler"
+    ],
     "productCount": 11,
     "featured": true
   },
@@ -36,6 +53,11 @@
     "description": "Model X için aile ve yolculuk aksesuarları.",
     "image": "/images/categories/model-x-accessories.webp",
     "icon": "organizer",
+    "sections": [
+      "Yer Paspasları",
+      "İç Mekan",
+      "Dış"
+    ],
     "productCount": 8,
     "featured": false
   },
@@ -46,6 +68,12 @@
     "description": "Model Y için paspas, bagaj ve taşıma ürünleri.",
     "image": "/images/categories/model-y-accessories.webp",
     "icon": "rack",
+    "sections": [
+      "Yer Paspasları",
+      "İç Mekan",
+      "Dış",
+      "Jantlar ve Lastikler"
+    ],
     "productCount": 11,
     "featured": true
   },
@@ -56,6 +84,13 @@
     "description": "Cybertruck için kasa ve arazi ekipmanları.",
     "image": "/images/categories/cybertruck-accessories.webp",
     "icon": "tent",
+    "sections": [
+      "Yer Paspasları",
+      "İç Mekan",
+      "Dış",
+      "Jantlar ve Lastikler",
+      "Koleksiyon"
+    ],
     "productCount": 9,
     "featured": false
   },
@@ -66,6 +101,11 @@
     "description": "Kadın, erkek ve çocuk giyim ürünleri.",
     "image": "/images/categories/apparel.webp",
     "icon": "hoodie",
+    "sections": [
+      "Üst Giyim",
+      "Ceketler",
+      "Aksesuarlar"
+    ],
     "productCount": 13,
     "featured": true
   },
@@ -76,6 +116,13 @@
     "description": "Ev, ofis ve seyahat için tasarım ürünleri.",
     "image": "/images/categories/lifestyle.webp",
     "icon": "bottle",
+    "sections": [
+      "Bardak ve Termoslar",
+      "Model Araçlar",
+      "Çantalar",
+      "Teknoloji",
+      "Aksesuarlar"
+    ],
     "productCount": 15,
     "featured": true
   },
@@ -86,6 +133,11 @@
     "description": "Bakım ve değişim parçaları.",
     "image": "/images/categories/parts.webp",
     "icon": "wheel",
+    "sections": [
+      "Parçalar",
+      "Jantlar ve Lastikler",
+      "Anahtarlar"
+    ],
     "productCount": 11,
     "featured": false
   },
@@ -96,6 +148,10 @@
     "description": "Ev tipi enerji depolama ve güneş ürünleri.",
     "image": "/images/categories/energy.webp",
     "icon": "battery",
+    "sections": [
+      "Batarya",
+      "Güneş Enerjisi"
+    ],
     "productCount": 8,
     "featured": true
   }

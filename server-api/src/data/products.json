@@ -1,10 +1,10 @@
 [
   {
     "id": "p001",
-    "title": "Duvar Tipi Şarj Ünitesi",
+    "title": "Wall Connector",
     "slug": "duvar-tipi-sarj-unitesi",
     "description": "Garajınız için 22 kW'a kadar güç veren, telefondan yönetilebilen duvar tipi şarj ünitesi.",
-    "price": 21900,
+    "price": 29670,
     "currency": "TRY",
     "images": [
       "/images/products/duvar-tipi-sarj-unitesi-1.webp",
@@ -13,6 +13,7 @@
     ],
     "categoryId": "charging",
     "collectionId": "tesla-energy",
+    "section": "Şarj aletleri",
     "inStock": true,
     "stockCount": 54,
     "specs": [
@@ -53,15 +54,15 @@
       "charger"
     ],
     "isNew": false,
-    "isFeatured": false,
+    "isFeatured": true,
     "createdAt": "2025-09-21T09:00:00.000Z"
   },
   {
     "id": "p002",
-    "title": "Mobil Şarj Kiti",
+    "title": "Mobil Konnektör",
     "slug": "mobil-sarj-kiti",
     "description": "Standart prizden şarj için taşınabilir kit; çantası ve priz başlığı kutudadır.",
-    "price": 11900,
+    "price": 11000,
     "currency": "TRY",
     "images": [
       "/images/products/mobil-sarj-kiti-1.webp",
@@ -69,6 +70,7 @@
     ],
     "categoryId": "charging",
     "collectionId": "tesla-energy",
+    "section": "Şarj aletleri",
     "inStock": true,
     "stockCount": 73,
     "specs": [
@@ -110,6 +112,7 @@
     ],
     "categoryId": "charging",
     "collectionId": "tesla-energy",
+    "section": "Şarj aletleri",
     "inStock": true,
     "stockCount": 29,
     "specs": [
@@ -144,12 +147,12 @@
       "indirim"
     ],
     "isNew": false,
-    "isFeatured": true,
+    "isFeatured": false,
     "createdAt": "2025-05-02T09:00:00.000Z"
   },
   {
     "id": "p004",
-    "title": "CCS Hızlı Şarj Adaptörü",
+    "title": "CCS Combo 2 Adaptörü",
     "slug": "ccs-hizli-sarj-adaptoru",
     "description": "Uyumlu araçlarda üçüncü parti DC istasyonlarını kullanmanızı sağlar.",
     "price": 7900,
@@ -160,6 +163,7 @@
     ],
     "categoryId": "charging",
     "collectionId": "tesla-energy",
+    "section": "Adaptörler",
     "inStock": true,
     "stockCount": 91,
     "specs": [
@@ -189,10 +193,10 @@
   },
   {
     "id": "p005",
-    "title": "Schuko Priz Başlığı",
+    "title": "Schuko Adaptör",
     "slug": "schuko-priz-basligi",
     "description": "Mobil şarj kiti için ev tipi priz başlığı.",
-    "price": 1690,
+    "price": 2940,
     "currency": "TRY",
     "images": [
       "/images/products/schuko-priz-basligi-1.webp",
@@ -200,6 +204,7 @@
     ],
     "categoryId": "charging",
     "collectionId": "tesla-energy",
+    "section": "Adaptörler",
     "inStock": true,
     "stockCount": 83,
     "specs": [
@@ -229,17 +234,18 @@
   },
   {
     "id": "p006",
-    "title": "CEE Kırmızı 16A Başlık",
+    "title": "Kırmızı Adaptör - 16 A",
     "slug": "cee-kirmizi-16a-baslik",
     "description": "Trifaze endüstriyel prizlerden 11 kW şarj için başlık.",
-    "price": 1890,
-    "originalPrice": 2160,
+    "price": 2660,
+    "originalPrice": 3050,
     "currency": "TRY",
     "images": [
       "/images/products/cee-kirmizi-16a-baslik-1.webp"
     ],
     "categoryId": "charging",
     "collectionId": "tesla-energy",
+    "section": "Adaptörler",
     "inStock": true,
     "stockCount": 10,
     "specs": [
@@ -265,21 +271,22 @@
       "indirim"
     ],
     "isNew": false,
-    "isFeatured": true,
+    "isFeatured": false,
     "createdAt": "2025-01-14T09:00:00.000Z"
   },
   {
     "id": "p007",
-    "title": "CEE Mavi 32A Başlık",
+    "title": "Mavi Adaptör - 16 A/32 A",
     "slug": "cee-mavi-32a-baslik",
     "description": "Kamp ve karavan prizleri için monofaze başlık.",
-    "price": 1890,
+    "price": 2660,
     "currency": "TRY",
     "images": [
       "/images/products/cee-mavi-32a-baslik-1.webp"
     ],
     "categoryId": "charging",
     "collectionId": "tesla-energy",
+    "section": "Adaptörler",
     "inStock": false,
     "stockCount": 0,
     "specs": [
@@ -309,7 +316,7 @@
   },
   {
     "id": "p008",
-    "title": "Şarj Kablosu Düzenleyici",
+    "title": "Wall Connector Kablo Düzenleyici",
     "slug": "sarj-kablosu-duzenleyici",
     "description": "Kabloyu duvarda toplu ve yerden yüksek tutan askı.",
     "price": 1450,
@@ -320,6 +327,7 @@
     ],
     "categoryId": "charging",
     "collectionId": "tesla-energy",
+    "section": "Parçalar",
     "inStock": true,
     "stockCount": 129,
     "specs": [
@@ -349,10 +357,10 @@
   },
   {
     "id": "p009",
-    "title": "Şarj Ünitesi Ayağı",
+    "title": "Wall Connector Standı",
     "slug": "sarj-unitesi-ayagi",
     "description": "Duvar bulunmayan alanlar için paslanmaz çelik zemin ayağı.",
-    "price": 14900,
+    "price": 26170,
     "currency": "TRY",
     "images": [
       "/images/products/sarj-kablosu-duzenleyici-1.webp",
@@ -360,6 +368,7 @@
     ],
     "categoryId": "charging",
     "collectionId": "tesla-energy",
+    "section": "Parçalar",
     "inStock": true,
     "stockCount": 4,
     "specs": [
@@ -393,12 +402,12 @@
       "pedestal"
     ],
     "isNew": false,
-    "isFeatured": false,
+    "isFeatured": true,
     "createdAt": "2025-01-11T09:00:00.000Z"
   },
   {
     "id": "p010",
-    "title": "Mobil Kit Taşıma Çantası",
+    "title": "Mobil Konnektör Çantası",
     "slug": "mobil-kit-tasima-cantasi",
     "description": "Kablo ve başlıklar için bölmeli, su itici çanta.",
     "price": 1290,
@@ -409,6 +418,7 @@
     ],
     "categoryId": "charging",
     "collectionId": "tesla-energy",
+    "section": "Parçalar",
     "inStock": true,
     "stockCount": 8,
     "specs": [
@@ -438,10 +448,10 @@
   },
   {
     "id": "p011",
-    "title": "Model S Her Mevsim Paspas Seti",
+    "title": "Model S Dört Mevsim İç Mekan Paspasları",
     "slug": "model-s-her-mevsim-paspas-seti",
     "description": "Yüksek kenarlı, kolay yıkanan üç parçalı paspas seti.",
-    "price": 7900,
+    "price": 13300,
     "currency": "TRY",
     "images": [
       "/images/products/model-s-her-mevsim-paspas-seti-1.webp",
@@ -449,6 +459,7 @@
     ],
     "categoryId": "model-s-accessories",
     "collectionId": "model-s",
+    "section": "Yer Paspasları",
     "inStock": true,
     "stockCount": 26,
     "specs": [
@@ -478,10 +489,10 @@
   },
   {
     "id": "p012",
-    "title": "Model S Bagaj Havuzu",
+    "title": "Model S Dört Mevsim Arka Bagaj Paspası",
     "slug": "model-s-bagaj-havuzu",
     "description": "Bagaj tabanını sıvı ve çamurdan koruyan tek parça havuz.",
-    "price": 5400,
+    "price": 8310,
     "currency": "TRY",
     "images": [
       "/images/products/model-s-bagaj-havuzu-1.webp",
@@ -489,6 +500,7 @@
     ],
     "categoryId": "model-s-accessories",
     "collectionId": "model-s",
+    "section": "Yer Paspasları",
     "inStock": true,
     "stockCount": 67,
     "specs": [
@@ -518,10 +530,10 @@
   },
   {
     "id": "p013",
-    "title": "Model S Cam Tavan Güneşliği",
+    "title": "Model S Güneşlikler",
     "slug": "model-s-cam-tavan-gunesligi",
     "description": "Kabini serin tutan, dakikalar içinde takılan katlanır güneşlik.",
-    "price": 4600,
+    "price": 5790,
     "currency": "TRY",
     "images": [
       "/images/products/model-s-cam-tavan-gunesligi-1.webp",
@@ -529,6 +541,7 @@
     ],
     "categoryId": "model-s-accessories",
     "collectionId": "model-s",
+    "section": "İç Mekan",
     "inStock": true,
     "stockCount": 136,
     "specs": [
@@ -570,6 +583,7 @@
     ],
     "categoryId": "model-s-accessories",
     "collectionId": "model-s",
+    "section": "Dış",
     "inStock": true,
     "stockCount": 125,
     "specs": [
@@ -608,10 +622,10 @@
   },
   {
     "id": "p015",
-    "title": "Model S Çamurluk Seti",
+    "title": "Model S Çamurluklar",
     "slug": "model-s-camurluk-seti",
     "description": "Delme gerektirmeyen dört parçalı çamurluk seti.",
-    "price": 2350,
+    "price": 2270,
     "currency": "TRY",
     "images": [
       "/images/products/model-s-camurluk-seti-1.webp",
@@ -619,6 +633,7 @@
     ],
     "categoryId": "model-s-accessories",
     "collectionId": "model-s",
+    "section": "Dış",
     "inStock": true,
     "stockCount": 55,
     "specs": [
@@ -648,10 +663,10 @@
   },
   {
     "id": "p016",
-    "title": "Model S Ön Bagaj Düzenleyici",
+    "title": "Model S Bagaj Saklama Kutuları",
     "slug": "model-s-on-bagaj-duzenleyici",
     "description": "Ön bagaj için ayarlanabilir bölmeli düzenleyici.",
-    "price": 3200,
+    "price": 4990,
     "currency": "TRY",
     "images": [
       "/images/products/model-s-on-bagaj-duzenleyici-1.webp",
@@ -659,6 +674,7 @@
     ],
     "categoryId": "model-s-accessories",
     "collectionId": "model-s",
+    "section": "İç Mekan",
     "inStock": true,
     "stockCount": 124,
     "specs": [
@@ -688,10 +704,10 @@
   },
   {
     "id": "p017",
-    "title": "Model S Kapı Eşiği Koruması",
+    "title": "Model S Aydınlatmalı Kapı Eşikleri",
     "slug": "model-s-kapi-esigi-korumasi",
     "description": "Eşikleri çizilmeye karşı koruyan fırçalanmış metal kaplama.",
-    "price": 2900,
+    "price": 14580,
     "currency": "TRY",
     "images": [
       "/images/products/model-s-kapi-esigi-korumasi-1.webp",
@@ -699,8 +715,9 @@
     ],
     "categoryId": "model-s-accessories",
     "collectionId": "model-s",
-    "inStock": false,
-    "stockCount": 0,
+    "section": "İç Mekan",
+    "inStock": true,
+    "stockCount": 42,
     "specs": [
       {
         "name": "Malzeme",
@@ -723,12 +740,12 @@
       "sill"
     ],
     "isNew": false,
-    "isFeatured": false,
+    "isFeatured": true,
     "createdAt": "2025-07-29T09:00:00.000Z"
   },
   {
     "id": "p018",
-    "title": "Model S 21\" Kış Jant Seti",
+    "title": "Model S 21\" Kışlık Jant ve Lastik Paketi",
     "slug": "model-s-21-kis-jant-seti",
     "description": "Kış lastikleriyle birlikte, basınç sensörlü dörtlü set.",
     "price": 139000,
@@ -739,6 +756,7 @@
     ],
     "categoryId": "model-s-accessories",
     "collectionId": "model-s",
+    "section": "Jantlar ve Lastikler",
     "inStock": true,
     "stockCount": 33,
     "specs": [
@@ -768,10 +786,10 @@
   },
   {
     "id": "p019",
-    "title": "Model 3 Her Mevsim Paspas Seti",
+    "title": "Model 3 Dört Mevsim İç Mekan Paspasları",
     "slug": "model-3-her-mevsim-paspas-seti",
     "description": "Taban hatlarını birebir izleyen, kaymaz termoplastik paspas.",
-    "price": 6900,
+    "price": 12750,
     "currency": "TRY",
     "images": [
       "/images/products/model-3-her-mevsim-paspas-seti-1.webp",
@@ -779,6 +797,7 @@
     ],
     "categoryId": "model-3-accessories",
     "collectionId": "model-3",
+    "section": "Yer Paspasları",
     "inStock": false,
     "stockCount": 0,
     "specs": [
@@ -808,10 +827,10 @@
   },
   {
     "id": "p020",
-    "title": "Model 3 Bagaj Havuzu",
+    "title": "Model 3 Dört Mevsim Arka Bagaj Paspası",
     "slug": "model-3-bagaj-havuzu",
     "description": "Alışveriş ve kamp malzemeleri için yüksek kenarlı havuz.",
-    "price": 4700,
+    "price": 8310,
     "currency": "TRY",
     "images": [
       "/images/products/model-s-on-bagaj-duzenleyici-2.webp",
@@ -819,6 +838,7 @@
     ],
     "categoryId": "model-3-accessories",
     "collectionId": "model-3",
+    "section": "Yer Paspasları",
     "inStock": true,
     "stockCount": 79,
     "specs": [
@@ -848,11 +868,11 @@
   },
   {
     "id": "p021",
-    "title": "Model 3 Cam Tavan Güneşliği",
+    "title": "Model 3 Güneşlikler",
     "slug": "model-3-cam-tavan-gunesligi",
     "description": "Isıyı azaltan file yapılı güneşlik; taşıma kılıfıyla gelir.",
-    "price": 3900,
-    "originalPrice": 4420,
+    "price": 5790,
+    "originalPrice": 6560,
     "currency": "TRY",
     "images": [
       "/images/products/model-3-cam-tavan-gunesligi-1.webp",
@@ -860,6 +880,7 @@
     ],
     "categoryId": "model-3-accessories",
     "collectionId": "model-3",
+    "section": "İç Mekan",
     "inStock": true,
     "stockCount": 27,
     "specs": [
@@ -885,15 +906,15 @@
       "indirim"
     ],
     "isNew": false,
-    "isFeatured": true,
+    "isFeatured": false,
     "createdAt": "2025-04-18T09:00:00.000Z"
   },
   {
     "id": "p022",
-    "title": "Model 3 Çamurluk Seti",
+    "title": "Model 3 Çamurluklar",
     "slug": "model-3-camurluk-seti",
     "description": "Taş sıçramalarına karşı dört parça koruma.",
-    "price": 1950,
+    "price": 2270,
     "currency": "TRY",
     "images": [
       "/images/products/model-3-camurluk-seti-1.webp",
@@ -901,6 +922,7 @@
     ],
     "categoryId": "model-3-accessories",
     "collectionId": "model-3",
+    "section": "Dış",
     "inStock": true,
     "stockCount": 105,
     "specs": [
@@ -930,7 +952,7 @@
   },
   {
     "id": "p023",
-    "title": "Model 3 Telefon Şarj Yüzeyi",
+    "title": "Model 3 Kablosuz Telefon Şarjı",
     "slug": "model-3-telefon-sarj-yuzeyi",
     "description": "İki telefonu aynı anda kablosuz şarj eden konsol yüzeyi.",
     "price": 4200,
@@ -942,6 +964,7 @@
     ],
     "categoryId": "model-3-accessories",
     "collectionId": "model-3",
+    "section": "İç Mekan",
     "inStock": true,
     "stockCount": 13,
     "specs": [
@@ -967,15 +990,15 @@
       "indirim"
     ],
     "isNew": false,
-    "isFeatured": true,
+    "isFeatured": false,
     "createdAt": "2025-02-15T09:00:00.000Z"
   },
   {
     "id": "p024",
-    "title": "Model 3 Konsol Düzenleyici",
+    "title": "Model 3 Orta Konsol Tepsileri",
     "slug": "model-3-konsol-duzenleyici",
     "description": "Orta konsol için iki katlı, keçe kaplı bölme.",
-    "price": 1250,
+    "price": 1600,
     "currency": "TRY",
     "images": [
       "/images/products/model-3-konsol-duzenleyici-1.webp",
@@ -983,6 +1006,7 @@
     ],
     "categoryId": "model-3-accessories",
     "collectionId": "model-3",
+    "section": "İç Mekan",
     "inStock": true,
     "stockCount": 107,
     "specs": [
@@ -1007,15 +1031,15 @@
       "organizer"
     ],
     "isNew": false,
-    "isFeatured": false,
+    "isFeatured": true,
     "createdAt": "2026-05-31T09:00:00.000Z"
   },
   {
     "id": "p025",
-    "title": "Model 3 Tavan Taşıyıcı",
+    "title": "Model 3 Portbagaj",
     "slug": "model-3-tavan-tasiyici",
     "description": "Bisiklet ve kayak aparatlarıyla uyumlu aerodinamik taşıyıcı.",
-    "price": 17900,
+    "price": 29000,
     "currency": "TRY",
     "images": [
       "/images/products/model-3-tavan-tasiyici-1.webp",
@@ -1023,6 +1047,7 @@
     ],
     "categoryId": "model-3-accessories",
     "collectionId": "model-3",
+    "section": "Dış",
     "inStock": true,
     "stockCount": 110,
     "specs": [
@@ -1063,6 +1088,7 @@
     ],
     "categoryId": "model-3-accessories",
     "collectionId": "model-3",
+    "section": "Dış",
     "inStock": true,
     "stockCount": 131,
     "specs": [
@@ -1095,8 +1121,8 @@
     "title": "Model 3 Araç Örtüsü",
     "slug": "model-3-arac-ortusu",
     "description": "Şarj kapağı bölmeli, iç mekân için araç örtüsü.",
-    "price": 12400,
-    "originalPrice": 13950,
+    "price": 9980,
+    "originalPrice": 11230,
     "currency": "TRY",
     "images": [
       "/images/products/model-3-arac-ortusu-1.webp",
@@ -1104,6 +1130,7 @@
     ],
     "categoryId": "model-3-accessories",
     "collectionId": "model-3",
+    "section": "Dış",
     "inStock": true,
     "stockCount": 136,
     "specs": [
@@ -1134,7 +1161,7 @@
   },
   {
     "id": "p028",
-    "title": "Model 3 19\" Kış Jant Seti",
+    "title": "Model 3 19\" Kışlık Jant ve Lastik Paketi",
     "slug": "model-3-19-kis-jant-seti",
     "description": "Dengelenmiş ve takılmaya hazır dörtlü kış seti.",
     "price": 89000,
@@ -1145,6 +1172,7 @@
     ],
     "categoryId": "model-3-accessories",
     "collectionId": "model-3",
+    "section": "Jantlar ve Lastikler",
     "inStock": true,
     "stockCount": 55,
     "specs": [
@@ -1185,6 +1213,7 @@
     ],
     "categoryId": "model-3-accessories",
     "collectionId": "model-3",
+    "section": "İç Mekan",
     "inStock": true,
     "stockCount": 121,
     "specs": [
@@ -1214,10 +1243,10 @@
   },
   {
     "id": "p030",
-    "title": "Model X Her Mevsim Paspas Seti",
+    "title": "Model X Dört Mevsim İç Mekan Paspasları",
     "slug": "model-x-her-mevsim-paspas-seti",
     "description": "Üç sıra koltuk için tam kapsama sağlayan paspas seti.",
-    "price": 9400,
+    "price": 14900,
     "currency": "TRY",
     "images": [
       "/images/products/model-s-her-mevsim-paspas-seti-1.webp",
@@ -1225,6 +1254,7 @@
     ],
     "categoryId": "model-x-accessories",
     "collectionId": "model-x",
+    "section": "Yer Paspasları",
     "inStock": true,
     "stockCount": 129,
     "specs": [
@@ -1267,7 +1297,7 @@
     "title": "Model X Evcil Hayvan Örtüsü",
     "slug": "model-x-evcil-hayvan-ortusu",
     "description": "Arka koltuğu tüy ve çizikten koruyan, yıkanabilir örtü.",
-    "price": 5900,
+    "price": 8480,
     "currency": "TRY",
     "images": [
       "/images/products/model-x-evcil-hayvan-ortusu-1.webp",
@@ -1275,6 +1305,7 @@
     ],
     "categoryId": "model-x-accessories",
     "collectionId": "model-x",
+    "section": "İç Mekan",
     "inStock": true,
     "stockCount": 98,
     "specs": [
@@ -1304,10 +1335,10 @@
   },
   {
     "id": "p032",
-    "title": "Model X Bagaj Havuzu",
+    "title": "Model X Dört Mevsim Arka Bagaj Paspası",
     "slug": "model-x-bagaj-havuzu",
     "description": "Üçüncü sıra katlıyken de kullanılabilen bagaj havuzu.",
-    "price": 5600,
+    "price": 8310,
     "currency": "TRY",
     "images": [
       "/images/products/model-s-bagaj-havuzu-2.webp",
@@ -1315,6 +1346,7 @@
     ],
     "categoryId": "model-x-accessories",
     "collectionId": "model-x",
+    "section": "Yer Paspasları",
     "inStock": true,
     "stockCount": 74,
     "specs": [
@@ -1344,10 +1376,10 @@
   },
   {
     "id": "p033",
-    "title": "Model X Cam Güneşliği",
+    "title": "Model X Güneşlikler",
     "slug": "model-x-cam-gunesligi",
     "description": "Panoramik ön cam için iki parçalı güneşlik.",
-    "price": 4900,
+    "price": 6930,
     "currency": "TRY",
     "images": [
       "/images/products/model-s-cam-tavan-gunesligi-2.webp",
@@ -1355,6 +1387,7 @@
     ],
     "categoryId": "model-x-accessories",
     "collectionId": "model-x",
+    "section": "İç Mekan",
     "inStock": true,
     "stockCount": 3,
     "specs": [
@@ -1379,7 +1412,7 @@
       "sunshade"
     ],
     "isNew": false,
-    "isFeatured": false,
+    "isFeatured": true,
     "createdAt": "2025-01-10T09:00:00.000Z"
   },
   {
@@ -1395,6 +1428,7 @@
     ],
     "categoryId": "model-x-accessories",
     "collectionId": "model-x",
+    "section": "Dış",
     "inStock": true,
     "stockCount": 49,
     "specs": [
@@ -1427,7 +1461,7 @@
     "title": "Model X Bisiklet Taşıyıcı",
     "slug": "model-x-bisiklet-tasiyici",
     "description": "Çeki demirine takılan, eğilebilen ikili bisiklet taşıyıcı.",
-    "price": 24900,
+    "price": 30500,
     "currency": "TRY",
     "images": [
       "/images/products/model-x-bisiklet-tasiyici-1.webp",
@@ -1435,6 +1469,7 @@
     ],
     "categoryId": "model-x-accessories",
     "collectionId": "model-x",
+    "section": "Dış",
     "inStock": true,
     "stockCount": 62,
     "specs": [
@@ -1464,7 +1499,7 @@
   },
   {
     "id": "p036",
-    "title": "Model X Koltuk Arkası Koruma",
+    "title": "Model X Koltuk Sırtı Kaplaması",
     "slug": "model-x-koltuk-arkasi-koruma",
     "description": "Tablet cepli, çocuk ayaklarına karşı koltuk koruması.",
     "price": 1950,
@@ -1476,6 +1511,7 @@
     ],
     "categoryId": "model-x-accessories",
     "collectionId": "model-x",
+    "section": "İç Mekan",
     "inStock": true,
     "stockCount": 26,
     "specs": [
@@ -1501,7 +1537,7 @@
       "indirim"
     ],
     "isNew": false,
-    "isFeatured": true,
+    "isFeatured": false,
     "createdAt": "2025-05-10T09:00:00.000Z"
   },
   {
@@ -1517,6 +1553,7 @@
     ],
     "categoryId": "model-x-accessories",
     "collectionId": "model-x",
+    "section": "İç Mekan",
     "inStock": true,
     "stockCount": 66,
     "specs": [
@@ -1546,10 +1583,10 @@
   },
   {
     "id": "p038",
-    "title": "Model Y Her Mevsim Paspas Seti",
+    "title": "Model Y Dört Mevsim İç Mekan Paspasları",
     "slug": "model-y-her-mevsim-paspas-seti",
     "description": "Kar, çamur ve suya karşı yüksek kenarlı paspas seti.",
-    "price": 7200,
+    "price": 13300,
     "currency": "TRY",
     "images": [
       "/images/products/model-3-her-mevsim-paspas-seti-1.webp",
@@ -1557,6 +1594,7 @@
     ],
     "categoryId": "model-y-accessories",
     "collectionId": "model-y",
+    "section": "Yer Paspasları",
     "inStock": true,
     "stockCount": 44,
     "specs": [
@@ -1586,10 +1624,10 @@
   },
   {
     "id": "p039",
-    "title": "Model Y Bagaj Havuzu",
+    "title": "Model Y Dört Mevsim Arka Bagaj Paspası",
     "slug": "model-y-bagaj-havuzu",
     "description": "Alt bölmeye kolay erişim için katlanan bagaj havuzu.",
-    "price": 4950,
+    "price": 8310,
     "currency": "TRY",
     "images": [
       "/images/products/model-x-bagaj-havuzu-1.webp",
@@ -1597,6 +1635,7 @@
     ],
     "categoryId": "model-y-accessories",
     "collectionId": "model-y",
+    "section": "Yer Paspasları",
     "inStock": false,
     "stockCount": 0,
     "specs": [
@@ -1626,11 +1665,11 @@
   },
   {
     "id": "p040",
-    "title": "Model Y Cam Tavan Güneşliği",
+    "title": "Model Y Güneşlikler",
     "slug": "model-y-cam-tavan-gunesligi",
     "description": "Cam tavanın tamamını kaplayan ısı kesici güneşlik.",
-    "price": 4200,
-    "originalPrice": 4780,
+    "price": 5790,
+    "originalPrice": 6590,
     "currency": "TRY",
     "images": [
       "/images/products/model-y-cam-tavan-gunesligi-1.webp",
@@ -1638,6 +1677,7 @@
     ],
     "categoryId": "model-y-accessories",
     "collectionId": "model-y",
+    "section": "İç Mekan",
     "inStock": true,
     "stockCount": 26,
     "specs": [
@@ -1663,15 +1703,15 @@
       "indirim"
     ],
     "isNew": false,
-    "isFeatured": true,
+    "isFeatured": false,
     "createdAt": "2025-05-15T09:00:00.000Z"
   },
   {
     "id": "p041",
-    "title": "Model Y Tavan Taşıyıcı",
+    "title": "Model Y Portbagaj",
     "slug": "model-y-tavan-tasiyici",
     "description": "Rüzgâr sesini azaltan profilli, kilitli taşıyıcı.",
-    "price": 18900,
+    "price": 29000,
     "currency": "TRY",
     "images": [
       "/images/products/model-3-tavan-tasiyici-2.webp",
@@ -1679,6 +1719,7 @@
     ],
     "categoryId": "model-y-accessories",
     "collectionId": "model-y",
+    "section": "Dış",
     "inStock": true,
     "stockCount": 70,
     "specs": [
@@ -1703,7 +1744,7 @@
       "rack"
     ],
     "isNew": false,
-    "isFeatured": false,
+    "isFeatured": true,
     "createdAt": "2025-12-08T09:00:00.000Z"
   },
   {
@@ -1719,6 +1760,7 @@
     ],
     "categoryId": "model-y-accessories",
     "collectionId": "model-y",
+    "section": "Dış",
     "inStock": true,
     "stockCount": 90,
     "specs": [
@@ -1751,8 +1793,8 @@
     "title": "Model Y Evcil Hayvan Örtüsü",
     "slug": "model-y-evcil-hayvan-ortusu",
     "description": "Hamak tipi, su geçirmez arka koltuk örtüsü.",
-    "price": 4900,
-    "originalPrice": 5630,
+    "price": 8480,
+    "originalPrice": 9750,
     "currency": "TRY",
     "images": [
       "/images/products/model-x-evcil-hayvan-ortusu-2.webp",
@@ -1760,6 +1802,7 @@
     ],
     "categoryId": "model-y-accessories",
     "collectionId": "model-y",
+    "section": "İç Mekan",
     "inStock": true,
     "stockCount": 35,
     "specs": [
@@ -1785,15 +1828,15 @@
       "indirim"
     ],
     "isNew": false,
-    "isFeatured": false,
+    "isFeatured": true,
     "createdAt": "2025-06-16T09:00:00.000Z"
   },
   {
     "id": "p044",
-    "title": "Model Y Çamurluk Seti",
+    "title": "Model Y Çamurluklar",
     "slug": "model-y-camurluk-seti",
     "description": "Kış yolları için geniş yüzeyli çamurluk seti.",
-    "price": 2050,
+    "price": 2270,
     "currency": "TRY",
     "images": [
       "/images/products/model-y-camurluk-seti-1.webp",
@@ -1801,6 +1844,7 @@
     ],
     "categoryId": "model-y-accessories",
     "collectionId": "model-y",
+    "section": "Dış",
     "inStock": true,
     "stockCount": 121,
     "specs": [
@@ -1841,6 +1885,7 @@
     ],
     "categoryId": "model-y-accessories",
     "collectionId": "model-y",
+    "section": "Dış",
     "inStock": true,
     "stockCount": 131,
     "specs": [
@@ -1870,10 +1915,10 @@
   },
   {
     "id": "p046",
-    "title": "Model Y Yan Bölme Kutusu",
+    "title": "Model Y Bagaj Saklama Kutuları",
     "slug": "model-y-yan-bolme-kutusu",
     "description": "Bagaj yan boşluklarını kapaklı kutuya çevirir.",
-    "price": 1650,
+    "price": 4990,
     "currency": "TRY",
     "images": [
       "/images/products/model-y-yan-bolme-kutusu-1.webp",
@@ -1881,6 +1926,7 @@
     ],
     "categoryId": "model-y-accessories",
     "collectionId": "model-y",
+    "section": "İç Mekan",
     "inStock": true,
     "stockCount": 103,
     "specs": [
@@ -1910,7 +1956,7 @@
   },
   {
     "id": "p047",
-    "title": "Model Y 20\" Jant Seti",
+    "title": "Model Y 20\" Jant ve Lastik Paketi",
     "slug": "model-y-20-jant-seti",
     "description": "Hafif alaşımlı, basınç sensörlü dörtlü jant seti.",
     "price": 98000,
@@ -1923,6 +1969,7 @@
     ],
     "categoryId": "model-y-accessories",
     "collectionId": "model-y",
+    "section": "Jantlar ve Lastikler",
     "inStock": true,
     "stockCount": 133,
     "specs": [
@@ -1957,7 +2004,7 @@
       "indirim"
     ],
     "isNew": true,
-    "isFeatured": true,
+    "isFeatured": false,
     "createdAt": "2026-10-20T09:00:00.000Z"
   },
   {
@@ -1965,7 +2012,7 @@
     "title": "Model Y Şişme Yatak",
     "slug": "model-y-sisme-yatak",
     "description": "Arka koltuklar katlandığında düz uyku alanı sağlar.",
-    "price": 8900,
+    "price": 12990,
     "currency": "TRY",
     "images": [
       "/images/products/model-y-sisme-yatak-1.webp",
@@ -1973,6 +2020,7 @@
     ],
     "categoryId": "model-y-accessories",
     "collectionId": "model-y",
+    "section": "İç Mekan",
     "inStock": true,
     "stockCount": 73,
     "specs": [
@@ -1997,7 +2045,7 @@
       "bed"
     ],
     "isNew": false,
-    "isFeatured": false,
+    "isFeatured": true,
     "createdAt": "2025-12-04T09:00:00.000Z"
   },
   {
@@ -2013,6 +2061,7 @@
     ],
     "categoryId": "cybertruck-accessories",
     "collectionId": "cybertruck",
+    "section": "Dış",
     "inStock": true,
     "stockCount": 85,
     "specs": [
@@ -2037,7 +2086,7 @@
       "tent"
     ],
     "isNew": false,
-    "isFeatured": false,
+    "isFeatured": true,
     "createdAt": "2026-02-01T09:00:00.000Z"
   },
   {
@@ -2054,6 +2103,7 @@
     ],
     "categoryId": "cybertruck-accessories",
     "collectionId": "cybertruck",
+    "section": "Dış",
     "inStock": false,
     "stockCount": 0,
     "specs": [
@@ -2079,7 +2129,7 @@
       "indirim"
     ],
     "isNew": false,
-    "isFeatured": true,
+    "isFeatured": false,
     "createdAt": "2025-03-01T09:00:00.000Z"
   },
   {
@@ -2095,6 +2145,7 @@
     ],
     "categoryId": "cybertruck-accessories",
     "collectionId": "cybertruck",
+    "section": "İç Mekan",
     "inStock": true,
     "stockCount": 134,
     "specs": [
@@ -2135,6 +2186,7 @@
     ],
     "categoryId": "cybertruck-accessories",
     "collectionId": "cybertruck",
+    "section": "Yer Paspasları",
     "inStock": true,
     "stockCount": 85,
     "specs": [
@@ -2175,6 +2227,7 @@
     ],
     "categoryId": "cybertruck-accessories",
     "collectionId": "cybertruck",
+    "section": "Jantlar ve Lastikler",
     "inStock": false,
     "stockCount": 0,
     "specs": [
@@ -2216,6 +2269,7 @@
     ],
     "categoryId": "cybertruck-accessories",
     "collectionId": "cybertruck",
+    "section": "Dış",
     "inStock": true,
     "stockCount": 21,
     "specs": [
@@ -2241,7 +2295,7 @@
       "indirim"
     ],
     "isNew": false,
-    "isFeatured": true,
+    "isFeatured": false,
     "createdAt": "2025-04-22T09:00:00.000Z"
   },
   {
@@ -2257,6 +2311,7 @@
     ],
     "categoryId": "cybertruck-accessories",
     "collectionId": "cybertruck",
+    "section": "Yer Paspasları",
     "inStock": true,
     "stockCount": 133,
     "specs": [
@@ -2298,6 +2353,7 @@
     ],
     "categoryId": "cybertruck-accessories",
     "collectionId": "cybertruck",
+    "section": "Dış",
     "inStock": true,
     "stockCount": 142,
     "specs": [
@@ -2323,7 +2379,7 @@
       "indirim"
     ],
     "isNew": true,
-    "isFeatured": true,
+    "isFeatured": false,
     "createdAt": "2026-11-23T09:00:00.000Z"
   },
   {
@@ -2339,6 +2395,7 @@
     ],
     "categoryId": "cybertruck-accessories",
     "collectionId": "cybertruck",
+    "section": "Koleksiyon",
     "inStock": true,
     "stockCount": 11,
     "specs": [
@@ -2364,7 +2421,7 @@
       "indirim"
     ],
     "isNew": false,
-    "isFeatured": true,
+    "isFeatured": false,
     "createdAt": "2025-02-16T09:00:00.000Z"
   },
   {
@@ -2381,6 +2438,7 @@
     ],
     "categoryId": "apparel",
     "collectionId": "tesla-apparel",
+    "section": "Üst Giyim",
     "inStock": true,
     "stockCount": 121,
     "specs": [
@@ -2425,7 +2483,7 @@
       "hoodie"
     ],
     "isNew": false,
-    "isFeatured": false,
+    "isFeatured": true,
     "createdAt": "2026-08-22T09:00:00.000Z"
   },
   {
@@ -2441,6 +2499,7 @@
     ],
     "categoryId": "apparel",
     "collectionId": "tesla-apparel",
+    "section": "Üst Giyim",
     "inStock": true,
     "stockCount": 61,
     "specs": [
@@ -2502,6 +2561,7 @@
     ],
     "categoryId": "apparel",
     "collectionId": "tesla-apparel",
+    "section": "Üst Giyim",
     "inStock": true,
     "stockCount": 114,
     "specs": [
@@ -2562,6 +2622,7 @@
     ],
     "categoryId": "apparel",
     "collectionId": "tesla-apparel",
+    "section": "Üst Giyim",
     "inStock": true,
     "stockCount": 140,
     "specs": [
@@ -2623,6 +2684,7 @@
     ],
     "categoryId": "apparel",
     "collectionId": "cybertruck",
+    "section": "Üst Giyim",
     "inStock": true,
     "stockCount": 11,
     "specs": [
@@ -2661,7 +2723,7 @@
       "indirim"
     ],
     "isNew": false,
-    "isFeatured": true,
+    "isFeatured": false,
     "createdAt": "2025-02-07T09:00:00.000Z"
   },
   {
@@ -2676,6 +2738,7 @@
     ],
     "categoryId": "apparel",
     "collectionId": "tesla-apparel",
+    "section": "Üst Giyim",
     "inStock": true,
     "stockCount": 73,
     "specs": [
@@ -2729,6 +2792,7 @@
     ],
     "categoryId": "apparel",
     "collectionId": "tesla-apparel",
+    "section": "Ceketler",
     "inStock": false,
     "stockCount": 0,
     "specs": [
@@ -2789,6 +2853,7 @@
     ],
     "categoryId": "apparel",
     "collectionId": "roadster",
+    "section": "Ceketler",
     "inStock": true,
     "stockCount": 80,
     "specs": [
@@ -2842,6 +2907,7 @@
     ],
     "categoryId": "apparel",
     "collectionId": "tesla-apparel",
+    "section": "Üst Giyim",
     "inStock": true,
     "stockCount": 80,
     "specs": [
@@ -2900,6 +2966,7 @@
     ],
     "categoryId": "apparel",
     "collectionId": "roadster",
+    "section": "Üst Giyim",
     "inStock": true,
     "stockCount": 29,
     "specs": [
@@ -2952,6 +3019,7 @@
     ],
     "categoryId": "apparel",
     "collectionId": "tesla-apparel",
+    "section": "Aksesuarlar",
     "inStock": true,
     "stockCount": 82,
     "specs": [
@@ -3005,6 +3073,7 @@
     ],
     "categoryId": "apparel",
     "collectionId": "tesla-apparel",
+    "section": "Aksesuarlar",
     "inStock": true,
     "stockCount": 29,
     "specs": [
@@ -3040,7 +3109,7 @@
       "indirim"
     ],
     "isNew": false,
-    "isFeatured": true,
+    "isFeatured": false,
     "createdAt": "2025-05-07T09:00:00.000Z"
   },
   {
@@ -3057,6 +3126,7 @@
     ],
     "categoryId": "apparel",
     "collectionId": "tesla-apparel",
+    "section": "Aksesuarlar",
     "inStock": false,
     "stockCount": 0,
     "specs": [
@@ -3116,6 +3186,7 @@
     ],
     "categoryId": "lifestyle",
     "collectionId": "cybertruck",
+    "section": "Bardak ve Termoslar",
     "inStock": true,
     "stockCount": 37,
     "specs": [
@@ -3150,7 +3221,7 @@
       "indirim"
     ],
     "isNew": false,
-    "isFeatured": false,
+    "isFeatured": true,
     "createdAt": "2025-06-15T09:00:00.000Z"
   },
   {
@@ -3166,6 +3237,7 @@
     ],
     "categoryId": "lifestyle",
     "collectionId": "tesla-apparel",
+    "section": "Bardak ve Termoslar",
     "inStock": true,
     "stockCount": 70,
     "specs": [
@@ -3216,6 +3288,7 @@
     ],
     "categoryId": "lifestyle",
     "collectionId": "model-s",
+    "section": "Bardak ve Termoslar",
     "inStock": true,
     "stockCount": 70,
     "specs": [
@@ -3266,6 +3339,7 @@
     ],
     "categoryId": "lifestyle",
     "collectionId": "tesla-energy",
+    "section": "Teknoloji",
     "inStock": false,
     "stockCount": 0,
     "specs": [
@@ -3307,6 +3381,7 @@
     ],
     "categoryId": "lifestyle",
     "collectionId": "tesla-energy",
+    "section": "Teknoloji",
     "inStock": false,
     "stockCount": 0,
     "specs": [
@@ -3357,6 +3432,7 @@
     ],
     "categoryId": "lifestyle",
     "collectionId": "roadster",
+    "section": "Model Araçlar",
     "inStock": true,
     "stockCount": 32,
     "specs": [
@@ -3397,6 +3473,7 @@
     ],
     "categoryId": "lifestyle",
     "collectionId": "model-s",
+    "section": "Model Araçlar",
     "inStock": true,
     "stockCount": 121,
     "specs": [
@@ -3436,6 +3513,7 @@
     ],
     "categoryId": "lifestyle",
     "collectionId": "model-3",
+    "section": "Model Araçlar",
     "inStock": false,
     "stockCount": 0,
     "specs": [
@@ -3476,6 +3554,7 @@
     ],
     "categoryId": "lifestyle",
     "collectionId": "model-x",
+    "section": "Çantalar",
     "inStock": true,
     "stockCount": 105,
     "specs": [
@@ -3517,6 +3596,7 @@
     ],
     "categoryId": "lifestyle",
     "collectionId": "model-y",
+    "section": "Çantalar",
     "inStock": true,
     "stockCount": 64,
     "specs": [
@@ -3567,6 +3647,7 @@
     ],
     "categoryId": "lifestyle",
     "collectionId": "tesla-energy",
+    "section": "Bardak ve Termoslar",
     "inStock": true,
     "stockCount": 106,
     "specs": [
@@ -3607,6 +3688,7 @@
     ],
     "categoryId": "lifestyle",
     "collectionId": "model-3",
+    "section": "Teknoloji",
     "inStock": true,
     "stockCount": 81,
     "specs": [
@@ -3647,6 +3729,7 @@
     ],
     "categoryId": "lifestyle",
     "collectionId": "model-s",
+    "section": "Aksesuarlar",
     "inStock": true,
     "stockCount": 6,
     "specs": [
@@ -3687,6 +3770,7 @@
     ],
     "categoryId": "lifestyle",
     "collectionId": "roadster",
+    "section": "Aksesuarlar",
     "inStock": true,
     "stockCount": 54,
     "specs": [
@@ -3736,6 +3820,7 @@
     ],
     "categoryId": "lifestyle",
     "collectionId": "roadster",
+    "section": "Aksesuarlar",
     "inStock": true,
     "stockCount": 96,
     "specs": [
@@ -3765,11 +3850,11 @@
   },
   {
     "id": "p086",
-    "title": "Kabin Hava Filtresi",
+    "title": "Model 3/Y Hava Filtresi",
     "slug": "kabin-hava-filtresi",
     "description": "Polen ve kokuyu azaltan aktif karbonlu ikili filtre.",
-    "price": 1750,
-    "originalPrice": 1980,
+    "price": 1440,
+    "originalPrice": 1630,
     "currency": "TRY",
     "images": [
       "/images/products/kabin-hava-filtresi-1.webp",
@@ -3777,6 +3862,7 @@
     ],
     "categoryId": "parts",
     "collectionId": "model-3",
+    "section": "Parçalar",
     "inStock": true,
     "stockCount": 141,
     "specs": [
@@ -3807,7 +3893,7 @@
   },
   {
     "id": "p087",
-    "title": "HEPA Filtre",
+    "title": "Model Y HEPA Filtresi",
     "slug": "hepa-filtre",
     "description": "Geniş yüzeyli, yüksek verimli kabin filtresi.",
     "price": 3900,
@@ -3818,6 +3904,7 @@
     ],
     "categoryId": "parts",
     "collectionId": "model-y",
+    "section": "Parçalar",
     "inStock": true,
     "stockCount": 143,
     "specs": [
@@ -3847,10 +3934,10 @@
   },
   {
     "id": "p088",
-    "title": "Silecek Takımı",
+    "title": "Model Y Silecek Lastiği",
     "slug": "silecek-takimi",
     "description": "Kauçuk karışımı yenilenmiş çift silecek.",
-    "price": 1690,
+    "price": 1350,
     "currency": "TRY",
     "images": [
       "/images/products/silecek-takimi-1.webp",
@@ -3858,6 +3945,7 @@
     ],
     "categoryId": "parts",
     "collectionId": "model-y",
+    "section": "Parçalar",
     "inStock": true,
     "stockCount": 51,
     "specs": [
@@ -3887,7 +3975,7 @@
   },
   {
     "id": "p089",
-    "title": "Arka Silecek",
+    "title": "Model X Arka Silecek Lastiği",
     "slug": "arka-silecek",
     "description": "Kolay takılan arka cam sileceği.",
     "price": 790,
@@ -3898,6 +3986,7 @@
     ],
     "categoryId": "parts",
     "collectionId": "model-x",
+    "section": "Parçalar",
     "inStock": true,
     "stockCount": 35,
     "specs": [
@@ -3927,10 +4016,10 @@
   },
   {
     "id": "p090",
-    "title": "Aero Jant Kapağı 4'lü",
+    "title": "Model 3 Jant Kapağı Kiti",
     "slug": "aero-jant-kapagi-4-lu",
     "description": "Sürtünmeyi azaltan 18 inç jant kapağı seti.",
-    "price": 5200,
+    "price": 5260,
     "currency": "TRY",
     "images": [
       "/images/products/aero-jant-kapagi-4-lu-1.webp",
@@ -3938,6 +4027,7 @@
     ],
     "categoryId": "parts",
     "collectionId": "model-3",
+    "section": "Jantlar ve Lastikler",
     "inStock": true,
     "stockCount": 81,
     "specs": [
@@ -3967,10 +4057,10 @@
   },
   {
     "id": "p091",
-    "title": "Bijon Kapağı Seti",
+    "title": "Jant Kilitleri",
     "slug": "bijon-kapagi-seti",
     "description": "Orta kapak ve sökme aparatıyla bijon kapakları.",
-    "price": 990,
+    "price": 2940,
     "currency": "TRY",
     "images": [
       "/images/products/bijon-kapagi-seti-1.webp",
@@ -3978,6 +4068,7 @@
     ],
     "categoryId": "parts",
     "collectionId": "model-s",
+    "section": "Jantlar ve Lastikler",
     "inStock": true,
     "stockCount": 5,
     "specs": [
@@ -4007,7 +4098,7 @@
   },
   {
     "id": "p092",
-    "title": "Boya Rötuş Kalemi",
+    "title": "Boya Rötuş Kiti",
     "slug": "boya-rotus-kalemi",
     "description": "Küçük çizikler için astar ve vernikli rötuş seti.",
     "price": 1290,
@@ -4018,6 +4109,7 @@
     ],
     "categoryId": "parts",
     "collectionId": "model-3",
+    "section": "Parçalar",
     "inStock": true,
     "stockCount": 58,
     "specs": [
@@ -4047,10 +4139,10 @@
   },
   {
     "id": "p093",
-    "title": "Lastik Tamir Kiti",
+    "title": "Yol Yardımı Güvenlik Kiti",
     "slug": "lastik-tamir-kiti",
     "description": "Kompresör ve dolgu sıvısıyla acil durum kiti.",
-    "price": 3450,
+    "price": 3880,
     "currency": "TRY",
     "images": [
       "/images/products/lastik-tamir-kiti-1.webp",
@@ -4058,6 +4150,7 @@
     ],
     "categoryId": "parts",
     "collectionId": "model-y",
+    "section": "Parçalar",
     "inStock": true,
     "stockCount": 125,
     "specs": [
@@ -4099,6 +4192,7 @@
     ],
     "categoryId": "parts",
     "collectionId": "model-s",
+    "section": "Parçalar",
     "inStock": false,
     "stockCount": 0,
     "specs": [
@@ -4124,15 +4218,15 @@
       "indirim"
     ],
     "isNew": false,
-    "isFeatured": true,
+    "isFeatured": false,
     "createdAt": "2025-02-07T09:00:00.000Z"
   },
   {
     "id": "p095",
-    "title": "Anahtar Kart 2'li",
+    "title": "Anahtar Kartı",
     "slug": "anahtar-kart-2-li",
     "description": "Araca tanıtılabilen iki yedek anahtar kart.",
-    "price": 1650,
+    "price": 1850,
     "currency": "TRY",
     "images": [
       "/images/products/anahtar-kart-2-li-1.webp",
@@ -4140,6 +4234,7 @@
     ],
     "categoryId": "parts",
     "collectionId": "model-3",
+    "section": "Anahtarlar",
     "inStock": false,
     "stockCount": 0,
     "specs": [
@@ -4169,10 +4264,10 @@
   },
   {
     "id": "p096",
-    "title": "Uzaktan Kumanda Anahtar",
+    "title": "Model X Kumanda Anahtarlık",
     "slug": "uzaktan-kumanda-anahtar",
     "description": "Kapı ve bagaj kontrolü için kumanda.",
-    "price": 6900,
+    "price": 9690,
     "currency": "TRY",
     "images": [
       "/images/products/uzaktan-kumanda-anahtar-1.webp",
@@ -4180,6 +4275,7 @@
     ],
     "categoryId": "parts",
     "collectionId": "model-x",
+    "section": "Anahtarlar",
     "inStock": true,
     "stockCount": 41,
     "specs": [
@@ -4209,7 +4305,7 @@
   },
   {
     "id": "p097",
-    "title": "Ev Bataryası 13,5 kWh",
+    "title": "Powerwall 3",
     "slug": "ev-bataryasi-13-5-kwh",
     "description": "Elektrik kesintisinde evinizi besleyen duvar tipi batarya.",
     "price": 389000,
@@ -4221,6 +4317,7 @@
     ],
     "categoryId": "energy",
     "collectionId": "tesla-energy",
+    "section": "Batarya",
     "inStock": true,
     "stockCount": 81,
     "specs": [
@@ -4254,12 +4351,12 @@
       "battery"
     ],
     "isNew": false,
-    "isFeatured": false,
+    "isFeatured": true,
     "createdAt": "2026-01-13T09:00:00.000Z"
   },
   {
     "id": "p098",
-    "title": "Batarya Genişletme Modülü",
+    "title": "Powerwall 3 Genişletme",
     "slug": "batarya-genisletme-modulu",
     "description": "Mevcut ev bataryasına kapasite ekleyen modül.",
     "price": 249000,
@@ -4270,6 +4367,7 @@
     ],
     "categoryId": "energy",
     "collectionId": "tesla-energy",
+    "section": "Batarya",
     "inStock": true,
     "stockCount": 62,
     "specs": [
@@ -4299,7 +4397,7 @@
   },
   {
     "id": "p099",
-    "title": "Enerji Yönetim Paneli",
+    "title": "Gateway",
     "slug": "enerji-yonetim-paneli",
     "description": "Şebeke, güneş ve batarya akışını yöneten panel.",
     "price": 58900,
@@ -4310,6 +4408,7 @@
     ],
     "categoryId": "energy",
     "collectionId": "tesla-energy",
+    "section": "Batarya",
     "inStock": true,
     "stockCount": 129,
     "specs": [
@@ -4350,6 +4449,7 @@
     ],
     "categoryId": "energy",
     "collectionId": "tesla-energy",
+    "section": "Güneş Enerjisi",
     "inStock": true,
     "stockCount": 110,
     "specs": [
@@ -4390,6 +4490,7 @@
     ],
     "categoryId": "energy",
     "collectionId": "tesla-energy",
+    "section": "Güneş Enerjisi",
     "inStock": true,
     "stockCount": 110,
     "specs": [
@@ -4430,6 +4531,7 @@
     ],
     "categoryId": "energy",
     "collectionId": "tesla-energy",
+    "section": "Batarya",
     "inStock": true,
     "stockCount": 51,
     "specs": [
@@ -4480,6 +4582,7 @@
     ],
     "categoryId": "energy",
     "collectionId": "tesla-energy",
+    "section": "Güneş Enerjisi",
     "inStock": true,
     "stockCount": 12,
     "specs": [
@@ -4505,7 +4608,7 @@
       "indirim"
     ],
     "isNew": false,
-    "isFeatured": true,
+    "isFeatured": false,
     "createdAt": "2025-02-19T09:00:00.000Z"
   },
   {
@@ -4521,6 +4624,7 @@
     ],
     "categoryId": "energy",
     "collectionId": "tesla-energy",
+    "section": "Batarya",
     "inStock": true,
     "stockCount": 71,
     "specs": [

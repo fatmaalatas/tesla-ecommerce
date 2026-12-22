@@ -24,6 +24,8 @@ export interface Product {
   images: string[]
   categoryId: string
   collectionId: string
+  /** Kategori sayfasındaki alt bölüm, örneğin “İç Mekan”. */
+  section?: string
   inStock: boolean
   stockCount: number
   specs?: ProductSpec[]
@@ -47,6 +49,7 @@ export interface Category {
   icon?: string
   productCount: number
   featured?: boolean
+  sections?: string[]
 }
 
 // 3. Collection
@@ -360,14 +363,14 @@ export interface StoryStat {
 export type StoryLayout = 'columns' | 'cards' | 'rail'
 export type StoryBlock =
   | { type: 'stats', items: StoryStat[] }
-  | { type: 'media', id?: string, title: string, text: string, image: string, video?: string, alt?: string, shape?: 'strip' | 'half' | 'full', layout?: StoryLayout, items?: StoryItem[], actions?: StoryLink[] }
+  | { type: 'media', id?: string, title: string, text: string, image: string, video?: string, alt?: string, shape?: 'strip' | 'half' | 'full', layout?: StoryLayout, items?: StoryItem[], stats?: StoryStat[], actions?: StoryLink[] }
   | { type: 'updates', id: string, title: string }
   | { type: 'notes', items: string[] }
   | { type: 'split', title: string, text: string, image: string, video?: string, reverse?: boolean }
   | { type: 'banner', title: string, text?: string, image: string, align: 'top' | 'bottom' }
   | { type: 'tabs', title: string, items: StoryItem[] }
   | { type: 'accordion', title: string, items: StoryItem[] }
-  | { type: 'text', title: string, text: string }
+  | { type: 'text', title: string, text: string, /** Başlık, görselli bölümlerdeki boyutta yazılsın mı? */ large?: boolean }
   | { type: 'app', title: string, text: string, items: StoryItem[] }
 
 export interface SpecGroup {
@@ -390,5 +393,6 @@ export interface ModelStory {
   /** Tanıtım sayfası: geniş aralıklı bölümler; alt çubuk, özellik tablosu ve ürün rafı yok. */
   brochure?: boolean
   actions?: { primary: StoryLink, secondary: StoryLink }
-  closing: { title: string, text: string, image?: string, action?: StoryLink }
+  /** Sayfa sonundaki çağrı; araç sayfaları özellik tablosuyla biter. */
+  closing?: { title: string, text: string, image?: string, action?: StoryLink }
 }

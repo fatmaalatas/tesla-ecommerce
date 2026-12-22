@@ -170,6 +170,42 @@ const rows = [
   ['Taşınabilir Güç İstasyonu', 'energy', 'tesla-energy', 'powerbank', 42900, '2 kWh kapasiteli, tekerlekli güç kaynağı.']
 ]
 
+// Mağazada görünen ad ve fiyat. Adres (slug) ilk addan üretilir; eski bağlantılar ve siparişler bozulmaz.
+const LISTING = {
+  'Duvar Tipi Şarj Ünitesi': ['Wall Connector', 29670], 'Mobil Şarj Kiti': ['Mobil Konnektör', 11000], 'CCS Hızlı Şarj Adaptörü': ['CCS Combo 2 Adaptörü'],
+  'Schuko Priz Başlığı': ['Schuko Adaptör', 2940], 'CEE Kırmızı 16A Başlık': ['Kırmızı Adaptör - 16 A', 2660], 'CEE Mavi 32A Başlık': ['Mavi Adaptör - 16 A/32 A', 2660],
+  'Şarj Kablosu Düzenleyici': ['Wall Connector Kablo Düzenleyici'], 'Şarj Ünitesi Ayağı': ['Wall Connector Standı', 26170], 'Mobil Kit Taşıma Çantası': ['Mobil Konnektör Çantası'],
+  'Model S Her Mevsim Paspas Seti': ['Model S Dört Mevsim İç Mekan Paspasları', 13300], 'Model S Bagaj Havuzu': ['Model S Dört Mevsim Arka Bagaj Paspası', 8310], 'Model S Cam Tavan Güneşliği': ['Model S Güneşlikler', 5790],
+  'Model S Çamurluk Seti': ['Model S Çamurluklar', 2270], 'Model S Ön Bagaj Düzenleyici': ['Model S Bagaj Saklama Kutuları', 4990], 'Model S Kapı Eşiği Koruması': ['Model S Aydınlatmalı Kapı Eşikleri', 14580], 'Model S 21" Kış Jant Seti': ['Model S 21" Kışlık Jant ve Lastik Paketi'],
+  'Model 3 Her Mevsim Paspas Seti': ['Model 3 Dört Mevsim İç Mekan Paspasları', 12750], 'Model 3 Bagaj Havuzu': ['Model 3 Dört Mevsim Arka Bagaj Paspası', 8310], 'Model 3 Cam Tavan Güneşliği': ['Model 3 Güneşlikler', 5790],
+  'Model 3 Çamurluk Seti': ['Model 3 Çamurluklar', 2270], 'Model 3 Telefon Şarj Yüzeyi': ['Model 3 Kablosuz Telefon Şarjı'], 'Model 3 Konsol Düzenleyici': ['Model 3 Orta Konsol Tepsileri', 1600],
+  'Model 3 Tavan Taşıyıcı': ['Model 3 Portbagaj', 29000], 'Model 3 Araç Örtüsü': ['Model 3 Araç Örtüsü', 9980], 'Model 3 19" Kış Jant Seti': ['Model 3 19" Kışlık Jant ve Lastik Paketi'],
+  'Model X Her Mevsim Paspas Seti': ['Model X Dört Mevsim İç Mekan Paspasları', 14900], 'Model X Evcil Hayvan Örtüsü': ['Model X Evcil Hayvan Örtüsü', 8480], 'Model X Bagaj Havuzu': ['Model X Dört Mevsim Arka Bagaj Paspası', 8310],
+  'Model X Cam Güneşliği': ['Model X Güneşlikler', 6930], 'Model X Bisiklet Taşıyıcı': ['Model X Bisiklet Taşıyıcı', 30500], 'Model X Koltuk Arkası Koruma': ['Model X Koltuk Sırtı Kaplaması'],
+  'Model Y Her Mevsim Paspas Seti': ['Model Y Dört Mevsim İç Mekan Paspasları', 13300], 'Model Y Bagaj Havuzu': ['Model Y Dört Mevsim Arka Bagaj Paspası', 8310], 'Model Y Cam Tavan Güneşliği': ['Model Y Güneşlikler', 5790],
+  'Model Y Tavan Taşıyıcı': ['Model Y Portbagaj', 29000], 'Model Y Evcil Hayvan Örtüsü': ['Model Y Evcil Hayvan Örtüsü', 8480], 'Model Y Çamurluk Seti': ['Model Y Çamurluklar', 2270],
+  'Model Y Yan Bölme Kutusu': ['Model Y Bagaj Saklama Kutuları', 4990], 'Model Y 20" Jant Seti': ['Model Y 20" Jant ve Lastik Paketi'], 'Model Y Şişme Yatak': ['Model Y Şişme Yatak', 12990],
+  'Kabin Hava Filtresi': ['Model 3/Y Hava Filtresi', 1440], 'HEPA Filtre': ['Model Y HEPA Filtresi'], 'Silecek Takımı': ['Model Y Silecek Lastiği', 1350], 'Arka Silecek': ['Model X Arka Silecek Lastiği'],
+  "Aero Jant Kapağı 4'lü": ['Model 3 Jant Kapağı Kiti', 5260], 'Bijon Kapağı Seti': ['Jant Kilitleri', 2940], 'Boya Rötuş Kalemi': ['Boya Rötuş Kiti'], 'Lastik Tamir Kiti': ['Yol Yardımı Güvenlik Kiti', 3880],
+  "Anahtar Kart 2'li": ['Anahtar Kartı', 1850], 'Uzaktan Kumanda Anahtar': ['Model X Kumanda Anahtarlık', 9690],
+  'Ev Bataryası 13,5 kWh': ['Powerwall 3'], 'Batarya Genişletme Modülü': ['Powerwall 3 Genişletme'], 'Enerji Yönetim Paneli': ['Gateway']
+}
+
+// Kategori sayfasındaki alt bölümler: [başlık, ürün tipleri]. Sıra sayfadaki sıradır.
+const vehicleSections = [
+  ['Yer Paspasları', ['mat', 'liner']], ['İç Mekan', ['sunshade', 'organizer', 'phonepad', 'screen', 'sill', 'petliner', 'bed']],
+  ['Dış', ['cover', 'flap', 'rack', 'spoiler', 'hitch', 'tent', 'lightbar', 'cooler']], ['Jantlar ve Lastikler', ['wheel']], ['Koleksiyon', ['toycar']]
+]
+const SECTIONS = {
+  charging: [['Şarj aletleri', ['charger', 'cable']], ['Adaptörler', ['adapter']], ['Parçalar', ['organizer', 'pedestal', 'bag']]],
+  apparel: [['Üst Giyim', ['hoodie', 'tshirt', 'longsleeve']], ['Ceketler', ['jacket']], ['Aksesuarlar', ['beanie', 'cap', 'socks']]],
+  lifestyle: [['Bardak ve Termoslar', ['bottle', 'mug', 'decanter']], ['Model Araçlar', ['toycar']], ['Çantalar', ['bag', 'backpack']], ['Teknoloji', ['desktopcharger', 'powerbank', 'band']], ['Aksesuarlar', ['umbrella', 'keychain', 'poster']]],
+  parts: [['Parçalar', ['filter', 'wiper', 'battery12', 'paint', 'toolkit']], ['Jantlar ve Lastikler', ['wheel', 'lugnut']], ['Anahtarlar', ['keycard', 'keyfob']]],
+  energy: [['Batarya', ['battery', 'gateway', 'powerbank']], ['Güneş Enerjisi', ['solar']]]
+}
+const sectionsOf = categoryId => SECTIONS[categoryId] ?? vehicleSections
+const BESTSELLERS = ['Duvar Tipi Şarj Ünitesi', 'Şarj Ünitesi Ayağı', 'Model 3 Konsol Düzenleyici', 'Model Y Evcil Hayvan Örtüsü', 'Model S Kapı Eşiği Koruması', 'Model Y Tavan Taşıyıcı', 'Model Y Şişme Yatak', 'Model X Cam Güneşliği', 'Cybertruck Kasa Çadırı', 'Klasik Kapüşonlu', 'Çelik Termos 750 ml', 'Kabin Hava Filtresi', 'Ev Bataryası 13,5 kWh']
+
 const COLOR_NAMES = {
   black: 'Siyah', white: 'Beyaz', graphite: 'Grafit', silver: 'Gümüş', red: 'Kırmızı',
   blue: 'Mavi', sand: 'Kum', glass: 'Şeffaf', green: 'Yeşil', brown: 'Kahverengi', orange: 'Turuncu'
@@ -177,13 +213,14 @@ const COLOR_NAMES = {
 const WARRANTY = { charging: '4 yıl', energy: '10 yıl', parts: '2 yıl', apparel: '30 gün değişim', lifestyle: '2 yıl' }
 const MATERIAL = { apparel: '%100 pamuk karışımı', energy: 'Alüminyum gövde', charging: 'UV dayanımlı polimer', lifestyle: 'Karışık malzeme', parts: 'OEM eşdeğeri' }
 
-const products = rows.map(([title, categoryId, collectionId, art, price, description, extra], index) => {
-  const slug = slugify(title)
+const products = rows.map(([name, categoryId, collectionId, art, basePrice, description, extra], index) => {
+  const slug = slugify(name)
+  const [title, price] = [LISTING[name]?.[0] ?? name, LISTING[name]?.[1] ?? basePrice]
   const id = `p${String(index + 1).padStart(3, '0')}`
   const photo = photos[id]
   const colors = Object.keys(photo.colors)
   const r = hash(slug)
-  const stockCount = r < 0.08 ? 0 : Math.round(3 + hash(slug + 's') * 140)
+  const stockCount = r < 0.08 && !BESTSELLERS.includes(name) ? 0 : Math.round(3 + hash(slug + 's') * 140)
   const discounted = hash(slug + 'd') < 0.2
   const day = Math.floor(hash(slug + 't') * 700)
   const createdAt = new Date(Date.UTC(2025, 0, 1 + day, 9)).toISOString()
@@ -201,6 +238,7 @@ const products = rows.map(([title, categoryId, collectionId, art, price, descrip
     images: [...new Set([...Object.values(photo.colors), ...photo.extra])].map(file => `/images/products/${file}`),
     categoryId,
     collectionId,
+    section: sectionsOf(categoryId).find(([, arts]) => arts.includes(art))[0],
     inStock: stockCount > 0,
     stockCount,
     specs: [
@@ -213,7 +251,7 @@ const products = rows.map(([title, categoryId, collectionId, art, price, descrip
     reviewCount: 0,
     tags: [categoryId, collectionId, art, ...(discounted ? ['indirim'] : [])],
     isNew: day > 600,
-    isFeatured: hash(slug + 'f') < 0.16,
+    isFeatured: BESTSELLERS.includes(name),
     createdAt
   }
 })
@@ -256,6 +294,7 @@ const categories = categoryRows.map(([id, name, description, art, featured]) => 
   id, name, slug: id, description,
   image: `/images/categories/${id}.webp`,
   icon: art,
+  sections: sectionsOf(id).map(([title]) => title).filter(title => products.some(p => p.categoryId === id && p.section === title)),
   productCount: products.filter(p => p.categoryId === id).length,
   featured
 }))
@@ -274,21 +313,26 @@ const campaigns = [
   { id: 'yaz-2026', title: 'Yaz Yolculuğu', slug: 'yaz-2026', description: 'Yaşam tarzı ürünlerinde %10 indirim. Bu kampanya sona erdi.', discountType: 'percentage', discountValue: 10, code: 'YAZ10', categoryId: 'lifestyle', startDate: '2026-06-01T00:00:00Z', endDate: '2026-08-31T23:59:59Z', bannerImage: '/images/campaigns/yaz-2026.webp' }
 ]
 
+const shopBand = (id, title, link, image, order) => ({ id, title, ctaText: 'Şimdi Satın Al', ctaLink: link, imageUrl: image, position: 'promo', order, isActive: true })
 const banners = [
-  { id: 'shop-hero', title: 'Yolculuğa hazır', subtitle: 'Aracınıza tam uyumlu aksesuarlar.', ctaText: 'Aksesuarları Gör', ctaLink: '/category/model-y-accessories', imageUrl: '/images/campaigns/kis-hazirligi.webp', position: 'hero', order: 1, isActive: true },
-  { id: 'shop-promo-sarj', title: 'Evde Şarj', subtitle: 'Güne dolu bataryayla başlayın.', ctaText: 'Şarj Ürünleri', ctaLink: '/category/charging', imageUrl: '/images/campaigns/evde-sarj.webp', position: 'promo', order: 1, isActive: true },
-  { id: 'shop-promo-giyim', title: 'Yeni Sezon Giyim', subtitle: 'Sade çizgiler, rahat kalıplar.', ctaText: 'Giyimi Keşfet', ctaLink: '/category/apparel', imageUrl: '/images/campaigns/gardirop.webp', position: 'promo', order: 2, isActive: true }
+  { id: 'shop-wall-connector', title: 'Wall Connector', subtitle: 'Evde şarj etmenin en hızlı yolu', ctaText: 'Şimdi Satın Al', ctaLink: '/product/duvar-tipi-sarj-unitesi', imageUrl: '/images/hero-shop.webp', mobileImageUrl: '/images/hero-shop-mobile.webp', position: 'hero', order: 1, isActive: true },
+  { id: 'shop-portbagaj', title: 'Model Y Portbagaj', ctaText: 'Şimdi Satın Al', ctaLink: '/product/model-y-tavan-tasiyici', imageUrl: '/images/carousel-model-y.webp', position: 'hero', order: 2, isActive: true },
+  shopBand('shop-model-y', 'Model Y Aksesuarları', '/category/model-y-accessories', '/images/stories/model-y-road.webp', 1),
+  shopBand('shop-model-3', 'Model 3 Aksesuarları', '/category/model-3-accessories', '/images/carousel-model-3.webp', 2),
+  shopBand('shop-model-s', 'Model S Aksesuarları', '/category/model-s-accessories', '/images/stories/model-s-road.webp', 3),
+  shopBand('shop-model-x', 'Model X Aksesuarları', '/category/model-x-accessories', '/images/scenes/model-x.webp', 4),
+  shopBand('shop-sarj', 'Şarj', '/category/charging', '/images/stories/garage-charging.webp', 5)
 ]
 
 const spec = (name, value) => ({ name, value })
 const vehicles = [
-  { id: 'model-y', name: 'Model Y', kind: 'vehicle', body: 'suv', tagline: 'Herkes için yer, her yol için güç', description: 'Beş yetişkine rahat alan, geniş bagaj ve günlük kullanıma uygun menzil sunan orta boy SUV.', basePrice: 2390000, colors: ['white', 'black', 'red', 'graphite', 'silver'], specs: [spec('Menzil', '565 km'), spec('0-100 km/s', '5,0 sn'), spec('Azami hız', '217 km/s'), spec('Koltuk', '5'), spec('Bagaj', '2.100 L')] },
-  { id: 'model-3', name: 'Model 3', kind: 'vehicle', body: 'sedan', tagline: 'Sade, sessiz ve çevik', description: 'Düşük sürtünmeli gövdesi ve sade kabiniyle verimliliği öne çıkaran sedan.', basePrice: 2190000, colors: ['white', 'black', 'blue', 'red'], specs: [spec('Menzil', '629 km'), spec('0-100 km/s', '4,4 sn'), spec('Azami hız', '201 km/s'), spec('Koltuk', '5'), spec('Bagaj', '682 L')] },
-  { id: 'model-s', name: 'Model S', kind: 'vehicle', body: 'sedan', tagline: 'Uzun yolun amiral gemisi', description: 'Uzun menzil, yüksek performans ve ferah bir kabini birleştiren büyük sedan.', basePrice: 5490000, colors: ['white', 'blue', 'red'], specs: [spec('Menzil', '634 km'), spec('0-100 km/s', '3,2 sn'), spec('Azami hız', '250 km/s'), spec('Koltuk', '5'), spec('Bagaj', '793 L')] },
-  { id: 'model-x', name: 'Model X', kind: 'vehicle', body: 'suv', tagline: 'Ailenin tamamı için', description: 'Yedi kişiye kadar koltuk düzeni ve yüksek çekme kapasitesi sunan büyük SUV.', basePrice: 5990000, colors: ['white', 'black', 'blue', 'silver', 'red'], specs: [spec('Menzil', '576 km'), spec('0-100 km/s', '3,9 sn'), spec('Azami hız', '250 km/s'), spec('Koltuk', '7'), spec('Bagaj', '2.614 L')] },
-  { id: 'cybertruck', name: 'Cybertruck', kind: 'vehicle', body: 'truck', tagline: 'Yük taşır, yol seçmez', description: 'Geniş kasası ve yüksek şasisiyle iş ve macera için tasarlanmış pikap.', basePrice: 6490000, colors: ['silver', 'black'], specs: [spec('Menzil', '547 km'), spec('0-100 km/s', '4,3 sn'), spec('Azami hız', '180 km/s'), spec('Koltuk', '5'), spec('Çekme', '4.990 kg')] },
-  { id: 'roadster', name: 'Roadster', kind: 'vehicle', body: 'roadster', tagline: 'Hız için çizildi', description: 'Çıkarılabilir cam tavanlı, dört koltuklu elektrikli spor otomobil konsepti.', basePrice: 9900000, colors: ['red', 'white', 'graphite'], specs: [spec('Menzil', '1.000 km (hedef)'), spec('0-100 km/s', '2,1 sn (hedef)'), spec('Azami hız', '400 km/s (hedef)'), spec('Koltuk', '4')] },
-  { id: 'powerwall', name: 'Powerwall', kind: 'energy', body: 'battery', tagline: 'Kesintide bile ışıklar açık', description: 'Güneşten veya şebekeden gelen enerjiyi depolayan, kesintide otomatik devreye giren ev bataryası.', basePrice: 389000, colors: ['white'], specs: [spec('Kapasite', '13,5 kWh'), spec('Sürekli güç', '11,5 kW'), spec('Garanti', '10 yıl'), spec('Montaj', 'Duvar / zemin')] },
+  { id: 'model-y', name: 'Model Y', kind: 'vehicle', body: 'suv', tagline: 'Elektrikli Orta Boyutlu SUV', description: 'Beş yetişkine rahat alan, geniş bagaj ve günlük kullanıma uygun menzil sunan orta boy SUV.', basePrice: 3229332, colors: ['white', 'black', 'red', 'graphite', 'silver'], specs: [spec('Menzil (WLTP)', '534 km'), spec('Koltuklar', '5'), spec('Bagaj Alanı', '2.118 L'), spec('0-100 km/s', '7,8 sn'), spec('Azami Hız', '201 km/s'), spec('Sürüş', 'Arkadan Çekiş')] },
+  { id: 'model-3', name: 'Model 3', kind: 'vehicle', body: 'sedan', tagline: 'Spor Sedan', description: 'Düşük sürtünmeli gövdesi ve sade kabiniyle verimliliği öne çıkaran sedan.', basePrice: 2190000, colors: ['white', 'black', 'blue', 'red'], specs: [spec('Menzil (WLTP)', '572 km'), spec('0-100 km/s', '6,2 sn'), spec('Bagaj Alanı', '682 L'), spec('Azami Hız', '201 km/s'), spec('Koltuklar', '5'), spec('Sürüş', 'Arkadan Çekiş')] },
+  { id: 'model-s', name: 'Model S', kind: 'vehicle', body: 'sedan', tagline: 'Lüks Elektrikli Sedan', description: 'Uzun menzil, yüksek performans ve ferah bir kabini birleştiren büyük sedan.', basePrice: 5490000, colors: ['white', 'blue', 'red'], specs: [spec('Menzil (WLTP)', '744 km'), spec('0-100 km/s', '3,2 sn'), spec('Azami Hız', '250 km/s'), spec('Koltuklar', '5'), spec('Bagaj Alanı', '799 L'), spec('Sürüş', 'Dört Çeker')] },
+  { id: 'model-x', name: 'Model X', kind: 'vehicle', body: 'suv', tagline: 'Lüks Elektrikli SUV', description: 'Yedi kişiye kadar koltuk düzeni ve yüksek çekme kapasitesi sunan büyük SUV.', basePrice: 5990000, colors: ['white', 'black', 'blue', 'silver', 'red'], specs: [spec('Menzil (WLTP)', '649 km'), spec('0-100 km/s', '3,9 sn'), spec('Azami Hız', '250 km/s'), spec('Koltuklar', '5-7'), spec('Bagaj Alanı', '2.675 L'), spec('Sürüş', 'Dört Çeker')] },
+  { id: 'cybertruck', name: 'Cybertruck', kind: 'vehicle', body: 'truck', tagline: 'Elektrikli Pikap', description: 'Geniş kasası ve yüksek şasisiyle iş ve macera için tasarlanmış pikap.', basePrice: 6490000, colors: ['silver', 'black'], specs: [spec('Menzil (WLTP)', '547 km'), spec('0-100 km/s', '4,3 sn'), spec('Azami Hız', '180 km/s'), spec('Koltuklar', '5'), spec('Sürüş', 'Dört Çeker'), spec('Çekme', '4.990 kg')] },
+  { id: 'roadster', name: 'Roadster', kind: 'vehicle', body: 'roadster', tagline: 'Elektrikli Spor Araç', description: 'Çıkarılabilir cam tavanlı, dört koltuklu elektrikli spor otomobil konsepti.', basePrice: 9900000, colors: ['red', 'white', 'graphite'], specs: [spec('Menzil (WLTP)', '1.000 km (hedef)'), spec('0-100 km/s', '2,1 sn (hedef)'), spec('Azami Hız', '400 km/s (hedef)'), spec('Koltuklar', '4')] },
+  { id: 'powerwall', name: 'Powerwall', kind: 'energy', body: 'battery', tagline: 'Evde Batarya Depolama', description: 'Güneşten veya şebekeden gelen enerjiyi depolayan, kesintide otomatik devreye giren ev bataryası.', basePrice: 389000, colors: ['white'], specs: [spec('Enerji Kapasitesi', '13,5 kWh'), spec('Şebekeye Bağlı Güç', '11,04 kW'), spec('İnvertör', 'Yerleşik, güneş paneli girişli')] },
   { id: 'megapack', name: 'Megapack', kind: 'energy', body: 'battery', tagline: 'Şebeke ölçeğinde depolama', description: 'Santral ve işletmeler için konteyner tipi enerji depolama çözümü.', basePrice: 0, colors: ['white'], specs: [spec('Kapasite', '3,9 MWh'), spec('Güç', '1,9 MW'), spec('Kurulum', 'Hazır modül'), spec('Kullanım', 'Ticari')] }
 ].map(v => ({ ...v, slug: v.id, image: v.kind === 'vehicle' ? `/images/vehicles/${v.id}-${v.colors[0]}.webp` : `/images/vehicles/${v.id}.webp`, sceneImage: `/images/scenes/${v.id}.webp` }))
 
