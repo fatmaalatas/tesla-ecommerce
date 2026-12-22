@@ -1,12 +1,12 @@
 <script setup lang="ts">
 import type { Product } from '~~/types'
 
-defineProps<{ product: Product, favorite?: boolean }>()
+defineProps<{ product: Product, favorite?: boolean, plain?: boolean }>()
 defineEmits<{ toggleFavorite: [], preview: [] }>()
 </script>
 
 <template>
-  <article class="product-card">
+  <article :class="['product-card', { plain }]">
     <div class="media">
       <NuxtLink :to="`/product/${product.slug}`" :aria-label="product.title"><BaseImage :src="product.images[0] ?? ''" :alt="product.title" /><BaseImage v-if="product.images[1]" class="second" :src="product.images[1]" alt="" /></NuxtLink>
       <div class="badges">
@@ -18,8 +18,7 @@ defineEmits<{ toggleFavorite: [], preview: [] }>()
       <button type="button" class="round quick" aria-label="Hızlı önizleme" @click="$emit('preview')"><NavIcon name="eye" :size="18" /></button>
     </div>
     <NuxtLink :to="`/product/${product.slug}`" class="title">{{ product.title }}</NuxtLink>
-    <RatingStars :value="product.rating" :count="product.reviewCount" />
-    <PriceText :value="product.price" :original="product.originalPrice" />
+    <PriceText v-if="!plain" :value="product.price" :original="product.originalPrice" />
   </article>
 </template>
 
@@ -37,6 +36,7 @@ defineEmits<{ toggleFavorite: [], preview: [] }>()
 .round { position: absolute; right: 10px; width: 40px; height: 40px; border-radius: 50%; border: 0; background: #fff; display: grid; place-items: center; }
 .fav { top: 10px; } .fav[aria-pressed='true'] { color: var(--color-danger); }
 .quick { bottom: 10px; }
-.title { font-weight: 500; font-size: 14px; line-height: 20px; color: inherit; text-decoration: none; margin-top: 6px; }
+.product-card :deep(.price-text) { font-size: 14px; line-height: 20px; } .product-card :deep(.now) { font-weight: 600; }
+.title { font-weight: 600; font-size: 14px; line-height: 20px; color: inherit; text-decoration: none; margin-top: 12px; } .plain .title { font-weight: 400; }
 .title:hover { text-decoration: underline; }
 </style>

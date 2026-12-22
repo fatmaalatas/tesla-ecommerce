@@ -1,10 +1,15 @@
 <script setup lang="ts">
 interface HeroLink { label: string, href: string }
-interface HeroImage { src: string, mobile?: string, focus?: string, video?: string }
+interface HeroImage { src: string, mobile?: string, focus?: string, video?: string, title?: string, text?: string, primary?: HeroLink }
 const props = withDefaults(defineProps<{ title: string, text?: string, image: string, mobileImage?: string, video?: string, primary: HeroLink, secondary?: HeroLink, align?: 'top' | 'bottom' | 'left', focus?: string, overlay?: boolean, tall?: boolean, more?: HeroImage[] }>(), { align: 'top', focus: 'center', more: () => [] })
 
 const images = computed<HeroImage[]>(() => [{ src: props.image, mobile: props.mobileImage, focus: props.focus, video: props.video }, ...props.more])
 const active = ref(0)
+/** Görselin kendi yazısı varsa o, yoksa ortak yazı gösterilir. */
+const copy = computed(() => {
+  const own = images.value[active.value]
+  return own?.title ? { title: own.title, text: own.text, primary: own.primary ?? props.primary } : props
+})
 /** İlk görsel dışındakiler sayfa açıldıktan sonra yüklenir. */
 const ready = ref(false)
 let timer: ReturnType<typeof setInterval> | undefined
@@ -31,10 +36,10 @@ onBeforeUnmount(stop)
       </picture>
     </template>
     <div class="copy">
-      <h1>{{ title }}</h1>
-      <p v-if="text">{{ text }}</p>
+      <h1>{{ copy.title }}</h1>
+      <p v-if="copy.text">{{ copy.text }}</p>
       <div class="cta">
-        <BaseButton :to="primary.href">{{ primary.label }}</BaseButton>
+        <BaseButton :to="copy.primary.href">{{ copy.primary.label }}</BaseButton>
         <BaseButton v-if="secondary" variant="secondary" :to="secondary.href">{{ secondary.label }}</BaseButton>
       </div>
     </div>

@@ -16,14 +16,18 @@ useSeoMeta({
   ogDescription: () => item.value?.description,
   ogImage: () => item.value?.image
 })
-const { data, status, error, refresh, query, update, clear } = await useProducts('category', () => ({ category: slug.value }))
+/** Sıralama, filtre veya sayfa seçilince bölümler yerine tek ve sayfalı liste gösterilir. */
+const grouped = computed(() => !['sort', 'page', 'collection', 'minPrice', 'maxPrice', 'inStock', 'discounted'].some(key => route.query[key]))
+const { data, status, error, refresh, query, update, clear } = await useProducts('category', () => ({ category: slug.value, ...(grouped.value ? { limit: 100 } : {}) }))
+const heading = computed(() => (item.value?.name ?? 'Kategori').replace(/ Aksesuarları$/, ''))
 </script>
 
 <template>
-  <div class="container">
-    <BreadcrumbNav :items="[{ label: 'Shop', to: '/shop' }, { label: item?.name ?? 'Kategori' }]" />
-    <h1 class="page-title shop-title">{{ item?.name ?? 'Kategori' }}</h1>
-    <p class="page-lead">{{ item?.description }}</p>
-    <ProductListing :data="data" :pending="status === 'pending'" :failed="Boolean(error)" :query="query" hide-category @change="update" @clear="clear" @retry="refresh()" />
+  <div class="container category">
+    <ProductListing :title="heading" :sections="grouped ? item?.sections ?? [] : undefined" :data="data" :pending="status === 'pending'" :failed="Boolean(error)" :query="query" hide-category @change="update" @clear="clear" @retry="refresh()" />
   </div>
 </template>
+
+<style scoped>
+.category { padding-top: 24px; } .category :deep(.listing) { margin-top: 0; }
+</style>

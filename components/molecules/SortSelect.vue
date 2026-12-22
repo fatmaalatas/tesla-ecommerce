@@ -2,7 +2,7 @@
 import type { ProductSortOption } from '~~/types'
 
 const OPTIONS: Array<{ value: ProductSortOption, label: string }> = [
-  { value: 'popular', label: 'Öne çıkanlar' }, { value: 'newest', label: 'En yeniler' },
+  { value: 'popular', label: 'En Çok Satanlar' }, { value: 'newest', label: 'En yeniler' },
   { value: 'price_asc', label: 'Fiyat: artan' }, { value: 'price_desc', label: 'Fiyat: azalan' },
   { value: 'rating', label: 'En yüksek puan' }
 ]

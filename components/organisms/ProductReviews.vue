@@ -55,7 +55,8 @@ async function submit(): Promise<void> {
 
 <template>
   <section class="section" aria-labelledby="yorumlar">
-    <h2 id="yorumlar" class="section-title">Yorumlar ({{ all.length }})</h2>
+    <h2 id="yorumlar" class="related">Yorumlar ({{ all.length }})</h2>
+    <RatingStars :value="product.rating" :count="product.reviewCount" />
     <div class="columns">
       <div>
         <p v-if="!all.length" class="form-note">Henüz yorum yok. İlk yorumu siz yazın.</p>
@@ -74,5 +75,6 @@ async function submit(): Promise<void> {
 </template>
 
 <style scoped>
+.related { margin-bottom: 8px; font-size: 28px; line-height: 36px; }
 .columns { display: grid; grid-template-columns: 1.6fr 1fr; gap: 40px; align-items: start; margin-top: 12px; } @media (max-width: 800px) { .columns { grid-template-columns: 1fr; } }
 </style>

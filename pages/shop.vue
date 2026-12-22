@@ -1,31 +1,32 @@
 <script setup lang="ts">
 import type { Banner, Product } from '~~/types'
 
-useSeoMeta({ title: 'Shop', description: 'Araç aksesuarları, şarj ekipmanları, giyim ve enerji ürünleri.', ogTitle: 'Tesla Shop', ogDescription: 'Araç aksesuarları, şarj ekipmanları, giyim ve enerji ürünleri.' })
-const catalog = useCatalogStore()
-await callOnce('catalog', () => catalog.load().catch(() => undefined))
+useSeoMeta({ title: 'Mağaza', description: 'Araç aksesuarları, şarj ekipmanları, giyim ve enerji ürünleri.', ogTitle: 'Tesla Shop', ogDescription: 'Araç aksesuarları, şarj ekipmanları, giyim ve enerji ürünleri.' })
 const { fetchData } = useApi()
-const { data: rails } = await useAsyncData('shop-rails', async () => {
-  const [banners, featured] = await Promise.all([fetchData<Banner[]>('/banners', { position: 'promo' }), fetchData<Product[]>('/products/featured')])
-  return { banners, featured }
+const { data, status, error, refresh } = await useAsyncData('shop', async () => {
+  const [banners, bestsellers] = await Promise.all([fetchData<Banner[]>('/banners'), fetchData<Product[]>('/products/featured')])
+  return { hero: banners.filter(b => b.position === 'hero'), bands: banners.filter(b => b.position === 'promo'), bestsellers }
 })
-const { data, status, error, refresh, query, update, clear } = await useProducts('shop', () => ({}))
+const slides = computed(() => (data.value?.hero ?? []).map(b => ({
+  src: b.imageUrl, mobile: b.mobileImageUrl, title: b.title, text: b.subtitle, primary: { label: b.ctaText ?? 'Şimdi Satın Al', href: b.ctaLink ?? '/shop' }
+})))
 </script>
 
 <template>
   <div>
-    <HeroBanner overlay title="Duvar Tipi Şarj Ünitesi" text="Güne Dolu Bataryayla Başlayın" align="bottom" image="/images/hero-shop.webp" mobile-image="/images/hero-shop-mobile.webp" :primary="{ label: 'Şimdi Satın Al', href: '/product/duvar-tipi-sarj-unitesi' }" />
-    <div class="container">
-      <SnapRail label="Kategoriler" class="tiles"><OverlayCard v-for="c in catalog.categories" :key="c.id" :title="c.name" :image="c.image" :href="`/category/${c.slug}`" /></SnapRail>
-      <ProductRail v-if="rails" title="Öne çıkanlar" :products="rails.featured" />
-      <div v-if="rails?.banners.length" class="banners"><NuxtLink v-for="b in rails.banners" :key="b.id" :to="b.ctaLink ?? '/shop'" :style="{ backgroundImage: `linear-gradient(transparent 35%, rgb(0 0 0 / 0.6)), url(${b.imageUrl})` }"><strong>{{ b.title }}</strong><span>{{ b.subtitle }}</span></NuxtLink></div>
-      <h2 class="section-title all">Tüm ürünler</h2>
-      <ProductListing :data="data" :pending="status === 'pending'" :failed="Boolean(error)" :query="query" @change="update" @clear="clear" @retry="refresh()" />
-    </div>
+    <div v-if="error" class="container"><ErrorState @retry="refresh()" /></div>
+    <BaseSpinner v-else-if="status === 'pending' && !data" />
+    <template v-else-if="data && slides[0]">
+      <HeroBanner overlay class="shop-hero" align="bottom" :title="slides[0].title" :text="slides[0].text" :image="slides[0].src" :mobile-image="slides[0].mobile" :primary="slides[0].primary" :more="slides.slice(1)" />
+      <ProductRail plain title="En Çok Satanlar" :products="data.bestsellers" />
+      <ShopBand v-for="band in data.bands" :key="band.id" :banner="band" />
+    </template>
   </div>
 </template>
 
 <style scoped>
-.tiles { --item: clamp(200px, 22vw, 300px); margin-top: 16px; } .all { margin-top: 64px; }
-.banners { display: grid; grid-template-columns: 1fr 1fr; gap: 24px; margin-top: 64px; } .banners a { min-height: 320px; padding: 28px; border-radius: var(--radius); background-size: cover; background-position: right; color: #fff; text-decoration: none; display: grid; align-content: end; } .banners strong { font-size: 26px; font-weight: 500; } @media (max-width: 640px) { .banners { grid-template-columns: 1fr; } .banners a { min-height: 220px; } }
+.section { margin: 0; padding: 42px 20px 64px; --item: clamp(250px, 29.3vw, 422px); }
+.section :deep(.section-title) { font-size: 28px; line-height: 36px; } .section :deep(.section-head) { margin-bottom: 32px; }
+.shop-hero :deep(.cta .base-button) { width: min(283px, 100%); border-color: transparent; background: #fff; color: var(--color-ink); }
+@media (max-width: 640px) { .shop-hero :deep(.cta .base-button) { width: 100%; } }
 </style>

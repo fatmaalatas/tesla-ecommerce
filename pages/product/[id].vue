@@ -28,18 +28,16 @@ useSeoMeta({
 </script>
 
 <template>
-  <div class="container">
+  <div class="container detail">
     <ErrorState v-if="error" @retry="refresh()" />
     <BaseSpinner v-else-if="!data" />
     <template v-else>
-      <BreadcrumbNav :items="[{ label: 'Shop', to: '/shop' }, { label: catalog.categoryName(data.product.categoryId), to: `/category/${data.product.categoryId}` }, { label: data.product.title }]" />
       <div class="product">
         <ProductGallery :images="data.product.images" :title="data.product.title" :selected="image" />
         <div class="stack info">
           <div>
             <h1>{{ data.product.title }}</h1>
             <PriceText :value="data.product.price" :original="data.product.originalPrice" large />
-            <RatingStars :value="data.product.rating" :count="data.product.reviewCount" />
           </div>
           <ProductPurchase :product="data.product" @color="image = $event" />
           <button type="button" class="text-link fav" @click="toggleFavorite(data.product)">{{ isFavorite(data.product.id) ? 'Favorilerden çıkar' : 'Favorilere ekle' }}</button>
@@ -60,6 +58,7 @@ useSeoMeta({
 </template>
 
 <style scoped>
+.detail { padding-top: 24px; }
 .product { display: grid; grid-template-columns: minmax(0, 874fr) minmax(0, 399fr); gap: 48px; } .info { align-content: start; gap: 20px; } .fav { justify-self: start; }
 h1 { font-size: 32px; font-weight: 500; line-height: 40px; letter-spacing: -0.015em; } .info > div:first-child { display: grid; gap: 4px; }
 .about { display: grid; gap: 12px; margin-top: 12px; font-size: 14px; line-height: 20px; color: var(--color-text-secondary); } .about h2 { font-size: 14px; line-height: 20px; color: var(--color-ink); letter-spacing: 0; } .about ul { padding-left: 24px; } .about a { color: inherit; font-weight: 500; text-underline-offset: 3px; }

@@ -4,7 +4,7 @@ const cart = useCartStore()
 </script>
 
 <template>
-  <DrawerPanel :open="ui.overlay === 'cart'" :title="`Sepetim (${cart.totalItems})`" @close="ui.close()">
+  <DrawerPanel :open="ui.overlay === 'cart'" :title="`Sepet (${cart.totalItems})`" @close="ui.close()">
     <EmptyState v-if="!cart.items.length" icon="cart" title="Sepetiniz boş" text="Beğendiğiniz ürünler burada görünür." />
     <CartItemRow v-for="item in cart.items" :key="item.id" :item="item" compact @update="cart.updateQuantity(item.id, $event)" @remove="cart.remove(item.id)" @navigate="ui.close()" />
     <template v-if="cart.items.length" #footer>
