@@ -1,5 +1,5 @@
 <script setup lang="ts">
-import { navGroups } from '~/data/homepage'
+import { navGroups, shopNavGroups } from '~/data/homepage'
 
 const ui = useUiStore()
 const cart = useCartStore()
@@ -7,12 +7,14 @@ const auth = useAuthStore()
 const route = useRoute()
 const active = ref<string | null>(null)
 const scrolled = ref(false)
-const activeGroup = computed(() => navGroups.find(g => g.id === active.value))
+const inShop = computed(() => ['/shop', '/category', '/collection', '/product', '/search', '/cart'].some(p => route.path.startsWith(p)))
+const groups = computed(() => inShop.value ? shopNavGroups : navGroups)
+const activeGroup = computed(() => groups.value.find(g => g.id === active.value))
 const extraLinks = computed(() => {
   const inCards = new Set(activeGroup.value?.cards?.flatMap(c => c.links.map(l => l.href)))
+  if (activeGroup.value?.columns) return []
   return activeGroup.value?.links.filter(l => !inCards.has(l.href)) ?? []
 })
-const inShop = computed(() => ['/shop', '/category', '/collection', '/product', '/search', '/cart'].some(p => route.path.startsWith(p)))
 
 const onScroll = (): void => { scrolled.value = window.scrollY > 8 }
 onMounted(() => {
@@ -28,11 +30,11 @@ watch(() => route.fullPath, () => {
 </script>
 
 <template>
-  <header :class="['site-header', { solid: scrolled || activeGroup }]" @keydown.esc="active = null" @mouseleave="active = null">
+  <header class="site-header" :class="[{ 'in-shop': inShop }, { solid: scrolled || activeGroup }]" @keydown.esc="active = null" @mouseleave="active = null">
     <div class="bar">
-      <div class="brand"><TeslaLogo /><NuxtLink v-if="inShop" to="/shop" class="shop">Shop</NuxtLink></div>
+      <div class="brand"><TeslaLogo /><NuxtLink v-if="inShop" to="/shop" class="shop">Mağaza</NuxtLink></div>
       <nav class="desktop" aria-label="Ana menü">
-        <button v-for="group in navGroups" :key="group.id" type="button" :aria-expanded="active === group.id" @mouseenter="active = group.id" @click="active = group.id">{{ group.name }}</button>
+        <button v-for="group in groups" :key="group.id" type="button" :aria-expanded="active === group.id" @mouseenter="active = group.id" @click="active = group.id">{{ group.name }}</button>
       </nav>
       <div class="tools">
         <button type="button" aria-label="Ara" @click="ui.open('search')"><NavIcon name="search" /></button>
@@ -52,7 +54,8 @@ watch(() => route.fullPath, () => {
           <div class="card-links"><NuxtLink v-for="link in card.links" :key="link.href" :to="link.href" :aria-label="`${card.label}: ${link.label}`">{{ link.label }}</NuxtLink></div>
         </li>
       </ul>
-      <ul :class="['extra', { alone: !activeGroup.cards }]"><li v-for="link in extraLinks" :key="link.href"><NuxtLink :to="link.href">{{ link.label }}</NuxtLink></li></ul>
+      <div v-if="activeGroup.columns" class="columns"><ul v-for="column in activeGroup.columns" :key="column.href"><li><NuxtLink :to="column.href">{{ column.label }}</NuxtLink></li><li v-for="link in column.links" :key="link.href"><NuxtLink :to="link.href">{{ link.label }}</NuxtLink></li></ul></div>
+      <ul v-else :class="['extra', { alone: !activeGroup.cards }]"><li v-for="link in extraLinks" :key="link.href"><NuxtLink :to="link.href">{{ link.label }}</NuxtLink></li></ul>
     </div>
   </header>
 </template>
@@ -80,5 +83,8 @@ watch(() => route.fullPath, () => {
 .extra { flex: 0 0 220px; border-left: 1px solid var(--color-divider); padding-left: 40px; }
 .extra a { display: block; padding: 9px 0; color: inherit; text-decoration: none; font-weight: 500; font-size: 14px; } .extra a:hover { text-decoration: underline; text-underline-offset: 4px; }
 .extra.alone { flex: 0 1 620px; columns: 2; border: 0; padding: 0; }
+.columns { display: flex; justify-content: center; gap: clamp(28px, 4.4vw, 64px); font-size: 14px; line-height: 20px; } .columns a { display: block; padding: 6px 0; color: var(--color-muted); text-decoration: none; } .columns a:hover { color: var(--color-ink); text-decoration: underline; text-underline-offset: 4px; } .columns li:first-child a { color: var(--color-ink); font-weight: 500; font-size: 17px; }
+/* Mağazada Tesla'daki gibi yalnızca arama, sepet ve menü görünür; hesap ve favoriler menünün içindedir. */
+.in-shop .tools .wide { display: none; } .in-shop .tools .burger { display: grid; }
 @media (max-width: 900px) { .bar { grid-template-columns: 1fr auto; } .tools { grid-column: 2; } .desktop, .mega, .tools .wide { display: none; } .tools .burger { display: grid; } }
 </style>

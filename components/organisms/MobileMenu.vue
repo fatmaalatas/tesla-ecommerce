@@ -1,13 +1,14 @@
 <script setup lang="ts">
-import { navGroups } from '~/data/homepage'
+import { navGroups, shopNavGroups } from '~/data/homepage'
 
 const ui = useUiStore()
 const auth = useAuthStore()
+const groups = [...navGroups.filter(g => g.id !== 'magaza'), { id: 'magaza', name: 'Shop', links: [{ label: 'Mağaza', href: '/shop' }, { label: 'Tüm Ürünler', href: '/search' }, ...shopNavGroups.flatMap(g => g.links), { label: 'Seriler', href: '/collection' }] }]
 </script>
 
 <template>
   <DrawerPanel :open="ui.overlay === 'menu'" title="Menü" @close="ui.close()">
-    <AccordionItem v-for="group in navGroups" :key="group.id" :title="group.name">
+    <AccordionItem v-for="group in groups" :key="group.id" :title="group.name">
       <NuxtLink v-for="link in group.links" :key="link.href" :to="link.href" class="link" @click="ui.close()">{{ link.label }}</NuxtLink>
     </AccordionItem>
     <NuxtLink to="/account/favorites" class="link main" @click="ui.close()"><NavIcon name="heart" :size="20" /> Favorilerim</NuxtLink>
