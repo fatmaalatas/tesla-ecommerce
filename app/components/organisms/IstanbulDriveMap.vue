@@ -39,7 +39,7 @@ const activeLocation = computed(() =>
         @click="emit('select', loc.id)"
       >
         <span class="pin-dot"></span>
-        <span class="pin-label">{{ loc.name.replace('Tesla ', '') }}</span>
+        <span class="pin-label">{{ loc.name.replace('Volta ', '') }}</span>
       </button>
     </div>
     <div v-if="activeLocation" class="location-info-bar">
@@ -101,10 +101,10 @@ const activeLocation = computed(() =>
 }
 .map-pin:hover {
   transform: translate(-50%, -50%) scale(1.05);
-  background: #3E6AE1;
+  background: #0E8F7E;
 }
 .map-pin.active {
-  background: #3E6AE1;
+  background: #0E8F7E;
   box-shadow: 0 0 0 4px rgba(62, 106, 225, 0.25), 0 4px 12px rgba(0, 0, 0, 0.3);
   z-index: 3;
 }

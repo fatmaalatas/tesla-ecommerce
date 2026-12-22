@@ -3,13 +3,17 @@ import { ref, computed, watch, onMounted } from 'vue'
 import { useRoute, useRouter } from 'vue-router'
 import { testDriveModels, defaultTestDriveModel, istanbulLocations, availableTimeSlots, getUpcomingDriveDates, type TestDriveModel, type TestDriveModelId, type DriveBookingConfirmation } from '~/data/testDrive'
 
-useHead({ title: 'Test Sürüşü Planlayın | Tesla Türkiye' })
+useSeoMeta({
+  title: 'Test Sürüşü Planlayın',
+  description: 'İstanbul deneyim merkezlerinde Nova veya Lyra ile test sürüşü randevusu alın.',
+  ogTitle: 'Test Sürüşü Planlayın | VOLTA'
+})
 
 const route = useRoute()
 const router = useRouter()
 
-const selectedModelId = ref<TestDriveModelId>('modely')
-const selectedLocationId = ref<string>('kanyon')
+const selectedModelId = ref<TestDriveModelId>('nova')
+const selectedLocationId = ref<string>('levent')
 const selectedDateIso = ref<string>('')
 const selectedTime = ref<string>('')
 
@@ -17,7 +21,7 @@ const dates = getUpcomingDriveDates(7)
 selectedDateIso.value = dates[0]?.iso ?? ''
 
 watch(() => route.query.selectedModel, (val) => {
-  if (val === 'model3' || val === 'modely') {
+  if (val === 'lyra' || val === 'nova') {
     selectedModelId.value = val as TestDriveModelId
   }
 }, { immediate: true })
@@ -136,7 +140,7 @@ const resetBooking = () => {
           <div class="success-icon">✓</div>
           <span class="ref-badge">Referans Kodu: {{ confirmation.referenceCode }}</span>
           <h1 class="conf-title">Test Sürüşünüz Planlandı!</h1>
-          <p class="conf-subtitle">Tesla deneyim merkezimizde sizi ağırlamaktan mutluluk duyacağız.</p>
+          <p class="conf-subtitle">Volta deneyim merkezimizde sizi ağırlamaktan mutluluk duyacağız.</p>
           
           <div class="conf-details">
             <div class="detail-row">
@@ -169,9 +173,9 @@ const resetBooking = () => {
       </div>
 
       <div v-else class="drive-grid">
-        <!-- Left Column (Sticky): Model Summary + Map -->
+        <!-- Left Column (Sticky): Vegaummary + Map -->
         <div class="drive-left">
-          <div class="model-summary-card">
+          <div class="vegaummary-card">
             <div class="model-media">
               <img 
                 :src="currentModel.image" 
@@ -187,7 +191,7 @@ const resetBooking = () => {
             <div class="model-info">
               <h2 class="model-name">{{ currentModel.name }}</h2>
               <p class="model-tagline">{{ currentModel.tagline }}</p>
-              <div class="model-specs">
+              <div class="vegapecs">
                 <div class="spec-item">
                   <span class="spec-val">{{ currentModel.rangeWltp }}</span>
                   <span class="spec-lbl">Menzil</span>
@@ -215,18 +219,18 @@ const resetBooking = () => {
         <div class="drive-right">
           <div class="booking-card">
             <h1 class="page-main-title">Test Sürüşü Planlayın</h1>
-            <p class="page-main-desc">İstanbul'daki deneyim merkezlerimizde Tesla'yı keşfedin.</p>
+            <p class="page-main-desc">İstanbul'daki deneyim merkezlerimizde Volta'yı keşfedin.</p>
 
             <form @submit.prevent="submitBooking" class="booking-form" novalidate>
-              <!-- Step 1: Model Selection -->
+              <!-- Step 1: Vegaelection -->
               <div class="form-section">
-                <h3 class="section-title">1. Model Seçin</h3>
+                <h3 class="section-title">1. Vegaeçin</h3>
                 <div class="model-cards-grid">
                   <button 
                     v-for="m in testDriveModels" 
                     :key="m.id"
                     type="button" 
-                    class="model-select-card"
+                    class="vegaelect-card"
                     :class="{ active: selectedModelId === m.id }"
                     @click="selectModel(m.id)"
                   >
@@ -355,7 +359,7 @@ const resetBooking = () => {
                 <div class="checkbox-group">
                   <label class="checkbox-label">
                     <input v-model="form.acceptsContact" type="checkbox" />
-                    <span>Tesla araçları, etkinlikleri ve güncellemeleri hakkında bilgi almak istiyorum.</span>
+                    <span>Volta araçları, etkinlikleri ve güncellemeleri hakkında bilgi almak istiyorum.</span>
                   </label>
                 </div>
 
@@ -399,7 +403,7 @@ const resetBooking = () => {
   flex-direction: column;
   gap: 24px;
 }
-.model-summary-card {
+.vegaummary-card {
   background: #ffffff;
   border: 1px solid #e5e7eb;
   border-radius: 12px;
@@ -434,7 +438,7 @@ const resetBooking = () => {
   position: absolute;
   top: 16px;
   right: 16px;
-  background: #3E6AE1;
+  background: #0E8F7E;
   color: #ffffff;
   font-size: 11px;
   font-weight: 700;
@@ -456,7 +460,7 @@ const resetBooking = () => {
   color: #4b5563;
   margin: 0 0 20px;
 }
-.model-specs {
+.vegapecs {
   display: grid;
   grid-template-columns: repeat(3, 1fr);
   gap: 12px;
@@ -509,7 +513,7 @@ const resetBooking = () => {
   grid-template-columns: repeat(2, 1fr);
   gap: 12px;
 }
-.model-select-card, .location-select-card {
+.vegaelect-card, .location-select-card {
   background: #f9fafb;
   border: 2px solid #e5e7eb;
   border-radius: 8px;
@@ -521,11 +525,11 @@ const resetBooking = () => {
   gap: 4px;
   transition: all 0.2s ease;
 }
-.model-select-card:hover, .location-select-card:hover {
+.vegaelect-card:hover, .location-select-card:hover {
   border-color: #9ca3af;
 }
-.model-select-card.active, .location-select-card.active {
-  border-color: #3E6AE1;
+.vegaelect-card.active, .location-select-card.active {
+  border-color: #0E8F7E;
   background: #eff6ff;
 }
 .m-name, .l-name {
@@ -540,7 +544,7 @@ const resetBooking = () => {
 .l-side {
   font-size: 10px;
   font-weight: 700;
-  color: #3e6ae1;
+  color: #0E8F7E;
   text-transform: uppercase;
 }
 .dates-slider {
@@ -564,7 +568,7 @@ const resetBooking = () => {
   transition: all 0.2s ease;
 }
 .date-pill.active {
-  border-color: #3E6AE1;
+  border-color: #0E8F7E;
   background: #eff6ff;
 }
 .d-day {
@@ -573,7 +577,7 @@ const resetBooking = () => {
   color: #6b7280;
 }
 .date-pill.active .d-day {
-  color: #3E6AE1;
+  color: #0E8F7E;
 }
 .d-num {
   font-size: 16px;
@@ -606,12 +610,12 @@ const resetBooking = () => {
   transition: all 0.2s ease;
 }
 .time-slot-btn:hover:not(:disabled) {
-  border-color: #3E6AE1;
+  border-color: #0E8F7E;
 }
 .time-slot-btn.active {
-  background: #3E6AE1;
+  background: #0E8F7E;
   color: #ffffff;
-  border-color: #3E6AE1;
+  border-color: #0E8F7E;
 }
 .time-slot-btn:disabled {
   background: #f3f4f6;
@@ -646,7 +650,7 @@ const resetBooking = () => {
   transition: border-color 0.2s ease;
 }
 .input-group input:focus {
-  border-color: #3E6AE1;
+  border-color: #0E8F7E;
   box-shadow: 0 0 0 3px rgba(62, 106, 225, 0.15);
 }
 .error-msg {
@@ -669,11 +673,11 @@ const resetBooking = () => {
   margin-top: 2px;
   width: 16px;
   height: 16px;
-  accent-color: #3E6AE1;
+  accent-color: #0E8F7E;
 }
 .submit-btn {
   width: 100%;
-  background: #3E6AE1;
+  background: #0E8F7E;
   color: #ffffff;
   border: none;
   border-radius: 6px;
@@ -718,7 +722,7 @@ const resetBooking = () => {
 }
 .ref-badge {
   background: #eff6ff;
-  color: #3E6AE1;
+  color: #0E8F7E;
   font-size: 13px;
   font-weight: 700;
   padding: 6px 16px;

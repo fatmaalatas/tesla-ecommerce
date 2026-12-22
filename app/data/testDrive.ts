@@ -1,4 +1,4 @@
-export type TestDriveModelId = 'modely' | 'model3';
+export type TestDriveModelId = 'nova' | 'lyra';
 
 export interface TestDriveModel {
   id: TestDriveModelId;
@@ -58,76 +58,76 @@ export interface DriveBookingConfirmation {
 }
 
 export const defaultTestDriveModel: TestDriveModel = {
-  id: 'modely',
-  name: 'Model Y',
+  id: 'nova',
+  name: 'Nova',
   tagline: 'Tamamen Elektrikli Orta Boy SUV',
   rangeWltp: '565 km (WLTP)',
   acceleration: '0-100 km/s 5.0 sn',
   topSpeed: '217 km/s',
-  image: '/images/nav/model-y.png',
+  image: '/images/vehicles/nova.svg',
   badge: 'En Popüler'
 };
 
 export const testDriveModels: TestDriveModel[] = [
   defaultTestDriveModel,
   {
-    id: 'model3',
-    name: 'Model 3',
+    id: 'lyra',
+    name: 'Lyra',
     tagline: 'Tamamen Elektrikli Sedan',
     rangeWltp: '629 km (WLTP)',
     acceleration: '0-100 km/s 4.4 sn',
     topSpeed: '201 km/s',
-    image: '/images/nav/model-3.png',
+    image: '/images/vehicles/lyra-red.svg',
     badge: 'Yeni'
   }
 ];
 
 export const istanbulLocations: DriveLocation[] = [
   {
-    id: 'kanyon',
-    name: 'Tesla Kanyon',
+    id: 'levent',
+    name: 'Volta Levent',
     district: 'Levent',
     side: 'Avrupa Yakası',
-    address: 'Büyükdere Cad. Kanyon AVM, 34394 Levent/Beşiktaş/İstanbul',
+    address: 'Levent, Beşiktaş/İstanbul',
     hours: 'Pzt - Pzr: 10:00 - 22:00',
     phone: '+90 (212) 000 0001',
-    availableModels: ['modely', 'model3'],
+    availableModels: ['nova', 'lyra'],
     mapX: 320,
     mapY: 150
   },
   {
-    id: 'istinyepark',
-    name: 'Tesla İstinyePark',
+    id: 'maslak',
+    name: 'Volta Maslak',
     district: 'Sarıyer',
     side: 'Avrupa Yakası',
-    address: 'İstinye Bayırı Cad. No:73, 34460 Sarıyer/İstanbul',
+    address: 'Maslak, Sarıyer/İstanbul',
     hours: 'Pzt - Pzr: 10:00 - 22:00',
     phone: '+90 (212) 000 0002',
-    availableModels: ['modely', 'model3'],
+    availableModels: ['nova', 'lyra'],
     mapX: 290,
     mapY: 100
   },
   {
-    id: 'akasya',
-    name: 'Tesla Akasya',
-    district: 'Üsküdar',
+    id: 'kadikoy',
+    name: 'Volta Kadıköy',
+    district: 'Kadıköy',
     side: 'Anadolu Yakası',
-    address: 'Çeçen Sok. Akasya AVM, 34660 Üsküdar/İstanbul',
+    address: 'Kozyatağı, Kadıköy/İstanbul',
     hours: 'Pzt - Pzr: 10:00 - 22:00',
     phone: '+90 (216) 000 0003',
-    availableModels: ['modely', 'model3'],
+    availableModels: ['nova', 'lyra'],
     mapX: 420,
     mapY: 240
   },
   {
     id: 'tuzla',
-    name: 'Tesla Tuzla Servis ve Teslimat',
+    name: 'Volta Tuzla Servis ve Teslimat',
     district: 'Tuzla',
     side: 'Anadolu Yakası',
-    address: 'Orhanlı Mah. Organize Sanayi Bölgesi, 34956 Tuzla/İstanbul',
+    address: 'Orhanlı, Tuzla/İstanbul',
     hours: 'Pzt - Cum: 09:00 - 18:00',
     phone: '+90 (216) 000 0004',
-    availableModels: ['modely'],
+    availableModels: ['nova'],
     mapX: 520,
     mapY: 310
   }
