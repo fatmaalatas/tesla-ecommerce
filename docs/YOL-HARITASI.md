@@ -45,6 +45,7 @@ Kaynak: Web Programlama – Dönem Projesi Gereksinim Belgesi.
 - [x] **L. Firebase:** proje, e-posta ile giriş, Firestore ve kurallar kuruldu; kayıttan siparişe akış gerçek veritabanında denendi
 - [x] **M. Nuxt 3:** sürüm ve klasör yapısı gereksinim belgesine uyduruldu
 - [x] **N. Randevular:** test sürüşü randevuları Firestore'a kaydediliyor, hesapta listeleniyor ve iptal edilebiliyor
+- [x] **O. Tasarım uyumu:** yazı tipi, renk, düğme, menü, hero, karusel ve model sayfaları Tesla'nın Türkiye sitesinden alınan ölçülere uyduruldu
 
 ## 3. Öğrencinin yapması gerekenler
 

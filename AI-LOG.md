@@ -121,3 +121,10 @@
 - **Çıktı:** `appointments` koleksiyonu, güvenlik kuralı, `Appointment` tipi, `AppointmentCard` bileşeni ve `/account/appointments` sayfası eklendi. Randevu için giriş gerekiyor; giriş penceresi açılırken formdaki bilgiler korunuyor.
 - **Değerlendirme ve düzeltmeler:** Önceki sürüm onay ekranını gösteriyor ama randevuyu hiçbir yere yazmıyordu. Yeni kural emülatörde denendikten sonra yayımlandı; akış gerçek veritabanında denendi.
 - **Öğrenci notu (taslak):** Ekranda "hazır" yazması verinin kaydedildiği anlamına gelmiyor; veritabanından da kontrol etmek gerekiyor.
+
+## Kayıt 19 - Tasarımın Tesla'nın sitesine yaklaştırılması
+- **Araç:** Claude Code
+- **İstem:** "Renk geçişleri, yazı stilleri hiç benzemiyor; tasarımı doğrudan tesla.com/tr_tr'ye göre yap."
+- **Çıktı:** Tesla'nın ana sayfası ve Model Y sayfası tarayıcıda ölçüldü (yazı boyutu, renk, boşluk, kart ve düğme ölçüleri) ve stiller bu değerlere göre yeniden yazıldı. Ana sayfada beyaz üst menü ve aydınlık hero, menüde arka planı silinmiş araçlar, model sayfasında gri geçişli araç bölümü kullanıldı. Hero görseli, özgür lisanslı bir Model Y fotoğrafı ile bir deniz manzarasının birleştirilip renginin mavileştirilmesiyle hazırlandı.
+- **Değerlendirme ve düzeltmeler:** Yazıların benzememesinin asıl nedeni, kodda adı geçen Inter fontunun hiç yüklenmemiş olmasıydı; Tesla'nın fontu ücretli olduğu için Inter projeye eklendi. Arka planı temiz ayrılmayan üç araç rengi seçeneklerden çıkarıldı. Seriler sayfasında kart yazılarını örten bir stil hatası düzeltildi.
+- **Öğrenci notu (taslak):** CSS'te font adını yazmak yetmiyor, dosyasını da yüklemek gerekiyor. "Benzemiyor" demek yerine ölçü almak farkın nereden geldiğini gösterdi.
