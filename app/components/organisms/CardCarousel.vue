@@ -1,5 +1,5 @@
 <script setup lang="ts">
-import { computed, ref, onMounted, onUnmounted } from 'vue'
+import { computed, ref, onMounted } from 'vue'
 import type { CarouselSlide } from '~/data/homepage'
 
 const props = defineProps<{
@@ -60,8 +60,6 @@ const handleKeydown = (e: KeyboardEvent) => {
 }
 
 onMounted(() => {
-  window.addEventListener('keydown', handleKeydown)
-
   // SSR sırasında 404 dönen görseller hydration öncesi hata verdiği için mevcut kırık img'leri yakala
   const imgs = carouselRef.value?.querySelectorAll<HTMLImageElement>('img.carousel-image')
   imgs?.forEach((img) => {
@@ -74,19 +72,17 @@ onMounted(() => {
   })
 })
 
-onUnmounted(() => {
-  window.removeEventListener('keydown', handleKeydown)
-})
 </script>
 
 <template>
-  <div ref="carouselRef" class="card-carousel-wrapper">
+  <div ref="carouselRef" class="card-carousel-wrapper" @keydown="handleKeydown">
     <div class="carousel-track-container">
       <div class="carousel-track" :style="trackStyle">
         <article
           v-for="(slide, index) in slides"
           :key="`${slide.title}-${index}`"
           class="carousel-card"
+          :inert="index !== currentIndex"
           :class="{ active: index === currentIndex }"
         >
           <img
@@ -99,13 +95,11 @@ onUnmounted(() => {
           <div v-else class="carousel-fallback" />
 
           <div class="card-overlay">
-            <div v-if="slide.tag" class="card-tag">{{ slide.tag }}</div>
 
             <div class="card-bottom-content">
               <div class="title-subtitle-group">
                 <p v-if="slide.subtitle" class="card-subtitle">{{ slide.subtitle }}</p>
-                <RoadsterWordmark v-if="slide.useRoadsterWordmark" />
-                <h3 v-else class="card-title">{{ slide.title }}</h3>
+                <h3 class="card-title">{{ slide.title }}</h3>
               </div>
 
               <div class="card-cta-group">
@@ -188,7 +182,7 @@ onUnmounted(() => {
   flex: 0 0 var(--card-w);
   width: var(--card-w);
   height: 540px;
-  border-radius: 8px;
+  border-radius: var(--radius);
   overflow: hidden;
   position: relative;
   background-color: #171A20;
