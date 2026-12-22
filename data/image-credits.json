@@ -2031,7 +2031,9 @@
  },
  {
   "files": [
-   "vehicles/model-3-black.webp"
+   "vehicles/model-3-black.webp",
+   "stories/home-charging.webp",
+   "stories/home-charging-mobile.webp"
   ],
   "title": "Tesla Model 3 at KOMTAR (240921) 01",
   "author": "*angys*",
@@ -2207,6 +2209,334 @@
   "title": "Kıyı manzarası (Model Y görselinin arka planı)",
   "author": "Adrien Olichon",
   "url": "https://www.pexels.com/photo/scenic-coastal-landscape-with-rolling-hills-34671908/",
+  "license": "Pexels Lisansı",
+  "licenseUrl": "https://www.pexels.com/license/"
+ },
+ {
+  "files": [
+   "stories/model-3-road.webp",
+   "stories/model-3-road-mobile.webp"
+  ],
+  "title": "Pexels fotoğrafı",
+  "author": "Matt Weissinger",
+  "url": "https://www.pexels.com/photo/11139552/",
+  "license": "Pexels Lisansı",
+  "licenseUrl": "https://www.pexels.com/license/"
+ },
+ {
+  "files": [
+   "stories/model-s-road.webp",
+   "stories/model-s-road-mobile.webp"
+  ],
+  "title": "Pexels fotoğrafı",
+  "author": "David Viorel",
+  "url": "https://www.pexels.com/photo/26957121/",
+  "license": "Pexels Lisansı",
+  "licenseUrl": "https://www.pexels.com/license/"
+ },
+ {
+  "files": [
+   "stories/model-y-road.webp",
+   "stories/model-y-road-mobile.webp"
+  ],
+  "title": "Pexels fotoğrafı",
+  "author": "Saksham Vikram",
+  "url": "https://www.pexels.com/photo/30306584/",
+  "license": "Pexels Lisansı",
+  "licenseUrl": "https://www.pexels.com/license/"
+ },
+ {
+  "files": [
+   "stories/model-x-road.webp",
+   "stories/model-x-road-mobile.webp"
+  ],
+  "title": "Pexels fotoğrafı",
+  "author": "Raimundo Campbell",
+  "url": "https://www.pexels.com/photo/30479293/",
+  "license": "Pexels Lisansı",
+  "licenseUrl": "https://www.pexels.com/license/"
+ },
+ {
+  "files": [
+   "stories/cybertruck-mountain.webp",
+   "stories/cybertruck-mountain-mobile.webp"
+  ],
+  "title": "Pexels fotoğrafı",
+  "author": "Impact Dog Crates",
+  "url": "https://www.pexels.com/photo/28468161/",
+  "license": "Pexels Lisansı",
+  "licenseUrl": "https://www.pexels.com/license/"
+ },
+ {
+  "files": [
+   "stories/cybertruck-forest.webp",
+   "stories/cybertruck-forest-mobile.webp"
+  ],
+  "title": "Pexels fotoğrafı",
+  "author": "Stephen Leonardi",
+  "url": "https://www.pexels.com/photo/30139885/",
+  "license": "Pexels Lisansı",
+  "licenseUrl": "https://www.pexels.com/license/"
+ },
+ {
+  "files": [
+   "stories/model-3-dusk.webp",
+   "stories/model-3-dusk-mobile.webp"
+  ],
+  "title": "Pexels fotoğrafı",
+  "author": "Nazar Kharin",
+  "url": "https://www.pexels.com/photo/39414338/",
+  "license": "Pexels Lisansı",
+  "licenseUrl": "https://www.pexels.com/license/"
+ },
+ {
+  "files": [
+   "stories/grid-wind.webp"
+  ],
+  "title": "Pexels fotoğrafı",
+  "author": "Matthias Zomer",
+  "url": "https://www.pexels.com/photo/422217/",
+  "license": "Pexels Lisansı",
+  "licenseUrl": "https://www.pexels.com/license/"
+ },
+ {
+  "files": [
+   "stories/data-center.webp"
+  ],
+  "title": "Pexels fotoğrafı",
+  "author": "Brett Sayles",
+  "url": "https://www.pexels.com/photo/4508751/",
+  "license": "Pexels Lisansı",
+  "licenseUrl": "https://www.pexels.com/license/"
+ },
+ {
+  "files": [
+   "stories/driving.webp"
+  ],
+  "title": "Pexels fotoğrafı",
+  "author": "Borys Zaitsev",
+  "url": "https://www.pexels.com/photo/7985589/",
+  "license": "Pexels Lisansı",
+  "licenseUrl": "https://www.pexels.com/license/"
+ },
+ {
+  "files": [
+   "stories/solar-dunes.webp"
+  ],
+  "title": "Pexels fotoğrafı",
+  "author": "Kindel Media",
+  "url": "https://www.pexels.com/photo/9800107/",
+  "license": "Pexels Lisansı",
+  "licenseUrl": "https://www.pexels.com/license/"
+ },
+ {
+  "files": [
+   "stories/roof-aerial.webp"
+  ],
+  "title": "Pexels fotoğrafı",
+  "author": "Kindel Media",
+  "url": "https://www.pexels.com/photo/9875678/",
+  "license": "Pexels Lisansı",
+  "licenseUrl": "https://www.pexels.com/license/"
+ },
+ {
+  "files": [
+   "stories/substation.webp"
+  ],
+  "title": "Pexels fotoğrafı",
+  "author": "Kindel Media",
+  "url": "https://www.pexels.com/photo/9889066/",
+  "license": "Pexels Lisansı",
+  "licenseUrl": "https://www.pexels.com/license/"
+ },
+ {
+  "files": [
+   "stories/solar-desert.webp"
+  ],
+  "title": "Pexels fotoğrafı",
+  "author": "Mark Stebnicki",
+  "url": "https://www.pexels.com/photo/11678747/",
+  "license": "Pexels Lisansı",
+  "licenseUrl": "https://www.pexels.com/license/"
+ },
+ {
+  "files": [
+   "stories/house-palm.webp"
+  ],
+  "title": "Pexels fotoğrafı",
+  "author": "Robert So",
+  "url": "https://www.pexels.com/photo/12284244/",
+  "license": "Pexels Lisansı",
+  "licenseUrl": "https://www.pexels.com/license/"
+ },
+ {
+  "files": [
+   "stories/interior-white.webp"
+  ],
+  "title": "Pexels fotoğrafı",
+  "author": "I'm Zion",
+  "url": "https://www.pexels.com/photo/12561394/",
+  "license": "Pexels Lisansı",
+  "licenseUrl": "https://www.pexels.com/license/"
+ },
+ {
+  "files": [
+   "stories/interior-front.webp"
+  ],
+  "title": "Pexels fotoğrafı",
+  "author": "I'm Zion",
+  "url": "https://www.pexels.com/photo/12561397/",
+  "license": "Pexels Lisansı",
+  "licenseUrl": "https://www.pexels.com/license/"
+ },
+ {
+  "files": [
+   "stories/interior-yoke.webp"
+  ],
+  "title": "Pexels fotoğrafı",
+  "author": "Vladimir Srajber",
+  "url": "https://www.pexels.com/photo/17345643/",
+  "license": "Pexels Lisansı",
+  "licenseUrl": "https://www.pexels.com/license/"
+ },
+ {
+  "files": [
+   "stories/touchscreen-map.webp"
+  ],
+  "title": "Pexels fotoğrafı",
+  "author": "Vladimir Srajber",
+  "url": "https://www.pexels.com/photo/17345653/",
+  "license": "Pexels Lisansı",
+  "licenseUrl": "https://www.pexels.com/license/"
+ },
+ {
+  "files": [
+   "stories/cockpit-night.webp"
+  ],
+  "title": "Pexels fotoğrafı",
+  "author": "Vladimir Srajber",
+  "url": "https://www.pexels.com/photo/18977345/",
+  "license": "Pexels Lisansı",
+  "licenseUrl": "https://www.pexels.com/license/"
+ },
+ {
+  "files": [
+   "stories/supercharger.webp"
+  ],
+  "title": "Pexels fotoğrafı",
+  "author": "DaeYeoung Ahn",
+  "url": "https://www.pexels.com/photo/27243718/",
+  "license": "Pexels Lisansı",
+  "licenseUrl": "https://www.pexels.com/license/"
+ },
+ {
+  "files": [
+   "stories/cybertruck-lake.webp"
+  ],
+  "title": "Pexels fotoğrafı",
+  "author": "Impact Dog Crates",
+  "url": "https://www.pexels.com/photo/28468181/",
+  "license": "Pexels Lisansı",
+  "licenseUrl": "https://www.pexels.com/license/"
+ },
+ {
+  "files": [
+   "stories/cybertruck-detail.webp"
+  ],
+  "title": "Pexels fotoğrafı",
+  "author": "Florian Avramescu",
+  "url": "https://www.pexels.com/photo/28771867/",
+  "license": "Pexels Lisansı",
+  "licenseUrl": "https://www.pexels.com/license/"
+ },
+ {
+  "files": [
+   "stories/falcon-door.webp"
+  ],
+  "title": "Pexels fotoğrafı",
+  "author": "Raimundo Campbell",
+  "url": "https://www.pexels.com/photo/30479300/",
+  "license": "Pexels Lisansı",
+  "licenseUrl": "https://www.pexels.com/license/"
+ },
+ {
+  "files": [
+   "stories/solar-valley.webp"
+  ],
+  "title": "Pexels fotoğrafı",
+  "author": "Quang Nguyen Vinh",
+  "url": "https://www.pexels.com/photo/35105443/",
+  "license": "Pexels Lisansı",
+  "licenseUrl": "https://www.pexels.com/license/"
+ },
+ {
+  "files": [
+   "stories/house-snow.webp"
+  ],
+  "title": "Pexels fotoğrafı",
+  "author": "Cara Denison",
+  "url": "https://www.pexels.com/photo/35520895/",
+  "license": "Pexels Lisansı",
+  "licenseUrl": "https://www.pexels.com/license/"
+ },
+ {
+  "files": [
+   "stories/interior-black.webp"
+  ],
+  "title": "Pexels fotoğrafı",
+  "author": "ammar abbas",
+  "url": "https://www.pexels.com/photo/35736785/",
+  "license": "Pexels Lisansı",
+  "licenseUrl": "https://www.pexels.com/license/"
+ },
+ {
+  "files": [
+   "stories/battery-cells.webp"
+  ],
+  "title": "Pexels fotoğrafı",
+  "author": "Heru Dharma",
+  "url": "https://www.pexels.com/photo/36594160/",
+  "license": "Pexels Lisansı",
+  "licenseUrl": "https://www.pexels.com/license/"
+ },
+ {
+  "files": [
+   "stories/model-x-doors.webp"
+  ],
+  "title": "Pexels fotoğrafı",
+  "author": "princess",
+  "url": "https://www.pexels.com/photo/40844974/",
+  "license": "Pexels Lisansı",
+  "licenseUrl": "https://www.pexels.com/license/"
+ },
+ {
+  "files": [
+   "stories/powerwall-globe.webp"
+  ],
+  "title": "Döşemeli dünya küresi (proje için çizildi)",
+  "author": "Proje çizimi; kıyı verisi Natural Earth",
+  "url": "https://www.naturalearthdata.com/",
+  "license": "Kamu malı (veri)",
+  "licenseUrl": "https://www.naturalearthdata.com/about/terms-of-use/"
+ },
+ {
+  "files": [
+   "stories/home-charging.webp",
+   "stories/home-charging-mobile.webp"
+  ],
+  "title": "Ev ve avlu (evde şarj görselinin arka planı)",
+  "author": "Max Vakhtbovych",
+  "url": "https://www.pexels.com/photo/8134845/",
+  "license": "Pexels Lisansı",
+  "licenseUrl": "https://www.pexels.com/license/"
+ },
+ {
+  "files": [
+   "stories/garage-charging.webp"
+  ],
+  "title": "Pexels fotoğrafı",
+  "author": "Jakub Zerdzicki",
+  "url": "https://www.pexels.com/photo/28851165/",
   "license": "Pexels Lisansı",
   "licenseUrl": "https://www.pexels.com/license/"
  }
