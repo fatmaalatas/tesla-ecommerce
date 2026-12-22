@@ -338,19 +338,30 @@ export interface Appointment {
 }
 
 // 21. Model sayfasının anlatım bölümleri
+export interface StoryLink {
+  label: string
+  href: string
+}
 export interface StoryItem {
   title: string
   text: string
   image?: string
+  link?: StoryLink
 }
 export interface StoryStat {
   value: string
   unit?: string
   label: string
+  /** Değer yerine çizim gösterilecekse. */
+  icon?: 'globe'
 }
+/** Görselin altındaki maddelerin dizilişi. */
+export type StoryLayout = 'columns' | 'cards' | 'rail'
 export type StoryBlock =
   | { type: 'stats', items: StoryStat[] }
-  | { type: 'media', title: string, text: string, image: string, items?: StoryItem[] }
+  | { type: 'media', id?: string, title: string, text: string, image: string, alt?: string, shape?: 'strip' | 'half' | 'full', layout?: StoryLayout, items?: StoryItem[], actions?: StoryLink[] }
+  | { type: 'updates', id: string, title: string }
+  | { type: 'notes', items: string[] }
   | { type: 'split', title: string, text: string, image: string, reverse?: boolean }
   | { type: 'banner', title: string, text?: string, image: string, align: 'top' | 'bottom' }
   | { type: 'tabs', title: string, items: StoryItem[] }
@@ -374,5 +385,8 @@ export interface ModelStory {
   heroImages: { src: string, mobile?: string, focus?: string }[]
   blocks: StoryBlock[]
   specGroups: SpecGroup[]
-  closing: { title: string, text: string, image?: string }
+  /** Tanıtım sayfası: geniş aralıklı bölümler; alt çubuk, özellik tablosu ve ürün rafı yok. */
+  brochure?: boolean
+  actions?: { primary: StoryLink, secondary: StoryLink }
+  closing: { title: string, text: string, image?: string, action?: StoryLink }
 }

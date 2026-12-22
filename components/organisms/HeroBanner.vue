@@ -59,6 +59,7 @@ picture { position: absolute; inset: 0; opacity: 0; transition: opacity 0.9s eas
 .overlay .copy { padding-top: 76px; }
 .bottom .copy { justify-content: flex-end; }
 h1 { font-size: clamp(40px, 4vw, 56px); font-weight: 500; line-height: 1; letter-spacing: -0.02em; }
+.tall h1 { font-size: clamp(40px, 4.45vw, 64px); letter-spacing: -0.007em; }
 p { margin-top: 8px; font-size: 20px; font-weight: 500; line-height: 28px; letter-spacing: -0.035em; }
 .cta { display: flex; gap: 8px; margin-top: 24px; width: 100%; justify-content: center; }
 .cta > * { flex: 0 1 200px; border: 0; }
