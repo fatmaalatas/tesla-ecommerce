@@ -142,3 +142,10 @@
 - **Çıktı:** Tesla'nın Megapack sayfası baştan sona ölçüldü ve 13 bölümü aynı sırayla kuruldu: kapak, rakamlar, şebeke, endüstriyel depolama, Megablock, kart şeridi, fabrika, yazılım, bakım, kaynaklar, etki, güncelleme formu ve tam ekran kapanış. `StoryCardRail` ve `UpdatesForm` bileşenleri yazıldı, `StoryMedia` farklı görsel oranlarını ve kart düzenini destekler oldu.
 - **Değerlendirme ve düzeltmeler:** Beyaz batarya ünitelerinin özgür lisanslı fotoğrafı bulunamadığı için üniteler Three.js ile üç boyutlu çizildi ve Pexels'ten alınan çöl, tarla ve şantiye fotoğraflarına yerleştirildi. Üst menü bu sayfada daralıyordu, form başlığı da büyük kalmıştı; ikisi düzeltildi. Metinler bu proje için yazıldı.
 - **Öğrenci notu (taslak):** Benzer fotoğraf bulunamayınca görseli kendimiz üretmek de bir çözüm. Bölümler bileşen olduğu için yeni sayfa çoğunlukla veri yazarak kuruldu.
+
+## Kayıt 22 - Model sayfalarına video eklenmesi
+- **Araç:** Claude Code
+- **İstem:** "Megapack sayfasında orijinal sitede video oynuyor, senin hazırladığında bunlar yok."
+- **Çıktı:** Tesla'nın sayfalarında video bulunan bölümler tek tek çıkarıldı. Megapack, Powerwall ve beş araç sayfasına Pexels'ten alınan 10 video eklendi. Videolar kırpıldı, sesi atıldı ve ffmpeg ile küçültüldü (toplam 15 MB). `BaseVideo` atomu yazıldı.
+- **Değerlendirme ve düzeltmeler:** Bütün videoların sayfa açılırken inmesi siteyi yavaşlatırdı; bu yüzden dosya ancak video ekrana yaklaşınca isteniyor ve ekrandan çıkınca duruyor. Durdur/oynat düğmesi eklendi, cihazında hareketi azaltmayı seçen kişide video kendiliğinden başlamıyor. Kullanılmayan 12 eski fotoğraf kaldırıldı.
+- **Öğrenci notu (taslak):** Video eklemek yalnızca `<video>` etiketi yazmak değil; ne zaman ineceğini ve ne zaman duracağını da düşünmek gerekiyor.
