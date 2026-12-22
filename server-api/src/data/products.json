@@ -13,7 +13,7 @@
       "/images/products/charger-white-detail.svg"
     ],
     "categoryId": "charging",
-    "collectionId": "tesla-energy",
+    "collectionId": "volta-energy",
     "inStock": true,
     "stockCount": 54,
     "specs": [
@@ -50,7 +50,7 @@
     "reviewCount": 5,
     "tags": [
       "charging",
-      "tesla-energy",
+      "volta-energy",
       "charger"
     ],
     "isNew": false,
@@ -70,7 +70,7 @@
       "/images/products/cable-black-detail.svg"
     ],
     "categoryId": "charging",
-    "collectionId": "tesla-energy",
+    "collectionId": "volta-energy",
     "inStock": true,
     "stockCount": 73,
     "specs": [
@@ -91,7 +91,7 @@
     "reviewCount": 4,
     "tags": [
       "charging",
-      "tesla-energy",
+      "volta-energy",
       "cable"
     ],
     "isNew": false,
@@ -113,7 +113,7 @@
       "/images/products/cable-graphite-detail.svg"
     ],
     "categoryId": "charging",
-    "collectionId": "tesla-energy",
+    "collectionId": "volta-energy",
     "inStock": true,
     "stockCount": 29,
     "specs": [
@@ -150,7 +150,7 @@
     "reviewCount": 2,
     "tags": [
       "charging",
-      "tesla-energy",
+      "volta-energy",
       "cable",
       "indirim"
     ],
@@ -171,7 +171,7 @@
       "/images/products/adapter-black-detail.svg"
     ],
     "categoryId": "charging",
-    "collectionId": "tesla-energy",
+    "collectionId": "volta-energy",
     "inStock": true,
     "stockCount": 91,
     "specs": [
@@ -192,7 +192,7 @@
     "reviewCount": 1,
     "tags": [
       "charging",
-      "tesla-energy",
+      "volta-energy",
       "adapter"
     ],
     "isNew": false,
@@ -212,7 +212,7 @@
       "/images/products/adapter-white-detail.svg"
     ],
     "categoryId": "charging",
-    "collectionId": "tesla-energy",
+    "collectionId": "volta-energy",
     "inStock": true,
     "stockCount": 83,
     "specs": [
@@ -233,7 +233,7 @@
     "reviewCount": 4,
     "tags": [
       "charging",
-      "tesla-energy",
+      "volta-energy",
       "adapter"
     ],
     "isNew": false,
@@ -254,7 +254,7 @@
       "/images/products/adapter-red-detail.svg"
     ],
     "categoryId": "charging",
-    "collectionId": "tesla-energy",
+    "collectionId": "volta-energy",
     "inStock": true,
     "stockCount": 10,
     "specs": [
@@ -275,7 +275,7 @@
     "reviewCount": 4,
     "tags": [
       "charging",
-      "tesla-energy",
+      "volta-energy",
       "adapter",
       "indirim"
     ],
@@ -296,7 +296,7 @@
       "/images/products/adapter-blue-detail.svg"
     ],
     "categoryId": "charging",
-    "collectionId": "tesla-energy",
+    "collectionId": "volta-energy",
     "inStock": false,
     "stockCount": 0,
     "specs": [
@@ -317,7 +317,7 @@
     "reviewCount": 2,
     "tags": [
       "charging",
-      "tesla-energy",
+      "volta-energy",
       "adapter"
     ],
     "isNew": false,
@@ -338,7 +338,7 @@
       "/images/products/organizer-black-detail.svg"
     ],
     "categoryId": "charging",
-    "collectionId": "tesla-energy",
+    "collectionId": "volta-energy",
     "inStock": true,
     "stockCount": 129,
     "specs": [
@@ -368,7 +368,7 @@
     "reviewCount": 1,
     "tags": [
       "charging",
-      "tesla-energy",
+      "volta-energy",
       "organizer"
     ],
     "isNew": true,
@@ -388,7 +388,7 @@
       "/images/products/pedestal-graphite-detail.svg"
     ],
     "categoryId": "charging",
-    "collectionId": "tesla-energy",
+    "collectionId": "volta-energy",
     "inStock": true,
     "stockCount": 4,
     "specs": [
@@ -418,7 +418,7 @@
     "reviewCount": 4,
     "tags": [
       "charging",
-      "tesla-energy",
+      "volta-energy",
       "pedestal"
     ],
     "isNew": false,
@@ -438,7 +438,7 @@
       "/images/products/bag-black-detail.svg"
     ],
     "categoryId": "charging",
-    "collectionId": "tesla-energy",
+    "collectionId": "volta-energy",
     "inStock": true,
     "stockCount": 8,
     "specs": [
@@ -459,7 +459,7 @@
     "reviewCount": 5,
     "tags": [
       "charging",
-      "tesla-energy",
+      "volta-energy",
       "bag"
     ],
     "isNew": false,
@@ -468,8 +468,8 @@
   },
   {
     "id": "p011",
-    "title": "Model S Her Mevsim Paspas Seti",
-    "slug": "model-s-her-mevsim-paspas-seti",
+    "title": "Vega Her Mevsim Paspas Seti",
+    "slug": "vega-her-mevsim-paspas-seti",
     "description": "Yüksek kenarlı, kolay yıkanan üç parçalı paspas seti.",
     "price": 7900,
     "currency": "TRY",
@@ -478,10 +478,10 @@
       "/images/products/mat-black-dark.svg",
       "/images/products/mat-black-detail.svg"
     ],
-    "categoryId": "model-s-accessories",
-    "collectionId": "model-s",
+    "categoryId": "vega-accessories",
+    "collectionId": "vega",
     "inStock": true,
-    "stockCount": 26,
+    "stockCount": 121,
     "specs": [
       {
         "name": "Malzeme",
@@ -496,21 +496,21 @@
         "value": "TK-1070"
       }
     ],
-    "rating": 3.8,
+    "rating": 3,
     "reviewCount": 5,
     "tags": [
-      "model-s-accessories",
-      "model-s",
+      "vega-accessories",
+      "vega",
       "mat"
     ],
-    "isNew": false,
+    "isNew": true,
     "isFeatured": false,
-    "createdAt": "2025-05-01T09:00:00.000Z"
+    "createdAt": "2026-09-04T09:00:00.000Z"
   },
   {
     "id": "p012",
-    "title": "Model S Bagaj Havuzu",
-    "slug": "model-s-bagaj-havuzu",
+    "title": "Vega Bagaj Havuzu",
+    "slug": "vega-bagaj-havuzu",
     "description": "Bagaj tabanını sıvı ve çamurdan koruyan tek parça havuz.",
     "price": 5400,
     "currency": "TRY",
@@ -519,10 +519,10 @@
       "/images/products/liner-black-dark.svg",
       "/images/products/liner-black-detail.svg"
     ],
-    "categoryId": "model-s-accessories",
-    "collectionId": "model-s",
-    "inStock": true,
-    "stockCount": 67,
+    "categoryId": "vega-accessories",
+    "collectionId": "vega",
+    "inStock": false,
+    "stockCount": 0,
     "specs": [
       {
         "name": "Malzeme",
@@ -537,33 +537,34 @@
         "value": "TK-1077"
       }
     ],
-    "rating": 2,
-    "reviewCount": 4,
+    "rating": 5,
+    "reviewCount": 3,
     "tags": [
-      "model-s-accessories",
-      "model-s",
+      "vega-accessories",
+      "vega",
       "liner"
     ],
     "isNew": false,
     "isFeatured": false,
-    "createdAt": "2025-11-08T09:00:00.000Z"
+    "createdAt": "2026-01-27T09:00:00.000Z"
   },
   {
     "id": "p013",
-    "title": "Model S Cam Tavan Güneşliği",
-    "slug": "model-s-cam-tavan-gunesligi",
+    "title": "Vega Cam Tavan Güneşliği",
+    "slug": "vega-cam-tavan-gunesligi",
     "description": "Kabini serin tutan, dakikalar içinde takılan katlanır güneşlik.",
     "price": 4600,
+    "originalPrice": 5190,
     "currency": "TRY",
     "images": [
       "/images/products/sunshade-graphite.svg",
       "/images/products/sunshade-graphite-dark.svg",
       "/images/products/sunshade-graphite-detail.svg"
     ],
-    "categoryId": "model-s-accessories",
-    "collectionId": "model-s",
+    "categoryId": "vega-accessories",
+    "collectionId": "vega",
     "inStock": true,
-    "stockCount": 136,
+    "stockCount": 16,
     "specs": [
       {
         "name": "Malzeme",
@@ -578,23 +579,25 @@
         "value": "TK-1084"
       }
     ],
-    "rating": 5,
-    "reviewCount": 3,
+    "rating": 4,
+    "reviewCount": 4,
     "tags": [
-      "model-s-accessories",
-      "model-s",
-      "sunshade"
+      "vega-accessories",
+      "vega",
+      "sunshade",
+      "indirim"
     ],
-    "isNew": true,
-    "isFeatured": false,
-    "createdAt": "2026-10-13T09:00:00.000Z"
+    "isNew": false,
+    "isFeatured": true,
+    "createdAt": "2025-03-03T09:00:00.000Z"
   },
   {
     "id": "p014",
-    "title": "Model S Araç Örtüsü",
-    "slug": "model-s-arac-ortusu",
+    "title": "Vega Araç Örtüsü",
+    "slug": "vega-arac-ortusu",
     "description": "Nefes alan kumaşı sayesinde kapalı alanda boyayı korur.",
     "price": 13900,
+    "originalPrice": 15890,
     "currency": "TRY",
     "images": [
       "/images/products/cover-graphite.svg",
@@ -602,10 +605,10 @@
       "/images/products/cover-graphite-dark.svg",
       "/images/products/cover-graphite-detail.svg"
     ],
-    "categoryId": "model-s-accessories",
-    "collectionId": "model-s",
+    "categoryId": "vega-accessories",
+    "collectionId": "vega",
     "inStock": true,
-    "stockCount": 125,
+    "stockCount": 4,
     "specs": [
       {
         "name": "Malzeme",
@@ -630,20 +633,21 @@
       }
     ],
     "rating": 4,
-    "reviewCount": 4,
+    "reviewCount": 2,
     "tags": [
-      "model-s-accessories",
-      "model-s",
-      "cover"
+      "vega-accessories",
+      "vega",
+      "cover",
+      "indirim"
     ],
-    "isNew": true,
-    "isFeatured": false,
-    "createdAt": "2026-08-31T09:00:00.000Z"
+    "isNew": false,
+    "isFeatured": true,
+    "createdAt": "2025-01-14T09:00:00.000Z"
   },
   {
     "id": "p015",
-    "title": "Model S Çamurluk Seti",
-    "slug": "model-s-camurluk-seti",
+    "title": "Vega Çamurluk Seti",
+    "slug": "vega-camurluk-seti",
     "description": "Delme gerektirmeyen dört parçalı çamurluk seti.",
     "price": 2350,
     "currency": "TRY",
@@ -652,10 +656,10 @@
       "/images/products/flap-black-dark.svg",
       "/images/products/flap-black-detail.svg"
     ],
-    "categoryId": "model-s-accessories",
-    "collectionId": "model-s",
+    "categoryId": "vega-accessories",
+    "collectionId": "vega",
     "inStock": true,
-    "stockCount": 55,
+    "stockCount": 6,
     "specs": [
       {
         "name": "Malzeme",
@@ -671,20 +675,20 @@
       }
     ],
     "rating": 5,
-    "reviewCount": 5,
+    "reviewCount": 3,
     "tags": [
-      "model-s-accessories",
-      "model-s",
+      "vega-accessories",
+      "vega",
       "flap"
     ],
-    "isNew": false,
+    "isNew": true,
     "isFeatured": false,
-    "createdAt": "2025-09-15T09:00:00.000Z"
+    "createdAt": "2026-12-01T09:00:00.000Z"
   },
   {
     "id": "p016",
-    "title": "Model S Ön Bagaj Düzenleyici",
-    "slug": "model-s-on-bagaj-duzenleyici",
+    "title": "Vega Ön Bagaj Düzenleyici",
+    "slug": "vega-on-bagaj-duzenleyici",
     "description": "Ön bagaj için ayarlanabilir bölmeli düzenleyici.",
     "price": 3200,
     "currency": "TRY",
@@ -693,10 +697,10 @@
       "/images/products/organizer-black-dark.svg",
       "/images/products/organizer-black-detail.svg"
     ],
-    "categoryId": "model-s-accessories",
-    "collectionId": "model-s",
+    "categoryId": "vega-accessories",
+    "collectionId": "vega",
     "inStock": true,
-    "stockCount": 124,
+    "stockCount": 86,
     "specs": [
       {
         "name": "Malzeme",
@@ -711,21 +715,21 @@
         "value": "TK-1105"
       }
     ],
-    "rating": 5,
-    "reviewCount": 5,
+    "rating": 2,
+    "reviewCount": 1,
     "tags": [
-      "model-s-accessories",
-      "model-s",
+      "vega-accessories",
+      "vega",
       "organizer"
     ],
     "isNew": false,
     "isFeatured": false,
-    "createdAt": "2026-08-08T09:00:00.000Z"
+    "createdAt": "2026-02-11T09:00:00.000Z"
   },
   {
     "id": "p017",
-    "title": "Model S Kapı Eşiği Koruması",
-    "slug": "model-s-kapi-esigi-korumasi",
+    "title": "Vega Kapı Eşiği Koruması",
+    "slug": "vega-kapi-esigi-korumasi",
     "description": "Eşikleri çizilmeye karşı koruyan fırçalanmış metal kaplama.",
     "price": 2900,
     "currency": "TRY",
@@ -734,10 +738,10 @@
       "/images/products/sill-silver-dark.svg",
       "/images/products/sill-silver-detail.svg"
     ],
-    "categoryId": "model-s-accessories",
-    "collectionId": "model-s",
-    "inStock": false,
-    "stockCount": 0,
+    "categoryId": "vega-accessories",
+    "collectionId": "vega",
+    "inStock": true,
+    "stockCount": 88,
     "specs": [
       {
         "name": "Malzeme",
@@ -752,21 +756,21 @@
         "value": "TK-1112"
       }
     ],
-    "rating": 5,
-    "reviewCount": 2,
+    "rating": 4,
+    "reviewCount": 1,
     "tags": [
-      "model-s-accessories",
-      "model-s",
+      "vega-accessories",
+      "vega",
       "sill"
     ],
     "isNew": false,
     "isFeatured": false,
-    "createdAt": "2025-07-29T09:00:00.000Z"
+    "createdAt": "2026-02-13T09:00:00.000Z"
   },
   {
     "id": "p018",
-    "title": "Model S 21\" Kış Jant Seti",
-    "slug": "model-s-21-kis-jant-seti",
+    "title": "Vega 21\" Kış Jant Seti",
+    "slug": "vega-21-kis-jant-seti",
     "description": "Kış lastikleriyle birlikte, basınç sensörlü dörtlü set.",
     "price": 139000,
     "currency": "TRY",
@@ -775,10 +779,10 @@
       "/images/products/wheel-graphite-dark.svg",
       "/images/products/wheel-graphite-detail.svg"
     ],
-    "categoryId": "model-s-accessories",
-    "collectionId": "model-s",
+    "categoryId": "vega-accessories",
+    "collectionId": "vega",
     "inStock": true,
-    "stockCount": 33,
+    "stockCount": 52,
     "specs": [
       {
         "name": "Malzeme",
@@ -793,33 +797,34 @@
         "value": "TK-1119"
       }
     ],
-    "rating": 4,
-    "reviewCount": 4,
+    "rating": 5,
+    "reviewCount": 5,
     "tags": [
-      "model-s-accessories",
-      "model-s",
+      "vega-accessories",
+      "vega",
       "wheel"
     ],
     "isNew": false,
     "isFeatured": false,
-    "createdAt": "2025-05-11T09:00:00.000Z"
+    "createdAt": "2025-08-23T09:00:00.000Z"
   },
   {
     "id": "p019",
-    "title": "Model 3 Her Mevsim Paspas Seti",
-    "slug": "model-3-her-mevsim-paspas-seti",
+    "title": "Lyra Her Mevsim Paspas Seti",
+    "slug": "lyra-her-mevsim-paspas-seti",
     "description": "Taban hatlarını birebir izleyen, kaymaz termoplastik paspas.",
     "price": 6900,
+    "originalPrice": 7780,
     "currency": "TRY",
     "images": [
       "/images/products/mat-black.svg",
       "/images/products/mat-black-dark.svg",
       "/images/products/mat-black-detail.svg"
     ],
-    "categoryId": "model-3-accessories",
-    "collectionId": "model-3",
-    "inStock": false,
-    "stockCount": 0,
+    "categoryId": "lyra-accessories",
+    "collectionId": "lyra",
+    "inStock": true,
+    "stockCount": 19,
     "specs": [
       {
         "name": "Malzeme",
@@ -834,21 +839,22 @@
         "value": "TK-1126"
       }
     ],
-    "rating": 5,
-    "reviewCount": 3,
+    "rating": 2,
+    "reviewCount": 4,
     "tags": [
-      "model-3-accessories",
-      "model-3",
-      "mat"
+      "lyra-accessories",
+      "lyra",
+      "mat",
+      "indirim"
     ],
     "isNew": false,
-    "isFeatured": false,
-    "createdAt": "2026-06-28T09:00:00.000Z"
+    "isFeatured": true,
+    "createdAt": "2025-04-05T09:00:00.000Z"
   },
   {
     "id": "p020",
-    "title": "Model 3 Bagaj Havuzu",
-    "slug": "model-3-bagaj-havuzu",
+    "title": "Lyra Bagaj Havuzu",
+    "slug": "lyra-bagaj-havuzu",
     "description": "Alışveriş ve kamp malzemeleri için yüksek kenarlı havuz.",
     "price": 4700,
     "currency": "TRY",
@@ -857,10 +863,10 @@
       "/images/products/liner-black-dark.svg",
       "/images/products/liner-black-detail.svg"
     ],
-    "categoryId": "model-3-accessories",
-    "collectionId": "model-3",
+    "categoryId": "lyra-accessories",
+    "collectionId": "lyra",
     "inStock": true,
-    "stockCount": 79,
+    "stockCount": 59,
     "specs": [
       {
         "name": "Malzeme",
@@ -875,34 +881,33 @@
         "value": "TK-1133"
       }
     ],
-    "rating": 4,
-    "reviewCount": 4,
+    "rating": 3,
+    "reviewCount": 5,
     "tags": [
-      "model-3-accessories",
-      "model-3",
+      "lyra-accessories",
+      "lyra",
       "liner"
     ],
     "isNew": false,
     "isFeatured": false,
-    "createdAt": "2026-01-06T09:00:00.000Z"
+    "createdAt": "2025-09-22T09:00:00.000Z"
   },
   {
     "id": "p021",
-    "title": "Model 3 Cam Tavan Güneşliği",
-    "slug": "model-3-cam-tavan-gunesligi",
+    "title": "Lyra Cam Tavan Güneşliği",
+    "slug": "lyra-cam-tavan-gunesligi",
     "description": "Isıyı azaltan file yapılı güneşlik; taşıma kılıfıyla gelir.",
     "price": 3900,
-    "originalPrice": 4420,
     "currency": "TRY",
     "images": [
       "/images/products/sunshade-graphite.svg",
       "/images/products/sunshade-graphite-dark.svg",
       "/images/products/sunshade-graphite-detail.svg"
     ],
-    "categoryId": "model-3-accessories",
-    "collectionId": "model-3",
+    "categoryId": "lyra-accessories",
+    "collectionId": "lyra",
     "inStock": true,
-    "stockCount": 27,
+    "stockCount": 10,
     "specs": [
       {
         "name": "Malzeme",
@@ -918,21 +923,20 @@
       }
     ],
     "rating": 4,
-    "reviewCount": 4,
+    "reviewCount": 5,
     "tags": [
-      "model-3-accessories",
-      "model-3",
-      "sunshade",
-      "indirim"
+      "lyra-accessories",
+      "lyra",
+      "sunshade"
     ],
     "isNew": false,
     "isFeatured": true,
-    "createdAt": "2025-04-18T09:00:00.000Z"
+    "createdAt": "2025-02-10T09:00:00.000Z"
   },
   {
     "id": "p022",
-    "title": "Model 3 Çamurluk Seti",
-    "slug": "model-3-camurluk-seti",
+    "title": "Lyra Çamurluk Seti",
+    "slug": "lyra-camurluk-seti",
     "description": "Taş sıçramalarına karşı dört parça koruma.",
     "price": 1950,
     "currency": "TRY",
@@ -941,10 +945,10 @@
       "/images/products/flap-black-dark.svg",
       "/images/products/flap-black-detail.svg"
     ],
-    "categoryId": "model-3-accessories",
-    "collectionId": "model-3",
+    "categoryId": "lyra-accessories",
+    "collectionId": "lyra",
     "inStock": true,
-    "stockCount": 105,
+    "stockCount": 44,
     "specs": [
       {
         "name": "Malzeme",
@@ -959,34 +963,33 @@
         "value": "TK-1147"
       }
     ],
-    "rating": 4,
-    "reviewCount": 1,
+    "rating": 2,
+    "reviewCount": 4,
     "tags": [
-      "model-3-accessories",
-      "model-3",
+      "lyra-accessories",
+      "lyra",
       "flap"
     ],
     "isNew": false,
     "isFeatured": false,
-    "createdAt": "2026-05-21T09:00:00.000Z"
+    "createdAt": "2025-08-06T09:00:00.000Z"
   },
   {
     "id": "p023",
-    "title": "Model 3 Telefon Şarj Yüzeyi",
-    "slug": "model-3-telefon-sarj-yuzeyi",
+    "title": "Lyra Telefon Şarj Yüzeyi",
+    "slug": "lyra-telefon-sarj-yuzeyi",
     "description": "İki telefonu aynı anda kablosuz şarj eden konsol yüzeyi.",
     "price": 4200,
-    "originalPrice": 4770,
     "currency": "TRY",
     "images": [
       "/images/products/phonepad-black.svg",
       "/images/products/phonepad-black-dark.svg",
       "/images/products/phonepad-black-detail.svg"
     ],
-    "categoryId": "model-3-accessories",
-    "collectionId": "model-3",
+    "categoryId": "lyra-accessories",
+    "collectionId": "lyra",
     "inStock": true,
-    "stockCount": 13,
+    "stockCount": 106,
     "specs": [
       {
         "name": "Malzeme",
@@ -1001,24 +1004,24 @@
         "value": "TK-1154"
       }
     ],
-    "rating": 4,
-    "reviewCount": 4,
+    "rating": 5,
+    "reviewCount": 3,
     "tags": [
-      "model-3-accessories",
-      "model-3",
-      "phonepad",
-      "indirim"
+      "lyra-accessories",
+      "lyra",
+      "phonepad"
     ],
     "isNew": false,
-    "isFeatured": true,
-    "createdAt": "2025-02-15T09:00:00.000Z"
+    "isFeatured": false,
+    "createdAt": "2026-05-22T09:00:00.000Z"
   },
   {
     "id": "p024",
-    "title": "Model 3 Konsol Düzenleyici",
-    "slug": "model-3-konsol-duzenleyici",
+    "title": "Lyra Konsol Düzenleyici",
+    "slug": "lyra-konsol-duzenleyici",
     "description": "Orta konsol için iki katlı, keçe kaplı bölme.",
     "price": 1250,
+    "originalPrice": 1450,
     "currency": "TRY",
     "images": [
       "/images/products/organizer-black.svg",
@@ -1026,10 +1029,10 @@
       "/images/products/organizer-black-dark.svg",
       "/images/products/organizer-black-detail.svg"
     ],
-    "categoryId": "model-3-accessories",
-    "collectionId": "model-3",
+    "categoryId": "lyra-accessories",
+    "collectionId": "lyra",
     "inStock": true,
-    "stockCount": 107,
+    "stockCount": 18,
     "specs": [
       {
         "name": "Malzeme",
@@ -1053,21 +1056,22 @@
         ]
       }
     ],
-    "rating": 5,
-    "reviewCount": 1,
+    "rating": 3.8,
+    "reviewCount": 5,
     "tags": [
-      "model-3-accessories",
-      "model-3",
-      "organizer"
+      "lyra-accessories",
+      "lyra",
+      "organizer",
+      "indirim"
     ],
     "isNew": false,
-    "isFeatured": false,
-    "createdAt": "2026-05-31T09:00:00.000Z"
+    "isFeatured": true,
+    "createdAt": "2025-02-24T09:00:00.000Z"
   },
   {
     "id": "p025",
-    "title": "Model 3 Tavan Taşıyıcı",
-    "slug": "model-3-tavan-tasiyici",
+    "title": "Lyra Tavan Taşıyıcı",
+    "slug": "lyra-tavan-tasiyici",
     "description": "Bisiklet ve kayak aparatlarıyla uyumlu aerodinamik taşıyıcı.",
     "price": 17900,
     "currency": "TRY",
@@ -1076,10 +1080,10 @@
       "/images/products/rack-black-dark.svg",
       "/images/products/rack-black-detail.svg"
     ],
-    "categoryId": "model-3-accessories",
-    "collectionId": "model-3",
+    "categoryId": "lyra-accessories",
+    "collectionId": "lyra",
     "inStock": true,
-    "stockCount": 110,
+    "stockCount": 57,
     "specs": [
       {
         "name": "Malzeme",
@@ -1095,20 +1099,20 @@
       }
     ],
     "rating": 4,
-    "reviewCount": 2,
+    "reviewCount": 1,
     "tags": [
-      "model-3-accessories",
-      "model-3",
+      "lyra-accessories",
+      "lyra",
       "rack"
     ],
     "isNew": false,
     "isFeatured": false,
-    "createdAt": "2026-07-07T09:00:00.000Z"
+    "createdAt": "2025-09-29T09:00:00.000Z"
   },
   {
     "id": "p026",
-    "title": "Model 3 Karbon Spoiler",
-    "slug": "model-3-karbon-spoiler",
+    "title": "Lyra Karbon Spoiler",
+    "slug": "lyra-karbon-spoiler",
     "description": "Gerçek karbon fiberden, fabrika hattına uyumlu spoiler.",
     "price": 26500,
     "currency": "TRY",
@@ -1117,10 +1121,10 @@
       "/images/products/spoiler-black-dark.svg",
       "/images/products/spoiler-black-detail.svg"
     ],
-    "categoryId": "model-3-accessories",
-    "collectionId": "model-3",
+    "categoryId": "lyra-accessories",
+    "collectionId": "lyra",
     "inStock": true,
-    "stockCount": 131,
+    "stockCount": 37,
     "specs": [
       {
         "name": "Malzeme",
@@ -1135,34 +1139,34 @@
         "value": "TK-1175"
       }
     ],
-    "rating": 5,
-    "reviewCount": 3,
+    "rating": 4,
+    "reviewCount": 1,
     "tags": [
-      "model-3-accessories",
-      "model-3",
+      "lyra-accessories",
+      "lyra",
       "spoiler"
     ],
-    "isNew": true,
+    "isNew": false,
     "isFeatured": false,
-    "createdAt": "2026-09-28T09:00:00.000Z"
+    "createdAt": "2025-06-23T09:00:00.000Z"
   },
   {
     "id": "p027",
-    "title": "Model 3 Araç Örtüsü",
-    "slug": "model-3-arac-ortusu",
+    "title": "Lyra Araç Örtüsü",
+    "slug": "lyra-arac-ortusu",
     "description": "Şarj kapağı bölmeli, iç mekân için araç örtüsü.",
     "price": 12400,
-    "originalPrice": 13950,
+    "originalPrice": 14320,
     "currency": "TRY",
     "images": [
       "/images/products/cover-graphite.svg",
       "/images/products/cover-graphite-dark.svg",
       "/images/products/cover-graphite-detail.svg"
     ],
-    "categoryId": "model-3-accessories",
-    "collectionId": "model-3",
+    "categoryId": "lyra-accessories",
+    "collectionId": "lyra",
     "inStock": true,
-    "stockCount": 136,
+    "stockCount": 12,
     "specs": [
       {
         "name": "Malzeme",
@@ -1177,22 +1181,22 @@
         "value": "TK-1182"
       }
     ],
-    "rating": 3,
-    "reviewCount": 2,
+    "rating": 5,
+    "reviewCount": 5,
     "tags": [
-      "model-3-accessories",
-      "model-3",
+      "lyra-accessories",
+      "lyra",
       "cover",
       "indirim"
     ],
-    "isNew": true,
-    "isFeatured": false,
-    "createdAt": "2026-10-23T09:00:00.000Z"
+    "isNew": false,
+    "isFeatured": true,
+    "createdAt": "2025-03-02T09:00:00.000Z"
   },
   {
     "id": "p028",
-    "title": "Model 3 19\" Kış Jant Seti",
-    "slug": "model-3-19-kis-jant-seti",
+    "title": "Lyra 19\" Kış Jant Seti",
+    "slug": "lyra-19-kis-jant-seti",
     "description": "Dengelenmiş ve takılmaya hazır dörtlü kış seti.",
     "price": 89000,
     "currency": "TRY",
@@ -1201,10 +1205,10 @@
       "/images/products/wheel-silver-dark.svg",
       "/images/products/wheel-silver-detail.svg"
     ],
-    "categoryId": "model-3-accessories",
-    "collectionId": "model-3",
-    "inStock": true,
-    "stockCount": 55,
+    "categoryId": "lyra-accessories",
+    "collectionId": "lyra",
+    "inStock": false,
+    "stockCount": 0,
     "specs": [
       {
         "name": "Malzeme",
@@ -1219,33 +1223,34 @@
         "value": "TK-1189"
       }
     ],
-    "rating": 4,
-    "reviewCount": 2,
+    "rating": 4.3,
+    "reviewCount": 4,
     "tags": [
-      "model-3-accessories",
-      "model-3",
+      "lyra-accessories",
+      "lyra",
       "wheel"
     ],
     "isNew": false,
     "isFeatured": false,
-    "createdAt": "2025-09-17T09:00:00.000Z"
+    "createdAt": "2026-04-30T09:00:00.000Z"
   },
   {
     "id": "p029",
-    "title": "Model 3 Ekran Koruyucu",
-    "slug": "model-3-ekran-koruyucu",
+    "title": "Lyra Ekran Koruyucu",
+    "slug": "lyra-ekran-koruyucu",
     "description": "Parmak izini ve yansımayı azaltan temperli cam.",
     "price": 1690,
+    "originalPrice": 1940,
     "currency": "TRY",
     "images": [
       "/images/products/screen-black.svg",
       "/images/products/screen-black-dark.svg",
       "/images/products/screen-black-detail.svg"
     ],
-    "categoryId": "model-3-accessories",
-    "collectionId": "model-3",
+    "categoryId": "lyra-accessories",
+    "collectionId": "lyra",
     "inStock": true,
-    "stockCount": 121,
+    "stockCount": 39,
     "specs": [
       {
         "name": "Malzeme",
@@ -1261,20 +1266,21 @@
       }
     ],
     "rating": 5,
-    "reviewCount": 3,
+    "reviewCount": 5,
     "tags": [
-      "model-3-accessories",
-      "model-3",
-      "screen"
+      "lyra-accessories",
+      "lyra",
+      "screen",
+      "indirim"
     ],
     "isNew": false,
     "isFeatured": false,
-    "createdAt": "2026-07-25T09:00:00.000Z"
+    "createdAt": "2025-06-29T09:00:00.000Z"
   },
   {
     "id": "p030",
-    "title": "Model X Her Mevsim Paspas Seti",
-    "slug": "model-x-her-mevsim-paspas-seti",
+    "title": "Orion Her Mevsim Paspas Seti",
+    "slug": "orion-her-mevsim-paspas-seti",
     "description": "Üç sıra koltuk için tam kapsama sağlayan paspas seti.",
     "price": 9400,
     "currency": "TRY",
@@ -1283,10 +1289,10 @@
       "/images/products/mat-black-dark.svg",
       "/images/products/mat-black-detail.svg"
     ],
-    "categoryId": "model-x-accessories",
-    "collectionId": "model-x",
+    "categoryId": "orion-accessories",
+    "collectionId": "orion",
     "inStock": true,
-    "stockCount": 129,
+    "stockCount": 40,
     "specs": [
       {
         "name": "Malzeme",
@@ -1311,21 +1317,21 @@
         ]
       }
     ],
-    "rating": 4.2,
-    "reviewCount": 5,
+    "rating": 2,
+    "reviewCount": 1,
     "tags": [
-      "model-x-accessories",
-      "model-x",
+      "orion-accessories",
+      "orion",
       "mat"
     ],
-    "isNew": true,
+    "isNew": false,
     "isFeatured": false,
-    "createdAt": "2026-10-07T09:00:00.000Z"
+    "createdAt": "2025-07-12T09:00:00.000Z"
   },
   {
     "id": "p031",
-    "title": "Model X Evcil Hayvan Örtüsü",
-    "slug": "model-x-evcil-hayvan-ortusu",
+    "title": "Orion Evcil Hayvan Örtüsü",
+    "slug": "orion-evcil-hayvan-ortusu",
     "description": "Arka koltuğu tüy ve çizikten koruyan, yıkanabilir örtü.",
     "price": 5900,
     "currency": "TRY",
@@ -1334,10 +1340,10 @@
       "/images/products/petliner-graphite-dark.svg",
       "/images/products/petliner-graphite-detail.svg"
     ],
-    "categoryId": "model-x-accessories",
-    "collectionId": "model-x",
+    "categoryId": "orion-accessories",
+    "collectionId": "orion",
     "inStock": true,
-    "stockCount": 98,
+    "stockCount": 49,
     "specs": [
       {
         "name": "Malzeme",
@@ -1352,21 +1358,21 @@
         "value": "TK-1210"
       }
     ],
-    "rating": 2,
-    "reviewCount": 1,
+    "rating": 5,
+    "reviewCount": 3,
     "tags": [
-      "model-x-accessories",
-      "model-x",
+      "orion-accessories",
+      "orion",
       "petliner"
     ],
     "isNew": false,
     "isFeatured": false,
-    "createdAt": "2026-05-02T09:00:00.000Z"
+    "createdAt": "2025-09-04T09:00:00.000Z"
   },
   {
     "id": "p032",
-    "title": "Model X Bagaj Havuzu",
-    "slug": "model-x-bagaj-havuzu",
+    "title": "Orion Bagaj Havuzu",
+    "slug": "orion-bagaj-havuzu",
     "description": "Üçüncü sıra katlıyken de kullanılabilen bagaj havuzu.",
     "price": 5600,
     "currency": "TRY",
@@ -1375,10 +1381,10 @@
       "/images/products/liner-black-dark.svg",
       "/images/products/liner-black-detail.svg"
     ],
-    "categoryId": "model-x-accessories",
-    "collectionId": "model-x",
+    "categoryId": "orion-accessories",
+    "collectionId": "orion",
     "inStock": true,
-    "stockCount": 74,
+    "stockCount": 90,
     "specs": [
       {
         "name": "Malzeme",
@@ -1393,21 +1399,21 @@
         "value": "TK-1217"
       }
     ],
-    "rating": 5,
-    "reviewCount": 1,
+    "rating": 4,
+    "reviewCount": 4,
     "tags": [
-      "model-x-accessories",
-      "model-x",
+      "orion-accessories",
+      "orion",
       "liner"
     ],
     "isNew": false,
     "isFeatured": false,
-    "createdAt": "2025-12-06T09:00:00.000Z"
+    "createdAt": "2026-03-06T09:00:00.000Z"
   },
   {
     "id": "p033",
-    "title": "Model X Cam Güneşliği",
-    "slug": "model-x-cam-gunesligi",
+    "title": "Orion Cam Güneşliği",
+    "slug": "orion-cam-gunesligi",
     "description": "Panoramik ön cam için iki parçalı güneşlik.",
     "price": 4900,
     "currency": "TRY",
@@ -1416,10 +1422,10 @@
       "/images/products/sunshade-graphite-dark.svg",
       "/images/products/sunshade-graphite-detail.svg"
     ],
-    "categoryId": "model-x-accessories",
-    "collectionId": "model-x",
+    "categoryId": "orion-accessories",
+    "collectionId": "orion",
     "inStock": true,
-    "stockCount": 3,
+    "stockCount": 113,
     "specs": [
       {
         "name": "Malzeme",
@@ -1434,21 +1440,21 @@
         "value": "TK-1224"
       }
     ],
-    "rating": 4,
+    "rating": 5,
     "reviewCount": 2,
     "tags": [
-      "model-x-accessories",
-      "model-x",
+      "orion-accessories",
+      "orion",
       "sunshade"
     ],
     "isNew": false,
     "isFeatured": false,
-    "createdAt": "2025-01-10T09:00:00.000Z"
+    "createdAt": "2026-06-16T09:00:00.000Z"
   },
   {
     "id": "p034",
-    "title": "Model X Çeki Demiri Paketi",
-    "slug": "model-x-ceki-demiri-paketi",
+    "title": "Orion Çeki Demiri Paketi",
+    "slug": "orion-ceki-demiri-paketi",
     "description": "Kablo demeti ve römork modu desteğiyle çeki paketi.",
     "price": 38900,
     "currency": "TRY",
@@ -1457,10 +1463,10 @@
       "/images/products/hitch-graphite-dark.svg",
       "/images/products/hitch-graphite-detail.svg"
     ],
-    "categoryId": "model-x-accessories",
-    "collectionId": "model-x",
+    "categoryId": "orion-accessories",
+    "collectionId": "orion",
     "inStock": true,
-    "stockCount": 49,
+    "stockCount": 115,
     "specs": [
       {
         "name": "Malzeme",
@@ -1475,21 +1481,21 @@
         "value": "TK-1231"
       }
     ],
-    "rating": 5,
-    "reviewCount": 5,
+    "rating": 4,
+    "reviewCount": 2,
     "tags": [
-      "model-x-accessories",
-      "model-x",
+      "orion-accessories",
+      "orion",
       "hitch"
     ],
     "isNew": false,
     "isFeatured": false,
-    "createdAt": "2025-07-31T09:00:00.000Z"
+    "createdAt": "2026-08-04T09:00:00.000Z"
   },
   {
     "id": "p035",
-    "title": "Model X Bisiklet Taşıyıcı",
-    "slug": "model-x-bisiklet-tasiyici",
+    "title": "Orion Bisiklet Taşıyıcı",
+    "slug": "orion-bisiklet-tasiyici",
     "description": "Çeki demirine takılan, eğilebilen ikili bisiklet taşıyıcı.",
     "price": 24900,
     "currency": "TRY",
@@ -1498,10 +1504,10 @@
       "/images/products/rack-black-dark.svg",
       "/images/products/rack-black-detail.svg"
     ],
-    "categoryId": "model-x-accessories",
-    "collectionId": "model-x",
-    "inStock": true,
-    "stockCount": 62,
+    "categoryId": "orion-accessories",
+    "collectionId": "orion",
+    "inStock": false,
+    "stockCount": 0,
     "specs": [
       {
         "name": "Malzeme",
@@ -1516,34 +1522,33 @@
         "value": "TK-1238"
       }
     ],
-    "rating": 3,
-    "reviewCount": 5,
+    "rating": 4,
+    "reviewCount": 1,
     "tags": [
-      "model-x-accessories",
-      "model-x",
+      "orion-accessories",
+      "orion",
       "rack"
     ],
     "isNew": false,
     "isFeatured": false,
-    "createdAt": "2025-11-01T09:00:00.000Z"
+    "createdAt": "2026-03-26T09:00:00.000Z"
   },
   {
     "id": "p036",
-    "title": "Model X Koltuk Arkası Koruma",
-    "slug": "model-x-koltuk-arkasi-koruma",
+    "title": "Orion Koltuk Arkası Koruma",
+    "slug": "orion-koltuk-arkasi-koruma",
     "description": "Tablet cepli, çocuk ayaklarına karşı koltuk koruması.",
     "price": 1950,
-    "originalPrice": 2240,
     "currency": "TRY",
     "images": [
       "/images/products/organizer-black.svg",
       "/images/products/organizer-black-dark.svg",
       "/images/products/organizer-black-detail.svg"
     ],
-    "categoryId": "model-x-accessories",
-    "collectionId": "model-x",
+    "categoryId": "orion-accessories",
+    "collectionId": "orion",
     "inStock": true,
-    "stockCount": 26,
+    "stockCount": 87,
     "specs": [
       {
         "name": "Malzeme",
@@ -1559,33 +1564,33 @@
       }
     ],
     "rating": 5,
-    "reviewCount": 1,
+    "reviewCount": 5,
     "tags": [
-      "model-x-accessories",
-      "model-x",
-      "organizer",
-      "indirim"
+      "orion-accessories",
+      "orion",
+      "organizer"
     ],
     "isNew": false,
-    "isFeatured": true,
-    "createdAt": "2025-05-10T09:00:00.000Z"
+    "isFeatured": false,
+    "createdAt": "2026-02-09T09:00:00.000Z"
   },
   {
     "id": "p037",
-    "title": "Model X Çocuk Koltuğu Altlığı",
-    "slug": "model-x-cocuk-koltugu-altligi",
+    "title": "Orion Çocuk Koltuğu Altlığı",
+    "slug": "orion-cocuk-koltugu-altligi",
     "description": "Döşemede iz kalmasını önleyen kaymaz altlık.",
     "price": 1790,
+    "originalPrice": 2070,
     "currency": "TRY",
     "images": [
       "/images/products/petliner-black.svg",
       "/images/products/petliner-black-dark.svg",
       "/images/products/petliner-black-detail.svg"
     ],
-    "categoryId": "model-x-accessories",
-    "collectionId": "model-x",
+    "categoryId": "orion-accessories",
+    "collectionId": "orion",
     "inStock": true,
-    "stockCount": 66,
+    "stockCount": 37,
     "specs": [
       {
         "name": "Malzeme",
@@ -1600,21 +1605,22 @@
         "value": "TK-1252"
       }
     ],
-    "rating": 2,
-    "reviewCount": 2,
+    "rating": 3,
+    "reviewCount": 5,
     "tags": [
-      "model-x-accessories",
-      "model-x",
-      "petliner"
+      "orion-accessories",
+      "orion",
+      "petliner",
+      "indirim"
     ],
     "isNew": false,
     "isFeatured": false,
-    "createdAt": "2025-10-25T09:00:00.000Z"
+    "createdAt": "2025-06-04T09:00:00.000Z"
   },
   {
     "id": "p038",
-    "title": "Model Y Her Mevsim Paspas Seti",
-    "slug": "model-y-her-mevsim-paspas-seti",
+    "title": "Nova Her Mevsim Paspas Seti",
+    "slug": "nova-her-mevsim-paspas-seti",
     "description": "Kar, çamur ve suya karşı yüksek kenarlı paspas seti.",
     "price": 7200,
     "currency": "TRY",
@@ -1623,10 +1629,10 @@
       "/images/products/mat-black-dark.svg",
       "/images/products/mat-black-detail.svg"
     ],
-    "categoryId": "model-y-accessories",
-    "collectionId": "model-y",
+    "categoryId": "nova-accessories",
+    "collectionId": "nova",
     "inStock": true,
-    "stockCount": 44,
+    "stockCount": 93,
     "specs": [
       {
         "name": "Malzeme",
@@ -1641,21 +1647,21 @@
         "value": "TK-1259"
       }
     ],
-    "rating": 3,
+    "rating": 4,
     "reviewCount": 3,
     "tags": [
-      "model-y-accessories",
-      "model-y",
+      "nova-accessories",
+      "nova",
       "mat"
     ],
     "isNew": false,
     "isFeatured": false,
-    "createdAt": "2025-07-22T09:00:00.000Z"
+    "createdAt": "2026-04-11T09:00:00.000Z"
   },
   {
     "id": "p039",
-    "title": "Model Y Bagaj Havuzu",
-    "slug": "model-y-bagaj-havuzu",
+    "title": "Nova Bagaj Havuzu",
+    "slug": "nova-bagaj-havuzu",
     "description": "Alt bölmeye kolay erişim için katlanan bagaj havuzu.",
     "price": 4950,
     "currency": "TRY",
@@ -1664,10 +1670,10 @@
       "/images/products/liner-black-dark.svg",
       "/images/products/liner-black-detail.svg"
     ],
-    "categoryId": "model-y-accessories",
-    "collectionId": "model-y",
-    "inStock": false,
-    "stockCount": 0,
+    "categoryId": "nova-accessories",
+    "collectionId": "nova",
+    "inStock": true,
+    "stockCount": 79,
     "specs": [
       {
         "name": "Malzeme",
@@ -1682,34 +1688,33 @@
         "value": "TK-1266"
       }
     ],
-    "rating": 5,
+    "rating": 3,
     "reviewCount": 3,
     "tags": [
-      "model-y-accessories",
-      "model-y",
+      "nova-accessories",
+      "nova",
       "liner"
     ],
     "isNew": false,
     "isFeatured": false,
-    "createdAt": "2025-09-19T09:00:00.000Z"
+    "createdAt": "2025-12-31T09:00:00.000Z"
   },
   {
     "id": "p040",
-    "title": "Model Y Cam Tavan Güneşliği",
-    "slug": "model-y-cam-tavan-gunesligi",
+    "title": "Nova Cam Tavan Güneşliği",
+    "slug": "nova-cam-tavan-gunesligi",
     "description": "Cam tavanın tamamını kaplayan ısı kesici güneşlik.",
     "price": 4200,
-    "originalPrice": 4780,
     "currency": "TRY",
     "images": [
       "/images/products/sunshade-graphite.svg",
       "/images/products/sunshade-graphite-dark.svg",
       "/images/products/sunshade-graphite-detail.svg"
     ],
-    "categoryId": "model-y-accessories",
-    "collectionId": "model-y",
+    "categoryId": "nova-accessories",
+    "collectionId": "nova",
     "inStock": true,
-    "stockCount": 26,
+    "stockCount": 77,
     "specs": [
       {
         "name": "Malzeme",
@@ -1724,22 +1729,21 @@
         "value": "TK-1273"
       }
     ],
-    "rating": 5,
-    "reviewCount": 3,
+    "rating": 4,
+    "reviewCount": 1,
     "tags": [
-      "model-y-accessories",
-      "model-y",
-      "sunshade",
-      "indirim"
+      "nova-accessories",
+      "nova",
+      "sunshade"
     ],
     "isNew": false,
-    "isFeatured": true,
-    "createdAt": "2025-05-15T09:00:00.000Z"
+    "isFeatured": false,
+    "createdAt": "2026-01-08T09:00:00.000Z"
   },
   {
     "id": "p041",
-    "title": "Model Y Tavan Taşıyıcı",
-    "slug": "model-y-tavan-tasiyici",
+    "title": "Nova Tavan Taşıyıcı",
+    "slug": "nova-tavan-tasiyici",
     "description": "Rüzgâr sesini azaltan profilli, kilitli taşıyıcı.",
     "price": 18900,
     "currency": "TRY",
@@ -1748,10 +1752,10 @@
       "/images/products/rack-black-dark.svg",
       "/images/products/rack-black-detail.svg"
     ],
-    "categoryId": "model-y-accessories",
-    "collectionId": "model-y",
+    "categoryId": "nova-accessories",
+    "collectionId": "nova",
     "inStock": true,
-    "stockCount": 70,
+    "stockCount": 77,
     "specs": [
       {
         "name": "Malzeme",
@@ -1766,21 +1770,21 @@
         "value": "TK-1280"
       }
     ],
-    "rating": 3,
-    "reviewCount": 5,
+    "rating": 4,
+    "reviewCount": 2,
     "tags": [
-      "model-y-accessories",
-      "model-y",
+      "nova-accessories",
+      "nova",
       "rack"
     ],
     "isNew": false,
     "isFeatured": false,
-    "createdAt": "2025-12-08T09:00:00.000Z"
+    "createdAt": "2026-01-09T09:00:00.000Z"
   },
   {
     "id": "p042",
-    "title": "Model Y Bagaj Perdesi",
-    "slug": "model-y-bagaj-perdesi",
+    "title": "Nova Bagaj Perdesi",
+    "slug": "nova-bagaj-perdesi",
     "description": "Bagajdaki eşyayı gözden saklayan katlanır perde.",
     "price": 6400,
     "currency": "TRY",
@@ -1789,10 +1793,10 @@
       "/images/products/cover-black-dark.svg",
       "/images/products/cover-black-detail.svg"
     ],
-    "categoryId": "model-y-accessories",
-    "collectionId": "model-y",
-    "inStock": true,
-    "stockCount": 90,
+    "categoryId": "nova-accessories",
+    "collectionId": "nova",
+    "inStock": false,
+    "stockCount": 0,
     "specs": [
       {
         "name": "Malzeme",
@@ -1807,34 +1811,33 @@
         "value": "TK-1287"
       }
     ],
-    "rating": 3,
-    "reviewCount": 5,
+    "rating": 5,
+    "reviewCount": 4,
     "tags": [
-      "model-y-accessories",
-      "model-y",
+      "nova-accessories",
+      "nova",
       "cover"
     ],
     "isNew": false,
     "isFeatured": false,
-    "createdAt": "2026-03-19T09:00:00.000Z"
+    "createdAt": "2025-08-02T09:00:00.000Z"
   },
   {
     "id": "p043",
-    "title": "Model Y Evcil Hayvan Örtüsü",
-    "slug": "model-y-evcil-hayvan-ortusu",
+    "title": "Nova Evcil Hayvan Örtüsü",
+    "slug": "nova-evcil-hayvan-ortusu",
     "description": "Hamak tipi, su geçirmez arka koltuk örtüsü.",
     "price": 4900,
-    "originalPrice": 5630,
     "currency": "TRY",
     "images": [
       "/images/products/petliner-graphite.svg",
       "/images/products/petliner-graphite-dark.svg",
       "/images/products/petliner-graphite-detail.svg"
     ],
-    "categoryId": "model-y-accessories",
-    "collectionId": "model-y",
+    "categoryId": "nova-accessories",
+    "collectionId": "nova",
     "inStock": true,
-    "stockCount": 35,
+    "stockCount": 104,
     "specs": [
       {
         "name": "Malzeme",
@@ -1850,21 +1853,20 @@
       }
     ],
     "rating": 5,
-    "reviewCount": 5,
+    "reviewCount": 3,
     "tags": [
-      "model-y-accessories",
-      "model-y",
-      "petliner",
-      "indirim"
+      "nova-accessories",
+      "nova",
+      "petliner"
     ],
     "isNew": false,
     "isFeatured": false,
-    "createdAt": "2025-06-16T09:00:00.000Z"
+    "createdAt": "2026-06-04T09:00:00.000Z"
   },
   {
     "id": "p044",
-    "title": "Model Y Çamurluk Seti",
-    "slug": "model-y-camurluk-seti",
+    "title": "Nova Çamurluk Seti",
+    "slug": "nova-camurluk-seti",
     "description": "Kış yolları için geniş yüzeyli çamurluk seti.",
     "price": 2050,
     "currency": "TRY",
@@ -1873,10 +1875,10 @@
       "/images/products/flap-black-dark.svg",
       "/images/products/flap-black-detail.svg"
     ],
-    "categoryId": "model-y-accessories",
-    "collectionId": "model-y",
+    "categoryId": "nova-accessories",
+    "collectionId": "nova",
     "inStock": true,
-    "stockCount": 121,
+    "stockCount": 27,
     "specs": [
       {
         "name": "Malzeme",
@@ -1891,33 +1893,34 @@
         "value": "TK-1301"
       }
     ],
-    "rating": 5,
-    "reviewCount": 2,
+    "rating": 4.6,
+    "reviewCount": 5,
     "tags": [
-      "model-y-accessories",
-      "model-y",
+      "nova-accessories",
+      "nova",
       "flap"
     ],
     "isNew": false,
     "isFeatured": false,
-    "createdAt": "2026-08-23T09:00:00.000Z"
+    "createdAt": "2025-05-13T09:00:00.000Z"
   },
   {
     "id": "p045",
-    "title": "Model Y Çeki Demiri",
-    "slug": "model-y-ceki-demiri",
+    "title": "Nova Çeki Demiri",
+    "slug": "nova-ceki-demiri",
     "description": "Çıkarılabilir topuzlu, 1.600 kg kapasiteli çeki demiri.",
     "price": 34900,
+    "originalPrice": 40120,
     "currency": "TRY",
     "images": [
       "/images/products/hitch-graphite.svg",
       "/images/products/hitch-graphite-dark.svg",
       "/images/products/hitch-graphite-detail.svg"
     ],
-    "categoryId": "model-y-accessories",
-    "collectionId": "model-y",
+    "categoryId": "nova-accessories",
+    "collectionId": "nova",
     "inStock": true,
-    "stockCount": 131,
+    "stockCount": 8,
     "specs": [
       {
         "name": "Malzeme",
@@ -1932,21 +1935,22 @@
         "value": "TK-1308"
       }
     ],
-    "rating": 5,
+    "rating": 3,
     "reviewCount": 3,
     "tags": [
-      "model-y-accessories",
-      "model-y",
-      "hitch"
+      "nova-accessories",
+      "nova",
+      "hitch",
+      "indirim"
     ],
-    "isNew": true,
-    "isFeatured": false,
-    "createdAt": "2026-10-17T09:00:00.000Z"
+    "isNew": false,
+    "isFeatured": true,
+    "createdAt": "2025-02-04T09:00:00.000Z"
   },
   {
     "id": "p046",
-    "title": "Model Y Yan Bölme Kutusu",
-    "slug": "model-y-yan-bolme-kutusu",
+    "title": "Nova Yan Bölme Kutusu",
+    "slug": "nova-yan-bolme-kutusu",
     "description": "Bagaj yan boşluklarını kapaklı kutuya çevirir.",
     "price": 1650,
     "currency": "TRY",
@@ -1955,10 +1959,10 @@
       "/images/products/organizer-black-dark.svg",
       "/images/products/organizer-black-detail.svg"
     ],
-    "categoryId": "model-y-accessories",
-    "collectionId": "model-y",
+    "categoryId": "nova-accessories",
+    "collectionId": "nova",
     "inStock": true,
-    "stockCount": 103,
+    "stockCount": 87,
     "specs": [
       {
         "name": "Malzeme",
@@ -1973,24 +1977,23 @@
         "value": "TK-1315"
       }
     ],
-    "rating": 4,
+    "rating": 3,
     "reviewCount": 3,
     "tags": [
-      "model-y-accessories",
-      "model-y",
+      "nova-accessories",
+      "nova",
       "organizer"
     ],
     "isNew": false,
     "isFeatured": false,
-    "createdAt": "2026-05-02T09:00:00.000Z"
+    "createdAt": "2026-02-07T09:00:00.000Z"
   },
   {
     "id": "p047",
-    "title": "Model Y 20\" Jant Seti",
-    "slug": "model-y-20-jant-seti",
+    "title": "Nova 20\" Jant Seti",
+    "slug": "nova-20-jant-seti",
     "description": "Hafif alaşımlı, basınç sensörlü dörtlü jant seti.",
     "price": 98000,
-    "originalPrice": 110500,
     "currency": "TRY",
     "images": [
       "/images/products/wheel-graphite.svg",
@@ -1998,10 +2001,10 @@
       "/images/products/wheel-graphite-dark.svg",
       "/images/products/wheel-graphite-detail.svg"
     ],
-    "categoryId": "model-y-accessories",
-    "collectionId": "model-y",
+    "categoryId": "nova-accessories",
+    "collectionId": "nova",
     "inStock": true,
-    "stockCount": 133,
+    "stockCount": 66,
     "specs": [
       {
         "name": "Malzeme",
@@ -2025,34 +2028,34 @@
         ]
       }
     ],
-    "rating": 3,
-    "reviewCount": 1,
+    "rating": 4.8,
+    "reviewCount": 5,
     "tags": [
-      "model-y-accessories",
-      "model-y",
-      "wheel",
-      "indirim"
+      "nova-accessories",
+      "nova",
+      "wheel"
     ],
-    "isNew": true,
-    "isFeatured": true,
-    "createdAt": "2026-10-20T09:00:00.000Z"
+    "isNew": false,
+    "isFeatured": false,
+    "createdAt": "2025-11-15T09:00:00.000Z"
   },
   {
     "id": "p048",
-    "title": "Model Y Şişme Yatak",
-    "slug": "model-y-sisme-yatak",
+    "title": "Nova Şişme Yatak",
+    "slug": "nova-sisme-yatak",
     "description": "Arka koltuklar katlandığında düz uyku alanı sağlar.",
     "price": 8900,
+    "originalPrice": 10320,
     "currency": "TRY",
     "images": [
       "/images/products/bed-graphite.svg",
       "/images/products/bed-graphite-dark.svg",
       "/images/products/bed-graphite-detail.svg"
     ],
-    "categoryId": "model-y-accessories",
-    "collectionId": "model-y",
+    "categoryId": "nova-accessories",
+    "collectionId": "nova",
     "inStock": true,
-    "stockCount": 73,
+    "stockCount": 16,
     "specs": [
       {
         "name": "Malzeme",
@@ -2068,20 +2071,21 @@
       }
     ],
     "rating": 5,
-    "reviewCount": 1,
+    "reviewCount": 5,
     "tags": [
-      "model-y-accessories",
-      "model-y",
-      "bed"
+      "nova-accessories",
+      "nova",
+      "bed",
+      "indirim"
     ],
     "isNew": false,
     "isFeatured": false,
-    "createdAt": "2025-12-04T09:00:00.000Z"
+    "createdAt": "2025-03-19T09:00:00.000Z"
   },
   {
     "id": "p049",
-    "title": "Cybertruck Kasa Çadırı",
-    "slug": "cybertruck-kasa-cadiri",
+    "title": "Titan Kasa Çadırı",
+    "slug": "titan-kasa-cadiri",
     "description": "Kasaya bağlanan, iki kişilik dört mevsim çadır.",
     "price": 62000,
     "currency": "TRY",
@@ -2090,10 +2094,10 @@
       "/images/products/tent-sand-dark.svg",
       "/images/products/tent-sand-detail.svg"
     ],
-    "categoryId": "cybertruck-accessories",
-    "collectionId": "cybertruck",
+    "categoryId": "titan-accessories",
+    "collectionId": "titan",
     "inStock": true,
-    "stockCount": 85,
+    "stockCount": 114,
     "specs": [
       {
         "name": "Malzeme",
@@ -2109,33 +2113,32 @@
       }
     ],
     "rating": 5,
-    "reviewCount": 1,
+    "reviewCount": 2,
     "tags": [
-      "cybertruck-accessories",
-      "cybertruck",
+      "titan-accessories",
+      "titan",
       "tent"
     ],
     "isNew": false,
     "isFeatured": false,
-    "createdAt": "2026-02-01T09:00:00.000Z"
+    "createdAt": "2026-07-18T09:00:00.000Z"
   },
   {
     "id": "p050",
-    "title": "Cybertruck Tavan Barları",
-    "slug": "cybertruck-tavan-barlari",
+    "title": "Titan Tavan Barları",
+    "slug": "titan-tavan-barlari",
     "description": "Kürek, kano ve çanta için yük barları.",
     "price": 21900,
-    "originalPrice": 28850,
     "currency": "TRY",
     "images": [
       "/images/products/rack-black.svg",
       "/images/products/rack-black-dark.svg",
       "/images/products/rack-black-detail.svg"
     ],
-    "categoryId": "cybertruck-accessories",
-    "collectionId": "cybertruck",
-    "inStock": false,
-    "stockCount": 0,
+    "categoryId": "titan-accessories",
+    "collectionId": "titan",
+    "inStock": true,
+    "stockCount": 84,
     "specs": [
       {
         "name": "Malzeme",
@@ -2150,22 +2153,21 @@
         "value": "TK-1343"
       }
     ],
-    "rating": 4,
-    "reviewCount": 3,
+    "rating": 5,
+    "reviewCount": 5,
     "tags": [
-      "cybertruck-accessories",
-      "cybertruck",
-      "rack",
-      "indirim"
+      "titan-accessories",
+      "titan",
+      "rack"
     ],
     "isNew": false,
-    "isFeatured": true,
-    "createdAt": "2025-03-01T09:00:00.000Z"
+    "isFeatured": false,
+    "createdAt": "2026-01-30T09:00:00.000Z"
   },
   {
     "id": "p051",
-    "title": "Cybertruck Kasa Bölücü",
-    "slug": "cybertruck-kasa-bolucu",
+    "title": "Titan Kasa Bölücü",
+    "slug": "titan-kasa-bolucu",
     "description": "Yükün kaymasını önleyen L raylı bölücü.",
     "price": 11900,
     "currency": "TRY",
@@ -2174,10 +2176,10 @@
       "/images/products/organizer-graphite-dark.svg",
       "/images/products/organizer-graphite-detail.svg"
     ],
-    "categoryId": "cybertruck-accessories",
-    "collectionId": "cybertruck",
+    "categoryId": "titan-accessories",
+    "collectionId": "titan",
     "inStock": true,
-    "stockCount": 134,
+    "stockCount": 79,
     "specs": [
       {
         "name": "Malzeme",
@@ -2192,21 +2194,21 @@
         "value": "TK-1350"
       }
     ],
-    "rating": 5,
-    "reviewCount": 2,
+    "rating": 4,
+    "reviewCount": 5,
     "tags": [
-      "cybertruck-accessories",
-      "cybertruck",
+      "titan-accessories",
+      "titan",
       "organizer"
     ],
-    "isNew": true,
+    "isNew": false,
     "isFeatured": false,
-    "createdAt": "2026-10-17T09:00:00.000Z"
+    "createdAt": "2026-02-02T09:00:00.000Z"
   },
   {
     "id": "p052",
-    "title": "Cybertruck Paspas Seti",
-    "slug": "cybertruck-paspas-seti",
+    "title": "Titan Paspas Seti",
+    "slug": "titan-paspas-seti",
     "description": "Derin kanallı, hortumla yıkanabilen paspaslar.",
     "price": 8900,
     "currency": "TRY",
@@ -2215,10 +2217,10 @@
       "/images/products/mat-black-dark.svg",
       "/images/products/mat-black-detail.svg"
     ],
-    "categoryId": "cybertruck-accessories",
-    "collectionId": "cybertruck",
+    "categoryId": "titan-accessories",
+    "collectionId": "titan",
     "inStock": true,
-    "stockCount": 85,
+    "stockCount": 94,
     "specs": [
       {
         "name": "Malzeme",
@@ -2234,20 +2236,20 @@
       }
     ],
     "rating": 4,
-    "reviewCount": 2,
+    "reviewCount": 4,
     "tags": [
-      "cybertruck-accessories",
-      "cybertruck",
+      "titan-accessories",
+      "titan",
       "mat"
     ],
     "isNew": false,
     "isFeatured": false,
-    "createdAt": "2026-01-27T09:00:00.000Z"
+    "createdAt": "2026-04-01T09:00:00.000Z"
   },
   {
     "id": "p053",
-    "title": "Cybertruck Yedek Lastik Kiti",
-    "slug": "cybertruck-yedek-lastik-kiti",
+    "title": "Titan Yedek Lastik Kiti",
+    "slug": "titan-yedek-lastik-kiti",
     "description": "35 inç arazi lastiği, kriko ve bijon anahtarıyla birlikte.",
     "price": 49900,
     "currency": "TRY",
@@ -2256,10 +2258,10 @@
       "/images/products/wheel-black-dark.svg",
       "/images/products/wheel-black-detail.svg"
     ],
-    "categoryId": "cybertruck-accessories",
-    "collectionId": "cybertruck",
-    "inStock": false,
-    "stockCount": 0,
+    "categoryId": "titan-accessories",
+    "collectionId": "titan",
+    "inStock": true,
+    "stockCount": 132,
     "specs": [
       {
         "name": "Malzeme",
@@ -2274,34 +2276,33 @@
         "value": "TK-1364"
       }
     ],
-    "rating": 4,
-    "reviewCount": 2,
+    "rating": 5,
+    "reviewCount": 3,
     "tags": [
-      "cybertruck-accessories",
-      "cybertruck",
+      "titan-accessories",
+      "titan",
       "wheel"
     ],
-    "isNew": false,
+    "isNew": true,
     "isFeatured": false,
-    "createdAt": "2025-10-22T09:00:00.000Z"
+    "createdAt": "2026-10-05T09:00:00.000Z"
   },
   {
     "id": "p054",
-    "title": "Cybertruck Işık Barı",
-    "slug": "cybertruck-isik-bari",
+    "title": "Titan Işık Barı",
+    "slug": "titan-isik-bari",
     "description": "Tavan hattına oturan yüksek verimli LED bar.",
     "price": 32900,
-    "originalPrice": 37200,
     "currency": "TRY",
     "images": [
       "/images/products/lightbar-white.svg",
       "/images/products/lightbar-white-dark.svg",
       "/images/products/lightbar-white-detail.svg"
     ],
-    "categoryId": "cybertruck-accessories",
-    "collectionId": "cybertruck",
+    "categoryId": "titan-accessories",
+    "collectionId": "titan",
     "inStock": true,
-    "stockCount": 21,
+    "stockCount": 67,
     "specs": [
       {
         "name": "Malzeme",
@@ -2316,22 +2317,21 @@
         "value": "TK-1371"
       }
     ],
-    "rating": 4,
+    "rating": 5,
     "reviewCount": 1,
     "tags": [
-      "cybertruck-accessories",
-      "cybertruck",
-      "lightbar",
-      "indirim"
+      "titan-accessories",
+      "titan",
+      "lightbar"
     ],
     "isNew": false,
-    "isFeatured": true,
-    "createdAt": "2025-04-22T09:00:00.000Z"
+    "isFeatured": false,
+    "createdAt": "2025-11-13T09:00:00.000Z"
   },
   {
     "id": "p055",
-    "title": "Cybertruck Kasa Matı",
-    "slug": "cybertruck-kasa-mati",
+    "title": "Titan Kasa Matı",
+    "slug": "titan-kasa-mati",
     "description": "Darbe emici kauçuktan kaymaz kasa matı.",
     "price": 9800,
     "currency": "TRY",
@@ -2340,10 +2340,10 @@
       "/images/products/liner-black-dark.svg",
       "/images/products/liner-black-detail.svg"
     ],
-    "categoryId": "cybertruck-accessories",
-    "collectionId": "cybertruck",
+    "categoryId": "titan-accessories",
+    "collectionId": "titan",
     "inStock": true,
-    "stockCount": 133,
+    "stockCount": 116,
     "specs": [
       {
         "name": "Malzeme",
@@ -2359,33 +2359,33 @@
       }
     ],
     "rating": 5,
-    "reviewCount": 5,
+    "reviewCount": 3,
     "tags": [
-      "cybertruck-accessories",
-      "cybertruck",
+      "titan-accessories",
+      "titan",
       "liner"
     ],
-    "isNew": true,
+    "isNew": false,
     "isFeatured": false,
-    "createdAt": "2026-10-06T09:00:00.000Z"
+    "createdAt": "2026-07-31T09:00:00.000Z"
   },
   {
     "id": "p056",
-    "title": "Cybertruck Kamp Mutfağı",
-    "slug": "cybertruck-kamp-mutfagi",
+    "title": "Titan Kamp Mutfağı",
+    "slug": "titan-kamp-mutfagi",
     "description": "Kasadan çıkan tezgâh, ocak ve kesme tahtası modülü.",
     "price": 74500,
-    "originalPrice": 84490,
+    "originalPrice": 84540,
     "currency": "TRY",
     "images": [
       "/images/products/cooler-silver.svg",
       "/images/products/cooler-silver-dark.svg",
       "/images/products/cooler-silver-detail.svg"
     ],
-    "categoryId": "cybertruck-accessories",
-    "collectionId": "cybertruck",
+    "categoryId": "titan-accessories",
+    "collectionId": "titan",
     "inStock": true,
-    "stockCount": 142,
+    "stockCount": 24,
     "specs": [
       {
         "name": "Malzeme",
@@ -2400,35 +2400,35 @@
         "value": "TK-1385"
       }
     ],
-    "rating": 4,
-    "reviewCount": 2,
+    "rating": 3,
+    "reviewCount": 3,
     "tags": [
-      "cybertruck-accessories",
-      "cybertruck",
+      "titan-accessories",
+      "titan",
       "cooler",
       "indirim"
     ],
-    "isNew": true,
+    "isNew": false,
     "isFeatured": true,
-    "createdAt": "2026-11-23T09:00:00.000Z"
+    "createdAt": "2025-05-06T09:00:00.000Z"
   },
   {
     "id": "p057",
-    "title": "Cybertruck Model Araç 1:18",
-    "slug": "cybertruck-model-arac-1-18",
+    "title": "Titan Model Araç 1:18",
+    "slug": "titan-model-arac-1-18",
     "description": "Açılan kapakları olan koleksiyonluk metal model.",
     "price": 9900,
-    "originalPrice": 11290,
+    "originalPrice": 11230,
     "currency": "TRY",
     "images": [
       "/images/products/toycar-silver.svg",
       "/images/products/toycar-silver-dark.svg",
       "/images/products/toycar-silver-detail.svg"
     ],
-    "categoryId": "cybertruck-accessories",
-    "collectionId": "cybertruck",
+    "categoryId": "titan-accessories",
+    "collectionId": "titan",
     "inStock": true,
-    "stockCount": 11,
+    "stockCount": 29,
     "specs": [
       {
         "name": "Malzeme",
@@ -2443,22 +2443,22 @@
         "value": "TK-1392"
       }
     ],
-    "rating": 3,
-    "reviewCount": 3,
+    "rating": 5,
+    "reviewCount": 4,
     "tags": [
-      "cybertruck-accessories",
-      "cybertruck",
+      "titan-accessories",
+      "titan",
       "toycar",
       "indirim"
     ],
     "isNew": false,
     "isFeatured": true,
-    "createdAt": "2025-02-16T09:00:00.000Z"
+    "createdAt": "2025-04-25T09:00:00.000Z"
   },
   {
     "id": "p058",
-    "title": "Klasik Logo Kapüşonlu",
-    "slug": "klasik-logo-kapusonlu",
+    "title": "Klasik Kapüşonlu",
+    "slug": "klasik-kapusonlu",
     "description": "Kalın pamuklu kumaş, kanguru cep ve rahat kalıp.",
     "price": 3450,
     "currency": "TRY",
@@ -2470,9 +2470,9 @@
       "/images/products/hoodie-black-detail.svg"
     ],
     "categoryId": "apparel",
-    "collectionId": "tesla-apparel",
+    "collectionId": "volta-apparel",
     "inStock": true,
-    "stockCount": 83,
+    "stockCount": 121,
     "specs": [
       {
         "name": "Malzeme",
@@ -2508,16 +2508,16 @@
         ]
       }
     ],
-    "rating": 3,
-    "reviewCount": 3,
+    "rating": 5,
+    "reviewCount": 4,
     "tags": [
       "apparel",
-      "tesla-apparel",
+      "volta-apparel",
       "hoodie"
     ],
     "isNew": false,
     "isFeatured": false,
-    "createdAt": "2026-02-15T09:00:00.000Z"
+    "createdAt": "2026-08-22T09:00:00.000Z"
   },
   {
     "id": "p059",
@@ -2533,7 +2533,7 @@
       "/images/products/hoodie-graphite-detail.svg"
     ],
     "categoryId": "apparel",
-    "collectionId": "tesla-apparel",
+    "collectionId": "volta-apparel",
     "inStock": false,
     "stockCount": 0,
     "specs": [
@@ -2574,7 +2574,7 @@
     "reviewCount": 2,
     "tags": [
       "apparel",
-      "tesla-apparel",
+      "volta-apparel",
       "hoodie"
     ],
     "isNew": false,
@@ -2596,7 +2596,7 @@
       "/images/products/tshirt-black-detail.svg"
     ],
     "categoryId": "apparel",
-    "collectionId": "tesla-apparel",
+    "collectionId": "volta-apparel",
     "inStock": true,
     "stockCount": 114,
     "specs": [
@@ -2638,7 +2638,7 @@
     "reviewCount": 3,
     "tags": [
       "apparel",
-      "tesla-apparel",
+      "volta-apparel",
       "tshirt"
     ],
     "isNew": false,
@@ -2659,7 +2659,7 @@
       "/images/products/tshirt-white-detail.svg"
     ],
     "categoryId": "apparel",
-    "collectionId": "tesla-apparel",
+    "collectionId": "volta-apparel",
     "inStock": true,
     "stockCount": 140,
     "specs": [
@@ -2700,7 +2700,7 @@
     "reviewCount": 2,
     "tags": [
       "apparel",
-      "tesla-apparel",
+      "volta-apparel",
       "tshirt"
     ],
     "isNew": true,
@@ -2709,9 +2709,9 @@
   },
   {
     "id": "p062",
-    "title": "Baykuş Baskılı Tişört",
-    "slug": "baykus-baskili-tisort",
-    "description": "Geometrik baykuş çizimli, yıkanmış görünümlü tişört.",
+    "title": "Dağ Baskılı Tişört",
+    "slug": "dag-baskili-tisort",
+    "description": "Dağ silueti çizimli, yıkanmış görünümlü tişört.",
     "price": 1290,
     "currency": "TRY",
     "images": [
@@ -2720,9 +2720,9 @@
       "/images/products/tshirt-graphite-detail.svg"
     ],
     "categoryId": "apparel",
-    "collectionId": "cybertruck",
+    "collectionId": "titan",
     "inStock": true,
-    "stockCount": 22,
+    "stockCount": 129,
     "specs": [
       {
         "name": "Malzeme",
@@ -2750,16 +2750,16 @@
         ]
       }
     ],
-    "rating": 5,
+    "rating": 3,
     "reviewCount": 3,
     "tags": [
       "apparel",
-      "cybertruck",
+      "titan",
       "tshirt"
     ],
-    "isNew": false,
+    "isNew": true,
     "isFeatured": false,
-    "createdAt": "2025-04-08T09:00:00.000Z"
+    "createdAt": "2026-09-28T09:00:00.000Z"
   },
   {
     "id": "p063",
@@ -2775,7 +2775,7 @@
       "/images/products/longsleeve-black-detail.svg"
     ],
     "categoryId": "apparel",
-    "collectionId": "tesla-apparel",
+    "collectionId": "volta-apparel",
     "inStock": true,
     "stockCount": 73,
     "specs": [
@@ -2816,7 +2816,7 @@
     "reviewCount": 5,
     "tags": [
       "apparel",
-      "tesla-apparel",
+      "volta-apparel",
       "longsleeve"
     ],
     "isNew": false,
@@ -2837,7 +2837,7 @@
       "/images/products/jacket-black-detail.svg"
     ],
     "categoryId": "apparel",
-    "collectionId": "tesla-apparel",
+    "collectionId": "volta-apparel",
     "inStock": false,
     "stockCount": 0,
     "specs": [
@@ -2878,7 +2878,7 @@
     "reviewCount": 5,
     "tags": [
       "apparel",
-      "tesla-apparel",
+      "volta-apparel",
       "jacket"
     ],
     "isNew": false,
@@ -2889,7 +2889,7 @@
     "id": "p065",
     "title": "Pist Ceketi",
     "slug": "pist-ceketi",
-    "description": "Roadster esintili, dik yakalı yarış ceketi.",
+    "description": "Comet esintili, dik yakalı yarış ceketi.",
     "price": 8900,
     "currency": "TRY",
     "images": [
@@ -2899,7 +2899,7 @@
       "/images/products/jacket-red-detail.svg"
     ],
     "categoryId": "apparel",
-    "collectionId": "roadster",
+    "collectionId": "comet",
     "inStock": true,
     "stockCount": 80,
     "specs": [
@@ -2940,7 +2940,7 @@
     "reviewCount": 1,
     "tags": [
       "apparel",
-      "roadster",
+      "comet",
       "jacket"
     ],
     "isNew": false,
@@ -2961,7 +2961,7 @@
       "/images/products/hoodie-red-detail.svg"
     ],
     "categoryId": "apparel",
-    "collectionId": "tesla-apparel",
+    "collectionId": "volta-apparel",
     "inStock": true,
     "stockCount": 80,
     "specs": [
@@ -3000,7 +3000,7 @@
     "reviewCount": 3,
     "tags": [
       "apparel",
-      "tesla-apparel",
+      "volta-apparel",
       "hoodie"
     ],
     "isNew": false,
@@ -3020,7 +3020,7 @@
       "/images/products/tshirt-blue-detail.svg"
     ],
     "categoryId": "apparel",
-    "collectionId": "roadster",
+    "collectionId": "comet",
     "inStock": false,
     "stockCount": 0,
     "specs": [
@@ -3052,7 +3052,7 @@
     "reviewCount": 5,
     "tags": [
       "apparel",
-      "roadster",
+      "comet",
       "tshirt"
     ],
     "isNew": false,
@@ -3074,7 +3074,7 @@
       "/images/products/beanie-black-detail.svg"
     ],
     "categoryId": "apparel",
-    "collectionId": "tesla-apparel",
+    "collectionId": "volta-apparel",
     "inStock": true,
     "stockCount": 82,
     "specs": [
@@ -3105,7 +3105,7 @@
     "reviewCount": 3,
     "tags": [
       "apparel",
-      "tesla-apparel",
+      "volta-apparel",
       "beanie"
     ],
     "isNew": false,
@@ -3127,7 +3127,7 @@
       "/images/products/cap-black-detail.svg"
     ],
     "categoryId": "apparel",
-    "collectionId": "tesla-apparel",
+    "collectionId": "volta-apparel",
     "inStock": true,
     "stockCount": 29,
     "specs": [
@@ -3157,7 +3157,7 @@
     "reviewCount": 2,
     "tags": [
       "apparel",
-      "tesla-apparel",
+      "volta-apparel",
       "cap",
       "indirim"
     ],
@@ -3179,7 +3179,7 @@
       "/images/products/socks-black-detail.svg"
     ],
     "categoryId": "apparel",
-    "collectionId": "tesla-apparel",
+    "collectionId": "volta-apparel",
     "inStock": false,
     "stockCount": 0,
     "specs": [
@@ -3216,7 +3216,7 @@
     "reviewCount": 1,
     "tags": [
       "apparel",
-      "tesla-apparel",
+      "volta-apparel",
       "socks"
     ],
     "isNew": true,
@@ -3227,7 +3227,7 @@
     "id": "p071",
     "title": "Çelik Termos 750 ml",
     "slug": "celik-termos-750-ml",
-    "description": "Köşeli gövdeli, 12 saat sıcak tutan çelik termos.",
+    "description": "Çift cidarlı, 12 saat sıcak tutan çelik termos.",
     "price": 1690,
     "originalPrice": 1940,
     "currency": "TRY",
@@ -3238,7 +3238,7 @@
       "/images/products/bottle-silver-detail.svg"
     ],
     "categoryId": "lifestyle",
-    "collectionId": "cybertruck",
+    "collectionId": "titan",
     "inStock": true,
     "stockCount": 37,
     "specs": [
@@ -3268,7 +3268,7 @@
     "reviewCount": 4,
     "tags": [
       "lifestyle",
-      "cybertruck",
+      "titan",
       "bottle",
       "indirim"
     ],
@@ -3291,7 +3291,7 @@
       "/images/products/mug-black-detail.svg"
     ],
     "categoryId": "lifestyle",
-    "collectionId": "tesla-apparel",
+    "collectionId": "volta-apparel",
     "inStock": true,
     "stockCount": 70,
     "specs": [
@@ -3322,7 +3322,7 @@
     "reviewCount": 3,
     "tags": [
       "lifestyle",
-      "tesla-apparel",
+      "volta-apparel",
       "mug"
     ],
     "isNew": false,
@@ -3342,7 +3342,7 @@
       "/images/products/mug-graphite-detail.svg"
     ],
     "categoryId": "lifestyle",
-    "collectionId": "model-s",
+    "collectionId": "vega",
     "inStock": true,
     "stockCount": 70,
     "specs": [
@@ -3363,7 +3363,7 @@
     "reviewCount": 3,
     "tags": [
       "lifestyle",
-      "model-s",
+      "vega",
       "mug"
     ],
     "isNew": false,
@@ -3385,7 +3385,7 @@
       "/images/products/desktopcharger-white-detail.svg"
     ],
     "categoryId": "lifestyle",
-    "collectionId": "tesla-energy",
+    "collectionId": "volta-energy",
     "inStock": false,
     "stockCount": 0,
     "specs": [
@@ -3415,7 +3415,7 @@
     "reviewCount": 4,
     "tags": [
       "lifestyle",
-      "tesla-energy",
+      "volta-energy",
       "desktopcharger",
       "indirim"
     ],
@@ -3437,7 +3437,7 @@
       "/images/products/powerbank-white-detail.svg"
     ],
     "categoryId": "lifestyle",
-    "collectionId": "tesla-energy",
+    "collectionId": "volta-energy",
     "inStock": false,
     "stockCount": 0,
     "specs": [
@@ -3467,7 +3467,7 @@
     "reviewCount": 4,
     "tags": [
       "lifestyle",
-      "tesla-energy",
+      "volta-energy",
       "powerbank"
     ],
     "isNew": false,
@@ -3476,11 +3476,10 @@
   },
   {
     "id": "p076",
-    "title": "Roadster Model Araç 1:18",
-    "slug": "roadster-model-arac-1-18",
+    "title": "Comet Model Araç 1:18",
+    "slug": "comet-model-arac-1-18",
     "description": "Elde boyanmış, döner tekerli koleksiyon modeli.",
     "price": 8900,
-    "originalPrice": 10300,
     "currency": "TRY",
     "images": [
       "/images/products/toycar-red.svg",
@@ -3488,9 +3487,9 @@
       "/images/products/toycar-red-detail.svg"
     ],
     "categoryId": "lifestyle",
-    "collectionId": "roadster",
+    "collectionId": "comet",
     "inStock": true,
-    "stockCount": 32,
+    "stockCount": 52,
     "specs": [
       {
         "name": "Malzeme",
@@ -3505,22 +3504,21 @@
         "value": "TK-1525"
       }
     ],
-    "rating": 2,
-    "reviewCount": 3,
+    "rating": 4,
+    "reviewCount": 5,
     "tags": [
       "lifestyle",
-      "roadster",
-      "toycar",
-      "indirim"
+      "comet",
+      "toycar"
     ],
     "isNew": false,
     "isFeatured": false,
-    "createdAt": "2025-06-12T09:00:00.000Z"
+    "createdAt": "2025-08-30T09:00:00.000Z"
   },
   {
     "id": "p077",
-    "title": "Model S Çocuk Arabası",
-    "slug": "model-s-cocuk-arabasi",
+    "title": "Vega Çocuk Arabası",
+    "slug": "vega-cocuk-arabasi",
     "description": "Işıkları ve kornası çalışan akülü çocuk arabası.",
     "price": 24900,
     "currency": "TRY",
@@ -3531,9 +3529,9 @@
       "/images/products/toycar-blue-detail.svg"
     ],
     "categoryId": "lifestyle",
-    "collectionId": "model-s",
+    "collectionId": "vega",
     "inStock": true,
-    "stockCount": 121,
+    "stockCount": 99,
     "specs": [
       {
         "name": "Malzeme",
@@ -3557,21 +3555,21 @@
         ]
       }
     ],
-    "rating": 2,
-    "reviewCount": 1,
+    "rating": 5,
+    "reviewCount": 2,
     "tags": [
       "lifestyle",
-      "model-s",
+      "vega",
       "toycar"
     ],
-    "isNew": true,
+    "isNew": false,
     "isFeatured": false,
-    "createdAt": "2026-08-25T09:00:00.000Z"
+    "createdAt": "2026-04-06T09:00:00.000Z"
   },
   {
     "id": "p078",
-    "title": "Model 3 Model Araç 1:43",
-    "slug": "model-3-model-arac-1-43",
+    "title": "Lyra Model Araç 1:43",
+    "slug": "lyra-model-arac-1-43",
     "description": "Vitrin kutulu küçük ölçek model.",
     "price": 1990,
     "currency": "TRY",
@@ -3582,9 +3580,9 @@
       "/images/products/toycar-white-detail.svg"
     ],
     "categoryId": "lifestyle",
-    "collectionId": "model-3",
-    "inStock": false,
-    "stockCount": 0,
+    "collectionId": "lyra",
+    "inStock": true,
+    "stockCount": 116,
     "specs": [
       {
         "name": "Malzeme",
@@ -3609,15 +3607,15 @@
       }
     ],
     "rating": 5,
-    "reviewCount": 3,
+    "reviewCount": 5,
     "tags": [
       "lifestyle",
-      "model-3",
+      "lyra",
       "toycar"
     ],
     "isNew": false,
     "isFeatured": false,
-    "createdAt": "2026-02-15T09:00:00.000Z"
+    "createdAt": "2026-07-17T09:00:00.000Z"
   },
   {
     "id": "p079",
@@ -3633,7 +3631,7 @@
       "/images/products/bag-black-detail.svg"
     ],
     "categoryId": "lifestyle",
-    "collectionId": "model-x",
+    "collectionId": "orion",
     "inStock": true,
     "stockCount": 105,
     "specs": [
@@ -3663,7 +3661,7 @@
     "reviewCount": 5,
     "tags": [
       "lifestyle",
-      "model-x",
+      "orion",
       "bag"
     ],
     "isNew": false,
@@ -3684,7 +3682,7 @@
       "/images/products/backpack-black-detail.svg"
     ],
     "categoryId": "lifestyle",
-    "collectionId": "model-y",
+    "collectionId": "nova",
     "inStock": true,
     "stockCount": 64,
     "specs": [
@@ -3714,7 +3712,7 @@
     "reviewCount": 2,
     "tags": [
       "lifestyle",
-      "model-y",
+      "nova",
       "backpack"
     ],
     "isNew": false,
@@ -3723,9 +3721,9 @@
   },
   {
     "id": "p081",
-    "title": "Şimşek Karaf",
-    "slug": "simsek-karaf",
-    "description": "Şimşek biçimli, el üfleme cam karaf.",
+    "title": "Cam Karaf",
+    "slug": "cam-karaf",
+    "description": "İnce boyunlu, el üfleme cam karaf.",
     "price": 4250,
     "currency": "TRY",
     "images": [
@@ -3734,9 +3732,9 @@
       "/images/products/decanter-glass-detail.svg"
     ],
     "categoryId": "lifestyle",
-    "collectionId": "tesla-energy",
+    "collectionId": "volta-energy",
     "inStock": true,
-    "stockCount": 5,
+    "stockCount": 106,
     "specs": [
       {
         "name": "Malzeme",
@@ -3752,59 +3750,18 @@
       }
     ],
     "rating": 4,
-    "reviewCount": 4,
+    "reviewCount": 2,
     "tags": [
       "lifestyle",
-      "tesla-energy",
+      "volta-energy",
       "decanter"
-    ],
-    "isNew": true,
-    "isFeatured": false,
-    "createdAt": "2026-11-27T09:00:00.000Z"
-  },
-  {
-    "id": "p082",
-    "title": "Metal Düdük",
-    "slug": "metal-duduk",
-    "description": "Kılıflı, tıbbi çelikten koleksiyon düdüğü.",
-    "price": 1450,
-    "currency": "TRY",
-    "images": [
-      "/images/products/whistle-silver.svg",
-      "/images/products/whistle-silver-dark.svg",
-      "/images/products/whistle-silver-detail.svg"
-    ],
-    "categoryId": "lifestyle",
-    "collectionId": "cybertruck",
-    "inStock": true,
-    "stockCount": 100,
-    "specs": [
-      {
-        "name": "Malzeme",
-        "value": "Karışık malzeme"
-      },
-      {
-        "name": "Garanti",
-        "value": "2 yıl"
-      },
-      {
-        "name": "Ürün kodu",
-        "value": "TK-1567"
-      }
-    ],
-    "rating": 5,
-    "reviewCount": 3,
-    "tags": [
-      "lifestyle",
-      "cybertruck",
-      "whistle"
     ],
     "isNew": false,
     "isFeatured": false,
-    "createdAt": "2026-05-02T09:00:00.000Z"
+    "createdAt": "2026-06-01T09:00:00.000Z"
   },
   {
-    "id": "p083",
+    "id": "p082",
     "title": "Anahtar Kart Bilekliği",
     "slug": "anahtar-kart-bilekligi",
     "description": "Spor yaparken aracı açan silikon bileklik.",
@@ -3817,7 +3774,7 @@
       "/images/products/band-black-detail.svg"
     ],
     "categoryId": "lifestyle",
-    "collectionId": "model-3",
+    "collectionId": "lyra",
     "inStock": true,
     "stockCount": 81,
     "specs": [
@@ -3831,7 +3788,7 @@
       },
       {
         "name": "Ürün kodu",
-        "value": "TK-1574"
+        "value": "TK-1567"
       }
     ],
     "options": [
@@ -3847,7 +3804,7 @@
     "reviewCount": 5,
     "tags": [
       "lifestyle",
-      "model-3",
+      "lyra",
       "band"
     ],
     "isNew": false,
@@ -3855,7 +3812,7 @@
     "createdAt": "2026-02-06T09:00:00.000Z"
   },
   {
-    "id": "p084",
+    "id": "p083",
     "title": "Tasarım Şemsiye",
     "slug": "tasarim-semsiye",
     "description": "Ters kapanan, rüzgâra dayanıklı şemsiye.",
@@ -3867,9 +3824,51 @@
       "/images/products/umbrella-black-detail.svg"
     ],
     "categoryId": "lifestyle",
-    "collectionId": "model-s",
+    "collectionId": "vega",
     "inStock": true,
     "stockCount": 6,
+    "specs": [
+      {
+        "name": "Malzeme",
+        "value": "Karışık malzeme"
+      },
+      {
+        "name": "Garanti",
+        "value": "2 yıl"
+      },
+      {
+        "name": "Ürün kodu",
+        "value": "TK-1574"
+      }
+    ],
+    "rating": 4,
+    "reviewCount": 2,
+    "tags": [
+      "lifestyle",
+      "vega",
+      "umbrella"
+    ],
+    "isNew": false,
+    "isFeatured": false,
+    "createdAt": "2025-01-27T09:00:00.000Z"
+  },
+  {
+    "id": "p084",
+    "title": "Comet Anahtarlık",
+    "slug": "comet-anahtarlik",
+    "description": "Araç siluetinde döküm metal anahtarlık.",
+    "price": 650,
+    "currency": "TRY",
+    "images": [
+      "/images/products/keychain-red.svg",
+      "/images/products/keychain-silver.svg",
+      "/images/products/keychain-red-dark.svg",
+      "/images/products/keychain-red-detail.svg"
+    ],
+    "categoryId": "lifestyle",
+    "collectionId": "comet",
+    "inStock": true,
+    "stockCount": 101,
     "specs": [
       {
         "name": "Malzeme",
@@ -3884,34 +3883,42 @@
         "value": "TK-1581"
       }
     ],
-    "rating": 4,
-    "reviewCount": 2,
+    "options": [
+      {
+        "name": "Renk",
+        "values": [
+          "Kırmızı",
+          "Gümüş"
+        ]
+      }
+    ],
+    "rating": 3,
+    "reviewCount": 5,
     "tags": [
       "lifestyle",
-      "model-s",
-      "umbrella"
+      "comet",
+      "keychain"
     ],
     "isNew": false,
     "isFeatured": false,
-    "createdAt": "2025-01-27T09:00:00.000Z"
+    "createdAt": "2026-05-16T09:00:00.000Z"
   },
   {
     "id": "p085",
-    "title": "Roadster Anahtarlık",
-    "slug": "roadster-anahtarlik",
-    "description": "Araç siluetinde döküm metal anahtarlık.",
-    "price": 650,
+    "title": "Comet Poster",
+    "slug": "comet-poster",
+    "description": "Mat kâğıda baskı, 50 x 70 cm teknik çizim poster.",
+    "price": 750,
     "currency": "TRY",
     "images": [
-      "/images/products/keychain-red.svg",
-      "/images/products/keychain-silver.svg",
-      "/images/products/keychain-red-dark.svg",
-      "/images/products/keychain-red-detail.svg"
+      "/images/products/poster-red.svg",
+      "/images/products/poster-red-dark.svg",
+      "/images/products/poster-red-detail.svg"
     ],
     "categoryId": "lifestyle",
-    "collectionId": "roadster",
+    "collectionId": "comet",
     "inStock": true,
-    "stockCount": 54,
+    "stockCount": 120,
     "specs": [
       {
         "name": "Malzeme",
@@ -3926,69 +3933,19 @@
         "value": "TK-1588"
       }
     ],
-    "options": [
-      {
-        "name": "Renk",
-        "values": [
-          "Kırmızı",
-          "Gümüş"
-        ]
-      }
-    ],
     "rating": 5,
-    "reviewCount": 3,
+    "reviewCount": 5,
     "tags": [
       "lifestyle",
-      "roadster",
-      "keychain"
-    ],
-    "isNew": false,
-    "isFeatured": false,
-    "createdAt": "2025-09-01T09:00:00.000Z"
-  },
-  {
-    "id": "p086",
-    "title": "Roadster Poster",
-    "slug": "roadster-poster",
-    "description": "Mat kâğıda baskı, 50 x 70 cm teknik çizim poster.",
-    "price": 750,
-    "currency": "TRY",
-    "images": [
-      "/images/products/poster-red.svg",
-      "/images/products/poster-red-dark.svg",
-      "/images/products/poster-red-detail.svg"
-    ],
-    "categoryId": "lifestyle",
-    "collectionId": "roadster",
-    "inStock": true,
-    "stockCount": 96,
-    "specs": [
-      {
-        "name": "Malzeme",
-        "value": "Karışık malzeme"
-      },
-      {
-        "name": "Garanti",
-        "value": "2 yıl"
-      },
-      {
-        "name": "Ürün kodu",
-        "value": "TK-1595"
-      }
-    ],
-    "rating": 4,
-    "reviewCount": 3,
-    "tags": [
-      "lifestyle",
-      "roadster",
+      "comet",
       "poster"
     ],
     "isNew": false,
     "isFeatured": false,
-    "createdAt": "2026-05-01T09:00:00.000Z"
+    "createdAt": "2026-08-06T09:00:00.000Z"
   },
   {
-    "id": "p087",
+    "id": "p086",
     "title": "Kabin Hava Filtresi",
     "slug": "kabin-hava-filtresi",
     "description": "Polen ve kokuyu azaltan aktif karbonlu ikili filtre.",
@@ -4001,9 +3958,51 @@
       "/images/products/filter-white-detail.svg"
     ],
     "categoryId": "parts",
-    "collectionId": "model-3",
+    "collectionId": "lyra",
     "inStock": true,
     "stockCount": 141,
+    "specs": [
+      {
+        "name": "Malzeme",
+        "value": "OEM eşdeğeri"
+      },
+      {
+        "name": "Garanti",
+        "value": "2 yıl"
+      },
+      {
+        "name": "Ürün kodu",
+        "value": "TK-1595"
+      }
+    ],
+    "rating": 4,
+    "reviewCount": 4,
+    "tags": [
+      "parts",
+      "lyra",
+      "filter",
+      "indirim"
+    ],
+    "isNew": true,
+    "isFeatured": true,
+    "createdAt": "2026-11-15T09:00:00.000Z"
+  },
+  {
+    "id": "p087",
+    "title": "HEPA Filtre",
+    "slug": "hepa-filtre",
+    "description": "Geniş yüzeyli, yüksek verimli kabin filtresi.",
+    "price": 3900,
+    "currency": "TRY",
+    "images": [
+      "/images/products/filter-white.svg",
+      "/images/products/filter-white-dark.svg",
+      "/images/products/filter-white-detail.svg"
+    ],
+    "categoryId": "parts",
+    "collectionId": "nova",
+    "inStock": true,
+    "stockCount": 143,
     "specs": [
       {
         "name": "Malzeme",
@@ -4018,34 +4017,33 @@
         "value": "TK-1602"
       }
     ],
-    "rating": 4,
-    "reviewCount": 4,
+    "rating": 5,
+    "reviewCount": 3,
     "tags": [
       "parts",
-      "model-3",
-      "filter",
-      "indirim"
+      "nova",
+      "filter"
     ],
-    "isNew": true,
-    "isFeatured": true,
-    "createdAt": "2026-11-15T09:00:00.000Z"
+    "isNew": false,
+    "isFeatured": false,
+    "createdAt": "2025-01-02T09:00:00.000Z"
   },
   {
     "id": "p088",
-    "title": "HEPA Filtre",
-    "slug": "hepa-filtre",
-    "description": "Geniş yüzeyli, yüksek verimli kabin filtresi.",
-    "price": 3900,
+    "title": "Silecek Takımı",
+    "slug": "silecek-takimi",
+    "description": "Kauçuk karışımı yenilenmiş çift silecek.",
+    "price": 1690,
     "currency": "TRY",
     "images": [
-      "/images/products/filter-white.svg",
-      "/images/products/filter-white-dark.svg",
-      "/images/products/filter-white-detail.svg"
+      "/images/products/wiper-black.svg",
+      "/images/products/wiper-black-dark.svg",
+      "/images/products/wiper-black-detail.svg"
     ],
     "categoryId": "parts",
-    "collectionId": "model-y",
+    "collectionId": "nova",
     "inStock": true,
-    "stockCount": 143,
+    "stockCount": 51,
     "specs": [
       {
         "name": "Malzeme",
@@ -4061,22 +4059,22 @@
       }
     ],
     "rating": 5,
-    "reviewCount": 3,
+    "reviewCount": 5,
     "tags": [
       "parts",
-      "model-y",
-      "filter"
+      "nova",
+      "wiper"
     ],
     "isNew": false,
     "isFeatured": false,
-    "createdAt": "2025-01-02T09:00:00.000Z"
+    "createdAt": "2025-08-27T09:00:00.000Z"
   },
   {
     "id": "p089",
-    "title": "Silecek Takımı",
-    "slug": "silecek-takimi",
-    "description": "Kauçuk karışımı yenilenmiş çift silecek.",
-    "price": 1690,
+    "title": "Arka Silecek",
+    "slug": "arka-silecek",
+    "description": "Kolay takılan arka cam sileceği.",
+    "price": 790,
     "currency": "TRY",
     "images": [
       "/images/products/wiper-black.svg",
@@ -4084,9 +4082,9 @@
       "/images/products/wiper-black-detail.svg"
     ],
     "categoryId": "parts",
-    "collectionId": "model-y",
+    "collectionId": "orion",
     "inStock": true,
-    "stockCount": 51,
+    "stockCount": 35,
     "specs": [
       {
         "name": "Malzeme",
@@ -4101,33 +4099,33 @@
         "value": "TK-1616"
       }
     ],
-    "rating": 5,
-    "reviewCount": 5,
+    "rating": 4,
+    "reviewCount": 1,
     "tags": [
       "parts",
-      "model-y",
+      "orion",
       "wiper"
     ],
     "isNew": false,
     "isFeatured": false,
-    "createdAt": "2025-08-27T09:00:00.000Z"
+    "createdAt": "2025-06-30T09:00:00.000Z"
   },
   {
     "id": "p090",
-    "title": "Arka Silecek",
-    "slug": "arka-silecek",
-    "description": "Kolay takılan arka cam sileceği.",
-    "price": 790,
+    "title": "Aero Jant Kapağı 4'lü",
+    "slug": "aero-jant-kapagi-4-lu",
+    "description": "Sürtünmeyi azaltan 18 inç jant kapağı seti.",
+    "price": 5200,
     "currency": "TRY",
     "images": [
-      "/images/products/wiper-black.svg",
-      "/images/products/wiper-black-dark.svg",
-      "/images/products/wiper-black-detail.svg"
+      "/images/products/wheel-black.svg",
+      "/images/products/wheel-black-dark.svg",
+      "/images/products/wheel-black-detail.svg"
     ],
     "categoryId": "parts",
-    "collectionId": "model-x",
+    "collectionId": "lyra",
     "inStock": true,
-    "stockCount": 35,
+    "stockCount": 81,
     "specs": [
       {
         "name": "Malzeme",
@@ -4143,32 +4141,33 @@
       }
     ],
     "rating": 4,
-    "reviewCount": 1,
+    "reviewCount": 3,
     "tags": [
       "parts",
-      "model-x",
-      "wiper"
+      "lyra",
+      "wheel"
     ],
     "isNew": false,
     "isFeatured": false,
-    "createdAt": "2025-06-30T09:00:00.000Z"
+    "createdAt": "2026-02-13T09:00:00.000Z"
   },
   {
     "id": "p091",
-    "title": "Aero Jant Kapağı 4'lü",
-    "slug": "aero-jant-kapagi-4-lu",
-    "description": "Sürtünmeyi azaltan 18 inç jant kapağı seti.",
-    "price": 5200,
+    "title": "Bijon Kapağı Seti",
+    "slug": "bijon-kapagi-seti",
+    "description": "Orta kapak ve sökme aparatıyla bijon kapakları.",
+    "price": 990,
     "currency": "TRY",
     "images": [
-      "/images/products/wheel-black.svg",
-      "/images/products/wheel-black-dark.svg",
-      "/images/products/wheel-black-detail.svg"
+      "/images/products/lugnut-silver.svg",
+      "/images/products/lugnut-black.svg",
+      "/images/products/lugnut-silver-dark.svg",
+      "/images/products/lugnut-silver-detail.svg"
     ],
     "categoryId": "parts",
-    "collectionId": "model-3",
+    "collectionId": "vega",
     "inStock": true,
-    "stockCount": 81,
+    "stockCount": 5,
     "specs": [
       {
         "name": "Malzeme",
@@ -4183,34 +4182,44 @@
         "value": "TK-1630"
       }
     ],
+    "options": [
+      {
+        "name": "Renk",
+        "values": [
+          "Gümüş",
+          "Siyah"
+        ]
+      }
+    ],
     "rating": 4,
-    "reviewCount": 3,
+    "reviewCount": 1,
     "tags": [
       "parts",
-      "model-3",
-      "wheel"
+      "vega",
+      "lugnut"
     ],
     "isNew": false,
     "isFeatured": false,
-    "createdAt": "2026-02-13T09:00:00.000Z"
+    "createdAt": "2025-01-09T09:00:00.000Z"
   },
   {
     "id": "p092",
-    "title": "Bijon Kapağı Seti",
-    "slug": "bijon-kapagi-seti",
-    "description": "Orta kapak ve sökme aparatıyla bijon kapakları.",
-    "price": 990,
+    "title": "Boya Rötuş Kalemi",
+    "slug": "boya-rotus-kalemi",
+    "description": "Küçük çizikler için astar ve vernikli rötuş seti.",
+    "price": 1290,
     "currency": "TRY",
     "images": [
-      "/images/products/lugnut-silver.svg",
-      "/images/products/lugnut-black.svg",
-      "/images/products/lugnut-silver-dark.svg",
-      "/images/products/lugnut-silver-detail.svg"
+      "/images/products/paint-red.svg",
+      "/images/products/paint-white.svg",
+      "/images/products/paint-blue.svg",
+      "/images/products/paint-red-dark.svg",
+      "/images/products/paint-red-detail.svg"
     ],
     "categoryId": "parts",
-    "collectionId": "model-s",
+    "collectionId": "lyra",
     "inStock": true,
-    "stockCount": 5,
+    "stockCount": 58,
     "specs": [
       {
         "name": "Malzeme",
@@ -4229,40 +4238,39 @@
       {
         "name": "Renk",
         "values": [
-          "Gümüş",
-          "Siyah"
+          "Kırmızı",
+          "Beyaz",
+          "Mavi"
         ]
       }
     ],
     "rating": 4,
-    "reviewCount": 1,
+    "reviewCount": 2,
     "tags": [
       "parts",
-      "model-s",
-      "lugnut"
+      "lyra",
+      "paint"
     ],
     "isNew": false,
     "isFeatured": false,
-    "createdAt": "2025-01-09T09:00:00.000Z"
+    "createdAt": "2025-10-19T09:00:00.000Z"
   },
   {
     "id": "p093",
-    "title": "Boya Rötuş Kalemi",
-    "slug": "boya-rotus-kalemi",
-    "description": "Küçük çizikler için astar ve vernikli rötuş seti.",
-    "price": 1290,
+    "title": "Lastik Tamir Kiti",
+    "slug": "lastik-tamir-kiti",
+    "description": "Kompresör ve dolgu sıvısıyla acil durum kiti.",
+    "price": 3450,
     "currency": "TRY",
     "images": [
-      "/images/products/paint-red.svg",
-      "/images/products/paint-white.svg",
-      "/images/products/paint-blue.svg",
-      "/images/products/paint-red-dark.svg",
-      "/images/products/paint-red-detail.svg"
+      "/images/products/toolkit-black.svg",
+      "/images/products/toolkit-black-dark.svg",
+      "/images/products/toolkit-black-detail.svg"
     ],
     "categoryId": "parts",
-    "collectionId": "model-3",
+    "collectionId": "nova",
     "inStock": true,
-    "stockCount": 58,
+    "stockCount": 125,
     "specs": [
       {
         "name": "Malzeme",
@@ -4277,43 +4285,34 @@
         "value": "TK-1644"
       }
     ],
-    "options": [
-      {
-        "name": "Renk",
-        "values": [
-          "Kırmızı",
-          "Beyaz",
-          "Mavi"
-        ]
-      }
-    ],
-    "rating": 4,
-    "reviewCount": 2,
+    "rating": 5,
+    "reviewCount": 4,
     "tags": [
       "parts",
-      "model-3",
-      "paint"
+      "nova",
+      "toolkit"
     ],
-    "isNew": false,
+    "isNew": true,
     "isFeatured": false,
-    "createdAt": "2025-10-19T09:00:00.000Z"
+    "createdAt": "2026-09-24T09:00:00.000Z"
   },
   {
     "id": "p094",
-    "title": "Lastik Tamir Kiti",
-    "slug": "lastik-tamir-kiti",
-    "description": "Kompresör ve dolgu sıvısıyla acil durum kiti.",
-    "price": 3450,
+    "title": "12V Akü",
+    "slug": "12v-aku",
+    "description": "Destek sistemi için bakım gerektirmeyen akü.",
+    "price": 7900,
+    "originalPrice": 8970,
     "currency": "TRY",
     "images": [
-      "/images/products/toolkit-black.svg",
-      "/images/products/toolkit-black-dark.svg",
-      "/images/products/toolkit-black-detail.svg"
+      "/images/products/battery12-black.svg",
+      "/images/products/battery12-black-dark.svg",
+      "/images/products/battery12-black-detail.svg"
     ],
     "categoryId": "parts",
-    "collectionId": "model-y",
-    "inStock": true,
-    "stockCount": 125,
+    "collectionId": "vega",
+    "inStock": false,
+    "stockCount": 0,
     "specs": [
       {
         "name": "Malzeme",
@@ -4328,32 +4327,32 @@
         "value": "TK-1651"
       }
     ],
-    "rating": 5,
+    "rating": 2,
     "reviewCount": 4,
     "tags": [
       "parts",
-      "model-y",
-      "toolkit"
+      "vega",
+      "battery12",
+      "indirim"
     ],
-    "isNew": true,
-    "isFeatured": false,
-    "createdAt": "2026-09-24T09:00:00.000Z"
+    "isNew": false,
+    "isFeatured": true,
+    "createdAt": "2025-02-07T09:00:00.000Z"
   },
   {
     "id": "p095",
-    "title": "12V Akü",
-    "slug": "12v-aku",
-    "description": "Destek sistemi için bakım gerektirmeyen akü.",
-    "price": 7900,
-    "originalPrice": 8970,
+    "title": "Anahtar Kart 2'li",
+    "slug": "anahtar-kart-2-li",
+    "description": "Araca tanıtılabilen iki yedek anahtar kart.",
+    "price": 1650,
     "currency": "TRY",
     "images": [
-      "/images/products/battery12-black.svg",
-      "/images/products/battery12-black-dark.svg",
-      "/images/products/battery12-black-detail.svg"
+      "/images/products/keycard-black.svg",
+      "/images/products/keycard-black-dark.svg",
+      "/images/products/keycard-black-detail.svg"
     ],
     "categoryId": "parts",
-    "collectionId": "model-s",
+    "collectionId": "lyra",
     "inStock": false,
     "stockCount": 0,
     "specs": [
@@ -4370,53 +4369,11 @@
         "value": "TK-1658"
       }
     ],
-    "rating": 2,
-    "reviewCount": 4,
-    "tags": [
-      "parts",
-      "model-s",
-      "battery12",
-      "indirim"
-    ],
-    "isNew": false,
-    "isFeatured": true,
-    "createdAt": "2025-02-07T09:00:00.000Z"
-  },
-  {
-    "id": "p096",
-    "title": "Anahtar Kart 2'li",
-    "slug": "anahtar-kart-2-li",
-    "description": "Araca tanıtılabilen iki yedek anahtar kart.",
-    "price": 1650,
-    "currency": "TRY",
-    "images": [
-      "/images/products/keycard-black.svg",
-      "/images/products/keycard-black-dark.svg",
-      "/images/products/keycard-black-detail.svg"
-    ],
-    "categoryId": "parts",
-    "collectionId": "model-3",
-    "inStock": false,
-    "stockCount": 0,
-    "specs": [
-      {
-        "name": "Malzeme",
-        "value": "OEM eşdeğeri"
-      },
-      {
-        "name": "Garanti",
-        "value": "2 yıl"
-      },
-      {
-        "name": "Ürün kodu",
-        "value": "TK-1665"
-      }
-    ],
     "rating": 5,
     "reviewCount": 1,
     "tags": [
       "parts",
-      "model-3",
+      "lyra",
       "keycard"
     ],
     "isNew": true,
@@ -4424,7 +4381,7 @@
     "createdAt": "2026-11-19T09:00:00.000Z"
   },
   {
-    "id": "p097",
+    "id": "p096",
     "title": "Uzaktan Kumanda Anahtar",
     "slug": "uzaktan-kumanda-anahtar",
     "description": "Kapı ve bagaj kontrolü için kumanda.",
@@ -4437,7 +4394,7 @@
       "/images/products/keyfob-black-detail.svg"
     ],
     "categoryId": "parts",
-    "collectionId": "model-x",
+    "collectionId": "orion",
     "inStock": true,
     "stockCount": 41,
     "specs": [
@@ -4451,7 +4408,7 @@
       },
       {
         "name": "Ürün kodu",
-        "value": "TK-1672"
+        "value": "TK-1665"
       }
     ],
     "options": [
@@ -4467,7 +4424,7 @@
     "reviewCount": 4,
     "tags": [
       "parts",
-      "model-x",
+      "orion",
       "keyfob"
     ],
     "isNew": false,
@@ -4475,7 +4432,7 @@
     "createdAt": "2025-07-07T09:00:00.000Z"
   },
   {
-    "id": "p098",
+    "id": "p097",
     "title": "Ev Bataryası 13,5 kWh",
     "slug": "ev-bataryasi-13-5-kwh",
     "description": "Elektrik kesintisinde evinizi besleyen duvar tipi batarya.",
@@ -4487,7 +4444,7 @@
       "/images/products/battery-white-detail.svg"
     ],
     "categoryId": "energy",
-    "collectionId": "tesla-energy",
+    "collectionId": "volta-energy",
     "inStock": true,
     "stockCount": 81,
     "specs": [
@@ -4501,7 +4458,7 @@
       },
       {
         "name": "Ürün kodu",
-        "value": "TK-1679"
+        "value": "TK-1672"
       }
     ],
     "options": [
@@ -4517,7 +4474,7 @@
     "reviewCount": 3,
     "tags": [
       "energy",
-      "tesla-energy",
+      "volta-energy",
       "battery"
     ],
     "isNew": false,
@@ -4525,7 +4482,7 @@
     "createdAt": "2026-01-13T09:00:00.000Z"
   },
   {
-    "id": "p099",
+    "id": "p098",
     "title": "Batarya Genişletme Modülü",
     "slug": "batarya-genisletme-modulu",
     "description": "Mevcut ev bataryasına kapasite ekleyen modül.",
@@ -4537,9 +4494,50 @@
       "/images/products/battery-graphite-detail.svg"
     ],
     "categoryId": "energy",
-    "collectionId": "tesla-energy",
+    "collectionId": "volta-energy",
     "inStock": true,
     "stockCount": 62,
+    "specs": [
+      {
+        "name": "Malzeme",
+        "value": "Alüminyum gövde"
+      },
+      {
+        "name": "Garanti",
+        "value": "10 yıl"
+      },
+      {
+        "name": "Ürün kodu",
+        "value": "TK-1679"
+      }
+    ],
+    "rating": 4,
+    "reviewCount": 5,
+    "tags": [
+      "energy",
+      "volta-energy",
+      "battery"
+    ],
+    "isNew": false,
+    "isFeatured": false,
+    "createdAt": "2025-10-05T09:00:00.000Z"
+  },
+  {
+    "id": "p099",
+    "title": "Enerji Yönetim Paneli",
+    "slug": "enerji-yonetim-paneli",
+    "description": "Şebeke, güneş ve batarya akışını yöneten panel.",
+    "price": 58900,
+    "currency": "TRY",
+    "images": [
+      "/images/products/gateway-white.svg",
+      "/images/products/gateway-white-dark.svg",
+      "/images/products/gateway-white-detail.svg"
+    ],
+    "categoryId": "energy",
+    "collectionId": "volta-energy",
+    "inStock": true,
+    "stockCount": 129,
     "specs": [
       {
         "name": "Malzeme",
@@ -4554,33 +4552,33 @@
         "value": "TK-1686"
       }
     ],
-    "rating": 4,
-    "reviewCount": 5,
+    "rating": 5,
+    "reviewCount": 3,
     "tags": [
       "energy",
-      "tesla-energy",
-      "battery"
+      "volta-energy",
+      "gateway"
     ],
-    "isNew": false,
+    "isNew": true,
     "isFeatured": false,
-    "createdAt": "2025-10-05T09:00:00.000Z"
+    "createdAt": "2026-10-06T09:00:00.000Z"
   },
   {
     "id": "p100",
-    "title": "Enerji Yönetim Paneli",
-    "slug": "enerji-yonetim-paneli",
-    "description": "Şebeke, güneş ve batarya akışını yöneten panel.",
-    "price": 58900,
+    "title": "Güneş Paneli 420 W",
+    "slug": "gunes-paneli-420-w",
+    "description": "Çerçevesiz görünümlü, yarım hücreli güneş paneli.",
+    "price": 9800,
     "currency": "TRY",
     "images": [
-      "/images/products/gateway-white.svg",
-      "/images/products/gateway-white-dark.svg",
-      "/images/products/gateway-white-detail.svg"
+      "/images/products/solar-black.svg",
+      "/images/products/solar-black-dark.svg",
+      "/images/products/solar-black-detail.svg"
     ],
     "categoryId": "energy",
-    "collectionId": "tesla-energy",
+    "collectionId": "volta-energy",
     "inStock": true,
-    "stockCount": 129,
+    "stockCount": 110,
     "specs": [
       {
         "name": "Malzeme",
@@ -4599,27 +4597,27 @@
     "reviewCount": 3,
     "tags": [
       "energy",
-      "tesla-energy",
-      "gateway"
+      "volta-energy",
+      "solar"
     ],
-    "isNew": true,
+    "isNew": false,
     "isFeatured": false,
-    "createdAt": "2026-10-06T09:00:00.000Z"
+    "createdAt": "2026-06-11T09:00:00.000Z"
   },
   {
     "id": "p101",
-    "title": "Güneş Paneli 420 W",
-    "slug": "gunes-paneli-420-w",
-    "description": "Çerçevesiz görünümlü, yarım hücreli güneş paneli.",
-    "price": 9800,
+    "title": "Güneş Çatı Karosu",
+    "slug": "gunes-cati-karosu",
+    "description": "Kiremit görünümlü, temperli cam güneş karosu.",
+    "price": 4200,
     "currency": "TRY",
     "images": [
-      "/images/products/solar-black.svg",
-      "/images/products/solar-black-dark.svg",
-      "/images/products/solar-black-detail.svg"
+      "/images/products/solar-graphite.svg",
+      "/images/products/solar-graphite-dark.svg",
+      "/images/products/solar-graphite-detail.svg"
     ],
     "categoryId": "energy",
-    "collectionId": "tesla-energy",
+    "collectionId": "volta-energy",
     "inStock": true,
     "stockCount": 110,
     "specs": [
@@ -4636,52 +4634,11 @@
         "value": "TK-1700"
       }
     ],
-    "rating": 5,
-    "reviewCount": 3,
-    "tags": [
-      "energy",
-      "tesla-energy",
-      "solar"
-    ],
-    "isNew": false,
-    "isFeatured": false,
-    "createdAt": "2026-06-11T09:00:00.000Z"
-  },
-  {
-    "id": "p102",
-    "title": "Güneş Çatı Karosu",
-    "slug": "gunes-cati-karosu",
-    "description": "Kiremit görünümlü, temperli cam güneş karosu.",
-    "price": 4200,
-    "currency": "TRY",
-    "images": [
-      "/images/products/solar-graphite.svg",
-      "/images/products/solar-graphite-dark.svg",
-      "/images/products/solar-graphite-detail.svg"
-    ],
-    "categoryId": "energy",
-    "collectionId": "tesla-energy",
-    "inStock": true,
-    "stockCount": 110,
-    "specs": [
-      {
-        "name": "Malzeme",
-        "value": "Alüminyum gövde"
-      },
-      {
-        "name": "Garanti",
-        "value": "10 yıl"
-      },
-      {
-        "name": "Ürün kodu",
-        "value": "TK-1707"
-      }
-    ],
     "rating": 2,
     "reviewCount": 4,
     "tags": [
       "energy",
-      "tesla-energy",
+      "volta-energy",
       "solar"
     ],
     "isNew": false,
@@ -4689,7 +4646,7 @@
     "createdAt": "2026-06-27T09:00:00.000Z"
   },
   {
-    "id": "p103",
+    "id": "p102",
     "title": "Hibrit İnverter 10 kW",
     "slug": "hibrit-inverter-10-kw",
     "description": "Dört girişli, sessiz çalışan hibrit inverter.",
@@ -4701,7 +4658,7 @@
       "/images/products/gateway-graphite-detail.svg"
     ],
     "categoryId": "energy",
-    "collectionId": "tesla-energy",
+    "collectionId": "volta-energy",
     "inStock": true,
     "stockCount": 51,
     "specs": [
@@ -4715,7 +4672,7 @@
       },
       {
         "name": "Ürün kodu",
-        "value": "TK-1714"
+        "value": "TK-1707"
       }
     ],
     "options": [
@@ -4731,7 +4688,7 @@
     "reviewCount": 3,
     "tags": [
       "energy",
-      "tesla-energy",
+      "volta-energy",
       "gateway"
     ],
     "isNew": false,
@@ -4739,7 +4696,7 @@
     "createdAt": "2025-08-20T09:00:00.000Z"
   },
   {
-    "id": "p104",
+    "id": "p103",
     "title": "Taşınabilir Güneş Paneli",
     "slug": "tasinabilir-gunes-paneli",
     "description": "Katlanabilir, kamp için 200 W güneş paneli.",
@@ -4752,9 +4709,51 @@
       "/images/products/solar-blue-detail.svg"
     ],
     "categoryId": "energy",
-    "collectionId": "tesla-energy",
+    "collectionId": "volta-energy",
     "inStock": true,
     "stockCount": 12,
+    "specs": [
+      {
+        "name": "Malzeme",
+        "value": "Alüminyum gövde"
+      },
+      {
+        "name": "Garanti",
+        "value": "10 yıl"
+      },
+      {
+        "name": "Ürün kodu",
+        "value": "TK-1714"
+      }
+    ],
+    "rating": 2,
+    "reviewCount": 4,
+    "tags": [
+      "energy",
+      "volta-energy",
+      "solar",
+      "indirim"
+    ],
+    "isNew": false,
+    "isFeatured": true,
+    "createdAt": "2025-02-19T09:00:00.000Z"
+  },
+  {
+    "id": "p104",
+    "title": "Taşınabilir Güç İstasyonu",
+    "slug": "tasinabilir-guc-istasyonu",
+    "description": "2 kWh kapasiteli, tekerlekli güç kaynağı.",
+    "price": 42900,
+    "currency": "TRY",
+    "images": [
+      "/images/products/powerbank-graphite.svg",
+      "/images/products/powerbank-graphite-dark.svg",
+      "/images/products/powerbank-graphite-detail.svg"
+    ],
+    "categoryId": "energy",
+    "collectionId": "volta-energy",
+    "inStock": true,
+    "stockCount": 71,
     "specs": [
       {
         "name": "Malzeme",
@@ -4769,53 +4768,11 @@
         "value": "TK-1721"
       }
     ],
-    "rating": 2,
-    "reviewCount": 4,
-    "tags": [
-      "energy",
-      "tesla-energy",
-      "solar",
-      "indirim"
-    ],
-    "isNew": false,
-    "isFeatured": true,
-    "createdAt": "2025-02-19T09:00:00.000Z"
-  },
-  {
-    "id": "p105",
-    "title": "Taşınabilir Güç İstasyonu",
-    "slug": "tasinabilir-guc-istasyonu",
-    "description": "2 kWh kapasiteli, tekerlekli güç kaynağı.",
-    "price": 42900,
-    "currency": "TRY",
-    "images": [
-      "/images/products/powerbank-graphite.svg",
-      "/images/products/powerbank-graphite-dark.svg",
-      "/images/products/powerbank-graphite-detail.svg"
-    ],
-    "categoryId": "energy",
-    "collectionId": "tesla-energy",
-    "inStock": true,
-    "stockCount": 71,
-    "specs": [
-      {
-        "name": "Malzeme",
-        "value": "Alüminyum gövde"
-      },
-      {
-        "name": "Garanti",
-        "value": "10 yıl"
-      },
-      {
-        "name": "Ürün kodu",
-        "value": "TK-1728"
-      }
-    ],
     "rating": 4,
     "reviewCount": 2,
     "tags": [
       "energy",
-      "tesla-energy",
+      "volta-energy",
       "powerbank"
     ],
     "isNew": false,

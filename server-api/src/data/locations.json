@@ -1,34 +1,34 @@
 [
   {
-    "id": "kanyon",
-    "name": "Tesla Kanyon",
+    "id": "levent",
+    "name": "Volta Levent",
     "city": "İstanbul",
-    "district": "Levent",
+    "district": "Beşiktaş",
     "type": "store",
     "address": "Levent, Beşiktaş/İstanbul",
     "hours": "Her gün 10:00 - 22:00"
   },
   {
-    "id": "istinyepark",
-    "name": "Tesla İstinyePark",
+    "id": "maslak",
+    "name": "Volta Maslak",
     "city": "İstanbul",
     "district": "Sarıyer",
     "type": "store",
-    "address": "İstinye, Sarıyer/İstanbul",
+    "address": "Maslak, Sarıyer/İstanbul",
     "hours": "Her gün 10:00 - 22:00"
   },
   {
-    "id": "akasya",
-    "name": "Tesla Akasya",
+    "id": "kadikoy",
+    "name": "Volta Kadıköy",
     "city": "İstanbul",
-    "district": "Üsküdar",
+    "district": "Kadıköy",
     "type": "store",
-    "address": "Acıbadem, Üsküdar/İstanbul",
+    "address": "Kozyatağı, Kadıköy/İstanbul",
     "hours": "Her gün 10:00 - 22:00"
   },
   {
     "id": "tuzla",
-    "name": "Tesla Tuzla Servis",
+    "name": "Volta Tuzla Servis",
     "city": "İstanbul",
     "district": "Tuzla",
     "type": "service",
@@ -37,7 +37,7 @@
   },
   {
     "id": "ankara",
-    "name": "Ankara Servis (örnek)",
+    "name": "Ankara Servis",
     "city": "Ankara",
     "district": "Çankaya",
     "type": "service",
@@ -46,7 +46,7 @@
   },
   {
     "id": "ankara-hizli",
-    "name": "Ankara Hızlı Şarj (örnek)",
+    "name": "Ankara Hızlı Şarj",
     "city": "Ankara",
     "district": "Gölbaşı",
     "type": "charger",
@@ -55,7 +55,7 @@
   },
   {
     "id": "bolu-hizli",
-    "name": "Bolu Hızlı Şarj (örnek)",
+    "name": "Bolu Hızlı Şarj",
     "city": "Bolu",
     "district": "Merkez",
     "type": "charger",
@@ -64,7 +64,7 @@
   },
   {
     "id": "izmir",
-    "name": "İzmir Mağaza (örnek)",
+    "name": "İzmir Mağaza",
     "city": "İzmir",
     "district": "Bayraklı",
     "type": "store",
@@ -73,7 +73,7 @@
   },
   {
     "id": "izmir-hizli",
-    "name": "İzmir Hızlı Şarj (örnek)",
+    "name": "İzmir Hızlı Şarj",
     "city": "İzmir",
     "district": "Bornova",
     "type": "charger",

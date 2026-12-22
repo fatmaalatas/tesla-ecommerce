@@ -1,7 +1,7 @@
 [
   {
-    "id": "model-y",
-    "name": "Model Y",
+    "id": "nova",
+    "name": "Nova",
     "kind": "vehicle",
     "body": "suv",
     "tagline": "Herkes için yer, her yol için güç",
@@ -36,13 +36,13 @@
         "value": "2.100 L"
       }
     ],
-    "slug": "model-y",
-    "image": "/images/vehicles/model-y.svg",
-    "sceneImage": "/images/scenes/model-y.svg"
+    "slug": "nova",
+    "image": "/images/vehicles/nova.svg",
+    "sceneImage": "/images/scenes/nova.svg"
   },
   {
-    "id": "model-3",
-    "name": "Model 3",
+    "id": "lyra",
+    "name": "Lyra",
     "kind": "vehicle",
     "body": "sedan",
     "tagline": "Sade, sessiz ve çevik",
@@ -77,13 +77,13 @@
         "value": "682 L"
       }
     ],
-    "slug": "model-3",
-    "image": "/images/vehicles/model-3.svg",
-    "sceneImage": "/images/scenes/model-3.svg"
+    "slug": "lyra",
+    "image": "/images/vehicles/lyra.svg",
+    "sceneImage": "/images/scenes/lyra.svg"
   },
   {
-    "id": "model-s",
-    "name": "Model S",
+    "id": "vega",
+    "name": "Vega",
     "kind": "vehicle",
     "body": "sedan",
     "tagline": "Uzun yolun amiral gemisi",
@@ -117,13 +117,13 @@
         "value": "793 L"
       }
     ],
-    "slug": "model-s",
-    "image": "/images/vehicles/model-s.svg",
-    "sceneImage": "/images/scenes/model-s.svg"
+    "slug": "vega",
+    "image": "/images/vehicles/vega.svg",
+    "sceneImage": "/images/scenes/vega.svg"
   },
   {
-    "id": "model-x",
-    "name": "Model X",
+    "id": "orion",
+    "name": "Orion",
     "kind": "vehicle",
     "body": "suv",
     "tagline": "Ailenin tamamı için",
@@ -157,17 +157,17 @@
         "value": "2.614 L"
       }
     ],
-    "slug": "model-x",
-    "image": "/images/vehicles/model-x.svg",
-    "sceneImage": "/images/scenes/model-x.svg"
+    "slug": "orion",
+    "image": "/images/vehicles/orion.svg",
+    "sceneImage": "/images/scenes/orion.svg"
   },
   {
-    "id": "cybertruck",
-    "name": "Cybertruck",
+    "id": "titan",
+    "name": "Titan",
     "kind": "vehicle",
     "body": "truck",
-    "tagline": "Köşeli, dayanıklı, kullanışlı",
-    "description": "Çelik gövdesi ve kapanabilen kasasıyla iş ve macera için tasarlanmış pikap.",
+    "tagline": "Yük taşır, yol seçmez",
+    "description": "Geniş kasası ve yüksek şasisiyle iş ve macera için tasarlanmış pikap.",
     "basePrice": 6490000,
     "colors": [
       "silver",
@@ -195,15 +195,15 @@
         "value": "4.990 kg"
       }
     ],
-    "slug": "cybertruck",
-    "image": "/images/vehicles/cybertruck.svg",
-    "sceneImage": "/images/scenes/cybertruck.svg"
+    "slug": "titan",
+    "image": "/images/vehicles/titan.svg",
+    "sceneImage": "/images/scenes/titan.svg"
   },
   {
-    "id": "roadster",
-    "name": "Roadster",
+    "id": "comet",
+    "name": "Comet",
     "kind": "vehicle",
-    "body": "roadster",
+    "body": "comet",
     "tagline": "Hız için çizildi",
     "description": "Çıkarılabilir cam tavanlı, dört koltuklu elektrikli spor otomobil konsepti.",
     "basePrice": 9900000,
@@ -230,13 +230,13 @@
         "value": "4"
       }
     ],
-    "slug": "roadster",
-    "image": "/images/vehicles/roadster.svg",
-    "sceneImage": "/images/scenes/roadster.svg"
+    "slug": "comet",
+    "image": "/images/vehicles/comet.svg",
+    "sceneImage": "/images/scenes/comet.svg"
   },
   {
-    "id": "powerwall",
-    "name": "Powerwall",
+    "id": "evpil",
+    "name": "EvPil",
     "kind": "energy",
     "body": "battery",
     "tagline": "Kesintide bile ışıklar açık",
@@ -263,13 +263,13 @@
         "value": "Duvar / zemin"
       }
     ],
-    "slug": "powerwall",
-    "image": "/images/vehicles/powerwall.svg",
-    "sceneImage": "/images/scenes/powerwall.svg"
+    "slug": "evpil",
+    "image": "/images/vehicles/evpil.svg",
+    "sceneImage": "/images/scenes/evpil.svg"
   },
   {
-    "id": "megapack",
-    "name": "Megapack",
+    "id": "megapil",
+    "name": "MegaPil",
     "kind": "energy",
     "body": "battery",
     "tagline": "Şebeke ölçeğinde depolama",
@@ -296,8 +296,8 @@
         "value": "Ticari"
       }
     ],
-    "slug": "megapack",
-    "image": "/images/vehicles/megapack.svg",
-    "sceneImage": "/images/scenes/megapack.svg"
+    "slug": "megapil",
+    "image": "/images/vehicles/megapil.svg",
+    "sceneImage": "/images/scenes/megapil.svg"
   }
 ]
