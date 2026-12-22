@@ -1,64 +1,67 @@
 <script setup lang="ts">
 useSeoMeta({
-  title: 'Evde Şarj', description: 'Duvar tipi şarj ünitesiyle aracınız her sabah hazır. Kurulum, tarife ve teknik özellikler.',
-  ogTitle: 'Evde Şarj', ogDescription: 'Duvar tipi şarj ünitesiyle aracınız her sabah hazır.', ogImage: '/images/stories/home-charging.webp'
+  title: 'Şarj', description: 'Evde, şehirde ve uzun yolda elektrikli aracınızı şarj etmenin yolları.',
+  ogTitle: 'Şarj', ogDescription: 'Evde, şehirde ve uzun yolda elektrikli aracınızı şarj etmenin yolları.', ogImage: '/images/stories/supercharger.webp'
 })
-const PRODUCT = '/product/duvar-tipi-sarj-unitesi'
-const highlights = ['Garaja ve Bahçeye Uygun', 'Tek Ünite, Birçok Araç', 'Saatini Siz Belirleyin']
-const sections = [
-  { tag: 'Kolaylık', title: 'Uyurken Dolsun', text: 'Akşam eve gelince kabloyu takın, gerisini unutun. Sabah aracınız gideceğiniz yola yetecek enerjiyle sizi bekler. İstasyon sırası, yol üstü molası yok.', image: '/images/stories/garage-charging.webp', more: { label: 'Şarj Noktaları', href: '/locations?type=charger' } },
-  { tag: 'Kurulum', title: 'Duvarda Yerini Bulur', text: 'Müstakil evde, site otoparkında ya da iş yerinde kullanılabilir. Yetkili bir elektrikçi hattınızı inceler, üniteyi uygun güce ayarlayıp aynı gün teslim eder.', image: '/images/products/duvar-tipi-sarj-unitesi-2.webp', more: { label: 'Bize Ulaşın', href: '/contact' } },
-  { tag: 'Maliyet', title: 'Ucuz Saatte Şarj Edin', text: 'Uygulamadan bir başlangıç saati seçin, ünite elektriğin uygun olduğu dilimi beklesin. Kabloyu taktığınız an ile şarjın başladığı an aynı olmak zorunda değil.', image: '/images/hero-shop.webp', more: { label: 'Şarj Ürünleri', href: '/category/charging' } }
+const moments = [
+  { title: 'Uyurken', text: 'Evdeki prize ya da duvardaki üniteye takın, sabah dolu bataryayla çıkın.', image: '/images/stories/home-charging.webp', link: { label: 'Evde şarj', href: '/home-charging' } },
+  { title: 'Gün İçinde', text: 'Alışveriş veya spor yaparken yakındaki bir istasyonda menzil kazanın.', image: '/images/stories/supercharger.webp', link: { label: 'Şarj noktaları', href: '/locations?type=charger' } },
+  { title: 'Yol Gezilerinde', text: 'Otelde ya da restoranda park ettiğiniz süre, şarj süreniz olsun.', image: '/images/scenes/model-x.webp', link: { label: 'Konumlar', href: '/locations' } }
 ]
-const specs = [
-  { name: 'Gerilim', value: '230 V tek faz veya üç faz' }, { name: 'Koruma', value: 'Dahili kaçak akım koruması' },
-  { name: 'En yüksek akım', value: '32 amper' }, { name: 'Güncelleme', value: 'Kablosuz ağ üzerinden' },
-  { name: 'Güç çıkışı', value: '7,4 kW - 22 kW' }, { name: 'Uyumluluk', value: 'Tip 2 girişli elektrikli araçlar' },
-  { name: 'Kablo uzunluğu', value: '2,6 m veya 7,3 m' }, { name: 'Garanti', value: '4 yıl' },
-  { name: 'Kullanım yeri', value: 'İç ve dış mekân' }, { name: 'Güç yönetimi', value: 'Birden çok ünite arasında paylaşım' }
+const trip = [
+  { title: 'Rotayı Hesaplar', text: 'Hava, eğim ve hızı hesaba katarak varışta ne kadar enerji kalacağını söyler.', image: '/images/products/model-3-ekran-koruyucu-2.webp' },
+  { title: 'Bataryayı Hazırlar', text: 'İstasyona yaklaşırken bataryayı uygun sıcaklığa getirir, molanız kısalır.', ...{ image: '/images/stories/video-touchscreen.webp', video: '/videos/touchscreen.mp4' } },
+  { title: 'Şarj Cihazları Önerir', text: 'Yol üzerindeki boş istasyonları gösterir, dolu olanı atlar.', image: '/images/products/model-3-ekran-koruyucu-1.webp' }
+]
+const reasons = [
+  { title: 'Benzin İstasyonunu Geçin', text: 'Enerjinin büyük bölümünü evde alırsınız. Akaryakıt fiyatını takip etmek, haftalık depo masrafı ve pompa sırası geride kalır.', image: '/images/stories/garage-charging.webp' },
+  { title: 'Batarya Bakımı Gerekmez', text: 'Bataryanın sıcaklığını ve şarj düzeyini araç kendisi yönetir. Sizin yapmanız gereken tek şey kabloyu takmaktır; 8 yıllık garanti de yanınızdadır.', image: '/images/stories/video-cabin-open-road.webp', video: '/videos/cabin-open-road.mp4' }
 ]
 </script>
 
 <template>
-  <div>
+  <div class="charging">
     <section class="full-hero overlay hero">
-      <picture><source media="(max-width: 900px)" srcset="/images/stories/home-charging-mobile.webp"><BaseImage src="/images/stories/home-charging.webp" alt="Evin önünde duran elektrikli araç" eager /></picture>
-      <h1>Duvar Tipi Şarj Ünitesi</h1>
-      <div class="strip"><ul><li v-for="item in highlights" :key="item">{{ item }}</li></ul><BaseButton :to="PRODUCT">Şimdi Satın Al</BaseButton></div>
+      <BaseImage src="/images/stories/supercharger.webp" alt="Hızlı şarj istasyonunda duran elektrikli araç" eager />
+      <h1>Şarj</h1>
+      <BaseButton variant="secondary" to="/drive">Test sürüşü</BaseButton>
     </section>
 
-    <section v-for="(section, i) in sections" :key="section.tag" :class="['row', { reverse: i % 2 }]">
-      <div class="copy">
-        <p class="tag">{{ section.tag }}/:</p>
-        <h2>{{ section.title }}</h2>
-        <p>{{ section.text }}</p>
-        <div class="buttons"><BaseButton :to="PRODUCT">Şimdi Satın Al</BaseButton><BaseButton variant="surface" :to="section.more.href">{{ section.more.label }}</BaseButton></div>
-      </div>
-      <BaseImage :src="section.image" alt="" class="photo" />
+    <section class="inner">
+      <h2 class="center">Fişi Takın, Şarj Edin ve Gidin</h2>
+      <ul class="moments"><li v-for="m in moments" :key="m.title"><BaseImage :src="m.image" alt="" /><h3>{{ m.title }}</h3><p>{{ m.text }} <NuxtLink :to="m.link.href">{{ m.link.label }}</NuxtLink></p></li></ul>
     </section>
 
-    <section class="specs">
-      <BaseImage src="/images/categories/charging.webp" alt="Duvar tipi şarj üniteleri" />
-      <div><h2>Teknik Özellikler</h2><dl><div v-for="spec in specs" :key="spec.name"><dt>{{ spec.name }}</dt><dd>{{ spec.value }}</dd></div></dl><p class="form-note">Değerler bu ödev için hazırlanmış örnek verilerdir.</p></div>
+    <section class="inner pair">
+      <article><h2>Güne Dolu Bataryayla Başlayın</h2><p>Akşam kabloyu takın, gerisini Wall Connector’a bırakın.</p><BaseButton variant="surface" to="/home-charging">Ek Bilgi</BaseButton></article>
+      <article><h2>İstediğiniz Yere Gitme Özgürlüğü</h2><p>Dünya genelinde 80.000’den fazla hızlı şarj noktası var.</p><BaseButton variant="surface" to="/locations?type=charger">Bizi bul</BaseButton></article>
+    </section>
+
+    <h2 class="center">Varış Noktanızı Girmeniz Yeterli</h2>
+    <div class="trip"><StoryTabs title="Rota planlama" :items="trip" /></div>
+
+    <section v-for="(reason, i) in reasons" :key="reason.title" :class="['inner', 'reason', { reverse: i % 2 }]">
+      <BaseVideo v-if="reason.video" :src="reason.video" :poster="reason.image" class="photo" /><BaseImage v-else :src="reason.image" alt="" class="photo" />
+      <div><h2>{{ reason.title }}</h2><p>{{ reason.text }}</p></div>
+    </section>
+
+    <section class="last">
+      <BaseImage src="/images/stories/model-y-road.webp" alt="" />
+      <div><h2>İstediğiniz Yere Gidin</h2><p>Yola çıkmadan önce kendiniz deneyin.</p><BaseButton to="/drive">Test sürüşü</BaseButton></div>
     </section>
   </div>
 </template>
 
 <style scoped>
-.hero { position: relative; height: 100svh; min-height: 560px; overflow: hidden; color: #fff; text-align: center; background: #6f8aa3; }
-.hero picture { position: absolute; inset: 0; } .hero::after { content: ''; position: absolute; inset: 0; background: linear-gradient(rgb(0 0 0 / 0.42), transparent 42%, transparent 74%, rgb(0 0 0 / 0.5)); }
-h1 { position: relative; z-index: 1; padding: 160px 24px 0; font-size: clamp(32px, 2.8vw, 40px); font-weight: 500; line-height: 48px; }
-.strip { position: absolute; z-index: 1; inset: auto 24px 40px; display: flex; align-items: center; justify-content: center; gap: 24px; font-size: 14px; font-weight: 500; text-align: left; }
-.strip ul { display: flex; gap: 24px; padding: 0; list-style: none; } .strip li { width: 160px; padding-left: 16px; border-left: 1px solid rgb(255 255 255 / 0.5); line-height: 20px; } .strip .base-button { width: 204px; }
-.row { display: grid; grid-template-columns: 328px minmax(0, 1fr); gap: 24px; padding: 88px 48px 0; } .row.reverse { grid-template-columns: minmax(0, 1fr) 328px; } .reverse .copy { order: 1; }
-.base-image.photo { height: auto; aspect-ratio: 984 / 700; border-radius: var(--radius); object-fit: cover; }
-.copy { display: flex; flex-direction: column; } .copy .tag { font-size: 17px; line-height: 24px; color: var(--color-muted); } h2 { font-size: 28px; font-weight: 500; line-height: 36px; } .copy > p:not(.tag) { margin-top: 24px; line-height: 20px; font-size: 14px; color: var(--color-text-secondary); }
-.buttons { display: grid; gap: 16px; margin-top: auto; padding-top: 32px; }
-.specs { display: grid; grid-template-columns: 1fr 1fr; gap: 64px; align-items: center; padding: 120px 48px 96px; } .specs > .base-image { height: auto; aspect-ratio: 1; border-radius: var(--radius); object-fit: cover; }
-dl { display: grid; grid-template-columns: 1fr 1fr; gap: 24px; margin: 24px 0; max-width: 520px; font-size: 14px; line-height: 20px; } dt { font-weight: 500; } dd { color: var(--color-muted); }
-@media (max-width: 860px) {
-  .row, .row.reverse, .specs { grid-template-columns: minmax(0, 1fr); padding: 56px 24px 0; } .reverse .copy { order: 0; } .specs { padding-bottom: 56px; gap: 32px; }
-  .hero::after { background: linear-gradient(rgb(0 0 0 / 0.42), transparent 42%, transparent 60%, rgb(0 0 0 / 0.78) 86%); }
-  h1 { padding-top: 110px; line-height: 1.2; } .strip { flex-direction: column; inset: auto 16px 24px; gap: 16px; } .strip ul { gap: 8px; } .strip li { width: auto; flex: 1; padding-left: 10px; font-size: 12px; line-height: 16px; } .strip .base-button { width: 100%; }
-}
+.hero { position: relative; height: 100svh; min-height: 520px; display: flex; flex-direction: column; align-items: center; justify-content: space-between; padding: 120px 24px 56px; overflow: hidden; color: #fff; background: var(--color-ink); }
+.hero > .base-image, .last > .base-image { position: absolute; inset: 0; } .hero::after { content: ''; position: absolute; inset: 0; background: linear-gradient(rgb(0 0 0 / 0.62), transparent 46%); } .hero > h1, .hero > .base-button { position: relative; z-index: 1; }
+h1 { font-size: clamp(28px, 2.8vw, 40px); line-height: 48px; } .hero .base-button { width: 204px; border-color: transparent; }
+h2 { font-size: clamp(24px, 1.95vw, 28px); line-height: 36px; } h3 { font-size: clamp(17px, 1.4vw, 20px); line-height: 28px; } p { font-size: 14px; line-height: 20px; color: var(--color-text-secondary); }
+.inner { padding: 96px clamp(20px, 11.2vw, 168px) 0; } .center { text-align: center; } h2.center { margin: 0 24px 40px; } .charging > h2.center { margin-top: 96px; }
+.moments { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 24px; } .moments .base-image { height: auto; aspect-ratio: 3 / 2; margin-bottom: 16px; border-radius: var(--radius); object-fit: cover; } .moments h3 { margin-bottom: 4px; } .moments a { color: inherit; text-underline-offset: 4px; }
+.pair { display: grid; grid-template-columns: 1fr 1fr; gap: 24px; } .pair article { display: grid; justify-items: start; gap: 8px; } .pair .base-button { width: 204px; margin-top: 16px; }
+.trip { --story-ink: var(--color-ink); --story-muted: var(--color-muted); --story-line: var(--color-border); } .trip :deep(.story-inner) { padding-inline: clamp(20px, 11.2vw, 168px); }
+.reason { display: grid; grid-template-columns: minmax(0, 2fr) minmax(0, 1fr); gap: 48px; align-items: center; } .reverse { grid-template-columns: minmax(0, 1fr) minmax(0, 2fr); } .reverse .photo { order: 1; } .photo { height: auto; aspect-ratio: 16 / 9; border-radius: var(--radius); object-fit: cover; } .reason p { margin-top: 8px; }
+.last { position: relative; height: 80svh; min-height: 480px; margin-top: 96px; overflow: hidden; color: #fff; text-align: center; } .last::after { content: ''; position: absolute; inset: 0; background: linear-gradient(rgb(0 0 0 / 0.45), transparent 60%); } .last div { position: relative; z-index: 1; padding-top: 80px; } .last p { margin: 4px 0 20px; color: #fff; } .last .base-button { width: 204px; }
+@media (max-width: 860px) { .inner { padding-top: 64px; } .moments, .pair, .reason, .reverse { grid-template-columns: minmax(0, 1fr); } .pair { gap: 48px; } .reason { gap: 24px; } .reverse .photo { order: 0; } }
 </style>
