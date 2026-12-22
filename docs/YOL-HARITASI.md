@@ -32,18 +32,19 @@ Kaynak: Web Programlama – Dönem Projesi Gereksinim Belgesi.
 ## 2. Aşamalar
 
 - [x] **A. Hazırlık:** denetim, tip hataları, tek komutla kurulum
-- [ ] **B. Veri:** JSON katalog, Express uçları, filtre/sıralama/sayfalama
-- [ ] **C. Arayüz kütüphanesi:** özgün SVG görseller, atom ve molecule bileşenleri
-- [ ] **D. Durum ve kullanıcı verisi:** store'lar, composable'lar, Firebase, güvenlik kuralları, middleware
-- [ ] **E. Alışveriş (SSR):** ana sayfa, mağaza, kategori, seri, arama, ürün, kampanya, araç
-- [ ] **F. Statik (SSG):** hakkımızda, SSS, iletişim, gizlilik, iade, kullanım koşulları
-- [ ] **G. Kullanıcı (CSR):** sepet, ödeme adımları, giriş/kayıt/şifre, hesap
-- [ ] **H. Kalite:** testler, build/generate, hidrasyon, responsive
-- [ ] **I. Belgeler:** README, AI-LOG, rapor taslağı
+- [x] **B. Veri:** JSON katalog, Express uçları, filtre/sıralama/sayfalama
+- [x] **C. Arayüz kütüphanesi:** özgün SVG görseller, atom ve molecule bileşenleri
+- [x] **D. Durum ve kullanıcı verisi:** store'lar, composable'lar, Firebase, güvenlik kuralları, middleware
+- [x] **E. Alışveriş (SSR):** ana sayfa, mağaza, kategori, seri, arama, ürün, kampanya, araç
+- [x] **F. Statik (SSG):** hakkımızda, SSS, iletişim, gizlilik, iade, kullanım koşulları
+- [x] **G. Kullanıcı (CSR):** sepet, ödeme adımları, giriş/kayıt/şifre, hesap
+- [x] **H. Kalite:** testler, build/generate, hidrasyon, responsive
+- [x] **I. Belgeler:** README, AI-LOG, rapor taslağı
 
 ## 3. Öğrencinin yapması gerekenler
 
-- [ ] Hedef site için öğretim üyesi onayı
+- [ ] Hedef site ve özgün marka (VOLTA) yaklaşımı için öğretim üyesi onayı
+- [ ] `AI-LOG.md` içindeki öğrenci notlarını doldurmak
 - [ ] Nuxt 4 kullanımının (belge Nuxt 3 diyor) kabul edildiğinin teyidi
 - [ ] Firebase projesini açmak ve `.env` dosyasını doldurmak
 - [ ] Demo videosu (3–5 dk) ve raporun kendi cümleleriyle tamamlanması
