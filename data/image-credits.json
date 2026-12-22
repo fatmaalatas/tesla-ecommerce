@@ -1026,7 +1026,8 @@
  },
  {
   "files": [
-   "products/mobil-sarj-kiti-1.webp"
+   "products/mobil-sarj-kiti-1.webp",
+   "menu/charge-port.webp"
   ],
   "title": "Unsplash fotoğrafı",
   "author": "Priscilla Du Preez 🇨🇦",
@@ -1156,7 +1157,8 @@
  },
  {
   "files": [
-   "products/model-s-21-kis-jant-seti-1.webp"
+   "products/model-s-21-kis-jant-seti-1.webp",
+   "menu/wheel.webp"
   ],
   "title": "Unsplash fotoğrafı",
   "author": "Robin van Geenen",
@@ -2578,5 +2580,17 @@
   "url": "https://commons.wikimedia.org/wiki/File:Tesla_Model_3_Premium_2023_(5).jpg",
   "license": "CC0",
   "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/"
+ },
+ {
+  "files": [
+   "menu/supercharger.webp",
+   "menu/supercharger-business.webp",
+   "menu/wall-charger.webp"
+  ],
+  "title": "Şarj üniteleri (menü için çizildi)",
+  "author": "Proje çizimi",
+  "url": "https://github.com/fatmaalatas/tesla-ecommerce",
+  "license": "Proje çizimi",
+  "licenseUrl": "https://github.com/fatmaalatas/tesla-ecommerce"
  }
 ]
