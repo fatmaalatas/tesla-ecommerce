@@ -26,7 +26,6 @@ function goTo(page: number): void {
 <template>
   <ErrorState v-if="failed" @retry="emit('retry')" />
   <div v-else ref="listing" class="listing">
-    <aside v-if="data" class="side" aria-label="Filtreler"><FilterSidebar :facets="data.facets" :query="query" :hide-category="hideCategory" :hide-collection="hideCollection" @change="emit('change', $event)" @clear="emit('clear')" /></aside>
     <div class="results">
       <div class="toolbar">
         <p role="status">{{ data ? `${data.total} ürün` : 'Yükleniyor' }}</p>
@@ -34,9 +33,9 @@ function goTo(page: number): void {
         <SortSelect :model-value="query.sort" @update:model-value="emit('change', { sort: $event })" />
       </div>
       <div v-if="chips.length" class="chips"><FilterChip v-for="chip in chips" :key="chip.key + chip.id" :label="chip.label" @remove="removeChip(chip.key, chip.id)" /></div>
-      <ProductGrid v-if="pending && !data" :products="[]" loading :columns="3" />
+      <ProductGrid v-if="pending && !data" :products="[]" loading />
       <EmptyState v-else-if="data && !data.items.length" icon="search" title="Uygun ürün bulunamadı" text="Filtreleri azaltmayı veya başka bir kelime aramayı deneyin." />
-      <ProductGrid v-else-if="data" :products="data.items" :columns="3" :class="{ dim: pending }" />
+      <ProductGrid v-else-if="data" :products="data.items" :class="{ dim: pending }" />
       <PaginationNav v-if="data" :page="data.page" :total-pages="data.totalPages" @change="goTo" />
     </div>
     <DrawerPanel v-if="data" :open="drawerOpen" title="Filtrele" side="left" @close="drawerOpen = false">
@@ -47,9 +46,8 @@ function goTo(page: number): void {
 </template>
 
 <style scoped>
-.listing { display: grid; grid-template-columns: 240px minmax(0, 1fr); gap: 40px; margin-top: 32px; scroll-margin-top: calc(var(--nav-height) + 16px); }
-.results:only-child { grid-column: 1 / -1; }
+.listing { margin-top: 32px; scroll-margin-top: calc(var(--nav-height) + 16px); }
 .toolbar { display: flex; align-items: center; gap: 12px; margin-bottom: 20px; } .toolbar p { margin-right: auto; color: var(--color-muted); }
-.toolbar .filter-button { display: none; } .chips { display: flex; flex-wrap: wrap; gap: 8px; margin-bottom: 20px; } .dim { opacity: 0.5; }
-@media (max-width: 900px) { .listing { grid-template-columns: minmax(0, 1fr); } .side { display: none; } .toolbar { flex-wrap: wrap; } .toolbar .filter-button { display: inline-flex; } .toolbar p { width: 100%; } }
+.chips { display: flex; flex-wrap: wrap; gap: 8px; margin-bottom: 20px; } .dim { opacity: 0.5; }
+@media (max-width: 640px) { .toolbar { flex-wrap: wrap; } .toolbar p { width: 100%; } }
 </style>

@@ -2,26 +2,48 @@
 import type { Vehicle } from '~~/types'
 import { formatPrice } from '~/utils/format'
 
-useSeoMeta({ title: 'Modelleri karşılaştır', description: 'VOLTA modellerinin menzil, hız ve fiyatlarını yan yana görün.', ogTitle: 'Modelleri karşılaştır | VOLTA', ogDescription: 'VOLTA modellerinin menzil, hız ve fiyatlarını yan yana görün.' })
+useSeoMeta({ title: 'Modelleri karşılaştır', description: 'Tesla modellerinin menzil, hız ve fiyatlarını yan yana görün.', ogTitle: 'Modelleri karşılaştır | Tesla', ogDescription: 'Tesla modellerinin menzil, hız ve fiyatlarını yan yana görün.' })
 const { fetchData } = useApi()
 const { data, status, error, refresh } = await useAsyncData('vehicles', () => fetchData<Vehicle[]>('/vehicles', { kind: 'vehicle' }))
-const left = ref('nova')
-const right = ref('lyra')
+const picks = ref(['model-y', 'model-3', 'model-s'])
 const options = computed(() => (data.value ?? []).map(v => ({ value: v.id, label: v.name })))
-const pair = computed(() => [left.value, right.value].flatMap(id => data.value?.find(v => v.id === id) ?? []))
+const columns = computed(() => picks.value.map(id => data.value?.find(v => v.id === id)))
+const valueOf = (vehicle: Vehicle | undefined, name: string): string => vehicle?.specs.find(s => s.name === name)?.value ?? '-'
+const rows = computed(() => [
+  { id: 'fiyat', title: 'Başlangıç fiyatı', values: columns.value.map(v => v ? formatPrice(v.basePrice) : '-') },
+  ...[...new Set(columns.value.flatMap(v => v?.specs.map(s => s.name) ?? []))].map((name, i) => ({ id: `ozellik-${i}`, title: name, values: columns.value.map(v => valueOf(v, name)) }))
+])
 </script>
 
 <template>
-  <div class="container">
-    <h1 class="page-title">Modelleri karşılaştır</h1>
-    <ErrorState v-if="error" @retry="refresh()" /><BaseSpinner v-else-if="status === 'pending'" />
-    <template v-else>
-      <div class="pair selects"><BaseSelect v-model="left" :options="options" label="Birinci model" /><BaseSelect v-model="right" :options="options" label="İkinci model" /></div>
-      <div class="pair"><article v-for="(v, i) in pair" :key="i" class="panel stack"><BaseImage :src="v.image" :alt="v.name" fit="contain" /><h2>{{ v.name }}</h2><p>{{ v.tagline }}</p><dl><div v-for="s in v.specs" :key="s.name"><dt>{{ s.name }}</dt><dd>{{ s.value }}</dd></div><div><dt>Başlangıç</dt><dd>{{ formatPrice(v.basePrice) }}</dd></div></dl><BaseButton :to="`/models/${v.slug}`" variant="secondary">İncele</BaseButton></article></div>
-    </template>
+  <div class="compare">
+    <h1 class="page-title">Modelleri karşılaştırın</h1>
+    <ErrorState v-if="error" @retry="refresh()" />
+    <BaseSpinner v-else-if="status === 'pending' && !data" />
+    <div v-else class="body">
+      <nav aria-label="Karşılaştırma başlıkları"><a v-for="row in rows" :key="row.id" :href="`#${row.id}`">{{ row.title }}</a></nav>
+      <div>
+        <div class="columns">
+          <article v-for="(v, i) in columns" :key="i">
+            <div class="car"><BaseImage v-if="v" :src="v.image" :alt="v.name" fit="contain" /></div>
+            <BaseSelect v-model="picks[i]" :options="options" :label="`${i + 1}. model`" />
+            <template v-if="v"><p>{{ v.tagline }}</p><BaseButton :to="`/design/${v.slug}`" block>Kendin tasarla</BaseButton><BaseButton :to="`/models/${v.slug}`" variant="surface" block>İncele</BaseButton></template>
+          </article>
+        </div>
+        <section v-for="row in rows" :id="row.id" :key="row.id"><h2>{{ row.title }}</h2><div class="columns"><p v-for="(value, i) in row.values" :key="i">{{ value }}</p></div></section>
+        <p class="form-note">Özellikler ve fiyatlar örnek veridir.</p>
+      </div>
+    </div>
   </div>
 </template>
 
 <style scoped>
-.pair { display: grid; grid-template-columns: 1fr 1fr; gap: 16px; } .pair > * { min-width: 0; } .selects { margin: 24px 0 16px; } dl div { display: flex; flex-wrap: wrap; justify-content: space-between; padding: 8px 0; border-bottom: 1px solid var(--color-divider); font-size: 14px; } dd { font-weight: 600; }
+.compare { max-width: 1280px; margin: 0 auto; padding: 56px 48px 72px; } h1 { text-align: center; }
+.body { display: grid; grid-template-columns: 180px minmax(0, 1fr); gap: 48px; margin-top: 40px; }
+nav { position: sticky; top: calc(var(--nav-height) + 24px); align-self: start; display: grid; gap: 12px; font-size: 14px; } nav a { color: var(--color-muted); text-decoration: none; } nav a:hover { color: var(--color-ink); text-decoration: underline; }
+.columns { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 32px; }
+article { display: grid; gap: 10px; align-content: start; font-size: 14px; } .car { height: 120px; } article p { min-height: 42px; color: var(--color-muted); }
+section { padding: 28px 0; border-top: 1px solid var(--color-divider); scroll-margin-top: var(--nav-height); } .columns + section { margin-top: 40px; }
+h2 { font-size: 17px; font-weight: 600; margin-bottom: 14px; } section p { font-size: 22px; font-weight: 600; }
+@media (max-width: 860px) { .compare { padding: 32px 20px 56px; } .body { grid-template-columns: minmax(0, 1fr); } nav { display: none; } .columns { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 16px; } .columns > :nth-child(3) { display: none; } .car { height: 80px; } section p { font-size: 17px; } article :deep(.base-button) { padding: 0 8px; } }
 </style>
