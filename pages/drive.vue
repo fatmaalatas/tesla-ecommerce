@@ -1,5 +1,6 @@
 <script setup lang="ts">
 import type { Appointment, StoreLocation, Vehicle } from '~~/types'
+import { optionsFor } from '~/data/designOptions'
 import { availableTimeSlots, getUpcomingDriveDates } from '~/data/testDrive'
 import { formatDate } from '~/utils/format'
 import { email, phone, required } from '~/utils/validators'
@@ -23,11 +24,24 @@ const storeId = ref('')
 const date = ref(dates[0]?.iso ?? '')
 const time = ref('')
 const model = computed(() => data.value?.vehicles.find(v => v.slug === modelSlug.value) ?? data.value?.vehicles[0])
+const trims = computed(() => optionsFor(model.value?.slug ?? '').trims)
+const trimId = ref('')
+const trim = computed(() => trims.value.find(t => t.id === trimId.value))
+watch(modelSlug, () => { trimId.value = '' })
+/** Randevuya yazılan ad: "Model Y Performance", "Model S (Plaid)" ya da tercih yoksa "Model Y". */
+const vehicleName = computed(() => {
+  const name = model.value?.name ?? ''
+  if (!trim.value) return name
+  return trim.value.name.startsWith(name) ? trim.value.name : `${name} (${trim.value.name})`
+})
 const store = computed(() => data.value?.stores.find(s => s.id === storeId.value) ?? data.value?.stores[0])
 const dateLabel = computed(() => dates.find(d => d.iso === date.value)?.fullLabel ?? '')
 
 const form = reactive({ firstName: '', lastName: '', email: '', phone: '' })
 const { errors, touch, validate } = useFormValidation(form, { firstName: [required('Ad')], lastName: [required('Soyad')], email: [required('E-posta'), email], phone: [required('Telefon'), phone] })
+const zip = ref('')
+const wantsEnergy = ref(false)
+const wantsUpdates = ref(false)
 const licensed = ref(false)
 const tried = ref(false)
 const booking = ref<Appointment | null>(null)
@@ -58,7 +72,7 @@ async function submit(): Promise<void> {
       return
     }
     booking.value = await account.addAppointment({
-      vehicleName: model.value.name, storeName: store.value.name, storeAddress: store.value.address,
+      vehicleName: vehicleName.value, storeName: store.value.name, storeAddress: store.value.address,
       date: date.value, time: time.value, fullName: `${form.firstName.trim()} ${form.lastName.trim()}`, email: form.email.trim(), phone: form.phone.trim()
     })
     window.scrollTo({ top: 0 })
@@ -95,11 +109,13 @@ function restart(): void {
         <section>
           <h2>Model Tercihi</h2>
           <div class="pills" role="group" aria-label="Model"><button v-for="v in data.vehicles" :key="v.id" type="button" :aria-pressed="v.slug === model.slug" @click="modelSlug = v.slug">{{ v.name }}</button></div>
+          <div class="trims"><BaseRadio v-model="trimId" name="trim" value="">Tercih Yok</BaseRadio><BaseRadio v-for="t in trims" :key="t.id" v-model="trimId" name="trim" :value="t.id">{{ t.name }}<small v-if="t.note">{{ t.note }}</small></BaseRadio></div>
+          <p class="form-note">Seçtiğiniz sürüm her mağazada bulunmayabilir.</p>
         </section>
 
         <section>
           <h2>Konum ve Saat Seçin</h2>
-          <p class="hint">Listeden veya haritadan bir mağaza seçin.</p>
+          <p class="hint">Listeden veya haritadan size yakın mağazayı bulun, ardından gününüzü ve saatinizi seçin.</p>
           <div class="where">
             <div class="stores"><LocationOption v-for="s in data.stores" :key="s.id" :location="s" :selected="s.id === store?.id" @select="storeId = s.id" /></div>
             <StoreMap :locations="data.stores" :selected="store?.id" @select="storeId = $event" />
@@ -111,6 +127,8 @@ function restart(): void {
           <p v-if="tried && !time" class="form-error" role="alert">Bir saat seçin.</p>
         </section>
 
+        <section class="expect"><h2>Ne beklenmeli</h2><p>Mağaza ekibi aracı tanıtır, koltuk ve aynaları ayarlamanıza yardım eder, sorularınızı yanıtlar. Sürüş yaklaşık yarım saat sürer.</p><NuxtLink to="/faq">Ek Bilgi</NuxtLink></section>
+
         <section id="bilgiler">
           <h2>Sürücü Bilgileri</h2>
           <div class="form-grid">
@@ -118,14 +136,16 @@ function restart(): void {
             <FormField v-slot="field" label="Soyadı" :error="errors.lastName"><BaseInput v-model="form.lastName" v-bind="field" autocomplete="family-name" @blur="touch('lastName')" /></FormField>
             <FormField v-slot="field" label="E-posta Adresi" :error="errors.email"><BaseInput v-model="form.email" v-bind="field" type="email" autocomplete="email" @blur="touch('email')" /></FormField>
             <FormField v-slot="field" label="Telefon Numarası" :error="errors.phone"><BaseInput v-model="form.phone" v-bind="field" type="tel" autocomplete="tel" placeholder="05XX XXX XX XX" @blur="touch('phone')" /></FormField>
+            <FormField v-slot="field" label="Posta Kodu"><BaseInput v-model="zip" v-bind="field" autocomplete="postal-code" inputmode="numeric" /></FormField>
           </div>
+          <div class="wants"><BaseCheckbox v-model="wantsEnergy" label="Enerji Ürünleri hakkında bilgi alın" /><BaseCheckbox v-model="wantsUpdates" label="Tesla Güncellemelerini Al" /><p class="form-note">Posta kodu ve bilgi tercihleri kaydedilmez. <NuxtLink to="/updates">Tesla Güncellemeleri hakkında ek bilgi</NuxtLink></p></div>
           <BaseCheckbox v-model="licensed" label="Geçerli bir B sınıfı sürücü belgem var." />
           <p v-if="tried && !licensed" class="form-error" role="alert">Test sürüşü için sürücü belgesi gerekir.</p>
         </section>
 
       </form>
       <div class="summary">
-        <div><strong>{{ model.name }}</strong><span>{{ dateLabel }}{{ time ? `, ${time}` : '' }} · {{ store?.name }}</span></div>
+        <div><strong>{{ vehicleName }}</strong><span>{{ dateLabel }}{{ time ? `, ${time}` : '' }} · {{ store?.name }}</span></div>
         <BaseButton type="submit" form="randevu" :loading="pending">Randevunuzu planla</BaseButton>
       </div>
     </template>
@@ -145,4 +165,5 @@ section { margin-top: 48px; } h1 { font-size: clamp(28px, 2.8vw, 40px); line-hei
 .summary { position: sticky; bottom: 0; z-index: 40; display: flex; justify-content: space-between; align-items: center; gap: 20px; padding: 14px clamp(20px, 3.6vw, 48px); background: #fff; box-shadow: 0 -4px 16px rgb(0 0 0 / 0.09); } .summary strong { display: block; font-size: 18px; font-weight: 500; } .summary span { font-size: 13px; color: var(--color-muted); }
 .done { display: grid; justify-items: center; gap: 16px; text-align: center; } .done > svg { color: var(--color-accent); } dl { width: min(480px, 100%); } dl div { display: flex; justify-content: space-between; gap: 20px; padding: 12px 0; border-bottom: 1px solid var(--color-divider); } dt { color: var(--color-muted); } dd { font-weight: 500; text-align: right; }
 @media (max-width: 860px) { .where { grid-template-columns: minmax(0, 1fr); } .where > :last-child { height: 380px; } }
+.trims + .form-note { margin-top: 12px; } .trims { display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 12px; margin-top: 20px; } .trims small { display: block; color: var(--color-muted); font-size: 12px; } .expect p { max-width: 640px; margin-bottom: 8px; font-size: 14px; line-height: 20px; color: var(--color-text-secondary); } .expect h2 { margin-bottom: 8px; } .expect a { font-size: 14px; } .wants { display: grid; gap: 12px; margin: 20px 0; }
 </style>
