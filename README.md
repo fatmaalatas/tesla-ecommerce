@@ -78,6 +78,12 @@ tests            Vitest testleri
 
 `users`, `carts`, `favorites`, `addresses`, `orders`, `reviews`, `appointments`. Kullanıcı yalnızca kendi kaydına erişir, rolünü yükseltemez ve verilmiş siparişi değiştiremez; test sürüşü randevusunu iptal edebilir ama değiştiremez; yorumlar herkese açıktır.
 
+## Kısa bilgiler
+
+- **Marka:** Tesla tek markalı bir mağaza olduğu için belgedeki 8 marka yerine 8 ürün serisi vardır (`/collection`); API ucu, sayfası ve filtresi marka gibi çalışır.
+- **Örnek veri:** 104 ürün, 10 kategori, 8 seri, 5 kampanya. Test kullanıcısı ve örnek sipariş `npm run seed` ile oluşur.
+- **Sayfalama:** kategori sayfası önce Tesla'daki gibi alt bölümlerle açılır; "Tüm Ürünleri Listele", sıralama veya filtre seçilince sayfalı liste gelir.
+
 ## Bilinen eksikler
 
 - Sipariş tutarı istemcide hesaplanır; gerçek bir sitede fiyat ve stok sunucuda doğrulanmalıdır.

@@ -48,6 +48,7 @@ Kaynak: Web Programlama – Dönem Projesi Gereksinim Belgesi.
 - [x] **O. Tasarım uyumu:** yazı tipi, renk, düğme, menü, hero, karusel ve model sayfaları Tesla'nın Türkiye sitesinden alınan ölçülere uyduruldu
 - [x] **P. Bölüm bölüm eşleştirme:** Powerwall, Megapack, araç, evde şarj, kategori ve ürün sayfaları Tesla'daki karşılıklarının bölüm sırasına ve ölçülerine göre yeniden kuruldu
 - [x] **R. Sayfa sayfa karşılaştırma:** fazla bölümler kaldırıldı, eksik sayfa ve bölümler eklendi; başlıklar, ürün adları ve yazı boyutları Tesla'dakiyle eşleştirildi
+- [x] **S. Son denetim:** gereksinim belgesinin kontrol listesi temiz bir kurulumda baştan sona doğrulandı
 
 ## 3. Öğrencinin yapması gerekenler
 
