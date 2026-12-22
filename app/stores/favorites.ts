@@ -1,7 +1,7 @@
 import { defineStore } from 'pinia'
 import { ref } from 'vue'
 
-const STORAGE_KEY = 'volta-favorites'
+const STORAGE_KEY = 'tesla-favorites'
 interface StoredFavorites { owner: string | null, ids: string[] }
 
 export const useFavoritesStore = defineStore('favorites', () => {

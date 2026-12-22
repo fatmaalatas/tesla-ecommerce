@@ -6,7 +6,7 @@ const VAT_RATE = 0.2
 export const SHIPPING_METHODS: ShippingMethod[] = [
   { id: 'standard', name: 'Standart kargo', description: '2-4 iş günü. 10.000 TL üzeri ücretsiz.', price: 250 },
   { id: 'express', name: 'Hızlı kargo', description: 'Ertesi iş günü teslim.', price: 490 },
-  { id: 'pickup', name: 'Mağazadan teslim', description: 'Volta Levent mağazasından ücretsiz alın.', price: 0 }
+  { id: 'pickup', name: 'Mağazadan teslim', description: 'İstanbul mağazasından ücretsiz alın.', price: 0 }
 ]
 
 /** Aynı ürünün farklı seçenekleri sepette ayrı satırdır. */

@@ -30,7 +30,7 @@ watch(() => route.fullPath, () => {
 <template>
   <header :class="['site-header', { solid: scrolled || activeGroup }]" @keydown.esc="active = null" @mouseleave="active = null">
     <div class="bar">
-      <div class="brand"><VoltaLogo /><NuxtLink v-if="inShop" to="/shop" class="shop">Mağaza</NuxtLink></div>
+      <div class="brand"><TeslaLogo /><NuxtLink v-if="inShop" to="/shop" class="shop">Mağaza</NuxtLink></div>
       <nav class="desktop" aria-label="Ana menü">
         <button v-for="group in navGroups" :key="group.id" type="button" :aria-expanded="active === group.id" @mouseenter="active = group.id" @click="active = group.id">{{ group.name }}</button>
       </nav>

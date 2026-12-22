@@ -1,5 +1,5 @@
 <script setup lang="ts">
-useSeoMeta({ title: 'Gizlilik politikası', description: 'Hangi bilgileri neden tuttuğumuzu burada açıklıyoruz.', ogTitle: 'Gizlilik politikası | VOLTA', ogDescription: 'Hangi bilgileri neden tuttuğumuzu burada açıklıyoruz.' })
+useSeoMeta({ title: 'Gizlilik politikası', description: 'Hangi bilgileri neden tuttuğumuzu burada açıklıyoruz.', ogTitle: 'Gizlilik politikası | Tesla', ogDescription: 'Hangi bilgileri neden tuttuğumuzu burada açıklıyoruz.' })
 </script>
 
 <template>

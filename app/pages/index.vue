@@ -2,7 +2,7 @@
 import type { Campaign, Category, Product } from '~~/types'
 import { energySlides, promoCards, vehicleSlides } from '~/data/homepage'
 
-useSeoMeta({ title: 'Elektrikli araçlar, enerji ve aksesuar', description: 'VOLTA elektrikli modelleri, ev enerjisi çözümleri, aksesuar ve giyim ürünleri.', ogTitle: 'Elektrikli araçlar, enerji ve aksesuar | VOLTA', ogDescription: 'VOLTA elektrikli modelleri, ev enerjisi çözümleri, aksesuar ve giyim ürünleri.' })
+useSeoMeta({ title: 'Elektrikli araçlar, enerji ve aksesuar', description: 'Tesla elektrikli modelleri, ev enerjisi çözümleri, aksesuar ve giyim ürünleri.', ogTitle: 'Elektrikli araçlar, enerji ve aksesuar | Tesla', ogDescription: 'Tesla elektrikli modelleri, ev enerjisi çözümleri, aksesuar ve giyim ürünleri.' })
 
 const { fetchData } = useApi()
 const { data, status, error, refresh } = await useAsyncData('home', async () => {
@@ -15,7 +15,7 @@ const { data, status, error, refresh } = await useAsyncData('home', async () => 
 
 <template>
   <div>
-    <HeroBanner title="Nova" text="Beş kişilik kabin, 565 km menzil" image="/images/hero-nova.svg" mobile-image="/images/hero-nova-mobile.svg" :primary="{ label: 'Kendin tasarla', href: '/design/nova' }" :secondary="{ label: 'Test sürüşü', href: '/drive' }" />
+    <HeroBanner title="Model Y" text="Beş kişilik kabin, 565 km menzil" image="/images/hero-model-y.svg" mobile-image="/images/hero-model-y-mobile.svg" :primary="{ label: 'Kendin tasarla', href: '/design/model-y' }" :secondary="{ label: 'Test sürüşü', href: '/drive' }" />
     <section class="band" aria-label="Modeller"><CardCarousel :slides="vehicleSlides" /></section>
     <section class="promos" aria-label="Keşfet">
       <article v-for="card in promoCards" :key="card.title">

@@ -1,5 +1,5 @@
 <script setup lang="ts">
-useHead({ titleTemplate: title => title && title !== 'VOLTA' ? `${title} | VOLTA` : 'VOLTA' })
+useHead({ titleTemplate: title => title && title !== 'Tesla' ? `${title} | Tesla` : 'Tesla' })
 </script>
 
 <template>

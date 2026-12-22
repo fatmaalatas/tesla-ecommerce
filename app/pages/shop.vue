@@ -1,7 +1,7 @@
 <script setup lang="ts">
 import type { Banner, Product } from '~~/types'
 
-useSeoMeta({ title: 'Mağaza', description: 'Araç aksesuarları, şarj ekipmanları, giyim ve enerji ürünleri.', ogTitle: 'Mağaza | VOLTA', ogDescription: 'Araç aksesuarları, şarj ekipmanları, giyim ve enerji ürünleri.' })
+useSeoMeta({ title: 'Mağaza', description: 'Araç aksesuarları, şarj ekipmanları, giyim ve enerji ürünleri.', ogTitle: 'Mağaza | Tesla', ogDescription: 'Araç aksesuarları, şarj ekipmanları, giyim ve enerji ürünleri.' })
 const catalog = useCatalogStore()
 await callOnce('catalog', () => catalog.load().catch(() => undefined))
 const { fetchData } = useApi()

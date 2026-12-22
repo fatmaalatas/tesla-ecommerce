@@ -40,10 +40,10 @@ export default defineNuxtConfig({
   app: {
     head: {
       htmlAttrs: { lang: 'tr' },
-      title: 'VOLTA',
+      title: 'Tesla',
       meta: [
         { name: 'viewport', content: 'width=device-width, initial-scale=1' },
-        { property: 'og:site_name', content: 'VOLTA' },
+        { property: 'og:site_name', content: 'Tesla' },
         { property: 'og:type', content: 'website' },
         { property: 'og:locale', content: 'tr_TR' }
       ],

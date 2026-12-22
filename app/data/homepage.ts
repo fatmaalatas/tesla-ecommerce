@@ -15,21 +15,21 @@ const category = (label: string, slug: string): NavCard => ({
 export const navGroups: NavGroup[] = [
   {
     id: 'modeller', name: 'Araçlar',
-    cards: [model('Nova', 'nova'), model('Lyra', 'lyra'), model('Vega', 'vega'), model('Orion', 'orion'), model('Titan', 'titan'), model('Comet', 'comet')],
+    cards: [model('Model Y', 'model-y'), model('Model 3', 'model-3'), model('Model S', 'model-s'), model('Model X', 'model-x'), model('Cybertruck', 'cybertruck'), model('Roadster', 'roadster')],
     links: [
-      { label: 'Nova', href: '/models/nova' }, { label: 'Lyra', href: '/models/lyra' }, { label: 'Vega', href: '/models/vega' },
-      { label: 'Orion', href: '/models/orion' }, { label: 'Titan', href: '/models/titan' }, { label: 'Comet', href: '/models/comet' },
+      { label: 'Model Y', href: '/models/model-y' }, { label: 'Model 3', href: '/models/model-3' }, { label: 'Model S', href: '/models/model-s' },
+      { label: 'Model X', href: '/models/model-x' }, { label: 'Cybertruck', href: '/models/cybertruck' }, { label: 'Roadster', href: '/models/roadster' },
       { label: 'Karşılaştır', href: '/compare' }, { label: 'Test sürüşü', href: '/drive' }
     ]
   },
   {
     id: 'enerji', name: 'Enerji',
     cards: [
-      { label: 'EvPil', image: '/images/vehicles/evpil.svg', links: [{ label: 'İncele', href: '/models/evpil' }] },
-      { label: 'MegaPil', image: '/images/vehicles/megapil.svg', links: [{ label: 'İncele', href: '/models/megapil' }] }
+      { label: 'Powerwall', image: '/images/vehicles/powerwall.svg', links: [{ label: 'İncele', href: '/models/powerwall' }] },
+      { label: 'Megapack', image: '/images/vehicles/megapack.svg', links: [{ label: 'İncele', href: '/models/megapack' }] }
     ],
     links: [
-      { label: 'EvPil', href: '/models/evpil' }, { label: 'MegaPil', href: '/models/megapil' },
+      { label: 'Powerwall', href: '/models/powerwall' }, { label: 'Megapack', href: '/models/megapack' },
       { label: 'Enerji ürünleri', href: '/category/energy' }, { label: 'Teklif iste', href: '/contact' }
     ]
   },
@@ -65,19 +65,19 @@ const vehicleSlide = (tag: string, title: string, slug: string, image = `/images
   tag, title, image, primaryCta: { label: 'Kendin tasarla', href: `/design/${slug}` }, secondaryCta: { label: 'İncele', href: `/models/${slug}` }
 })
 export const vehicleSlides: CarouselSlide[] = [
-  vehicleSlide('Orta boy SUV', 'Nova', 'nova', '/images/carousel-nova.svg'),
-  vehicleSlide('Sedan', 'Lyra', 'lyra', '/images/carousel-lyra.svg'),
-  vehicleSlide('Spor otomobil', 'Comet', 'comet', '/images/carousel-comet.svg'),
-  vehicleSlide('Yedi koltuklu SUV', 'Orion', 'orion'),
-  vehicleSlide('Pikap', 'Titan', 'titan')
+  vehicleSlide('Orta boy SUV', 'Model Y', 'model-y', '/images/carousel-model-y.svg'),
+  vehicleSlide('Sedan', 'Model 3', 'model-3', '/images/carousel-model-3.svg'),
+  vehicleSlide('Spor otomobil', 'Roadster', 'roadster', '/images/carousel-roadster.svg'),
+  vehicleSlide('Yedi koltuklu SUV', 'Model X', 'model-x'),
+  vehicleSlide('Pikap', 'Cybertruck', 'cybertruck')
 ]
 
 export const energySlides: CarouselSlide[] = [
-  { title: 'EvPil', subtitle: 'Şebeke susar, eviniz çalışır', image: '/images/carousel-evpil.svg', primaryCta: { label: 'İncele', href: '/models/evpil' } },
-  { title: 'MegaPil', subtitle: 'Santral ölçeğinde depolama', image: '/images/carousel-megapil.svg', primaryCta: { label: 'İncele', href: '/models/megapil' } }
+  { title: 'Powerwall', subtitle: 'Şebeke susar, eviniz çalışır', image: '/images/carousel-powerwall.svg', primaryCta: { label: 'İncele', href: '/models/powerwall' } },
+  { title: 'Megapack', subtitle: 'Santral ölçeğinde depolama', image: '/images/carousel-megapack.svg', primaryCta: { label: 'İncele', href: '/models/megapack' } }
 ]
 
 export const promoCards = [
   { title: 'Karşılaştır', text: 'Menzil, hız ve fiyatı yan yana görün.', image: '/images/promo-envanter.svg', link: { label: 'Modelleri karşılaştır', href: '/compare' } },
-  { title: 'VOLTA Mağaza', text: 'Aksesuar, giyim ve şarj ekipmanları.', image: '/images/promo-shop.svg', link: { label: 'Alışverişe başla', href: '/shop' } }
+  { title: 'Tesla Mağaza', text: 'Aksesuar, giyim ve şarj ekipmanları.', image: '/images/promo-shop.svg', link: { label: 'Alışverişe başla', href: '/shop' } }
 ]

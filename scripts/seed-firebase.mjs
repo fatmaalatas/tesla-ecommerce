@@ -43,7 +43,7 @@ const orderRef = doc(db, 'orders', `seed-order-${user.uid}`)
 const exists = await getDoc(orderRef).then(s => s.exists(), () => false)
 if (!exists) {
   await setDoc(orderRef, {
-    id: orderRef.id, userId: user.uid, orderNumber: 'VLT-ORNEK1',
+    id: orderRef.id, userId: user.uid, orderNumber: 'TSL-ORNEK1',
     items: [{ id: product.id, productId: product.id, product, quantity: 1, image: product.images[0], price: product.price, total: product.price }],
     shippingAddress: address, billingAddress: address, status: 'delivered', paymentStatus: 'paid', paymentMethod: 'credit_card', cardLast4: '4242',
     shippingMethod: 'pickup', subtotal: product.price, discount: 0, shippingCost: 0, total: product.price,

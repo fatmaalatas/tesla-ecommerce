@@ -7,7 +7,7 @@ const slug = String(useRoute().params.slug)
 const { fetchData } = useApi()
 const { data: vehicle, error, refresh } = await useAsyncData(`vehicle:${slug}`, () => fetchData<Vehicle>(`/vehicles/${slug}`))
 if (error.value?.statusCode === 404) throw createError({ statusCode: 404, message: 'Model bulunamadı', fatal: true })
-useSeoMeta({ title: () => `${vehicle.value?.name ?? 'Model'} tasarla`, description: 'Renk, jant ve kabin seçeneklerinizi belirleyin.', ogTitle: 'Kendin tasarla | VOLTA' })
+useSeoMeta({ title: () => `${vehicle.value?.name ?? 'Model'} tasarla`, description: 'Renk, jant ve kabin seçeneklerinizi belirleyin.', ogTitle: 'Kendin tasarla | Tesla' })
 
 interface DesignOption { id: string, name: string, price: number }
 const PACKS: DesignOption[] = [{ id: 'base', name: 'Standart', price: 0 }, { id: 'plus', name: 'Uzun menzil', price: 310000 }, { id: 'sport', name: 'Performans', price: 620000 }]

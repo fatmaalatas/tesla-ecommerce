@@ -1,7 +1,7 @@
 <template>
   <div class="layout">
-    <header><VoltaLogo /></header>
-    <main><div class="box panel"><slot /></div></main>
+    <header><TeslaLogo /></header>
+    <main><div class="box panel"><slot /></div><p class="course-note">Ders ödevidir, resmî Tesla sitesi değildir. Gerçek parolanızı veya kart bilginizi girmeyin.</p></main>
     <ToastContainer />
   </div>
 </template>

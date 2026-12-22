@@ -5,10 +5,10 @@ import { footerLinks } from '~/data/homepage'
 <template>
   <footer class="site-footer">
     <nav aria-label="Alt menü">
-      <span>VOLTA © 2026</span>
+      <span>Tesla © 2026</span>
       <NuxtLink v-for="link in footerLinks" :key="link.href" :to="link.href">{{ link.label }}</NuxtLink>
     </nav>
-    <p>Bu site bir ders ödevidir; VOLTA kurgusal bir markadır, gerçek satış yapılmaz.</p>
+    <p>Bu site bir ders ödevidir. Resmî Tesla sitesi değildir, gerçek satış yapılmaz.</p>
   </footer>
 </template>
 

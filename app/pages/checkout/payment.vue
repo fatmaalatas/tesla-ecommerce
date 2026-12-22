@@ -40,7 +40,7 @@ async function pay(): Promise<void> {
     const order: Order = {
       id: crypto.randomUUID(),
       userId: auth.user.uid,
-      orderNumber: `VLT-${Date.now().toString(36).toUpperCase()}`,
+      orderNumber: `TSL-${Date.now().toString(36).toUpperCase()}`,
       // Proxy yerine düz kopya: sipariş, sonraki sepet değişikliklerinden etkilenmez.
       items: JSON.parse(JSON.stringify(cart.items)) as Order['items'],
       shippingAddress: { ...address }, billingAddress: { ...address },

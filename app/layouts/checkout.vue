@@ -10,8 +10,8 @@ const current = computed(() => {
 
 <template>
   <div class="layout">
-    <header><VoltaLogo /><StepIndicator :steps="STEPS" :current="current" /></header>
-    <main class="container"><slot /></main>
+    <header><TeslaLogo /><StepIndicator :steps="STEPS" :current="current" /></header>
+    <main class="container"><slot /><p class="course-note">Ders ödevidir, resmî Tesla sitesi değildir. Gerçek parolanızı veya kart bilginizi girmeyin.</p></main>
     <ToastContainer />
   </div>
 </template>

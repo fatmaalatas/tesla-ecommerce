@@ -1,5 +1,5 @@
 <script setup lang="ts">
-useSeoMeta({ title: 'Kullanım koşulları', description: 'Bu siteyi kullanırken geçerli olan kurallar.', ogTitle: 'Kullanım koşulları | VOLTA', ogDescription: 'Bu siteyi kullanırken geçerli olan kurallar.' })
+useSeoMeta({ title: 'Kullanım koşulları', description: 'Bu siteyi kullanırken geçerli olan kurallar.', ogTitle: 'Kullanım koşulları | Tesla', ogDescription: 'Bu siteyi kullanırken geçerli olan kurallar.' })
 </script>
 
 <template>

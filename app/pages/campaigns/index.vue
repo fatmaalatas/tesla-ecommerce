@@ -2,7 +2,7 @@
 import type { Campaign } from '~~/types'
 import { formatDate } from '~/utils/format'
 
-useSeoMeta({ title: 'Kampanyalar', description: 'Güncel VOLTA indirimleri ve kupon kodları.', ogTitle: 'Kampanyalar | VOLTA', ogDescription: 'Güncel VOLTA indirimleri ve kupon kodları.' })
+useSeoMeta({ title: 'Kampanyalar', description: 'Güncel Tesla indirimleri ve kupon kodları.', ogTitle: 'Kampanyalar | Tesla', ogDescription: 'Güncel Tesla indirimleri ve kupon kodları.' })
 const { fetchData } = useApi()
 const { data, status, error, refresh } = await useAsyncData('campaigns', () => fetchData<Campaign[]>('/campaigns', { active: true }))
 </script>

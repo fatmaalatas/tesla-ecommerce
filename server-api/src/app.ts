@@ -19,7 +19,7 @@ export function createApp() {
   }));
 
   app.get('/api/health', (_req, res) => {
-    res.json({ success: true, data: { status: 'ok', service: 'volta-catalog-api' } });
+    res.json({ success: true, data: { status: 'ok', service: 'tesla-catalog-api' } });
   });
 
   app.use('/api/products', productRouter);

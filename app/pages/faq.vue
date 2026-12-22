@@ -1,5 +1,5 @@
 <script setup lang="ts">
-useSeoMeta({ title: 'Sık sorulan sorular', description: 'Sipariş, kargo, şarj ve hesap hakkında yanıtlar.', ogTitle: 'Sık sorulan sorular | VOLTA', ogDescription: 'Sipariş, kargo, şarj ve hesap hakkında yanıtlar.' })
+useSeoMeta({ title: 'Sık sorulan sorular', description: 'Sipariş, kargo, şarj ve hesap hakkında yanıtlar.', ogTitle: 'Sık sorulan sorular | Tesla', ogDescription: 'Sipariş, kargo, şarj ve hesap hakkında yanıtlar.' })
 
 const QUESTIONS = [
   { q: 'Kargo ne kadar sürer?', a: 'Standart kargo 2-4 iş günü, hızlı kargo ertesi iş günüdür. 10.000 TL üzerinde standart kargo ücretsizdir.' },

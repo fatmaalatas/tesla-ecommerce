@@ -16,7 +16,7 @@ interface DemoDatabase {
   reviews: Review[]
 }
 
-const KEY = 'volta-demo-db'
+const KEY = 'tesla-demo-db'
 
 export class BackendError extends Error {
   constructor(public readonly code: string) { super(code) }

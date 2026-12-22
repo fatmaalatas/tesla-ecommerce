@@ -52,6 +52,7 @@ ul, ol { list-style: none; }
 .form-error { color: var(--color-danger); font-size: 14px; }
 .form-note { color: var(--color-muted); font-size: 13px; }
 .actions { display: flex; flex-wrap: wrap; gap: 12px; align-items: center; }
+.course-note { margin-top: 32px; text-align: center; font-size: 12px; color: var(--color-muted); }
 .sr-only { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; }
 
 /* Üst menü, tam ekran görselle başlayan sayfalarda görselin üstünde saydam durur. */

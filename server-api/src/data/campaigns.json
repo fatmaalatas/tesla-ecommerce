@@ -3,11 +3,11 @@
     "id": "kis-hazirligi",
     "title": "Kış Hazırlığı",
     "slug": "kis-hazirligi",
-    "description": "Nova aksesuarlarında sepette %15 indirim.",
+    "description": "Model Y aksesuarlarında sepette %15 indirim.",
     "discountType": "percentage",
     "discountValue": 15,
     "code": "KIS15",
-    "categoryId": "nova-accessories",
+    "categoryId": "model-y-accessories",
     "startDate": "2026-11-15T00:00:00Z",
     "endDate": "2027-12-31T23:59:59Z",
     "bannerImage": "/images/campaigns/kis-hazirligi.svg"

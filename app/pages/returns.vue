@@ -1,5 +1,5 @@
 <script setup lang="ts">
-useSeoMeta({ title: 'İade ve değişim', description: 'Kararınızı değiştirirseniz izleyeceğiniz adımlar.', ogTitle: 'İade ve değişim | VOLTA', ogDescription: 'Kararınızı değiştirirseniz izleyeceğiniz adımlar.' })
+useSeoMeta({ title: 'İade ve değişim', description: 'Kararınızı değiştirirseniz izleyeceğiniz adımlar.', ogTitle: 'İade ve değişim | Tesla', ogDescription: 'Kararınızı değiştirirseniz izleyeceğiniz adımlar.' })
 </script>
 
 <template>

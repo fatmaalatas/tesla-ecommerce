@@ -1,7 +1,7 @@
 <script setup lang="ts">
 import { email, minLength, required } from '~/utils/validators'
 
-useSeoMeta({ title: 'İletişim', description: 'Sorularınız ve önerileriniz için bize ulaşın.', ogTitle: 'İletişim | VOLTA', ogDescription: 'Sorularınız ve önerileriniz için bize ulaşın.' })
+useSeoMeta({ title: 'İletişim', description: 'Sorularınız ve önerileriniz için bize ulaşın.', ogTitle: 'İletişim | Tesla', ogDescription: 'Sorularınız ve önerileriniz için bize ulaşın.' })
 const toast = useToast()
 const form = reactive({ name: '', email: '', message: '' })
 const { errors, touch, validate, reset } = useFormValidation(form, { name: [required('Ad soyad')], email: [required('E-posta'), email], message: [required('Mesaj'), minLength(10, 'Mesaj')] })

@@ -1,11 +1,11 @@
 <script setup lang="ts">
-useSeoMeta({ title: 'Hakkımızda', description: 'VOLTA, bir web programlama dersi için tasarlanmış kurgusal bir markadır.', ogTitle: 'Hakkımızda | VOLTA', ogDescription: 'VOLTA, bir web programlama dersi için tasarlanmış kurgusal bir markadır.' })
+useSeoMeta({ title: 'Hakkımızda', description: 'Bu site, web programlama dersi için hazırlanmış bir Tesla arayüzü çalışmasıdır. Tesla ile bağlantısı yoktur.', ogTitle: 'Hakkımızda | Tesla', ogDescription: 'Bu site, web programlama dersi için hazırlanmış bir Tesla arayüzü çalışmasıdır. Tesla ile bağlantısı yoktur.' })
 </script>
 
 <template>
   <article class="container container-narrow">
     <h1 class="page-title">Hakkımızda</h1>
-    <p class="page-lead">VOLTA, bir web programlama dersi için tasarlanmış kurgusal bir markadır.</p>
+    <p class="page-lead">Bu site, web programlama dersi için hazırlanmış bir Tesla arayüzü çalışmasıdır. Tesla ile bağlantısı yoktur.</p>
     <section class="section">
       <h2 class="section-title">Neyi anlatıyoruz?</h2>
       <p>Elektrikli araç, ev enerjisi ve aksesuarları tek bir mağazada buluşturan bir alışveriş deneyimini.</p>
@@ -16,7 +16,7 @@ useSeoMeta({ title: 'Hakkımızda', description: 'VOLTA, bir web programlama der
     </section>
     <section class="section">
       <h2 class="section-title">Görseller</h2>
-      <p>Bütün çizimler proje için kodla üretilmiş özgün SVG dosyalarıdır.</p>
+      <p>Bütün çizimler proje için kodla üretilmiş SVG dosyalarıdır. Tesla adı ve model adları sahiplerine aittir; resmî logo ve fotoğraflar kullanılmamıştır. Harita verisi OpenStreetMap katkıcılarına aittir.</p>
     </section>
   </article>
 </template>

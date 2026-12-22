@@ -1,7 +1,7 @@
 [
   {
-    "id": "nova",
-    "name": "Nova",
+    "id": "model-y",
+    "name": "Model Y",
     "kind": "vehicle",
     "body": "suv",
     "tagline": "Herkes için yer, her yol için güç",
@@ -36,13 +36,13 @@
         "value": "2.100 L"
       }
     ],
-    "slug": "nova",
-    "image": "/images/vehicles/nova.svg",
-    "sceneImage": "/images/scenes/nova.svg"
+    "slug": "model-y",
+    "image": "/images/vehicles/model-y.svg",
+    "sceneImage": "/images/scenes/model-y.svg"
   },
   {
-    "id": "lyra",
-    "name": "Lyra",
+    "id": "model-3",
+    "name": "Model 3",
     "kind": "vehicle",
     "body": "sedan",
     "tagline": "Sade, sessiz ve çevik",
@@ -77,13 +77,13 @@
         "value": "682 L"
       }
     ],
-    "slug": "lyra",
-    "image": "/images/vehicles/lyra.svg",
-    "sceneImage": "/images/scenes/lyra.svg"
+    "slug": "model-3",
+    "image": "/images/vehicles/model-3.svg",
+    "sceneImage": "/images/scenes/model-3.svg"
   },
   {
-    "id": "vega",
-    "name": "Vega",
+    "id": "model-s",
+    "name": "Model S",
     "kind": "vehicle",
     "body": "sedan",
     "tagline": "Uzun yolun amiral gemisi",
@@ -117,13 +117,13 @@
         "value": "793 L"
       }
     ],
-    "slug": "vega",
-    "image": "/images/vehicles/vega.svg",
-    "sceneImage": "/images/scenes/vega.svg"
+    "slug": "model-s",
+    "image": "/images/vehicles/model-s.svg",
+    "sceneImage": "/images/scenes/model-s.svg"
   },
   {
-    "id": "orion",
-    "name": "Orion",
+    "id": "model-x",
+    "name": "Model X",
     "kind": "vehicle",
     "body": "suv",
     "tagline": "Ailenin tamamı için",
@@ -157,13 +157,13 @@
         "value": "2.614 L"
       }
     ],
-    "slug": "orion",
-    "image": "/images/vehicles/orion.svg",
-    "sceneImage": "/images/scenes/orion.svg"
+    "slug": "model-x",
+    "image": "/images/vehicles/model-x.svg",
+    "sceneImage": "/images/scenes/model-x.svg"
   },
   {
-    "id": "titan",
-    "name": "Titan",
+    "id": "cybertruck",
+    "name": "Cybertruck",
     "kind": "vehicle",
     "body": "truck",
     "tagline": "Yük taşır, yol seçmez",
@@ -195,15 +195,15 @@
         "value": "4.990 kg"
       }
     ],
-    "slug": "titan",
-    "image": "/images/vehicles/titan.svg",
-    "sceneImage": "/images/scenes/titan.svg"
+    "slug": "cybertruck",
+    "image": "/images/vehicles/cybertruck.svg",
+    "sceneImage": "/images/scenes/cybertruck.svg"
   },
   {
-    "id": "comet",
-    "name": "Comet",
+    "id": "roadster",
+    "name": "Roadster",
     "kind": "vehicle",
-    "body": "comet",
+    "body": "roadster",
     "tagline": "Hız için çizildi",
     "description": "Çıkarılabilir cam tavanlı, dört koltuklu elektrikli spor otomobil konsepti.",
     "basePrice": 9900000,
@@ -230,13 +230,13 @@
         "value": "4"
       }
     ],
-    "slug": "comet",
-    "image": "/images/vehicles/comet.svg",
-    "sceneImage": "/images/scenes/comet.svg"
+    "slug": "roadster",
+    "image": "/images/vehicles/roadster.svg",
+    "sceneImage": "/images/scenes/roadster.svg"
   },
   {
-    "id": "evpil",
-    "name": "EvPil",
+    "id": "powerwall",
+    "name": "Powerwall",
     "kind": "energy",
     "body": "battery",
     "tagline": "Kesintide bile ışıklar açık",
@@ -263,13 +263,13 @@
         "value": "Duvar / zemin"
       }
     ],
-    "slug": "evpil",
-    "image": "/images/vehicles/evpil.svg",
-    "sceneImage": "/images/scenes/evpil.svg"
+    "slug": "powerwall",
+    "image": "/images/vehicles/powerwall.svg",
+    "sceneImage": "/images/scenes/powerwall.svg"
   },
   {
-    "id": "megapil",
-    "name": "MegaPil",
+    "id": "megapack",
+    "name": "Megapack",
     "kind": "energy",
     "body": "battery",
     "tagline": "Şebeke ölçeğinde depolama",
@@ -296,8 +296,8 @@
         "value": "Ticari"
       }
     ],
-    "slug": "megapil",
-    "image": "/images/vehicles/megapil.svg",
-    "sceneImage": "/images/scenes/megapil.svg"
+    "slug": "megapack",
+    "image": "/images/vehicles/megapack.svg",
+    "sceneImage": "/images/scenes/megapack.svg"
   }
 ]

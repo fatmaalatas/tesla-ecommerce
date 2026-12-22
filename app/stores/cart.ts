@@ -3,7 +3,7 @@ import { computed, ref } from 'vue'
 import type { Campaign, CartItem, CartItemOption, Product, ShippingMethodId } from '~~/types'
 import { calculateTotals, cartItemId, mergeCarts } from '~/utils/cart'
 
-const STORAGE_KEY = 'volta-cart'
+const STORAGE_KEY = 'tesla-cart'
 interface StoredCart { owner: string | null, items: CartItem[], campaign: Campaign | null }
 
 export const useCartStore = defineStore('cart', () => {

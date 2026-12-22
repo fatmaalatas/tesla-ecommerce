@@ -22,9 +22,9 @@ const cards = computed(() => [
   isCar.value
     ? { title: 'Aksesuarlar', text: `${vehicle.value?.name} için tasarlandı`, image: `/images/collections/${slug}.svg`, href: `/collection/${slug}` }
     : { title: 'Enerji ürünleri', text: 'Depolama ve üretim', image: '/images/categories/energy.svg', href: '/category/energy' },
-  { title: 'Şarj noktaları', text: 'Yolda size en yakın istasyon', image: '/images/scenes/lyra.svg', href: '/locations?type=charger' },
+  { title: 'Şarj noktaları', text: 'Yolda size en yakın istasyon', image: '/images/scenes/model-3.svg', href: '/locations?type=charger' },
   { title: 'Kış hazırlığı', text: 'Soğuk havaya uygun ekipman', image: '/images/campaigns/kis-hazirligi.svg', href: '/campaigns/kis-hazirligi' },
-  { title: 'Karşılaştırma', text: 'Modelleri yan yana görün', image: '/images/scenes/orion.svg', href: '/compare' }
+  { title: 'Karşılaştırma', text: 'Modelleri yan yana görün', image: '/images/scenes/model-x.svg', href: '/compare' }
 ])
 useSeoMeta({ title: () => vehicle.value?.name ?? 'Model', description: () => vehicle.value?.description, ogTitle: () => vehicle.value?.name, ogDescription: () => vehicle.value?.description, ogImage: () => vehicle.value?.sceneImage })
 </script>
@@ -33,7 +33,7 @@ useSeoMeta({ title: () => vehicle.value?.name ?? 'Model', description: () => veh
   <ErrorState v-if="error" @retry="refresh()" />
   <BaseSpinner v-else-if="!data || !vehicle" />
   <div v-else>
-    <HeroBanner :title="vehicle.name" :text="vehicle.tagline" :image="vehicle.sceneImage" :mobile-image="isCar ? `/images/scenes/${vehicle.slug}-mobile.svg` : undefined" :focus="vehicle.slug === 'evpil' ? '78% center' : 'center'" :primary="primary" :secondary="secondary" />
+    <HeroBanner :title="vehicle.name" :text="vehicle.tagline" :image="vehicle.sceneImage" :mobile-image="isCar ? `/images/scenes/${vehicle.slug}-mobile.svg` : undefined" :focus="vehicle.slug === 'powerwall' ? '78% center' : 'center'" :primary="primary" :secondary="secondary" />
     <nav class="subnav" :aria-label="`${vehicle.name} sayfası`">
       <strong>{{ vehicle.name }}</strong>
       <BaseButton :to="primary.href">{{ primary.label }}</BaseButton>
@@ -57,6 +57,7 @@ useSeoMeta({ title: () => vehicle.value?.name ?? 'Model', description: () => veh
     <section class="specs">
       <div><h2>Teknik özellikler</h2><p v-if="vehicle.basePrice">Başlangıç fiyatı {{ formatPrice(vehicle.basePrice) }}</p><div class="actions"><BaseButton :to="primary.href">{{ primary.label }}</BaseButton><BaseButton variant="secondary" :to="secondary.href">{{ secondary.label }}</BaseButton></div></div>
       <dl><div v-for="s in vehicle.specs" :key="s.name"><dt>{{ s.name }}</dt><dd>{{ s.value }}</dd></div></dl>
+      <p class="form-note">Özellikler ve fiyatlar örnek veridir.</p>
     </section>
     <div v-if="data.products.length" class="container"><ProductRail :title="isCar ? `${vehicle.name} aksesuarları` : 'Enerji ürünleri'" :products="data.products" :to="isCar ? `/collection/${vehicle.slug}` : '/category/energy'" /></div>
   </div>

@@ -1,7 +1,7 @@
 <script setup lang="ts">
 import type { Collection } from '~~/types'
 
-useSeoMeta({ title: 'Seriler', description: 'VOLTA model, enerji ve giyim serileri.', ogTitle: 'Seriler | VOLTA', ogDescription: 'VOLTA model, enerji ve giyim serileri.' })
+useSeoMeta({ title: 'Seriler', description: 'Tesla model, enerji ve giyim serileri.', ogTitle: 'Seriler | Tesla', ogDescription: 'Tesla model, enerji ve giyim serileri.' })
 const { fetchData } = useApi()
 const { data, status, error, refresh } = await useAsyncData('collections', () => fetchData<Collection[]>('/collections'))
 </script>

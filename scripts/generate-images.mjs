@@ -96,13 +96,13 @@ const CAR = {
     body: 'M54 212q-8-50 32-66 42-16 112-28Q292 42 408 40q122 0 208 46 56 26 110 40 18 6 22 34l2 52q0 12-14 12H68q-12 0-14-12z',
     glass: 'M224 119Q298 62 392 59v58zM406 59q104 0 182 42 20 11 30 17l-212-1z', front: 170, rear: 612
   },
-  comet: {
+  roadster: {
     body: 'M46 216q-4-36 44-48l150-26q76-48 156-48 92 0 170 46l128 14q48 8 54 36l2 26q0 12-14 12H62q-14 0-16-12z',
     glass: 'M262 142q62-34 130-35l-4 35zM404 107q70 4 128 35H402z', front: 168, rear: 622
   },
   truck: {
-    body: 'M50 212q-6-54 30-64l110-16 66-70q10-12 28-12h130q18 0 24 16l22 70h270q20 0 20 22v46q0 14-14 14H66q-14 0-16-6z',
-    glass: 'M212 132l54-58q6-6 16-6h58v64zM352 68h56q12 0 16 12l16 52h-88z', front: 170, rear: 606
+    body: 'M52 206l10-48 118-34L372 42l372 82-6 82q-2 14-16 14H68q-14 0-16-14z',
+    glass: 'M216 122L368 58v64zM382 58l186 44-14 20H382z', front: 170, rear: 612
   }
 }
 function carShape(body, m, s, h) {
@@ -166,35 +166,35 @@ function carScene(path, body, color, sky, { w = 1600, h = 900, scale = 1.05, cy 
   const x = (w - 800 * scale) / 2
   save(path, svg(w, h, `${l.body}<g transform="translate(${x} ${h * cy - 272 * scale}) scale(${scale})">${carShape(body, ...TONES[color])}</g>`, l.defs))
 }
-function evpilScene(path, w = 1600, h = 900) {
+function powerwallScene(path, w = 1600, h = 900) {
   const l = landscape(w, h, 'night')
   save(path, svg(w, h, `${l.body}<path d="M${w * 0.3} ${h * 0.4}L${w * 0.55} ${h * 0.2}L${w * 0.86} ${h * 0.4}z" fill="#20242c"/><rect x="${w * 0.33}" y="${h * 0.4}" width="${w * 0.5}" height="${h * 0.42}" fill="#d9d4c9"/>
     ${[0.38, 0.5].map(f => `<rect x="${w * f}" y="${h * 0.48}" width="${w * 0.08}" height="${h * 0.16}" fill="#ffd98a"/>`).join('')}
     <g transform="translate(${w * 0.55} ${h * 0.36}) scale(1.6)">${ART.battery(...TONES.white)}</g>`, l.defs))
 }
-function megapilScene(path, w = 1600, h = 900) {
+function megapackScene(path, w = 1600, h = 900) {
   const l = landscape(w, h, 'sand')
   save(path, svg(w, h, `${l.body}${[0, 1, 2, 3].map(i => `<g transform="translate(${120 + i * 350} ${h * 0.5 + i * 12})"><rect width="320" height="250" fill="#f3f4f5" stroke="#b9bdc3" stroke-width="3"/>${[0, 1, 2, 3].map(j => `<rect x="${14 + j * 75}" y="18" width="66" height="214" fill="#e3e5e8" stroke="#c3c7cc" stroke-width="2"/>`).join('')}<rect y="250" width="320" height="16" fill="#6b7078"/></g>`).join('')}`, l.defs))
 }
 
-carScene('hero-nova.svg', 'suv', 'blue', 'day', { w: 1920, h: 1000, scale: 1.2, cy: 0.88 })
-carScene('hero-nova-mobile.svg', 'suv', 'blue', 'day', { w: 900, h: 1400, scale: 0.88, cy: 0.84 })
+carScene('hero-model-y.svg', 'suv', 'blue', 'day', { w: 1920, h: 1000, scale: 1.2, cy: 0.88 })
+carScene('hero-model-y-mobile.svg', 'suv', 'blue', 'day', { w: 900, h: 1400, scale: 0.88, cy: 0.84 })
 for (const [name, w, h, k] of [['hero-shop', 1920, 1000, 3], ['hero-shop-mobile', 900, 1400, 3.2]]) {
   save(`${name}.svg`, svg(w, h, `<rect width="${w}" height="${h}" fill="url(#b)"/><rect width="${w * 0.32}" height="${h}" fill="#1d2026"/><g transform="translate(${w / 2 - 215 * k} ${h * 0.4 - 150 * k}) scale(${k})">${ART.charger(...TONES.white)}</g>`, gradient('b', [[0, '#aeb2b8'], [1, '#6d727a']], false)))
 }
-carScene('carousel-nova.svg', 'suv', 'blue', 'sand', { cy: 0.74, scale: 1.1 })
-carScene('carousel-lyra.svg', 'sedan', 'red', 'dusk', { cy: 0.74, scale: 1.1 })
-carScene('carousel-comet.svg', 'comet', 'red', 'night', { cy: 0.74, scale: 1.1 })
-evpilScene('carousel-evpil.svg')
-megapilScene('carousel-megapil.svg')
+carScene('carousel-model-y.svg', 'suv', 'blue', 'sand', { cy: 0.74, scale: 1.1 })
+carScene('carousel-model-3.svg', 'sedan', 'red', 'dusk', { cy: 0.74, scale: 1.1 })
+carScene('carousel-roadster.svg', 'roadster', 'red', 'night', { cy: 0.74, scale: 1.1 })
+powerwallScene('carousel-powerwall.svg')
+megapackScene('carousel-megapack.svg')
 carScene('promo-envanter.svg', 'sedan', 'graphite', 'day', { w: 700, h: 560, scale: 0.8 })
 save('promo-shop.svg', svg(700, 560, `<rect width="700" height="560" fill="#dfe2e6"/><g transform="translate(-20 60) scale(1.1)">${ART.hoodie(...TONES.black)}</g><g transform="translate(300 180) scale(1.05)">${ART.bottle(...TONES.silver)}</g>`))
 
-const VEHICLE_SKY = { 'nova': 'day', 'lyra': 'dusk', 'vega': 'night', 'orion': 'snow', titan: 'sand', comet: 'dusk' }
+const VEHICLE_SKY = { 'model-y': 'day', 'model-3': 'dusk', 'model-s': 'night', 'model-x': 'snow', cybertruck: 'sand', roadster: 'dusk' }
 for (const v of data('vehicles')) {
   if (v.kind === 'energy') {
-    v.id === 'evpil' ? evpilScene(`scenes/${v.id}.svg`) : megapilScene(`scenes/${v.id}.svg`)
-    save(`vehicles/${v.id}.svg`, svg(400, 300, v.id === 'evpil' ? ART.battery(...TONES.white) : `<rect x="50" y="80" width="300" height="140" fill="#f3f4f5" stroke="#b9bdc3" stroke-width="3"/>${[0, 1, 2, 3].map(j => `<rect x="${62 + j * 71}" y="94" width="62" height="112" fill="#e3e5e8" stroke="#c3c7cc" stroke-width="2"/>`).join('')}<rect x="50" y="220" width="300" height="12" fill="#6b7078"/>`))
+    v.id === 'powerwall' ? powerwallScene(`scenes/${v.id}.svg`) : megapackScene(`scenes/${v.id}.svg`)
+    save(`vehicles/${v.id}.svg`, svg(400, 300, v.id === 'powerwall' ? ART.battery(...TONES.white) : `<rect x="50" y="80" width="300" height="140" fill="#f3f4f5" stroke="#b9bdc3" stroke-width="3"/>${[0, 1, 2, 3].map(j => `<rect x="${62 + j * 71}" y="94" width="62" height="112" fill="#e3e5e8" stroke="#c3c7cc" stroke-width="2"/>`).join('')}<rect x="50" y="220" width="300" height="12" fill="#6b7078"/>`))
     continue
   }
   carScene(`scenes/${v.id}.svg`, v.body, v.colors[0], VEHICLE_SKY[v.id])
@@ -208,11 +208,11 @@ for (const c of data('categories')) {
   const tone = { charging: 'white', apparel: 'graphite', energy: 'white', lifestyle: 'silver' }[c.id] ?? 'black'
   save(`categories/${c.id}.svg`, svg(400, 300, `<rect width="400" height="300" fill="url(#b)"/><ellipse cx="200" cy="262" rx="118" ry="9" fill="#000" opacity=".13"/>${ART[c.icon](...TONES[tone])}`, gradient('b', [[0, '#eceef1'], [1, '#d5d9de']])))
 }
-const COLLECTION = { 'vega': ['sedan', 'black', 'night'], 'lyra': ['sedan', 'red', 'dusk'], 'orion': ['suv', 'silver', 'snow'], 'nova': ['suv', 'white', 'day'], titan: ['truck', 'silver', 'sand'], comet: ['comet', 'red', 'night'] }
+const COLLECTION = { 'model-s': ['sedan', 'black', 'night'], 'model-3': ['sedan', 'red', 'dusk'], 'model-x': ['suv', 'silver', 'snow'], 'model-y': ['suv', 'white', 'day'], cybertruck: ['truck', 'silver', 'sand'], roadster: ['roadster', 'red', 'night'] }
 for (const [id, [body, color, sky]] of Object.entries(COLLECTION)) carScene(`collections/${id}.svg`, body, color, sky, { w: 1600, h: 640, scale: 0.85 })
-evpilScene('collections/volta-energy.svg', 1600, 640)
+powerwallScene('collections/tesla-energy.svg', 1600, 640)
 const still = (path, arts, bg) => save(path, svg(1600, 640, `<rect width="1600" height="640" fill="url(#b)"/>${arts.map(([art, tone], i) => `<g transform="translate(${1500 - arts.length * 420 + i * 420} 90) scale(1.5)">${ART[art](...TONES[tone])}</g>`).join('')}`, gradient('b', bg, false)))
-still('collections/volta-apparel.svg', [['jacket', 'black'], ['tshirt', 'white']], [[0, '#8b929c'], [1, '#4b515b']])
+still('collections/tesla-apparel.svg', [['jacket', 'black'], ['tshirt', 'white']], [[0, '#8b929c'], [1, '#4b515b']])
 still('campaigns/kis-hazirligi.svg', [['mat', 'black'], ['rack', 'black']], [[0, '#3f5c7d'], [1, '#a9c0d3']])
 still('campaigns/gardirop.svg', [['hoodie', 'graphite'], ['cap', 'black']], [[0, '#4a4038'], [1, '#c7b18d']])
 still('campaigns/evde-sarj.svg', [['charger', 'white'], ['cable', 'red']], [[0, '#1b2434'], [1, '#4f6a96']])

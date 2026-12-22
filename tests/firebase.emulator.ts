@@ -6,7 +6,7 @@ import { beforeAll, describe, expect, it } from 'vitest'
 import { createFirebaseBackend } from '../app/services/firebaseBackend'
 import type { Address, Order, Review, User } from '../types'
 
-const backend = createFirebaseBackend({ apiKey: 'demo', projectId: 'demo-volta' }, true)
+const backend = createFirebaseBackend({ apiKey: 'demo', projectId: 'demo-tesla' }, true)
 let user: User | null = null
 const until = async (check: () => boolean): Promise<void> => {
   for (let i = 0; i < 100 && !check(); i++) await new Promise(r => setTimeout(r, 50))

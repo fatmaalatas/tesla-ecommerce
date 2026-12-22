@@ -1,39 +1,58 @@
 [
   {
-    "id": "levent",
-    "name": "Volta Levent",
+    "id": "akasya",
+    "name": "Tesla Akasya AVM",
     "city": "İstanbul",
-    "district": "Beşiktaş",
+    "district": "Üsküdar",
     "type": "store",
-    "address": "Levent, Beşiktaş/İstanbul",
-    "hours": "Her gün 10:00 - 22:00"
+    "address": "Çeçen Sk. No 25, Üsküdar/İstanbul",
+    "hours": "Her gün 10:00 - 22:00",
+    "lat": 41.0016,
+    "lng": 29.0549
   },
   {
-    "id": "maslak",
-    "name": "Volta Maslak",
+    "id": "meydan",
+    "name": "Tesla Meydan AVM",
     "city": "İstanbul",
-    "district": "Sarıyer",
+    "district": "Ümraniye",
     "type": "store",
-    "address": "Maslak, Sarıyer/İstanbul",
-    "hours": "Her gün 10:00 - 22:00"
+    "address": "Balkan Cd. No 62, Ümraniye/İstanbul",
+    "hours": "Her gün 10:00 - 22:00",
+    "lat": 41.0237,
+    "lng": 29.126
   },
   {
-    "id": "kadikoy",
-    "name": "Volta Kadıköy",
+    "id": "forum",
+    "name": "Tesla Forum İstanbul",
     "city": "İstanbul",
-    "district": "Kadıköy",
+    "district": "Bayrampaşa",
     "type": "store",
-    "address": "Kozyatağı, Kadıköy/İstanbul",
-    "hours": "Her gün 10:00 - 22:00"
+    "address": "Paşa Cd., Bayrampaşa/İstanbul",
+    "hours": "Her gün 10:00 - 22:00",
+    "lat": 41.0491,
+    "lng": 28.8993
   },
   {
-    "id": "tuzla",
-    "name": "Volta Tuzla Servis",
+    "id": "kagithane",
+    "name": "Tesla Kağıthane",
     "city": "İstanbul",
-    "district": "Tuzla",
+    "district": "Kağıthane",
+    "type": "store",
+    "address": "Cendere Cd. No 9, Kağıthane/İstanbul",
+    "hours": "Her gün 10:00 - 22:00",
+    "lat": 41.0867,
+    "lng": 28.9809
+  },
+  {
+    "id": "istanbul-servis",
+    "name": "İstanbul Servis",
+    "city": "İstanbul",
+    "district": "Kağıthane",
     "type": "service",
-    "address": "Orhanlı, Tuzla/İstanbul",
-    "hours": "Pzt - Cum 09:00 - 18:00"
+    "address": "Kağıthane/İstanbul",
+    "hours": "Pzt - Cum 09:00 - 18:00",
+    "lat": 41.079,
+    "lng": 28.972
   },
   {
     "id": "ankara",
@@ -42,7 +61,9 @@
     "district": "Çankaya",
     "type": "service",
     "address": "Çankaya/Ankara",
-    "hours": "Pzt - Cum 09:00 - 18:00"
+    "hours": "Pzt - Cum 09:00 - 18:00",
+    "lat": 39.9208,
+    "lng": 32.854
   },
   {
     "id": "ankara-hizli",
@@ -51,7 +72,9 @@
     "district": "Gölbaşı",
     "type": "charger",
     "address": "Gölbaşı/Ankara",
-    "hours": "7/24 açık"
+    "hours": "7/24 açık",
+    "lat": 39.7925,
+    "lng": 32.8067
   },
   {
     "id": "bolu-hizli",
@@ -60,16 +83,9 @@
     "district": "Merkez",
     "type": "charger",
     "address": "Merkez/Bolu",
-    "hours": "7/24 açık"
-  },
-  {
-    "id": "izmir",
-    "name": "İzmir Mağaza",
-    "city": "İzmir",
-    "district": "Bayraklı",
-    "type": "store",
-    "address": "Bayraklı/İzmir",
-    "hours": "Her gün 10:00 - 22:00"
+    "hours": "7/24 açık",
+    "lat": 40.7333,
+    "lng": 31.611
   },
   {
     "id": "izmir-hizli",
@@ -78,6 +94,8 @@
     "district": "Bornova",
     "type": "charger",
     "address": "Bornova/İzmir",
-    "hours": "7/24 açık"
+    "hours": "7/24 açık",
+    "lat": 38.4662,
+    "lng": 27.2192
   }
 ]
