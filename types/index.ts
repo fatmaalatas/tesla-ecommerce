@@ -346,6 +346,7 @@ export interface StoryItem {
   title: string
   text: string
   image?: string
+  video?: string
   link?: StoryLink
 }
 export interface StoryStat {
@@ -359,10 +360,10 @@ export interface StoryStat {
 export type StoryLayout = 'columns' | 'cards' | 'rail'
 export type StoryBlock =
   | { type: 'stats', items: StoryStat[] }
-  | { type: 'media', id?: string, title: string, text: string, image: string, alt?: string, shape?: 'strip' | 'half' | 'full', layout?: StoryLayout, items?: StoryItem[], actions?: StoryLink[] }
+  | { type: 'media', id?: string, title: string, text: string, image: string, video?: string, alt?: string, shape?: 'strip' | 'half' | 'full', layout?: StoryLayout, items?: StoryItem[], actions?: StoryLink[] }
   | { type: 'updates', id: string, title: string }
   | { type: 'notes', items: string[] }
-  | { type: 'split', title: string, text: string, image: string, reverse?: boolean }
+  | { type: 'split', title: string, text: string, image: string, video?: string, reverse?: boolean }
   | { type: 'banner', title: string, text?: string, image: string, align: 'top' | 'bottom' }
   | { type: 'tabs', title: string, items: StoryItem[] }
   | { type: 'accordion', title: string, items: StoryItem[] }
@@ -382,7 +383,8 @@ export interface ModelStory {
   tallHero?: boolean
   /** "Model 3'ü Keşfedin" gibi ek alan başlık. */
   exploreTitle?: string
-  heroImages: { src: string, mobile?: string, focus?: string }[]
+  /** `video` verilirse görsel, videonun kapağı olarak kullanılır. */
+  heroImages: { src: string, mobile?: string, focus?: string, video?: string }[]
   blocks: StoryBlock[]
   specGroups: SpecGroup[]
   /** Tanıtım sayfası: geniş aralıklı bölümler; alt çubuk, özellik tablosu ve ürün rafı yok. */

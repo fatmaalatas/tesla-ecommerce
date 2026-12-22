@@ -8,10 +8,10 @@ defineProps<{ blocks: StoryBlock[], theme: 'light' | 'dark', brochure?: boolean 
   <div :class="['model-story', theme, { brochure }]">
     <template v-for="(block, i) in blocks" :key="i">
       <StatRow v-if="block.type === 'stats'" :items="block.items" />
-      <StoryMedia v-else-if="block.type === 'media'" :id="block.id" :title="block.title" :text="block.text" :image="block.image" :alt="block.alt" :shape="block.shape" :layout="block.layout" :items="block.items" :actions="block.actions" />
+      <StoryMedia v-else-if="block.type === 'media'" :id="block.id" :title="block.title" :text="block.text" :image="block.image" :video="block.video" :alt="block.alt" :shape="block.shape" :layout="block.layout" :items="block.items" :actions="block.actions" />
       <UpdatesForm v-else-if="block.type === 'updates'" :id="block.id" :title="block.title" />
       <ol v-else-if="block.type === 'notes'" class="story-inner notes"><li v-for="note in block.items" :key="note">{{ note }}</li></ol>
-      <StorySplit v-else-if="block.type === 'split'" :title="block.title" :text="block.text" :image="block.image" :reverse="block.reverse" />
+      <StorySplit v-else-if="block.type === 'split'" :title="block.title" :text="block.text" :image="block.image" :video="block.video" :reverse="block.reverse" />
       <StoryBanner v-else-if="block.type === 'banner'" :title="block.title" :text="block.text" :image="block.image" :align="block.align" />
       <StoryTabs v-else-if="block.type === 'tabs'" :title="block.title" :items="block.items" />
       <StoryAccordion v-else-if="block.type === 'accordion'" :title="block.title" :items="block.items" />

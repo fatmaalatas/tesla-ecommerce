@@ -39,7 +39,7 @@ useSeoMeta({ title: () => vehicle.value?.name ?? 'Model', description: () => veh
   <BaseSpinner v-else-if="!data || !vehicle" />
   <div v-else>
     <EnergyHero v-if="slug === 'powerwall'" :title="vehicle.name" :subtitle="story?.subtitle" :primary="primary" />
-    <HeroBanner v-else overlay :tall="story?.tallHero" :align="slug === 'roadster' ? 'left' : 'top'" :title="vehicle.name" :text="story?.subtitle" :image="hero?.src ?? vehicle.sceneImage" :mobile-image="hero?.mobile" :focus="hero?.focus" :more="moreHeroes" :primary="primary" :secondary="slug === 'roadster' ? undefined : secondary" />
+    <HeroBanner v-else overlay :tall="story?.tallHero" :align="slug === 'roadster' ? 'left' : 'top'" :title="vehicle.name" :text="story?.subtitle" :image="hero?.src ?? vehicle.sceneImage" :mobile-image="hero?.mobile" :focus="hero?.focus" :video="hero?.video" :more="moreHeroes" :primary="primary" :secondary="slug === 'roadster' ? undefined : secondary" />
     <nav v-if="!story?.brochure" class="subnav" :aria-label="`${vehicle.name} sayfası`">
       <strong>{{ vehicle.name }}</strong>
       <BaseButton :to="primary.href">{{ primary.label }}</BaseButton>

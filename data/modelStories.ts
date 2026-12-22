@@ -4,9 +4,12 @@ import type { ModelStory, StoryBlock } from '~~/types'
 const img = (name: string): string => `/images/stories/${name}.webp`
 const product = (name: string): string => `/images/products/${name}.webp`
 
+/** Kapak görseli ve videosu aynı adı taşır. */
+const clip = (name: string) => ({ image: img(`video-${name}`), video: `/videos/${name}.mp4` })
+
 /** Bütün araçlarda ortak olan bağlantı, güvenlik ve sürüş desteği bölümleri. */
-const connected = (name: string, image: string): StoryBlock => ({
-  type: 'media', title: 'Telefonunuz Yeterli', image,
+const connected = (name: string, media: { image: string, video?: string }): StoryBlock => ({
+  type: 'media', title: 'Telefonunuz Yeterli', ...media,
   text: `${name} cebinizdeki uygulamayla konuşur. Nerede olursanız olun aracınıza göz atabilir, onu yola hazırlayabilirsiniz.`,
   items: [
     { title: 'Uzaktan İklimlendirme', text: 'Kapıdan çıkmadan kabini ısıtın ya da serinletin. Koltuğunuz siz oturmadan hazır olur.' },
@@ -16,7 +19,7 @@ const connected = (name: string, image: string): StoryBlock => ({
   ]
 })
 const assisted: StoryBlock = {
-  type: 'media', title: 'Yol Boyunca İkinci Bir Çift Göz', image: img('driving'),
+  type: 'media', title: 'Yol Boyunca İkinci Bir Çift Göz', ...clip('drive-assist'),
   text: 'Sürüş destekleri şeridi, hızı ve mesafeyi sizinle birlikte izler. Kontrol her zaman sizdedir; dikkatinizi yoldan ayırmamanız gerekir.',
   items: [
     { title: 'Şerit Desteği', text: 'Uzun yolda aracı şeridin ortasında tutmaya yardım eder, trafiğin temposuna uyar.' },
@@ -48,14 +51,14 @@ export const modelStories: Record<string, ModelStory> = {
       { src: '/images/carousel-model-y.webp' }
     ],
     blocks: [
-      { type: 'media', title: 'Hafta İçi Şehir, Hafta Sonu Kaçamak', text: 'Yüksek oturuş, geniş cam tavan ve düz zemin. Beş kişi rahatça oturur, eşyalar için hâlâ yer kalır.', image: img('interior-white'), items: [
+      { type: 'media', title: 'Hafta İçi Şehir, Hafta Sonu Kaçamak', text: 'Yüksek oturuş, geniş cam tavan ve düz zemin. Beş kişi rahatça oturur, eşyalar için hâlâ yer kalır.', ...clip('cabin-open-road'), items: [
         { title: 'Katlanan Sıra', text: 'Arka koltuklar tek düğmeyle yatar, zemin baştan sona düzleşir.' },
         { title: 'Gizli Bölmeler', text: 'Ön bagaj ve zemin altındaki göz, şarj kablosu ile alışverişi ayrı tutar.' },
         { title: 'Sessiz Kabin', text: 'Çift katlı camlar rüzgârı dışarıda bırakır, sohbet içeride kalır.' }
       ] },
-      { type: 'split', title: 'Her Şey Tek Ekranda', text: 'Harita, müzik, iklim ve şarj aynı yerde. Aradığınızı bir dokunuşla bulun, gerisini yola bırakın.', image: img('touchscreen-map') },
+      { type: 'split', title: 'Her Şey Tek Ekranda', text: 'Harita, müzik, iklim ve şarj aynı yerde. Aradığınızı bir dokunuşla bulun, gerisini yola bırakın.', ...clip('touchscreen') },
       { type: 'split', title: 'Keyifle Dinleyin', text: 'Kabine dağılan hoparlörler her koltukta aynı dengeyi kurar.', image: product('model-y-her-mevsim-paspas-seti-1'), reverse: true },
-      charging, connected('Model Y', img('model-y-road')), safety('/images/carousel-model-y.webp'), assisted
+      charging, connected('Model Y', { image: img('model-y-road') }), safety('/images/carousel-model-y.webp'), assisted
     ],
     specGroups: [size('4.790 mm', '1.624 mm', '1.990 kg'), charge('250 kW', '266 km'), warranty], closing: closing('Model Y')
   },
@@ -67,13 +70,13 @@ export const modelStories: Record<string, ModelStory> = {
       { src: img('model-3-dusk'), mobile: img('model-3-dusk-mobile'), focus: 'center 18%' }
     ],
     blocks: [
-      { type: 'media', title: 'Azaltılmış, Eksiltilmemiş', text: 'Gereksiz her çizgi silindi. Geriye rüzgârı yaran bir gövde ve yalnızca yola odaklanan bir kabin kaldı.', image: img('interior-front'), items: [
+      { type: 'media', title: 'Azaltılmış, Eksiltilmemiş', text: 'Gereksiz her çizgi silindi. Geriye rüzgârı yaran bir gövde ve yalnızca yola odaklanan bir kabin kaldı.', ...clip('cabin-suburb'), items: [
         { title: 'Yalın Tasarım', text: 'Düğme yerine tek bir ekran, gösterge yerine açık bir ufuk çizgisi.' },
         { title: 'Verimli Sürüş', text: 'Düşük hava direnci aynı enerjiyle daha uzağa gitmenizi sağlar.' }
       ] },
       { type: 'split', title: 'Yerinize Oturun', text: 'Isıtmalı koltuklar, geniş cam tavan ve sakin bir ışık. Uzun yol, yorgunluk yapmasın.', image: img('interior-black') },
-      { type: 'split', title: 'Kontrol Sizde', text: 'Rotadan klimaya kadar her ayar orta ekranda. Sesli komutla elleriniz direksiyonda kalır.', image: img('touchscreen-map'), reverse: true },
-      charging, connected('Model 3', img('model-3-dusk')), safety('/images/scenes/model-3.webp', true), assisted
+      { type: 'split', title: 'Kontrol Sizde', text: 'Rotadan klimaya kadar her ayar orta ekranda. Sesli komutla elleriniz direksiyonda kalır.', ...clip('steering'), reverse: true },
+      charging, connected('Model 3', { image: img('model-3-dusk') }), safety('/images/scenes/model-3.webp', true), assisted
     ],
     specGroups: [size('4.720 mm', '1.440 mm', '1.765 kg'), charge('250 kW', '282 km'), warranty], closing: closing('Model 3')
   },
@@ -90,8 +93,8 @@ export const modelStories: Record<string, ModelStory> = {
         { title: 'Havalı Süspansiyon', text: 'Yola göre alçalır ya da yükselir, bozuk zemini kabine taşımaz.' },
         { title: 'Büyük Bagaj', text: 'Açılan arka kapak ve ön bagaj, uzun tatilin bavullarını kaldırır.' }
       ] },
-      { type: 'split', title: 'Gece Yolculukları İçin', text: 'Yumuşak ışık ve sade göstergeler, karanlıkta gözünüzü yormaz.', image: img('cockpit-night') },
-      charging, connected('Model S', '/images/scenes/model-s.webp'), safety('/images/collections/model-s.webp', true), assisted
+      { type: 'split', title: 'Gece Yolculukları İçin', text: 'Yumuşak ışık ve sade göstergeler, karanlıkta gözünüzü yormaz.', ...clip('night-cabin') },
+      charging, connected('Model S', { image: '/images/scenes/model-s.webp' }), safety('/images/collections/model-s.webp', true), assisted
     ],
     specGroups: [size('5.021 mm', '1.431 mm', '2.170 kg'), charge('250 kW', '320 km'), warranty], closing: closing('Model S')
   },
@@ -109,7 +112,7 @@ export const modelStories: Record<string, ModelStory> = {
       ] },
       { type: 'split', title: 'Dikkat Çeken Duruş', text: 'Açıldığında bir kanat, kapandığında akıcı bir gövde.', image: img('model-x-doors') },
       { type: 'split', title: 'Kaptan Koltuğu', text: 'Yatay ekran ve sade direksiyon, büyük bir aracı küçük hissettirir.', image: img('interior-yoke'), reverse: true },
-      charging, connected('Model X', img('model-x-road')), safety('/images/scenes/model-x.webp'), assisted
+      charging, connected('Model X', clip('model-x-front')), safety('/images/scenes/model-x.webp'), assisted
     ],
     specGroups: [size('5.057 mm', '1.680 mm', '2.460 kg'), charge('250 kW', '282 km'), warranty], closing: closing('Model X')
   },
@@ -127,7 +130,7 @@ export const modelStories: Record<string, ModelStory> = {
         { title: 'Taşınabilir Güç', text: 'Kasadaki prizler kampı aydınlatır, el aletlerini çalıştırır.' }
       ] },
       { type: 'split', title: 'Düz Çizginin Gücü', text: 'Eğri yok, süs yok. Her yüzey bir iş görür.', image: img('cybertruck-detail') },
-      charging, connected('Cybertruck', img('cybertruck-forest')), safety('/images/scenes/cybertruck.webp', true), assisted
+      charging, connected('Cybertruck', { image: img('cybertruck-forest') }), safety('/images/scenes/cybertruck.webp', true), assisted
     ],
     specGroups: [size('5.683 mm', '1.791 mm', '2.995 kg'), charge('325 kW', '219 km'), warranty], closing: closing('Cybertruck')
   },
@@ -146,7 +149,7 @@ export const modelStories: Record<string, ModelStory> = {
     blocks: [
       { type: 'stats', items: [{ value: '13,5', unit: 'kWh', label: 'Kullanılabilir Enerji' }, { value: '11,5', unit: 'kW', label: 'Sürekli Güç' }, { value: '10', unit: 'yıl', label: 'Garanti Süresi' }] },
       { type: 'tabs', title: 'Powerwall ile bir gün', items: [
-        { title: '07.00 – Güneş Doğarken', text: 'Çatınızdaki paneller üretmeye başlar, sabah kahvesi güneşten gelir.', image: '/images/collections/tesla-energy.webp' },
+        { title: '07.00 – Güneş Doğarken', text: 'Çatınızdaki paneller üretmeye başlar, sabah kahvesi güneşten gelir.', ...clip('powerwall-roof') },
         { title: '13.00 – Fazlası Depoya', text: 'Evin harcamadığı enerji boşa gitmez, bataryada akşamı bekler.', image: img('roof-aerial') },
         { title: '20.00 – Akşam Tarifesi', text: 'Elektriğin en pahalı olduğu saatlerde ev kendi enerjisini kullanır.', image: '/images/carousel-powerwall.webp' },
         { title: '02.00 – Beklenmedik Kesinti', text: 'Sokak kararsa da sizin ışıklarınız yanar. Geçişi fark etmezsiniz bile.', image: '/images/scenes/powerwall.webp' }
@@ -174,7 +177,7 @@ export const modelStories: Record<string, ModelStory> = {
   'megapack': {
     theme: 'light', brochure: true, tallHero: true, subtitle: 'Santral Ölçeğinde Enerji Depolama',
     actions: { primary: { label: 'Güncellemeleri Al', href: '#guncellemeler' }, secondary: { label: 'Ek Bilgi', href: '#sebeke' } },
-    heroImages: [{ src: img('megapack-crew'), mobile: img('megapack-crew-mobile'), focus: 'center top' }],
+    heroImages: [{ src: img('video-megapack-crew'), video: '/videos/megapack-crew.mp4', focus: '46% center' }],
     blocks: [
       { type: 'stats', items: [{ value: '>77', unit: 'GWh', label: 'Dünyada Devrede' }, { value: '99,3', unit: '%', label: 'Çalışır Durumda Kalma¹' }, { value: '', icon: 'globe', label: 'Sahada Kanıtlandı' }] },
       { type: 'media', id: 'sebeke', shape: 'strip', title: 'Temiz Enerjiyle Çalışan Sağlam Bir Şebeke', text: 'Güneş geceleri doğmaz, rüzgâr her saat esmez. Megapack bol olduğu saatte üretilen elektriği saklar, talep yükseldiğinde şebekeye geri verir. Böylece yedekte bekleyen fosil yakıtlı santrallere daha az iş düşer ve kesinti riski azalır.', image: img('megapack-desert'), alt: 'Çölde güneş panellerinin yanında sıralanmış batarya üniteleri' },
@@ -196,7 +199,7 @@ export const modelStories: Record<string, ModelStory> = {
         { title: 'Sanayi', text: 'Pahalı saatlerdeki tüketimi bataryaya kaydırır, üretim hattını kesintiden korur.' },
         { title: 'Mikro Şebeke', text: 'Ana hattın ulaşmadığı ada ve yerleşimlerde kendi başına çalışan bir ağ kurar.' }
       ] },
-      { type: 'media', shape: 'half', title: 'Büyük Bataryaların Fabrikası', text: 'Megapack, yalnızca bu iş için kurulan Megafactory tesislerinde üretilir. Hatların yan yana çalışması, artan talebe yetişmeyi ve her üniteyi yola çıkmadan önce denemeyi sağlar.', image: img('megapack-factory'), alt: 'Koruyucu gözlükle matkap kullanan bir çalışan' },
+      { type: 'media', shape: 'half', title: 'Büyük Bataryaların Fabrikası', text: 'Megapack, yalnızca bu iş için kurulan Megafactory tesislerinde üretilir. Hatların yan yana çalışması, artan talebe yetişmeyi ve her üniteyi yola çıkmadan önce denemeyi sağlar.', ...clip('megapack-factory'), alt: 'Batarya modüllerini taşıyan robot kollar' },
       { type: 'media', shape: 'strip', layout: 'cards', title: 'Sisteminizi Tek Ekrandan Yönetin', text: 'İlk çizimden günlük işletmeye kadar her adımın bir yazılım karşılığı vardır. Ne zaman şarj olacağına, ne zaman satacağına veriye bakarak karar verirsiniz.', image: img('megapack-software'), alt: 'Enerji piyasası ve ünite izleme ekranları', items: [
         { title: 'Autobidder', text: 'Elektrik fiyatını izler, bataryadaki enerjiyi en kazançlı saatte piyasaya sunar.', link: { label: 'Ek Bilgi', href: '/contact' } },
         { title: 'Powerhub', text: 'Bütün ünitelerin durumunu tek panoda toplar, uyarıları gösterir ve uzaktan kumanda sağlar.', link: { label: 'Ek Bilgi', href: '/contact' } }

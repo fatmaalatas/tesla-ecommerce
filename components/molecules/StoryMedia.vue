@@ -1,12 +1,13 @@
 <script setup lang="ts">
 import type { StoryItem, StoryLayout, StoryLink } from '~~/types'
 
-withDefaults(defineProps<{ title: string, text: string, image: string, alt?: string, shape?: 'strip' | 'half' | 'full', layout?: StoryLayout, items?: StoryItem[], actions?: StoryLink[] }>(), { alt: '', shape: undefined, layout: 'columns', items: () => [], actions: () => [] })
+withDefaults(defineProps<{ title: string, text: string, image: string, video?: string, alt?: string, shape?: 'strip' | 'half' | 'full', layout?: StoryLayout, items?: StoryItem[], actions?: StoryLink[] }>(), { video: undefined, alt: '', shape: undefined, layout: 'columns', items: () => [], actions: () => [] })
 </script>
 
 <template>
   <section class="story-media">
-    <BaseImage :src="image" :alt="alt" :class="['wide', 'reveal', shape]" />
+    <BaseVideo v-if="video" :src="video" :poster="image" :alt="alt" :class="['wide', 'reveal', shape]" />
+    <BaseImage v-else :src="image" :alt="alt" :class="['wide', 'reveal', shape]" />
     <div class="story-inner reveal">
       <h2>{{ title }}</h2>
       <p class="lead">{{ text }}</p>
@@ -20,13 +21,13 @@ withDefaults(defineProps<{ title: string, text: string, image: string, alt?: str
 </template>
 
 <style scoped>
-.base-image.wide { display: block; width: calc(100% - 2 * clamp(0px, 3.3vw, 48px)); height: auto; aspect-ratio: 1329 / 600; margin: 0 auto 48px; border-radius: var(--radius); object-fit: cover; }
-.base-image.wide.strip { aspect-ratio: 1329 / 472; } .base-image.wide.half { aspect-ratio: 2; } .base-image.wide.full { aspect-ratio: 16 / 9; }
+.story-media > .wide { display: block; width: calc(100% - 2 * clamp(0px, 3.3vw, 48px)); height: auto; aspect-ratio: 1329 / 600; margin: 0 auto 48px; border-radius: var(--radius); object-fit: cover; }
+.story-media > .wide.strip { aspect-ratio: 1329 / 472; } .story-media > .wide.half { aspect-ratio: 2; } .story-media > .wide.full { aspect-ratio: 16 / 9; }
 .columns { display: grid; grid-template-columns: repeat(var(--columns), minmax(0, 1fr)); gap: 40px 24px; margin-top: 64px; }
 .cards > div { padding: 24px 24px 40px; border-radius: var(--radius-sm); background: var(--color-surface); }
 .columns a { color: inherit; font-weight: 500; text-underline-offset: 5px; }
 .actions { display: flex; gap: 8px; margin-top: 40px; } .actions > * { flex: 0 1 200px; }
 h3 { margin-bottom: 8px; }
 @media (max-width: 1000px) { .columns { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
-@media (max-width: 640px) { .columns { grid-template-columns: minmax(0, 1fr); margin-top: 40px; } .base-image.wide.wide.wide { width: 100%; border-radius: 0; aspect-ratio: 4 / 3; margin-bottom: 32px; } }
+@media (max-width: 640px) { .columns { grid-template-columns: minmax(0, 1fr); margin-top: 40px; } .story-media > .wide.wide.wide { width: 100%; border-radius: 0; aspect-ratio: 4 / 3; margin-bottom: 32px; } }
 </style>
