@@ -1,10 +1,10 @@
 <script setup lang="ts">
-useSeoMeta({ title: 'Gizlilik politikası', description: 'Hangi bilgileri neden tuttuğumuzu burada açıklıyoruz.', ogTitle: 'Gizlilik politikası | Tesla', ogDescription: 'Hangi bilgileri neden tuttuğumuzu burada açıklıyoruz.' })
+useSeoMeta({ title: 'Gizlilik ve Mevzuat', description: 'Hangi bilgileri neden tuttuğumuzu burada açıklıyoruz.', ogTitle: 'Gizlilik ve Mevzuat | Tesla', ogDescription: 'Hangi bilgileri neden tuttuğumuzu burada açıklıyoruz.' })
 </script>
 
 <template>
   <article class="container container-narrow">
-    <h1 class="page-title">Gizlilik politikası</h1>
+    <h1 class="page-title">Gizlilik ve Mevzuat</h1>
     <p class="page-lead">Hangi bilgileri neden tuttuğumuzu burada açıklıyoruz.</p>
     <section class="section">
       <h2 class="section-title">Topladığımız bilgiler</h2>
@@ -17,6 +17,10 @@ useSeoMeta({ title: 'Gizlilik politikası', description: 'Hangi bilgileri neden 
     <section class="section">
       <h2 class="section-title">Erişim</h2>
       <p>Kayıtlarınıza yalnızca kendi hesabınızla erişilebilir. Ürün yorumlarınız herkese açıktır.</p>
+    </section>
+    <section class="section">
+      <h2 class="section-title">Diğer belgeler</h2>
+      <p class="actions"><NuxtLink to="/terms" class="text-link">Kullanım koşulları</NuxtLink><NuxtLink to="/returns" class="text-link">İade ve değişim</NuxtLink><NuxtLink to="/credits" class="text-link">Görsel kaynakları</NuxtLink></p>
     </section>
   </article>
 </template>

@@ -10,12 +10,13 @@ if (error.value?.statusCode === 404) throw createError({ statusCode: 404, messag
 useSeoMeta({ title: () => `${vehicle.value?.name ?? 'Model'} tasarla`, description: 'Renk, jant ve kabin seçeneklerinizi belirleyin.', ogTitle: 'Kendin tasarla | Tesla' })
 
 interface DesignOption { id: string, name: string, price: number }
-const PACKS: DesignOption[] = [{ id: 'base', name: 'Standart', price: 0 }, { id: 'plus', name: 'Uzun menzil', price: 310000 }, { id: 'sport', name: 'Performans', price: 620000 }]
+const PACKS: DesignOption[] = [{ id: 'base', name: 'Standart', price: 0 }, { id: 'plus', name: 'Long Range', price: 310000 }, { id: 'sport', name: 'Performance', price: 620000 }]
 const WHEELS: DesignOption[] = [{ id: '19', name: '19 inç standart jant', price: 0 }, { id: '20', name: '20 inç hafif alaşım jant', price: 85000 }]
 const CABINS: DesignOption[] = [{ id: 'dark', name: 'Koyu kabin', price: 0 }, { id: 'light', name: 'Açık renk kabin', price: 55000 }]
 const COLOR_PRICE = 42000
 const colors = computed(() => vehicle.value?.colors ?? [])
-const color = ref(colors.value[0] ?? 'white')
+const asked = useRoute().query.color
+const color = ref(typeof asked === 'string' && colors.value.includes(asked) ? asked : colors.value[0] ?? 'white')
 const pack = ref('base')
 const wheel = ref('19')
 const cabin = ref('dark')
@@ -51,18 +52,18 @@ function shiftColor(step: number): void {
           <div class="box">
             <dl><div v-for="s in vehicle.specs.slice(0, 3)" :key="s.name"><dd>{{ s.value }}</dd><dt>{{ s.name }}</dt></div></dl>
             <BaseRadio v-for="o in PACKS" :key="o.id" v-model="pack" name="pack" :value="o.id"><span class="row">{{ o.name }} <b>{{ extra(o.price) }}</b></span></BaseRadio>
-            <NuxtLink to="/compare" class="compare">Modelleri karşılaştır <NavIcon name="chevron-right" :size="16" /></NuxtLink>
+            <NuxtLink to="/compare" class="compare">Modelleri Karşılaştırın <NavIcon name="chevron-right" :size="16" /></NuxtLink>
           </div>
-          <section><h2>Dış renk</h2><div class="swatches"><ColorSwatch v-for="c in colors" :key="c" :color="c" :label="COLOR_NAMES[c] ?? c" :selected="c === color" @select="color = c" /></div><p class="picked">{{ COLOR_NAMES[color] }} <b>{{ extra(colorPrice) }}</b></p></section>
-          <section><h2>Jant</h2><BaseRadio v-for="o in WHEELS" :key="o.id" v-model="wheel" name="wheel" :value="o.id"><span class="row">{{ o.name }} <b>{{ extra(o.price) }}</b></span></BaseRadio></section>
-          <section><h2>İç mekân</h2><BaseRadio v-for="o in CABINS" :key="o.id" v-model="cabin" name="cabin" :value="o.id"><span class="row">{{ o.name }} <b>{{ extra(o.price) }}</b></span></BaseRadio></section>
+          <section><h2>Boya</h2><div class="swatches"><ColorSwatch v-for="c in colors" :key="c" :color="c" :label="COLOR_NAMES[c] ?? c" :selected="c === color" @select="color = c" /></div><p class="picked">{{ COLOR_NAMES[color] }} <b>{{ extra(colorPrice) }}</b></p></section>
+          <section><h2>Jantlar</h2><BaseRadio v-for="o in WHEELS" :key="o.id" v-model="wheel" name="wheel" :value="o.id"><span class="row">{{ o.name }} <b>{{ extra(o.price) }}</b></span></BaseRadio></section>
+          <section><h2>İç Mekan</h2><BaseRadio v-for="o in CABINS" :key="o.id" v-model="cabin" name="cabin" :value="o.id"><span class="row">{{ o.name }} <b>{{ extra(o.price) }}</b></span></BaseRadio></section>
           <p class="form-note">Araçlar çevrim içi satılmaz; fiyatlar ve seçenekler örnektir.</p>
         </div>
       </div>
       <div class="summary">
         <div class="chosen"><strong>{{ vehicle.name }}</strong><span>{{ summary }}</span></div>
         <div class="total" role="status"><strong>{{ formatPrice(total) }}</strong><span>Örnek fiyat</span></div>
-        <BaseButton to="/drive">Test sürüşü planla</BaseButton>
+        <BaseButton to="/drive">Test Sürüşü</BaseButton>
       </div>
     </template>
   </div>
