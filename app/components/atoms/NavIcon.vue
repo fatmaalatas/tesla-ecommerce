@@ -1,25 +1,37 @@
-<script setup lang="ts">
-type IconName =
-  | 'help'
-  | 'globe'
-  | 'user'
-  | 'chevron-left'
-  | 'chevron-right'
-  | 'steering-wheel'
-  | 'search'
-  | 'calendar'
-  | 'close'
-  | 'menu'
+<script lang="ts">
+const PATHS = {
+  'help': 'M12 3a9 9 0 1 0 0 18 9 9 0 0 0 0-18zM9.5 9.5a2.5 2.5 0 1 1 3.4 2.3c-.6.3-.9.8-.9 1.7M12 17h.01',
+  'user': 'M12 12a4 4 0 1 0 0-8 4 4 0 0 0 0 8zM4 21c0-4 3.6-6 8-6s8 2 8 6',
+  'chevron-left': 'M15 18l-6-6 6-6',
+  'chevron-right': 'M9 18l6-6-6-6',
+  'chevron-down': 'M6 9l6 6 6-6',
+  'steering-wheel': 'M12 3a9 9 0 1 0 0 18 9 9 0 0 0 0-18zM12 10a2 2 0 1 0 0 4 2 2 0 0 0 0-4zM12 14v7M3.5 10.5l6.5 1M20.500 10.500l-6.500 1',
+  'search': 'M11 4a7 7 0 1 0 0 14 7 7 0 0 0 0-14zM20 20l-4-4',
+  'close': 'M18 6L6 18M6 6l12 12',
+  'menu': 'M4 7h16M4 12h16M4 17h10',
+  'heart': 'M12 20S4 15 4 9a4 4 0 0 1 8-1.500A4 4 0 0 1 20 9c0 6-8 11-8 11z',
+  'cart': 'M6 8h12l1 12H5zM9 8a3 3 0 0 1 6 0',
+  'plus': 'M12 5v14M5 12h14',
+  'minus': 'M5 12h14',
+  'trash': 'M5 7h14M10 7V4h4v3M7 7l1 13h8l1-13',
+  'filter': 'M4 7h9M17 7h3M4 17h3M11 17h9M15 5v4M9 15v4',
+  'check': 'M5 12.500l4.500 4.500L19 7.500',
+  'edit': 'M5 19l1-4L16 5l3 3L9 18z',
+  'eye': 'M3 12s3-6 9-6 9 6 9 6-3 6-9 6-9-6-9-6zM12 10a2 2 0 1 0 0 4 2 2 0 0 0 0-4z',
+  'package': 'M4 8l8-4 8 4v8l-8 4-8-4zM4 8l8 4 8-4M12 12v8',
+  'pin': 'M12 21s-6-6-6-11a6 6 0 0 1 12 0c0 5-6 11-6 11zM12 8a2 2 0 1 0 0 4 2 2 0 0 0 0-4z',
+  'star': 'M12 4l2.400 5 5.600.7-4.100 3.800 1 5.500-4.900-2.700L7.100 19l1-5.500L4 9.700 9.600 9z',
+  'logout': 'M14 4H5v16h9M10 12h10M17 9l3 3-3 3'
+} as const
 
-withDefaults(
-  defineProps<{
-    name: IconName
-    size?: number
-  }>(),
-  {
-    size: 22
-  }
-)
+export type IconName = keyof typeof PATHS
+</script>
+
+<script setup lang="ts">
+import { computed } from 'vue'
+
+const props = withDefaults(defineProps<{ name: IconName, size?: number, filled?: boolean }>(), { size: 22 })
+const path = computed(() => PATHS[props.name])
 </script>
 
 <template>
@@ -29,65 +41,17 @@ withDefaults(
     :height="size"
     viewBox="0 0 24 24"
     stroke="currentColor"
-    stroke-width="1.5"
-    fill="none"
+    stroke-width="1.7"
+    :fill="filled ? 'currentColor' : 'none'"
     stroke-linecap="round"
     stroke-linejoin="round"
     class="nav-icon"
-    role="img"
-    :aria-label="name"
+    aria-hidden="true"
   >
-    <template v-if="name === 'help'">
-      <circle cx="12" cy="12" r="9" />
-      <path d="M9.09 9a3 3 0 0 1 5.83 1c0 2-3 3-3 3" />
-      <line x1="12" y1="17" x2="12.01" y2="17" />
-    </template>
-    <template v-else-if="name === 'globe'">
-      <circle cx="12" cy="12" r="9" />
-      <line x1="2" y1="12" x2="22" y2="12" />
-      <path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z" />
-    </template>
-    <template v-else-if="name === 'user'">
-      <path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2" />
-      <circle cx="12" cy="7" r="4" />
-    </template>
-    <template v-else-if="name === 'chevron-left'">
-      <polyline points="15 18 9 12 15 6" />
-    </template>
-    <template v-else-if="name === 'chevron-right'">
-      <polyline points="9 18 15 12 9 6" />
-    </template>
-    <template v-else-if="name === 'steering-wheel'">
-      <circle cx="12" cy="12" r="9" />
-      <circle cx="12" cy="12" r="2.5" />
-      <path d="M12 14.5V21M5.5 10.5L10 12.5M18.5 10.5L14 12.5" />
-    </template>
-    <template v-else-if="name === 'search'">
-      <circle cx="11" cy="11" r="8" />
-      <line x1="21" y1="21" x2="16.65" y2="16.65" />
-    </template>
-    <template v-else-if="name === 'calendar'">
-      <rect x="3" y="4" width="18" height="18" rx="2" ry="2" />
-      <line x1="16" y1="2" x2="16" y2="6" />
-      <line x1="8" y1="2" x2="8" y2="6" />
-      <line x1="3" y1="10" x2="21" y2="10" />
-    </template>
-    <template v-else-if="name === 'close'">
-      <line x1="18" y1="6" x2="6" y2="18" />
-      <line x1="6" y1="6" x2="18" y2="18" />
-    </template>
-    <template v-else-if="name === 'menu'">
-      <line x1="3" y1="12" x2="21" y2="12" />
-      <line x1="3" y1="6" x2="21" y2="6" />
-      <line x1="3" y1="18" x2="21" y2="18" />
-    </template>
+    <path :d="path" />
   </svg>
 </template>
 
 <style scoped>
-.nav-icon {
-  display: inline-block;
-  vertical-align: middle;
-  flex-shrink: 0;
-}
+.nav-icon { display: inline-block; vertical-align: middle; flex-shrink: 0; }
 </style>

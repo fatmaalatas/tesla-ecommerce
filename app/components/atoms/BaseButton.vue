@@ -1,68 +1,47 @@
 <script setup lang="ts">
 withDefaults(defineProps<{
-  variant?: 'primary' | 'secondary' | 'surface'
+  variant?: 'primary' | 'secondary' | 'surface' | 'danger'
   to?: string
   type?: 'button' | 'submit' | 'reset'
+  disabled?: boolean
+  loading?: boolean
+  block?: boolean
 }>(), {
   variant: 'primary',
+  to: undefined,
   type: 'button'
 })
 
-defineEmits<{
-  (e: 'click', event: MouseEvent): void
-}>()
+defineEmits<{ click: [event: MouseEvent] }>()
 </script>
 
 <template>
-  <NuxtLink v-if="to" :to="to" :class="['base-button', variant]" @click="$emit('click', $event)">
+  <NuxtLink v-if="to" :to="to" :class="['base-button', variant, { block }]" @click="$emit('click', $event)">
     <slot />
   </NuxtLink>
-  <button v-else :type="type" :class="['base-button', variant]" @click="$emit('click', $event)">
+  <button
+    v-else
+    :type="type"
+    :disabled="disabled || loading"
+    :aria-busy="loading || undefined"
+    :class="['base-button', variant, { block }]"
+    @click="$emit('click', $event)"
+  >
+    <span v-if="loading" class="dot" aria-hidden="true" />
     <slot />
   </button>
 </template>
 
 <style scoped>
-.base-button {
-  display: inline-flex;
-  align-items: center;
-  justify-content: center;
-  height: 40px;
-  padding: 0 24px;
-  border-radius: 4px;
-  font-size: 14px;
-  font-weight: 500;
-  white-space: nowrap;
-  text-decoration: none;
-  border: none;
-  cursor: pointer;
-  transition: background-color var(--transition-smooth, 0.33s ease), color var(--transition-smooth, 0.33s ease), opacity var(--transition-smooth, 0.33s ease);
-}
-
-.base-button.primary {
-  background-color: #3E6AE1;
-  color: #FFFFFF;
-}
-
-.base-button.primary:hover {
-  background-color: #3457B1;
-}
-
-.base-button.secondary {
-  background-color: #FFFFFF;
-  color: #171A20;
-}
-
-.base-button.secondary:hover {
-  background-color: #EEEEEE;
-}
-
-.base-button.surface {
-  background-color: #F4F4F4;
-  color: #171A20;
-}
-
-.base-button.surface:hover {
-  background-color: #E5E5E5;
-}
+.base-button { display: inline-flex; align-items: center; justify-content: center; gap: 8px; min-height: 44px; padding: 0 24px; border-radius: 999px; font-size: 14px; font-weight: 600; white-space: nowrap; text-decoration: none; border: 1px solid transparent; transition: background-color var(--transition-smooth), opacity var(--transition-smooth); }
+.base-button.block { width: 100%; }
+.base-button:disabled { opacity: 0.55; }
+.primary { background: var(--color-accent); color: #fff; }
+.primary:hover:not(:disabled) { background: var(--color-accent-hover); }
+.secondary { background: #fff; color: var(--color-ink); border-color: var(--color-border); }
+.secondary:hover:not(:disabled), .surface:hover:not(:disabled) { background: var(--color-divider); }
+.surface { background: var(--color-surface); color: var(--color-ink); }
+.danger { background: #fff; color: var(--color-danger); border-color: var(--color-danger); }
+.dot { width: 14px; height: 14px; border: 2px solid currentColor; border-right-color: transparent; border-radius: 50%; animation: spin 0.8s linear infinite; }
+@keyframes spin { to { transform: rotate(360deg); } }
 </style>
