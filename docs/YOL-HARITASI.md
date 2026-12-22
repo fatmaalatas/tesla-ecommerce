@@ -43,12 +43,13 @@ Kaynak: Web Programlama – Dönem Projesi Gereksinim Belgesi.
 - [x] **J. Son gözden geçirme:** Tesla adları, gerçek harita, test sürüşü, konum ve karşılaştırma sayfaları
 - [x] **K. Fotoğraflar:** çizimler özgür lisanslı fotoğraflarla değiştirildi, kaynak sayfası eklendi
 - [x] **L. Firebase:** proje, e-posta ile giriş, Firestore ve kurallar kuruldu; kayıttan siparişe akış gerçek veritabanında denendi
+- [x] **M. Nuxt 3:** sürüm ve klasör yapısı gereksinim belgesine uyduruldu
 
 ## 3. Öğrencinin yapması gerekenler
 
 - [x] Marka kararı: öğretim üyesi Tesla adının kalmasını istedi (22.12.2026)
 - [ ] `AI-LOG.md` ve `docs/RAPOR.md` içindeki taslak öğrenci notlarını okuyup kendi cümleleriyle düzeltmek
-- [ ] Nuxt 4 kullanımının (belge Nuxt 3 diyor) kabul edildiğinin teyidi
+- [x] Nuxt sürümü: belge Nuxt 3 istediği için proje Nuxt 3.21 sürümüne geçirildi
 - [x] Firebase projesini açmak ve `.env` dosyasını doldurmak
 - [ ] Demo videosu (3–5 dk) ve raporun kendi cümleleriyle tamamlanması
 - [ ] Savunma hazırlığı: her katmandan bir dosyayı açıklayabilmek

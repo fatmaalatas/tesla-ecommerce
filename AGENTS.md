@@ -5,10 +5,10 @@ Bu dosya, projede çalışan tüm yapay zeka kodlama ajanları (Gemini Code Assi
 ## 1. Proje Kapsamı ve Hedef
 - **Hedef Site:** Tesla (sayfa kapsamı ve akışlar örnek alınır). Marka ve model adları (Tesla, Model Y vb.) öğretim üyesinin isteğiyle düz metin olarak kullanılır; metinler bu proje için üretilir, fotoğraflar özgür lisanslı kaynaklardan alınır; resmî logo çizimi ve Tesla'nın kendi fotoğrafları kullanılmaz.
 - **Katalog Yapısı:** En az 100 ürün, 10 kategori (Şarj, Model S/Model 3/Model X/Model Y/Cybertruck Aksesuarları, Giyim, Yaşam Tarzı, Yedek Parça, Enerji) ve 8 koleksiyon/seri (Model S, Model 3, Model X, Model Y, Cybertruck, Roadster, Tesla Energy, Tesla Apparel).
-- **Telif ve Etik:** Gerçek Tesla API'lerine scraping yapmak, orijinal logo veya telifli ürün görsellerini doğrudan kopyalamak YASAKTIR. Tüm katalog verileri yerel JSON dosyalarında simüle edilir; yalnızca özgür lisanslı görseller kullanılır ve her biri `app/data/image-credits.json` içinde kaynağıyla yazılır.
+- **Telif ve Etik:** Gerçek Tesla API'lerine scraping yapmak, orijinal logo veya telifli ürün görsellerini doğrudan kopyalamak YASAKTIR. Tüm katalog verileri yerel JSON dosyalarında simüle edilir; yalnızca özgür lisanslı görseller kullanılır ve her biri `data/image-credits.json` içinde kaynağıyla yazılır.
 
 ## 2. Zorunlu Teknoloji Yığını
-- **Framework:** Nuxt 4 (Nuxt 3'ün devamı; arayüz klasörleri `app/` altındadır; Dosya tabanlı yönlendirme, `layouts/`, `middleware/`, `routeRules`).
+- **Framework:** Nuxt 3 (dosya tabanlı yönlendirme, `layouts/`, `middleware/`, `routeRules`).
 - **UI & Mantık:** Vue 3 **Composition API** (`<script setup lang="ts">`). Options API kullanımı KESİNLİKLE YASAKTIR.
 - **Dil:** TypeScript (`strict: true`). Açık `any` kullanımı YASAKTIR. Tüm merkezi tip ve arayüzler `types/` klasöründe tutulur (en az 12 tip/arayüz).
 - **Durum Yönetimi:** Pinia (`stores/` altında en az 5 store: `auth`, `cart`, `favorites`, `catalog`, `ui`).

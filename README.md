@@ -1,6 +1,6 @@
 # Tesla: Elektrikli Araç Mağazası
 
-Web Programlama dersi dönem projesi. Nuxt, Vue 3, TypeScript, Pinia, Express ve Firebase ile yazılmış, uçtan uca çalışan bir e-ticaret ön yüzü.
+Web Programlama dersi dönem projesi. Nuxt 3, Vue 3, TypeScript, Pinia, Express ve Firebase ile yazılmış, uçtan uca çalışan bir e-ticaret ön yüzü.
 
 **Hedef site:** Tesla (araç tanıtımı + aksesuar mağazası). Araç, enerji ve mağaza bölümlerini birleştirdiği için sayfa ve akış çeşitliliği yüksektir.
 **Yaklaşım:** Sayfa kapsamı, düzen ve akışlar Tesla'nın sitesi örnek alınarak sıfırdan yazıldı. Tesla ve model adları, öğretim üyesinin isteğiyle düz metin olarak kullanılır. Metinler ve ürün verisi bu proje için üretildi. Fotoğraflar Tesla'nın sitesinden değil, özgür lisanslı kaynaklardan (Unsplash, Wikimedia Commons, rawpixel) alındı; fotoğrafçı ve lisans listesi `/credits` sayfasındadır. Mağaza ürünlerindeki fotoğraflar temsilîdir.
@@ -42,17 +42,17 @@ npm run dev      # 2. terminal: site, http://localhost:3000
 
 ## Klasör yapısı
 
-Nuxt 4 kullanıldığı için arayüz klasörleri `app/` altındadır.
+Gereksinim belgesindeki yapı izlenir: arayüz klasörleri proje kökündedir.
 
 ```text
-app/components/{atoms,molecules,organisms}   Atomic Design katmanları
-app/layouts      Şablonlar: default, auth, checkout, account
-app/pages        Rotalar
-app/stores       Pinia: auth, cart, favorites, catalog, account, ui
-app/composables  useApi, useAuth, useCart, useProducts, useFavorites, useFormValidation, useDebounce, useToast
-app/middleware   auth, guest, cart-not-empty
-app/services     Kullanıcı verisi: ortak arayüz, Firebase ve demo uygulamaları
-app/plugins      firebase.client.ts, session.client.ts
+components/{atoms,molecules,organisms}   Atomic Design katmanları
+layouts          Şablonlar: default, auth, checkout, account
+pages            Rotalar
+stores           Pinia: auth, cart, favorites, catalog, account, ui
+composables      useApi, useAuth, useCart, useProducts, useFavorites, useFormValidation, useDebounce, useToast
+middleware       auth, guest, cart-not-empty
+services         Kullanıcı verisi: ortak arayüz, Firebase ve demo uygulamaları
+plugins          firebase.client.ts, session.client.ts
 types            Merkezi tipler (API de aynı dosyayı kullanır)
 server-api       Express API ve src/data/*.json
 tests            Vitest testleri
@@ -66,7 +66,7 @@ tests            Vitest testleri
 | SSG | `/about`, `/faq`, `/contact`, `/privacy`, `/returns`, `/terms`, `/credits` | İçerik nadiren değişir, HTML derlemede üretilir |
 | CSR | `/cart`, `/checkout/{address,shipping,payment}`, `/checkout/success/[id]`, `/auth/{login,register,forgot-password}`, `/account` ve alt sayfaları (`orders`, `orders/[id]`, `addresses`, `favorites`, `reviews`), `/drive` | Kullanıcıya özel; sunucu oturumu bilmez. `/drive` tarih listesini kullanıcının gününe göre üretir |
 
-**Pencereler:** mini sepet, mobil menü, mobil filtre, arama, giriş, adres ekle/düzenle, hızlı önizleme, bildirim. **Sistem:** 404 ve genel hata (`app/error.vue`).
+**Pencereler:** mini sepet, mobil menü, mobil filtre, arama, giriş, adres ekle/düzenle, hızlı önizleme, bildirim. **Sistem:** 404 ve genel hata (`error.vue`).
 
 ## API uçları (GET)
 

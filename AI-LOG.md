@@ -107,3 +107,10 @@
 - **Çıktı:** Firebase projesi, e-posta ile giriş, Frankfurt bölgesinde Firestore ve güvenlik kuralları kuruldu. Web ayarları yalnızca yerel `.env` dosyasına yazıldı. Kayıt, giriş, sepet, favori, adres, sipariş ve yorum gerçek veritabanında denendi; başka kullanıcının verisine erişim denemeleri reddedildi.
 - **Değerlendirme ve düzeltmeler:** Demo modunda görünmeyen üç hata bulundu: doğru parolayla girişten sonra yeniden giriş sayfasına dönülmesi, favori ürünün iki kez listelenmesi ve yanlış parolada genel bir hata mesajı çıkması. Oturum artık profil yüklendikten sonra bir kez bildiriliyor; emülatör testlerine iki yeni test eklendi (toplam 6).
 - **Öğrenci notu (taslak):** Demo modu anında yanıt verdiği için zamanlama hatalarını gizliyor. Gerçek servisle denemek bu yüzden gerekli.
+
+## Kayıt 17 - Nuxt 3'e geçiş
+- **Araç:** Claude Code
+- **İstem:** "Gereksinimleri oku, ona göre yap."
+- **Çıktı:** Belge Nuxt 3 istediği için proje Nuxt 4.7'den Nuxt 3.21'e, Vue Router 5'ten 4'e geçirildi. `app/` altındaki klasörler, belgedeki önerilen yapıya uygun olarak proje köküne taşındı.
+- **Değerlendirme ve düzeltmeler:** Sayfa ve bileşen kodunda değişiklik gerekmedi; yalnızca ayar dosyaları ve testlerdeki yollar güncellendi. Testler, tip denetimi, `build`, `generate`, temiz kurulum ve gerçek Firebase ile sipariş akışı yeniden denendi.
+- **Öğrenci notu (taslak):** Kullanılan sürüm, gereksinim belgesiyle baştan karşılaştırılmalıydı. `~` kısayolunun ana klasörü göstermesi, taşımayı kolaylaştırdı.
