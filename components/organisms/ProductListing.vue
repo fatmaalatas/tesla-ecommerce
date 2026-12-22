@@ -47,6 +47,7 @@ function goTo(page: number): void {
       <EmptyState v-else-if="data && !data.items.length" icon="search" title="Uygun ürün bulunamadı" text="Filtreleri azaltmayı veya başka bir kelime aramayı deneyin." />
       <template v-else-if="data && sections">
         <section v-for="group in groups" :id="sectionId(group.title)" :key="group.title" :class="['group', { dim: pending }]"><h2>{{ group.title }}</h2><ProductGrid :products="group.items" :columns="3" /></section>
+        <p class="all"><BaseButton variant="surface" @click="goTo(1)">Tüm Ürünleri Listele</BaseButton></p>
       </template>
       <ProductGrid v-else-if="data" :products="data.items" :columns="3" :class="{ dim: pending }" />
       <PaginationNav v-if="data && !sections" :page="data.page" :total-pages="data.totalPages" @change="goTo" />
@@ -62,6 +63,7 @@ function goTo(page: number): void {
 .listing { margin-top: 32px; scroll-margin-top: calc(var(--nav-height) + 16px); }
 .toolbar { display: flex; align-items: center; gap: 12px; margin-bottom: 20px; } .toolbar h1 { margin-right: auto; font-size: 24px; font-weight: 700; line-height: 32px; } .toolbar h1 + p { margin-right: 8px; }
 .group { margin-top: 48px; scroll-margin-top: calc(var(--nav-height) + 16px); } .group h2 { margin-bottom: 30px; font-size: 22px; font-weight: 400; line-height: 42px; } .toolbar + .group { margin-top: 24px; }
+.all { margin-top: 48px; text-align: center; }
 .toolbar p { margin-right: auto; color: var(--color-muted); }
 .chips { display: flex; flex-wrap: wrap; gap: 8px; margin-bottom: 20px; } .dim { opacity: 0.5; }
 @media (max-width: 640px) { .toolbar { flex-wrap: wrap; } .toolbar p, .toolbar h1 { width: 100%; } .toolbar > :last-child { margin-left: auto; } }

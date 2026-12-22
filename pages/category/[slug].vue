@@ -16,9 +16,10 @@ useSeoMeta({
   ogDescription: () => item.value?.description,
   ogImage: () => item.value?.image
 })
+const PAGE_SIZE = 6
 /** Sıralama, filtre veya sayfa seçilince bölümler yerine tek ve sayfalı liste gösterilir. */
 const grouped = computed(() => !['sort', 'page', 'collection', 'minPrice', 'maxPrice', 'inStock', 'discounted'].some(key => route.query[key]))
-const { data, status, error, refresh, query, update, clear } = await useProducts('category', () => ({ category: slug.value, ...(grouped.value ? { limit: 100 } : {}) }))
+const { data, status, error, refresh, query, update, clear } = await useProducts('category', () => ({ category: slug.value, limit: grouped.value ? 100 : PAGE_SIZE }))
 const heading = computed(() => (item.value?.name ?? 'Kategori').replace(/ Aksesuarları$/, ''))
 </script>
 

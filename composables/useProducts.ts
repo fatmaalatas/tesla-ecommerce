@@ -32,7 +32,8 @@ export async function useProducts(key: string, base: () => CatalogFilterParams, 
 
   function update(changes: Record<string, string>): void {
     const next: Record<string, string> = { ...route.query as Record<string, string>, page: '1', ...changes }
-    if (next.page === '1') delete next.page
+    // Yeni filtre ilk sayfadan başlar; sayfa açıkça seçildiyse adreste kalır.
+    if (!('page' in changes)) delete next.page
     void router.push({ query: Object.fromEntries(Object.entries(next).filter(([, v]) => v)) })
   }
   function clear(): void {
