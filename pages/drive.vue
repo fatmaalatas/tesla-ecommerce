@@ -87,7 +87,7 @@ function restart(): void {
     </div>
     <template v-else>
       <form id="randevu" class="drive" novalidate @submit.prevent="submit">
-        <header><h1 class="page-title">{{ model.name }} ile test sürüşü</h1><p>{{ model.description }}</p></header>
+        <header><h1 class="page-title">{{ model.name }} ile Test Sürüşü</h1><p>{{ model.description }}</p></header>
         <div class="photo"><BaseImage :src="model.sceneImage" :alt="model.name" eager /></div>
 
         <section>

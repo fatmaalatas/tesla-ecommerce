@@ -1,11 +1,14 @@
 <script setup lang="ts">
 const route = useRoute()
-const visible = computed(() => route.path === '/' || route.path.startsWith('/models'))
+/** Enerji ürünlerinde ve henüz satışta olmayan Roadster'da test sürüşü yoktur. */
+const visible = computed(() => route.path === '/' || (route.path.startsWith('/models') && !/powerwall|megapack|roadster/.test(route.path)))
+/** Araç sayfasındaysa randevu o modelle açılır. */
+const target = computed(() => route.params.slug ? `/drive?model=${String(route.params.slug)}` : '/drive')
 </script>
 
 <template>
   <div v-if="visible" class="drive-bar">
-    <NuxtLink to="/drive"><NavIcon name="steering-wheel" :size="22" /> Test sürüşü planla</NuxtLink>
+    <NuxtLink :to="target"><NavIcon name="steering-wheel" :size="22" /> Test Sürüşü Planlayın</NuxtLink>
   </div>
 </template>
 
