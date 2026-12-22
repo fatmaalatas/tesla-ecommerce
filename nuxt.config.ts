@@ -48,6 +48,9 @@ export default defineNuxtConfig({
     pageTransition: { name: 'page', mode: 'out-in' }
   },
 
+  // `nuxt generate`: sorgulu adresler (?color=, ?page=) aynı dosyaya yazılır, ayrıca üretilmez.
+  nitro: { prerender: { ignore: [/\?/] } },
+
   routeRules: {
     // SSR: SEO ve güncel katalog verisi
     '/': { ssr: true },
@@ -58,6 +61,7 @@ export default defineNuxtConfig({
     '/search': { ssr: true },
     '/campaigns/**': { ssr: true },
     '/models/**': { ssr: true },
+    '/design/**': { ssr: true },
     '/compare': { ssr: true },
     '/inventory': { ssr: true },
     '/locations': { ssr: true },

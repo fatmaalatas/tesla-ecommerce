@@ -66,6 +66,7 @@ function shiftColor(step: number): void {
         <BaseButton to="/drive">Test Sürüşü</BaseButton>
       </div>
     </template>
+    <BaseSpinner v-else />
   </div>
 </template>
 
