@@ -20,9 +20,15 @@ watch(options, (value) => {
     <VariantPicker v-if="product.options?.length" v-model="options" :options="product.options" />
     <p v-if="!product.inStock" class="form-error">Bu ürün şu anda stokta yok.</p>
     <p v-else-if="product.stockCount <= 10" class="form-note">Son {{ product.stockCount }} ürün</p>
-    <div class="actions">
+    <div class="buy">
+      <span class="label">Miktar</span>
       <QuantitySelector v-model="quantity" :max="Math.max(1, product.stockCount)" />
-      <BaseButton :disabled="!product.inStock" @click="addToCart(product, quantity, options)">{{ product.inStock ? 'Sepete ekle' : 'Tükendi' }}</BaseButton>
+      <BaseButton :disabled="!product.inStock" @click="addToCart(product, quantity, options)">{{ product.inStock ? 'Sepete Ekle' : 'Tükendi' }}</BaseButton>
     </div>
   </div>
 </template>
+
+<style scoped>
+.buy { display: grid; justify-items: start; gap: 8px; } .label { font-size: 14px; font-weight: 500; line-height: 20px; }
+.buy .base-button { width: 100%; max-width: 288px; margin-top: 12px; }
+</style>

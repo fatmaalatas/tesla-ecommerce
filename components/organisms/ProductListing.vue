@@ -33,9 +33,9 @@ function goTo(page: number): void {
         <SortSelect :model-value="query.sort" @update:model-value="emit('change', { sort: $event })" />
       </div>
       <div v-if="chips.length" class="chips"><FilterChip v-for="chip in chips" :key="chip.key + chip.id" :label="chip.label" @remove="removeChip(chip.key, chip.id)" /></div>
-      <ProductGrid v-if="pending && !data" :products="[]" loading />
+      <ProductGrid v-if="pending && !data" :products="[]" loading :columns="3" />
       <EmptyState v-else-if="data && !data.items.length" icon="search" title="Uygun ürün bulunamadı" text="Filtreleri azaltmayı veya başka bir kelime aramayı deneyin." />
-      <ProductGrid v-else-if="data" :products="data.items" :class="{ dim: pending }" />
+      <ProductGrid v-else-if="data" :products="data.items" :columns="3" :class="{ dim: pending }" />
       <PaginationNav v-if="data" :page="data.page" :total-pages="data.totalPages" @change="goTo" />
     </div>
     <DrawerPanel v-if="data" :open="drawerOpen" title="Filtrele" side="left" @close="drawerOpen = false">

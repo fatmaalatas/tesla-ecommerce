@@ -24,7 +24,7 @@ defineEmits<{ toggleFavorite: [], preview: [] }>()
 </template>
 
 <style scoped>
-.product-card { display: flex; flex-direction: column; gap: 6px; }
+.product-card { display: flex; flex-direction: column; gap: 2px; }
 .media { position: relative; aspect-ratio: 1; overflow: hidden; background: var(--color-surface); }
 .media a { display: block; height: 100%; }
 .second { position: absolute; inset: 0; opacity: 0; transition: opacity var(--transition-smooth); }
@@ -37,6 +37,6 @@ defineEmits<{ toggleFavorite: [], preview: [] }>()
 .round { position: absolute; right: 10px; width: 40px; height: 40px; border-radius: 50%; border: 0; background: #fff; display: grid; place-items: center; }
 .fav { top: 10px; } .fav[aria-pressed='true'] { color: var(--color-danger); }
 .quick { bottom: 10px; }
-.title { font-weight: 500; font-size: 15px; color: inherit; text-decoration: none; margin-top: 6px; }
+.title { font-weight: 500; font-size: 14px; line-height: 20px; color: inherit; text-decoration: none; margin-top: 6px; }
 .title:hover { text-decoration: underline; }
 </style>

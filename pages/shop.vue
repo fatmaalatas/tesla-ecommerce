@@ -14,7 +14,7 @@ const { data, status, error, refresh, query, update, clear } = await useProducts
 
 <template>
   <div>
-    <HeroBanner overlay title="Duvar şarj ünitesi" text="Evde şarj etmenin en kolay yolu" align="bottom" image="/images/hero-shop.webp" mobile-image="/images/hero-shop-mobile.webp" :primary="{ label: 'Şarj ürünlerini gör', href: '/category/charging' }" />
+    <HeroBanner overlay title="Duvar Tipi Şarj Ünitesi" text="Güne Dolu Bataryayla Başlayın" align="bottom" image="/images/hero-shop.webp" mobile-image="/images/hero-shop-mobile.webp" :primary="{ label: 'Şimdi Satın Al', href: '/product/duvar-tipi-sarj-unitesi' }" />
     <div class="container">
       <SnapRail label="Kategoriler" class="tiles"><OverlayCard v-for="c in catalog.categories" :key="c.id" :title="c.name" :image="c.image" :href="`/category/${c.slug}`" /></SnapRail>
       <ProductRail v-if="rails" title="Öne çıkanlar" :products="rails.featured" />

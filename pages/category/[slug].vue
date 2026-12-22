@@ -22,7 +22,7 @@ const { data, status, error, refresh, query, update, clear } = await useProducts
 <template>
   <div class="container">
     <BreadcrumbNav :items="[{ label: 'Shop', to: '/shop' }, { label: item?.name ?? 'Kategori' }]" />
-    <h1 class="page-title">{{ item?.name ?? 'Kategori' }}</h1>
+    <h1 class="page-title shop-title">{{ item?.name ?? 'Kategori' }}</h1>
     <p class="page-lead">{{ item?.description }}</p>
     <ProductListing :data="data" :pending="status === 'pending'" :failed="Boolean(error)" :query="query" hide-category @change="update" @clear="clear" @retry="refresh()" />
   </div>
