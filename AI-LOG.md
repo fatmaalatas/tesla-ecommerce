@@ -177,3 +177,10 @@
 - **Çıktı:** Tesla'nın üst menüsü tarayıcıda ölçüldü (56 px yükseklik, 120 x 24 px logo alanı, 24 px ikon, 32 px düğme). Aynı ölçülerde özgün bir SVG yazı çizildi; sağ tarafa Destek, Bölge ve Dil, Hesap ikonları kondu, Shop doğrudan bağlantı oldu. Bölge ve Dil penceresi eklendi.
 - **Değerlendirme ve düzeltmeler:** Tesla'nın logosu tescilli olduğu ve gereksinimler orijinal logoyu yasakladığı için harf biçimleri kopyalanmadı; ikonlar da bu proje için çizildi. Arama ve sepet mağaza sayfalarında, dolu sepet her sayfada görünür; favoriler, arama ve sepet mobil menüye, arama ve favoriler Keşfet menüsüne taşındı.
 - **Öğrenci notu (taslak):** Bir tasarımın ölçü ve düzeninden ilham almak ile tescilli işaretini kopyalamak farklı şeylerdir.
+
+## Kayıt 27 - Sayfa sayfa ikinci karşılaştırma
+- **Araç:** Claude Code
+- **İstem:** "Ödevi gerçek Tesla sitesiyle sayfa sayfa kıyasla, tıklanabilecek her şeye tıkla; metinler aynı olsun, logoyu daha fazla benzet."
+- **Çıktı:** Gerçek sitenin sayfaları ve menüleri tarayıcıda gezilip başlık, düğme ve bağlantı listesi çıkarıldı. Model Y ve Model 3 sayfalarına Premium ve Performance sekmeleri, `/supercharger`, `/updates` ve `/learn` sayfaları, karşılaştırmaya donanım bölümleri, envantere durum, renk ve sıralama seçimi, test sürüşüne sürüm tercihi, desteğe arama eklendi. Menü bağlantıları ve kısa başlıklar eşleştirildi, logo yazısı keskin köşeli olarak yeniden çizildi.
+- **Değerlendirme ve düzeltmeler:** Başlık, düğme, ürün adı ve teknik değerler aynı tutuldu; uzun açıklamalar aynı konuda yeniden yazıldı. Bir metnin birkaç kelimesini değiştirmek onu özgün yapmaz. Tescilli logonun harf biçimleri kopyalanmadı. Envanterde Premium araçların temel sürüm değerlerini göstermesi, Supercharger kapağında başlığın resmin altında kalması ve kırmızı Model Y kesitinin kesik ucu düzeltildi. Bütün sayfalarda düğmelere basan bir betikle konsol hatası, taşma ve kırık bağlantı arandı; bulunmadı.
+- **Öğrenci notu (taslak):** Sürüm sekmeleri tek bir veri dosyasından geldiği için yeni bir sürüm eklemek bileşen yazmayı gerektirmiyor.

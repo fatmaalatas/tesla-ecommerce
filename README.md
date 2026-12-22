@@ -63,7 +63,7 @@ tests            Vitest testleri
 | Mod | Sayfalar | Gerekçe |
 | --- | --- | --- |
 | SSR | `/`, `/shop`, `/category/[slug]`, `/collection`, `/collection/[slug]`, `/product/[id]`, `/search`, `/campaigns`, `/campaigns/[slug]`, `/models/[slug]`, `/design/[slug]`, `/compare`, `/inventory`, `/locations` | Arama motorları içeriği görmeli; fiyat, stok ve kampanya değişebilir |
-| SSG | `/charging`, `/home-charging`, `/about`, `/faq`, `/contact`, `/privacy`, `/returns`, `/terms`, `/credits` | İçerik nadiren değişir, HTML derlemede üretilir |
+| SSG | `/charging`, `/home-charging`, `/supercharger`, `/learn`, `/updates`, `/about`, `/faq`, `/contact`, `/privacy`, `/returns`, `/terms`, `/credits` | İçerik nadiren değişir, HTML derlemede üretilir |
 | CSR | `/cart`, `/checkout/{address,shipping,payment}`, `/checkout/success/[id]`, `/auth/{login,register,forgot-password}`, `/account` ve alt sayfaları (`orders`, `orders/[id]`, `addresses`, `favorites`, `reviews`, `appointments`), `/drive` | Kullanıcıya özel; sunucu oturumu bilmez. `/drive` tarih listesini kullanıcının gününe göre üretir |
 
 **Pencereler:** mini sepet, mobil menü, mobil filtre, arama, giriş, adres ekle/düzenle, hızlı önizleme, bildirim. **Sistem:** 404 ve genel hata (`error.vue`).

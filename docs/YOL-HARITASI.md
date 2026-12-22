@@ -50,6 +50,7 @@ Kaynak: Web Programlama – Dönem Projesi Gereksinim Belgesi.
 - [x] **R. Sayfa sayfa karşılaştırma:** fazla bölümler kaldırıldı, eksik sayfa ve bölümler eklendi; başlıklar, ürün adları ve yazı boyutları Tesla'dakiyle eşleştirildi
 - [x] **S. Son denetim:** gereksinim belgesinin kontrol listesi temiz bir kurulumda baştan sona doğrulandı
 - [x] **T. Güncel araç fotoğrafları:** eski kasa ve Tesla olmayan araç fotoğrafları özgür lisanslı, yeni kasa Tesla fotoğraflarıyla değiştirildi
+- [x] **U. İkinci sayfa karşılaştırması:** sürüm sekmeleri, Supercharger, Öğren ve Güncellemeleri Al sayfaları, donanım karşılaştırması, envanter süzgeçleri, yeni menü ve logo yazısı
 
 ## 3. Öğrencinin yapması gerekenler
 
