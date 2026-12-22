@@ -3,7 +3,7 @@
 Web Programlama dersi dönem projesi. Nuxt 3, Vue 3, TypeScript, Pinia, Express ve Firebase ile yazılmış, uçtan uca çalışan bir e-ticaret ön yüzü.
 
 **Hedef site:** Tesla (araç tanıtımı + aksesuar mağazası). Araç, enerji ve mağaza bölümlerini birleştirdiği için sayfa ve akış çeşitliliği yüksektir.
-**Yaklaşım:** Sayfa kapsamı, düzen ve akışlar Tesla'nın sitesi örnek alınarak sıfırdan yazıldı. Tesla ve model adları, öğretim üyesinin isteğiyle düz metin olarak kullanılır. Bölüm başlıkları, düğme ve ürün adları ile teknik değerler Tesla'nın Türkiye sitesini izler; açıklama metinleri, yorumlar ve diğer katalog verileri bu proje için yazıldı. Fotoğraflar Tesla'nın sitesinden değil, özgür lisanslı kaynaklardan (Unsplash, Pexels, Wikimedia Commons, rawpixel) alındı; fotoğrafçı ve lisans listesi `/credits` sayfasındadır. Mağaza ürünlerindeki fotoğraflar temsilîdir.
+**Yaklaşım:** Sayfa kapsamı, düzen ve akışlar Tesla'nın sitesi örnek alınarak sıfırdan yazıldı. Tesla ve model adları, öğretim üyesinin isteğiyle düz metin olarak kullanılır. Bölüm başlıkları, düğme ve ürün adları ile teknik değerler Tesla'nın Türkiye sitesini izler; açıklama metinleri, yorumlar ve diğer katalog verileri bu proje için yazıldı. Fotoğraflar Tesla'nın sitesinden değil, özgür lisanslı kaynaklardan (Unsplash, Pexels, Wikimedia Commons, rawpixel) alındı; fotoğrafçı ve lisans listesi `/credits` sayfasındadır. Bazı araç görselleri bu fotoğraflardan kesilip renklendirildi veya başka bir manzaraya yerleştirildi; yapılan işlem aynı sayfada belirtilir. Mağaza ürünlerindeki fotoğraflar temsilîdir.
 
 > Bu bir ders ödevidir. Tesla ile bağlantısı yoktur, fiyatlar ve özellikler örnektir, gerçek satış yapılmaz.
 
