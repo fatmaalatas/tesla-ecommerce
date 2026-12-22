@@ -100,3 +100,10 @@
 - **Çıktı:** SVG çizimlerin yerini Unsplash, Wikimedia Commons ve rawpixel üzerinde özgür lisansla paylaşılan 223 fotoğraf aldı. Araç renkleri ve ürün renk seçenekleri eldeki fotoğraflara göre düzenlendi. Her fotoğrafın sahibi, kaynağı ve lisansı `/credits` sayfasında yazıyor.
 - **Değerlendirme ve düzeltmeler:** Bütün ürünler fotoğraflarıyla yan yana kontrol edildi. "Dağ Baskılı Tişört" gibi fotoğrafa uymayan beş ürünün adı ya da açıklaması değiştirildi; saydam zemin deseni fotoğrafın içine işlenmiş bir filtre görseli ve konu dışı bir lastik fotoğrafı değiştirildi.
 - **Öğrenci notu (taslak):** İnternetteki her fotoğraf serbestçe kullanılamıyor. CC BY-SA gibi lisanslarda fotoğrafçının adını ve lisansı yazmak zorunlu.
+
+## Kayıt 16 - Gerçek Firebase bağlantısı
+- **Araç:** Claude Code
+- **İstem:** "Firebase ekle."
+- **Çıktı:** Firebase projesi, e-posta ile giriş, Frankfurt bölgesinde Firestore ve güvenlik kuralları kuruldu. Web ayarları yalnızca yerel `.env` dosyasına yazıldı. Kayıt, giriş, sepet, favori, adres, sipariş ve yorum gerçek veritabanında denendi; başka kullanıcının verisine erişim denemeleri reddedildi.
+- **Değerlendirme ve düzeltmeler:** Demo modunda görünmeyen üç hata bulundu: doğru parolayla girişten sonra yeniden giriş sayfasına dönülmesi, favori ürünün iki kez listelenmesi ve yanlış parolada genel bir hata mesajı çıkması. Oturum artık profil yüklendikten sonra bir kez bildiriliyor; emülatör testlerine iki yeni test eklendi (toplam 6).
+- **Öğrenci notu (taslak):** Demo modu anında yanıt verdiği için zamanlama hatalarını gizliyor. Gerçek servisle denemek bu yüzden gerekli.

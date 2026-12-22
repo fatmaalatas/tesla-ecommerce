@@ -25,6 +25,8 @@ npm run dev      # 2. terminal: site, http://localhost:3000
 3. `firestore.rules` içeriğini Firestore > Rules bölümünde yayınlayın.
 4. `SEED_EMAIL` ve `SEED_PASSWORD` değerlerini belirleyip `npm run seed` ile test kullanıcısı ve örnek sipariş oluşturun.
 
+`.env` depoya eklenmez; başka bir bilgisayarda dosyayı yeniden oluşturmak gerekir. `npm run dev` bu dosyayı kendisi okur. Derlenmiş site şöyle açılır: `node --env-file=.env .output/server/index.mjs`
+
 ### Harita
 `/drive` ve `/locations` sayfaları Leaflet ile OpenStreetMap haritası gösterir; API anahtarı gerekmez, internet bağlantısı gerekir. Harita açılmazsa konum listeden seçilebilir.
 

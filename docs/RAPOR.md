@@ -14,6 +14,7 @@ Denetim, kodun büyük bölümü, örnek veri ve testler yapay zeka ile üretild
 ## Yetersiz kaldığı noktalar
 - İlk hidrasyon çözümü hatalıydı, tarayıcı testiyle yakalandı.
 - Toplu ad değiştirme bazı başlıkları bozdu ("Model Seçin" → "Vegaeçin"); ekranda fark edilip düzeltildi.
+- Giriş, profil yüklenmeden tamamlanmış sayılıyordu ve kullanıcı yeniden giriş sayfasına dönüyordu. Demo modunda görünmeyen bu hata Firebase ile denenince ortaya çıktı.
 - Emülatör için önerilen araç sürümü kurulu Java ile uyumsuzdu.
 
 ## Kendi değerlendirmem
