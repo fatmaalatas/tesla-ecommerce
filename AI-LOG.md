@@ -170,3 +170,10 @@
 - **Çıktı:** Eski kasa araç gösteren sahneler, seçici kesitleri ve Tesla olmayan aksesuar fotoğrafları belirlendi; 60'tan fazla görsel, yeni kasa Model S, Model 3, Model X ve Model Y'yi gösteren özgür lisanslı fotoğraflarla değiştirildi. Model 3 ve Model Y kapaklarında araç kesiti, Tesla'nın sayfasındaki kompozisyona benzeyen bir yol fotoğrafına yerleştirildi.
 - **Değerlendirme ve düzeltmeler:** Tesla'nın kendi fotoğrafları kopyalanmadı; ödev notu eklemek kullanım hakkı vermiyor. Yeni kasa Model X'in kırmızı, mavi, siyah ve beyaz fotoğrafı bulunamadığı için gri aracın boyası renklendirildi. Montajda eski tekerleklerin görünmesi ve mobil kırpımların aracı kesmesi düzeltildi. Bisiklet taşıyıcı ile çeki demirinin yakın çekimi için Tesla fotoğrafı bulunamadı, temsilî görseller kaldı. Değiştirilen her görselin kaynağı ve yapılan işlem `/credits` sayfasına yazıldı.
 - **Öğrenci notu (taslak):** Bir fotoğrafı düzenlemek de lisansa bağlı; CC BY-SA fotoğraftan üretilen görsel aynı lisansla ve değişiklik belirtilerek paylaşılmalı.
+
+## Kayıt 26 - Üst menü, logo yazısı ve ikonlar
+- **Araç:** Claude Code
+- **İstem:** "Logo ve ikonlar çok farklı; Tesla'nın sitesinden almasan da kendin tasarla ama aynılarını üret."
+- **Çıktı:** Tesla'nın üst menüsü tarayıcıda ölçüldü (56 px yükseklik, 120 x 24 px logo alanı, 24 px ikon, 32 px düğme). Aynı ölçülerde özgün bir SVG yazı çizildi; sağ tarafa Destek, Bölge ve Dil, Hesap ikonları kondu, Shop doğrudan bağlantı oldu. Bölge ve Dil penceresi eklendi.
+- **Değerlendirme ve düzeltmeler:** Tesla'nın logosu tescilli olduğu ve gereksinimler orijinal logoyu yasakladığı için harf biçimleri kopyalanmadı; ikonlar da bu proje için çizildi. Arama ve sepet mağaza sayfalarında, dolu sepet her sayfada görünür; favoriler, arama ve sepet mobil menüye, arama ve favoriler Keşfet menüsüne taşındı.
+- **Öğrenci notu (taslak):** Bir tasarımın ölçü ve düzeninden ilham almak ile tescilli işaretini kopyalamak farklı şeylerdir.
