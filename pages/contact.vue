@@ -16,6 +16,9 @@ const OFFICES = [
 const toast = useToast()
 const form = reactive({ name: '', email: '', message: '' })
 const { errors, touch, validate, reset } = useFormValidation(form, { name: [required('Ad soyad')], email: [required('E-posta'), email], message: [required('Mesaj'), minLength(10, 'Mesaj')] })
+// Tasarım sayfasından gelindiyse seçilen araç mesaja yazılır. Sayfa önceden üretildiği için adres tarayıcıda okunur.
+const route = useRoute()
+onMounted(() => { if (typeof route.query.konu === 'string') form.message = route.query.konu.slice(0, 300) })
 function submit(): void {
   if (!validate()) return
   Object.assign(form, { name: '', email: '', message: '' })

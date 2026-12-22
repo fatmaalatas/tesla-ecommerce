@@ -1,5 +1,6 @@
 <script setup lang="ts">
 import type { Vehicle } from '~~/types'
+import { PAINT_NAMES, optionsFor, type DesignOption } from '~/data/designOptions'
 import { formatPrice } from '~/utils/format'
 import { COLOR_NAMES, vehicleImage } from '~/utils/vehicles'
 
@@ -9,22 +10,22 @@ const { data: vehicle, error, refresh } = await useAsyncData(`vehicle:${slug}`, 
 if (error.value?.statusCode === 404) throw createError({ statusCode: 404, message: 'Model bulunamadı', fatal: true })
 useSeoMeta({ title: () => `${vehicle.value?.name ?? 'Model'} tasarla`, description: 'Renk, jant ve kabin seçeneklerinizi belirleyin.', ogTitle: 'Kendin tasarla | Tesla' })
 
-interface DesignOption { id: string, name: string, price: number }
-const PACKS: DesignOption[] = [{ id: 'base', name: 'Standart', price: 0 }, { id: 'plus', name: 'Long Range', price: 310000 }, { id: 'sport', name: 'Performance', price: 620000 }]
-const WHEELS: DesignOption[] = [{ id: '19', name: '19 inç standart jant', price: 0 }, { id: '20', name: '20 inç hafif alaşım jant', price: 85000 }]
-const CABINS: DesignOption[] = [{ id: 'dark', name: 'Koyu kabin', price: 0 }, { id: 'light', name: 'Açık renk kabin', price: 55000 }]
+const { trims: PACKS, wheels: WHEELS, cabins: CABINS } = optionsFor(slug)
 const COLOR_PRICE = 42000
 const colors = computed(() => vehicle.value?.colors ?? [])
 const asked = useRoute().query.color
 const color = ref(typeof asked === 'string' && colors.value.includes(asked) ? asked : colors.value[0] ?? 'white')
 const pack = ref('base')
-const wheel = ref('19')
-const cabin = ref('dark')
+const wheel = ref(WHEELS[0]?.id ?? '')
+const cabin = ref(CABINS[0]?.id ?? '')
+const subscribed = ref(false)
 const pick = (list: DesignOption[], id: string): DesignOption => list.find(o => o.id === id) ?? { id: '', name: '', price: 0 }
 const choices = computed(() => [pick(PACKS, pack.value), pick(WHEELS, wheel.value), pick(CABINS, cabin.value)])
 const colorPrice = computed(() => color.value === colors.value[0] ? 0 : COLOR_PRICE)
 const total = computed(() => (vehicle.value?.basePrice ?? 0) + colorPrice.value + choices.value.reduce((sum, o) => sum + o.price, 0))
-const summary = computed(() => [COLOR_NAMES[color.value], ...choices.value.map(o => o.name)].join(' · '))
+const summary = computed(() => [choices.value[0]?.note, PAINT_NAMES[color.value], ...choices.value.slice(1).map(o => o.name)].filter(Boolean).join(' · '))
+const chosenName = computed(() => PACKS.length && choices.value[0]?.name.startsWith(vehicle.value?.name ?? '-') ? choices.value[0].name : vehicle.value?.name ?? '')
+const requestLink = computed(() => `/contact?konu=${encodeURIComponent(`Ön talep: ${chosenName.value} (${summary.value}), ${formatPrice(total.value)}`)}`)
 const extra = (price: number): string => price ? `+${formatPrice(price)}` : 'Dahil'
 function shiftColor(step: number): void {
   const count = colors.value.length
@@ -51,19 +52,20 @@ function shiftColor(step: number): void {
           <p class="lead">{{ vehicle.tagline }}</p>
           <div class="box">
             <dl><div v-for="s in vehicle.specs.slice(0, 3)" :key="s.name"><dd>{{ s.value }}</dd><dt>{{ s.name }}</dt></div></dl>
-            <BaseRadio v-for="o in PACKS" :key="o.id" v-model="pack" name="pack" :value="o.id"><span class="row">{{ o.name }} <b>{{ extra(o.price) }}</b></span></BaseRadio>
+            <BaseRadio v-for="o in PACKS" :key="o.id" v-model="pack" name="pack" :value="o.id"><span class="row"><span>{{ o.name }}<small v-if="o.note">{{ o.note }}</small></span> <b>{{ formatPrice(vehicle.basePrice + o.price) }}</b></span></BaseRadio>
             <NuxtLink to="/compare" class="compare">Modelleri Karşılaştırın <NavIcon name="chevron-right" :size="16" /></NuxtLink>
           </div>
-          <section><h2>Boya</h2><div class="swatches"><ColorSwatch v-for="c in colors" :key="c" :color="c" :label="COLOR_NAMES[c] ?? c" :selected="c === color" @select="color = c" /></div><p class="picked">{{ COLOR_NAMES[color] }} <b>{{ extra(colorPrice) }}</b></p></section>
+          <section><h2>Dış</h2><div class="swatches"><ColorSwatch v-for="c in colors" :key="c" :color="c" :label="PAINT_NAMES[c] ?? c" :selected="c === color" @select="color = c" /></div><p class="picked">{{ PAINT_NAMES[color] }} <b>{{ extra(colorPrice) }}</b></p></section>
           <section><h2>Jantlar</h2><BaseRadio v-for="o in WHEELS" :key="o.id" v-model="wheel" name="wheel" :value="o.id"><span class="row">{{ o.name }} <b>{{ extra(o.price) }}</b></span></BaseRadio></section>
           <section><h2>İç Mekan</h2><BaseRadio v-for="o in CABINS" :key="o.id" v-model="cabin" name="cabin" :value="o.id"><span class="row">{{ o.name }} <b>{{ extra(o.price) }}</b></span></BaseRadio></section>
+          <section><h2>Tesla Assisted Driving Basic</h2><p class="assist">Şeridi ve hızı korumaya, şerit değiştirmeye ve park etmeye yardım eden özellikler. Türkiye'de henüz sunulmuyor; açıldığında yasal onaya bağlı olacak ve sürücünün dikkati yine gerekecek.</p><BaseCheckbox v-model="subscribed" label="Aylık Abonelik - ₺ 4.990 /ay" /></section>
           <p class="form-note">Araçlar çevrim içi satılmaz; fiyatlar ve seçenekler örnektir.</p>
         </div>
       </div>
       <div class="summary">
-        <div class="chosen"><strong>{{ vehicle.name }}</strong><span>{{ summary }}</span></div>
+        <div class="chosen"><strong>{{ chosenName }}</strong><span>{{ summary }}</span></div>
         <div class="total" role="status"><strong>{{ formatPrice(total) }}</strong><span>Örnek fiyat</span></div>
-        <BaseButton to="/drive">Test Sürüşü</BaseButton>
+        <BaseButton variant="surface" :to="`/drive?model=${vehicle.slug}`">Test Sürüşü</BaseButton><BaseButton :to="requestLink">Ön Talep Beyanı Gönder</BaseButton>
       </div>
     </template>
     <BaseSpinner v-else />
@@ -87,4 +89,5 @@ dl { display: grid; grid-template-columns: repeat(3, 1fr); gap: 8px; margin-bott
 .chosen { margin-right: auto; min-width: 0; } .summary strong { display: block; font-size: 18px; font-weight: 500; } .summary span { font-size: 12px; color: var(--color-muted); }
 @media (max-width: 960px) { .designer { grid-template-columns: minmax(0, 1fr); gap: 0; padding: 0 20px 40px; } .view { position: static; height: auto; min-height: 0; gap: 20px; padding: 28px 0 0; } .summary { padding: 12px 20px; gap: 16px; } .chosen span { display: none; } }
 @media (max-width: 480px) { .chosen { display: none; } .total { margin-right: auto; } }
+.row small { display: block; font-size: 12px; font-weight: 400; color: var(--color-muted); } .assist { margin-bottom: 14px; font-size: 14px; line-height: 20px; color: var(--color-text-secondary); }
 </style>
