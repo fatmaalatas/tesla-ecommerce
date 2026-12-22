@@ -1,12 +1,12 @@
 <script setup lang="ts">
 interface HeroLink { label: string, href: string }
-withDefaults(defineProps<{ title: string, text?: string, image: string, mobileImage?: string, primary: HeroLink, secondary?: HeroLink, align?: 'top' | 'bottom', focus?: string }>(), { align: 'top', focus: 'center' })
+withDefaults(defineProps<{ title: string, text?: string, image: string, mobileImage?: string, primary: HeroLink, secondary?: HeroLink, align?: 'top' | 'bottom', focus?: string, overlay?: boolean }>(), { align: 'top', focus: 'center' })
 </script>
 
 <template>
-  <section :class="['full-hero', align]">
+  <section :class="['full-hero', align, { overlay }]">
     <picture>
-      <source v-if="mobileImage" media="(max-width: 700px)" :srcset="mobileImage">
+      <source v-if="mobileImage" media="(max-width: 900px)" :srcset="mobileImage">
       <BaseImage :src="image" alt="" eager :style="{ objectPosition: focus }" />
     </picture>
     <div class="copy">
@@ -21,15 +21,20 @@ withDefaults(defineProps<{ title: string, text?: string, image: string, mobileIm
 </template>
 
 <style scoped>
-.full-hero { position: relative; height: calc(100svh - 120px); min-height: 520px; display: flex; justify-content: center; color: #fff; overflow: hidden; background: #2b3038; }
+.full-hero { position: relative; height: calc(100svh - 222px); min-height: 480px; display: flex; justify-content: center; color: #fff; overflow: hidden; background: #2b3038; }
+.overlay { height: calc(100svh - 198px); min-height: 520px; }
+.overlay.bottom { height: 100svh; }
 picture { position: absolute; inset: 0; }
-.full-hero::after { content: ''; position: absolute; inset: 0; background: linear-gradient(rgb(0 0 0 / 0.42), transparent 45%); }
-.bottom::after { background: linear-gradient(rgb(0 0 0 / 0.4), transparent 25%, transparent 50%, rgb(0 0 0 / 0.65)); }
-.copy { position: relative; z-index: 1; width: 100%; padding: calc(var(--nav-height) + 28px) 24px 48px; display: flex; flex-direction: column; align-items: center; gap: 10px; text-align: center; }
+/* Tesla'daki gibi fotoğraf aydınlık kalır; yalnızca yazının arkası hafifçe koyulaşır. */
+.full-hero::after { content: ''; position: absolute; inset: 0; background: linear-gradient(rgb(0 0 0 / 0.26), transparent 42%); }
+.overlay::after { background: linear-gradient(rgb(0 0 0 / 0.42), rgb(0 0 0 / 0.2) 32%, transparent 56%); }
+.bottom::after { background: linear-gradient(rgb(0 0 0 / 0.32), transparent 20%, transparent 60%, rgb(0 0 0 / 0.5)); }
+.copy { position: relative; z-index: 1; width: 100%; padding: 48px 24px 56px; display: flex; flex-direction: column; align-items: center; gap: 0; text-align: center; }
+.overlay .copy { padding-top: 76px; }
 .bottom .copy { justify-content: flex-end; }
-h1 { font-size: clamp(38px, 4.4vw, 56px); font-weight: 600; line-height: 1.1; letter-spacing: -0.02em; }
-p { font-size: 17px; font-weight: 500; }
-.cta { display: flex; gap: 12px; margin-top: 10px; width: 100%; justify-content: center; }
-.cta > * { flex: 0 1 220px; border: 0; }
+h1 { font-size: clamp(40px, 4vw, 56px); font-weight: 500; line-height: 1; letter-spacing: -0.02em; }
+p { margin-top: 8px; font-size: 20px; line-height: 28px; }
+.cta { display: flex; gap: 8px; margin-top: 24px; width: 100%; justify-content: center; }
+.cta > * { flex: 0 1 200px; border: 0; }
 @media (max-width: 700px) { .cta > * { flex: 1 1 0; padding: 0 12px; } }
 </style>

@@ -30,7 +30,7 @@ watch(() => route.fullPath, () => {
 <template>
   <header :class="['site-header', { solid: scrolled || activeGroup }]" @keydown.esc="active = null" @mouseleave="active = null">
     <div class="bar">
-      <div class="brand"><TeslaLogo /><NuxtLink v-if="inShop" to="/shop" class="shop">Mağaza</NuxtLink></div>
+      <div class="brand"><TeslaLogo /><NuxtLink v-if="inShop" to="/shop" class="shop">Shop</NuxtLink></div>
       <nav class="desktop" aria-label="Ana menü">
         <button v-for="group in navGroups" :key="group.id" type="button" :aria-expanded="active === group.id" @mouseenter="active = group.id" @click="active = group.id">{{ group.name }}</button>
       </nav>
@@ -43,6 +43,7 @@ watch(() => route.fullPath, () => {
         <button type="button" class="burger" @click="ui.open('menu')">Menü</button>
       </div>
     </div>
+    <div v-if="activeGroup" class="veil" @mouseenter="active = null" />
     <div v-if="activeGroup" class="mega">
       <ul v-if="activeGroup.cards" class="cards">
         <li v-for="card in activeGroup.cards" :key="card.label">
@@ -60,18 +61,20 @@ watch(() => route.fullPath, () => {
 .site-header { position: sticky; top: 0; z-index: 50; background: #fff; transition: background-color var(--transition-smooth), color var(--transition-smooth); }
 .bar { height: var(--nav-height); display: grid; grid-template-columns: 1fr auto 1fr; align-items: center; gap: 16px; padding: 0 clamp(16px, 3.6vw, 48px); }
 .brand { display: flex; align-items: center; gap: 14px; }
-.shop { color: inherit; text-decoration: none; font-weight: 500; font-size: 15px; padding-left: 14px; border-left: 1.5px solid currentColor; line-height: 1.1; }
+.shop { color: inherit; text-decoration: none; font-weight: 500; font-size: 15px; padding-left: 14px; border-left: 1px solid currentColor; line-height: 1.1; }
 .desktop { display: flex; }
-.desktop button { background: none; border: 0; padding: 7px 16px; border-radius: var(--radius-sm); font-size: 14px; font-weight: 500; transition: background-color var(--transition-smooth); }
+.desktop button { background: none; border: 0; padding: 6px 16px; border-radius: var(--radius-sm); font-size: 14px; line-height: 20px; font-weight: 500; transition: background-color var(--transition-smooth); }
 .desktop button:hover, .desktop button[aria-expanded='true'] { background: rgb(0 0 0 / 0.06); }
-.tools { grid-column: 3; justify-self: end; display: flex; gap: 2px; }
-.tools > * { position: relative; min-width: 42px; height: 42px; display: grid; place-items: center; background: none; border: 0; border-radius: var(--radius-sm); color: inherit; }
+.tools { grid-column: 3; justify-self: end; display: flex; gap: 4px; }
+.tools > * { position: relative; min-width: 32px; height: 32px; display: grid; place-items: center; background: none; border: 0; border-radius: var(--radius-sm); color: inherit; }
 .tools > *:hover { background: rgb(0 0 0 / 0.06); }
-.cart b { position: absolute; top: 2px; right: 0; min-width: 18px; height: 18px; padding: 0 5px; border-radius: 9px; background: var(--color-accent); color: #fff; font-size: 11px; line-height: 18px; text-align: center; }
+.cart b { position: absolute; top: -5px; right: -7px; min-width: 18px; height: 18px; padding: 0 5px; border-radius: 9px; background: var(--color-accent); color: #fff; font-size: 11px; line-height: 18px; text-align: center; }
 .tools .burger { display: none; padding: 0 12px; font-weight: 500; font-size: 15px; }
-.mega { position: absolute; inset: 100% 0 auto; min-height: 260px; display: flex; justify-content: center; gap: 48px; padding: 28px clamp(16px, 3.6vw, 48px) 48px; background: #fff; box-shadow: 0 24px 32px rgb(0 0 0 / 0.08); }
-.cards { flex: 0 1 960px; display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 28px; text-align: center; }
-.art { aspect-ratio: 16 / 10; border-radius: var(--radius); overflow: hidden; margin-bottom: 10px; } .cards strong { font-weight: 600; font-size: 17px; }
+/* Menü açıkken arkadaki sayfa Tesla'daki gibi bulanıklaşır. */
+.veil { position: fixed; inset: var(--nav-height) 0 0; z-index: -1; background: rgb(128 128 128 / 0.42); backdrop-filter: blur(8px); }
+.mega { position: absolute; inset: 100% 0 auto; min-height: 260px; display: flex; justify-content: center; gap: 40px; padding: 24px clamp(16px, 3.6vw, 48px) 40px; background: #fff; }
+.cards { flex: 0 1 860px; display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 20px 28px; text-align: center; }
+.art { aspect-ratio: 15 / 8; max-width: 230px; margin: 0 auto 4px; border-radius: var(--radius-sm); overflow: hidden; } .cards strong { font-weight: 500; font-size: 17px; }
 .card-links { display: flex; justify-content: center; gap: 16px; font-size: 14px; }
 .card-links a { color: var(--color-muted); text-underline-offset: 4px; } .card-links a:hover { color: var(--color-ink); }
 .extra { flex: 0 0 220px; border-left: 1px solid var(--color-divider); padding-left: 40px; }

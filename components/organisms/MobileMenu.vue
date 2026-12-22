@@ -16,5 +16,5 @@ const auth = useAuthStore()
 </template>
 
 <style scoped>
-.link { display: flex; gap: 10px; padding: 10px 0; color: inherit; text-decoration: none; } .main { font-weight: 600; padding: 16px 0; }
+.link { display: flex; gap: 10px; padding: 10px 0; color: inherit; text-decoration: none; } .main { font-weight: 500; padding: 16px 0; }
 </style>

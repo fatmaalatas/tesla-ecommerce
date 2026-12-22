@@ -23,6 +23,6 @@ async function leave(): Promise<void> {
 <style scoped>
 .account-nav { display: grid; gap: 4px; align-content: start; } p { padding: 0 14px 14px; overflow-wrap: anywhere; } small { color: var(--color-muted); }
 a, button { display: flex; align-items: center; gap: 12px; padding: 11px 14px; border-radius: var(--radius-sm); color: inherit; text-decoration: none; background: none; border: 0; font-size: 15px; white-space: nowrap; }
-a:hover, button:hover { background: var(--color-surface); } .router-link-exact-active { background: var(--color-accent-soft); font-weight: 600; }
+a:hover, button:hover { background: var(--color-surface); } .router-link-exact-active { background: var(--color-accent-soft); font-weight: 500; }
 @media (max-width: 860px) { .account-nav { display: flex; overflow-x: auto; } p { display: none; } }
 </style>

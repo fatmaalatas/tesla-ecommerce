@@ -15,7 +15,7 @@ const { data, status, error, refresh } = await useAsyncData('home', async () => 
 
 <template>
   <div>
-    <HeroBanner title="Model Y" text="Beş kişilik kabin, 565 km menzil" image="/images/hero-model-y.webp" mobile-image="/images/hero-model-y-mobile.webp" :primary="{ label: 'Kendin tasarla', href: '/design/model-y' }" :secondary="{ label: 'Test sürüşü', href: '/drive' }" />
+    <HeroBanner title="Model Y" image="/images/scenes/model-y.webp" mobile-image="/images/scenes/model-y-mobile.webp" :primary="{ label: 'Kendin tasarla', href: '/design/model-y' }" :secondary="{ label: 'Test sürüşü', href: '/drive' }" />
     <section class="band" aria-label="Modeller"><CardCarousel :slides="vehicleSlides" /></section>
     <section class="promos" aria-label="Keşfet">
       <article v-for="card in promoCards" :key="card.title">
@@ -28,7 +28,7 @@ const { data, status, error, refresh } = await useAsyncData('home', async () => 
       <ErrorState v-if="error" message="Mağaza ürünleri yüklenemedi." @retry="refresh()" />
       <ProductGrid v-else-if="status === 'pending' && !data" :products="[]" loading />
       <template v-else-if="data">
-        <ProductRail title="Mağazadan öne çıkanlar" :products="data.featured" to="/shop" />
+        <ProductRail title="Tesla Shop'tan öne çıkanlar" :products="data.featured" to="/shop" />
         <section class="section">
           <h2 class="section-title">Kategoriler</h2>
           <SnapRail label="Kategoriler" class="tiles"><OverlayCard v-for="c in data.categories" :key="c.id" :title="c.name" :image="c.image" :href="`/category/${c.slug}`" /></SnapRail>
@@ -42,14 +42,14 @@ const { data, status, error, refresh } = await useAsyncData('home', async () => 
 </template>
 
 <style scoped>
-.band { padding-top: 24px; }
-.promos { display: grid; grid-template-columns: 1fr 1fr; gap: 24px; padding: 32px 48px; }
-.promos article { display: grid; grid-template-columns: 3fr 2fr; min-height: 240px; border-radius: var(--radius); overflow: hidden; background: var(--color-surface); }
-.promos article > div { padding: 32px; display: flex; flex-direction: column; align-items: flex-start; gap: 6px; } .promos article .base-button { margin-top: auto; }
+.band { padding-top: 48px; }
+.promos { display: grid; grid-template-columns: 1fr 1fr; gap: 24px; padding: 48px 48px 0; }
+.promos article { display: grid; grid-template-columns: 2fr 1fr; min-height: 220px; border-radius: var(--radius); overflow: hidden; background: var(--color-surface); }
+.promos article > div { padding: 32px 24px 32px 48px; display: flex; flex-direction: column; align-items: flex-start; gap: 4px; } .promos article .base-button { margin-top: auto; min-width: 180px; border-color: transparent; }
 .promos article > img { height: 100%; min-height: 0; }
-.promos h2 { font-size: 26px; font-weight: 600; } .promos p { color: var(--color-text-secondary); font-size: 14px; }
+.promos h2 { font-size: 34px; line-height: 44px; font-weight: 500; letter-spacing: -0.02em; } .promos p { color: var(--color-muted); font-size: 20px; line-height: 28px; }
 .tiles { --item: clamp(200px, 22vw, 300px); margin-top: 20px; }
 .offers { display: grid; grid-template-columns: 1fr 1fr; gap: 24px; }
-.offers a { background: var(--color-surface); border-radius: var(--radius); padding: 28px; color: inherit; text-decoration: none; display: grid; gap: 6px; } .offers h2 { font-size: 20px; } .offers span { font-weight: 600; }
-@media (max-width: 860px) { .promos, .offers { grid-template-columns: minmax(0, 1fr); } .promos { padding: 24px 20px; } }
+.offers a { background: var(--color-surface); border-radius: var(--radius); padding: 28px; color: inherit; text-decoration: none; display: grid; gap: 6px; } .offers h2 { font-size: 20px; } .offers span { font-weight: 500; }
+@media (max-width: 860px) { .promos, .offers { grid-template-columns: minmax(0, 1fr); } .promos { padding: 32px 20px 0; } .promos article > div { padding: 28px 16px 28px 24px; } .promos h2 { font-size: 28px; line-height: 36px; } .promos p { font-size: 16px; line-height: 24px; } }
 </style>

@@ -164,12 +164,12 @@ onMounted(() => {
 
 <style scoped>
 .card-carousel-wrapper {
-  --card-w: 78%;
+  --card-w: min(1024px, 71.2%);
   --gap: 24px;
   --edge: 48px;
   position: relative;
   width: 100%;
-  padding-bottom: 16px;
+  padding-bottom: 0;
   overflow: hidden;
   box-sizing: border-box;
 }
@@ -190,11 +190,11 @@ onMounted(() => {
 .carousel-card {
   flex: 0 0 var(--card-w);
   width: var(--card-w);
-  height: min(620px, 74vh);
+  aspect-ratio: 1024 / 580;
   border-radius: var(--radius);
   overflow: hidden;
   position: relative;
-  background-color: #171A20;
+  background-color: var(--color-ink);
   box-sizing: border-box;
 }
 
@@ -216,12 +216,13 @@ onMounted(() => {
   inset: 0;
   display: flex;
   flex-direction: column;
-  padding: 28px 36px 36px;
+  padding: 32px 40px 40px;
   background: linear-gradient(
     180deg,
-    rgba(0, 0, 0, 0.25) 0%,
-    transparent 42%,
-    rgba(0, 0, 0, 0.72) 100%
+    rgba(0, 0, 0, 0.18) 0%,
+    transparent 24%,
+    transparent 56%,
+    rgba(0, 0, 0, 0.42) 100%
   );
   box-sizing: border-box;
   pointer-events: none;
@@ -232,11 +233,11 @@ onMounted(() => {
 }
 
 .card-tag {
-  font-size: 16px;
+  font-size: 17px;
+  line-height: 20px;
   font-weight: 500;
   color: #ffffff;
   align-self: flex-start;
-  text-shadow: 0 1px 4px rgba(0, 0, 0, 0.35);
 }
 
 .card-bottom-content {
@@ -244,50 +245,51 @@ onMounted(() => {
   display: flex;
   flex-direction: column;
   align-items: flex-start;
-  gap: 20px;
-  max-width: 580px;
+  gap: 24px;
+  max-width: 640px;
 }
 
 .title-subtitle-group {
   display: flex;
   flex-direction: column;
-  gap: 6px;
+  gap: 0;
 }
 
 .card-subtitle {
-  font-size: 16px;
-  font-weight: 500;
-  color: rgba(255, 255, 255, 0.9);
+  font-size: 20px;
+  line-height: 28px;
+  color: #ffffff;
   margin: 0;
 }
 
 .card-title {
-  font-size: clamp(28px, 3vw, 42px);
-  font-weight: 600;
+  font-size: clamp(30px, 3.4vw, 48px);
+  font-weight: 500;
   color: #ffffff;
   margin: 0;
-  line-height: 1.12;
-  letter-spacing: -0.01em;
+  line-height: 1.17;
+  letter-spacing: -0.02em;
 }
 
 .card-cta-group {
   display: flex;
   flex-wrap: wrap;
-  gap: 12px;
+  gap: 8px;
   align-items: center;
 }
 
 .card-cta-group :deep(.base-button) {
-  min-width: 165px;
+  min-width: 160px;
+  border-color: transparent;
 }
 
 .carousel-arrow {
   position: absolute;
-  top: calc(min(620px, 74vh) / 2 - 19px);
+  top: calc((100% - 36px) / 2 - 20px);
   width: 40px;
   height: 40px;
   background: rgba(255, 255, 255, 0.88);
-  color: #171A20;
+  color: var(--color-ink);
   border: none;
   border-radius: 4px;
   display: flex;
@@ -316,13 +318,13 @@ onMounted(() => {
   display: flex;
   justify-content: center;
   align-items: center;
-  gap: 10px;
-  margin-top: 20px;
+  gap: 8px;
+  margin-top: 24px;
 }
 
 .carousel-dot {
-  width: 10px;
-  height: 10px;
+  width: 12px;
+  height: 12px;
   border-radius: 50%;
   border: none;
   background-color: #B8B9BC;
@@ -332,10 +334,10 @@ onMounted(() => {
 }
 
 .carousel-dot.active {
-  background-color: #171A20;
+  background-color: var(--color-ink);
 }
 
-@media (max-width: 768px) {
+@media (max-width: 860px) {
   .card-carousel-wrapper {
     --card-w: 86%;
     --gap: 16px;
@@ -343,6 +345,7 @@ onMounted(() => {
   }
 
   .carousel-card {
+    aspect-ratio: auto;
     height: 440px;
   }
 
@@ -351,7 +354,7 @@ onMounted(() => {
   }
 
   .carousel-arrow {
-    top: 201px;
+    top: 200px;
   }
 
   .card-cta-group {

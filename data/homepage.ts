@@ -7,7 +7,7 @@ export interface CarouselSlide { title: string, image: string, primaryCta: NavLi
 
 const model = (label: string, slug: string): NavCard => ({
   label, image: vehicleImage(slug, slug === 'cybertruck' ? 'silver' : slug === 'roadster' ? 'red' : 'white'),
-  links: [{ label: 'İncele', href: `/models/${slug}` }, { label: 'Kendin tasarla', href: `/design/${slug}` }]
+  links: [{ label: 'İncele', href: `/models/${slug}` }, { label: 'Şimdi tasarla', href: `/design/${slug}` }]
 })
 const category = (label: string, slug: string): NavCard => ({
   label, image: `/images/categories/${slug}.webp`, links: [{ label: 'Ürünleri gör', href: `/category/${slug}` }]
@@ -48,7 +48,7 @@ export const navGroups: NavGroup[] = [
     ]
   },
   {
-    id: 'magaza', name: 'Mağaza',
+    id: 'magaza', name: 'Shop',
     cards: [category('Şarj', 'charging'), category('Giyim', 'apparel'), category('Yaşam Tarzı', 'lifestyle')],
     links: [
       { label: 'Tüm mağaza', href: '/shop' }, { label: 'Şarj', href: '/category/charging' }, { label: 'Giyim', href: '/category/apparel' },
@@ -81,5 +81,5 @@ export const energySlides: CarouselSlide[] = [
 
 export const promoCards = [
   { title: 'Karşılaştır', text: 'Menzil, hız ve fiyatı yan yana görün.', image: '/images/promo-envanter.webp', link: { label: 'Modelleri karşılaştır', href: '/compare' } },
-  { title: 'Tesla Mağaza', text: 'Aksesuar, giyim ve şarj ekipmanları.', image: '/images/promo-shop.webp', link: { label: 'Alışverişe başla', href: '/shop' } }
+  { title: 'Tesla Shop', text: 'Aksesuar, giyim ve şarj ekipmanları.', image: '/images/promo-shop.webp', link: { label: 'Alışverişe başla', href: '/shop' } }
 ]
