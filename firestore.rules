@@ -24,6 +24,11 @@ service cloud.firestore {
       allow read: if ownsDoc();
       allow create: if createsOwn();
     }
+    // Randevu iptal edilebilir ama değiştirilemez.
+    match /appointments/{id} {
+      allow read, delete: if ownsDoc();
+      allow create: if createsOwn();
+    }
     match /reviews/{id} {
       allow read: if true;
       allow create: if createsOwn() && request.resource.data.rating >= 1 && request.resource.data.rating <= 5;

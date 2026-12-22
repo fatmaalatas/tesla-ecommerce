@@ -319,3 +319,20 @@ export interface ImageCredit {
   license: string
   licenseUrl: string
 }
+
+// 20. Test sürüşü randevusu
+export interface Appointment {
+  id: string
+  userId: string
+  code: string
+  vehicleName: string
+  storeName: string
+  storeAddress: string
+  /** YYYY-AA-GG */
+  date: string
+  time: string
+  fullName: string
+  email: string
+  phone: string
+  createdAt: string
+}

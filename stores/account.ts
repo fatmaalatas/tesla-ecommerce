@@ -1,15 +1,18 @@
 import { defineStore } from 'pinia'
 import { ref } from 'vue'
-import type { Address, Order, Review } from '~~/types'
+import type { Address, Appointment, Order, Review } from '~~/types'
 
-/** Giriş yapan kullanıcının adres, sipariş ve yorumları */
+/** Giriş yapan kullanıcının adres, sipariş, yorum ve randevuları */
 export const useAccountStore = defineStore('account', () => {
   const addresses = ref<Address[]>([])
   const orders = ref<Order[]>([])
   const reviews = ref<Review[]>([])
+  const appointments = ref<Appointment[]>([])
   const isLoading = ref(false)
   const error = ref('')
   let loadedFor: string | null = null
+
+  const byTime = (x: Appointment, y: Appointment): number => `${y.date} ${y.time}`.localeCompare(`${x.date} ${x.time}`)
 
   function uid(): string {
     const id = useAuthStore().user?.uid
@@ -24,10 +27,11 @@ export const useAccountStore = defineStore('account', () => {
     isLoading.value = true
     error.value = ''
     try {
-      const [a, o, r] = await Promise.all([$backend.list('addresses', id), $backend.list('orders', id), $backend.list('reviews', id)])
+      const [a, o, r, p] = await Promise.all([$backend.list('addresses', id), $backend.list('orders', id), $backend.list('reviews', id), $backend.list('appointments', id)])
       addresses.value = a.sort((x, y) => Number(y.isDefault) - Number(x.isDefault))
       orders.value = o.sort((x, y) => y.createdAt.localeCompare(x.createdAt))
       reviews.value = r.sort((x, y) => y.createdAt.localeCompare(x.createdAt))
+      appointments.value = p.sort(byTime)
       loadedFor = id
     } catch {
       error.value = 'Hesap bilgileriniz yüklenemedi. Bağlantınızı kontrol edip tekrar deneyin.'
@@ -68,12 +72,28 @@ export const useAccountStore = defineStore('account', () => {
     reviews.value = reviews.value.filter(r => r.id !== id)
   }
 
+  async function addAppointment(details: Omit<Appointment, 'id' | 'userId' | 'code' | 'createdAt'>): Promise<Appointment> {
+    const appointment: Appointment = {
+      ...details, id: crypto.randomUUID(), userId: uid(),
+      code: `TS-${Date.now().toString(36).toUpperCase()}`, createdAt: new Date().toISOString()
+    }
+    await useNuxtApp().$backend.save('appointments', appointment)
+    appointments.value = [appointment, ...appointments.value].sort(byTime)
+    return appointment
+  }
+
+  async function removeAppointment(id: string): Promise<void> {
+    await useNuxtApp().$backend.remove('appointments', id)
+    appointments.value = appointments.value.filter(a => a.id !== id)
+  }
+
   function reset(): void {
+    appointments.value = []
     addresses.value = []
     orders.value = []
     reviews.value = []
     loadedFor = null
   }
 
-  return { addresses, orders, reviews, isLoading, error, load, saveAddress, removeAddress, addOrder, addReview, removeReview, reset }
+  return { addresses, orders, reviews, appointments, isLoading, error, load, saveAddress, removeAddress, addOrder, addReview, removeReview, addAppointment, removeAppointment, reset }
 })

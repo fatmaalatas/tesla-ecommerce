@@ -4,7 +4,7 @@
  */
 import { beforeAll, describe, expect, it } from 'vitest'
 import { createFirebaseBackend } from '../services/firebaseBackend'
-import type { Address, Order, Review, User } from '../types'
+import type { Address, Appointment, Order, Review, User } from '../types'
 
 const backend = createFirebaseBackend({ apiKey: 'demo', projectId: 'demo-tesla' }, true)
 let user: User | null = null
@@ -18,6 +18,10 @@ const PASSWORD = 'deneme1234'
 let alice = ''
 
 const order = (userId: string): Order => ({ id: `o-${stamp}`, userId, orderNumber: 'T-1', items: [], total: 10 } as unknown as Order)
+const appointment = (userId: string, id = `r-${stamp}`): Appointment => ({
+  id, userId, code: 'TS-1', vehicleName: 'Model 3', storeName: 'M', storeAddress: 'A', date: '2027-01-05', time: '10:00',
+  fullName: 'A', email: 'a@example.test', phone: '05550000000', createdAt: ''
+})
 const review = (userId: string, rating = 5): Review => ({
   id: `${userId}_p001`, productId: 'p001', userId, userName: 'A', rating, title: 'T', comment: 'C', verifiedPurchase: false, createdAt: ''
 })
@@ -59,6 +63,13 @@ describe('kendi verisi', () => {
     expect(await backend.list('addresses', alice)).toHaveLength(1)
     expect(await backend.list('orders', alice)).toHaveLength(1)
   })
+  it('randevu oluşturur ve iptal eder, ama değiştiremez', async () => {
+    await backend.save('appointments', appointment(alice))
+    await backend.save('appointments', appointment(alice, `r2-${stamp}`))
+    await expect(backend.save('appointments', { ...appointment(alice), time: '11:15' })).rejects.toThrow()
+    await backend.remove('appointments', `r2-${stamp}`)
+    expect(await backend.list('appointments', alice)).toHaveLength(1)
+  })
   it('kendi rolünü yükseltemez', async () => {
     await expect(backend.updateProfile({ ...user!, role: 'admin' })).rejects.toThrow()
   })
@@ -82,5 +93,8 @@ describe('başkasının verisi', () => {
     await expect(backend.list('addresses', alice)).rejects.toThrow()
     await expect(backend.save('orders', { ...order(alice), id: `x-${stamp}` })).rejects.toThrow()
     await expect(backend.remove('reviews', `${alice}_p001`)).rejects.toThrow()
+    await expect(backend.list('appointments', alice)).rejects.toThrow()
+    await expect(backend.remove('appointments', `r-${stamp}`)).rejects.toThrow()
+    await expect(backend.save('appointments', appointment(alice, `r3-${stamp}`))).rejects.toThrow()
   })
 })

@@ -14,6 +14,7 @@ interface DemoDatabase {
   addresses: UserCollections['addresses'][]
   orders: UserCollections['orders'][]
   reviews: Review[]
+  appointments: UserCollections['appointments'][]
 }
 
 const KEY = 'tesla-demo-db'
@@ -23,7 +24,7 @@ export class BackendError extends Error {
 }
 
 function read(): DemoDatabase {
-  const empty: DemoDatabase = { session: null, accounts: [], carts: {}, favorites: {}, addresses: [], orders: [], reviews: [] }
+  const empty: DemoDatabase = { session: null, accounts: [], carts: {}, favorites: {}, addresses: [], orders: [], reviews: [], appointments: [] }
   try {
     return { ...empty, ...JSON.parse(localStorage.getItem(KEY) ?? '{}') as Partial<DemoDatabase> }
   } catch {

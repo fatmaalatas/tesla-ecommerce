@@ -1,4 +1,4 @@
-import type { Address, CartItem, Order, Review, User } from '~~/types'
+import type { Address, Appointment, CartItem, Order, Review, User } from '~~/types'
 
 export interface CartDocument {
   items: CartItem[]
@@ -10,6 +10,7 @@ export interface UserCollections {
   addresses: Address
   orders: Order
   reviews: Review
+  appointments: Appointment
 }
 
 /**
