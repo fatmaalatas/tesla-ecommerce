@@ -336,3 +336,43 @@ export interface Appointment {
   phone: string
   createdAt: string
 }
+
+// 21. Model sayfasının anlatım bölümleri
+export interface StoryItem {
+  title: string
+  text: string
+  image?: string
+}
+export interface StoryStat {
+  value: string
+  unit?: string
+  label: string
+}
+export type StoryBlock =
+  | { type: 'stats', items: StoryStat[] }
+  | { type: 'media', title: string, text: string, image: string, items?: StoryItem[] }
+  | { type: 'split', title: string, text: string, image: string, reverse?: boolean }
+  | { type: 'banner', title: string, text?: string, image: string, align: 'top' | 'bottom' }
+  | { type: 'tabs', title: string, items: StoryItem[] }
+  | { type: 'accordion', title: string, items: StoryItem[] }
+  | { type: 'text', title: string, text: string }
+  | { type: 'app', title: string, text: string, items: StoryItem[] }
+
+export interface SpecGroup {
+  title: string
+  specs: ProductSpec[]
+}
+
+export interface ModelStory {
+  /** Sayfanın zemini: enerji ürünlerinde koyu, araçlarda açık. */
+  theme: 'light' | 'dark'
+  subtitle?: string
+  /** Kapak görseli ekranın tamamını kaplasın mı? */
+  tallHero?: boolean
+  /** "Model 3'ü Keşfedin" gibi ek alan başlık. */
+  exploreTitle?: string
+  heroImages: { src: string, mobile?: string, focus?: string }[]
+  blocks: StoryBlock[]
+  specGroups: SpecGroup[]
+  closing: { title: string, text: string, image?: string }
+}
