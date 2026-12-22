@@ -1,3 +1,7 @@
+<script setup lang="ts">
+// Marka adını ana sayfa bağlantısı olarak gösterir; prop almaz.
+</script>
+
 <template>
   <NuxtLink to="/" class="tesla-logo" aria-label="Tesla ana sayfa">TESLA</NuxtLink>
 </template>

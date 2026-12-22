@@ -1,3 +1,7 @@
+<script setup lang="ts">
+// Giriş ve kayıt sayfalarının sade şablonu. Veri içermez.
+</script>
+
 <template>
   <div class="layout">
     <header><TeslaLogo /></header>

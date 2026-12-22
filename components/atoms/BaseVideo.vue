@@ -44,7 +44,7 @@ watch(() => props.paused, () => void sync())
 
 <template>
   <div ref="root" class="base-video">
-    <BaseImage :src="poster" :alt="alt ?? ''" :eager="eager" />
+    <img :src="poster" :alt="alt ?? ''" :loading="eager ? 'eager' : 'lazy'">
     <video ref="video" :class="{ started }" muted loop playsinline preload="none" tabindex="-1" aria-hidden="true" @playing="started = playing = true" @pause="playing = false" />
     <button type="button" :aria-label="playing ? 'Videoyu duraklat' : 'Videoyu oynat'" @click="toggle">
       <svg viewBox="0 0 24 24" width="20" height="20" fill="currentColor" aria-hidden="true"><path :d="playing ? 'M7 5h3.500v14H7zM13.500 5H17v14h-3.500z' : 'M8 5l11 7-11 7z'" /></svg>
@@ -54,7 +54,7 @@ watch(() => props.paused, () => void sync())
 
 <style scoped>
 .base-video { position: relative; overflow: hidden; }
-.base-video > .base-image, video { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; object-position: inherit; }
+.base-video > img, video { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; object-position: inherit; }
 video { opacity: 0; transition: opacity 0.4s ease; } video.started { opacity: 1; }
 button { position: absolute; z-index: 2; bottom: 16px; left: 16px; width: 40px; height: 40px; display: grid; place-items: center; border: 0; border-radius: var(--radius-sm); background: rgb(0 0 0 / 0.28); color: #fff; } button:hover { background: rgb(0 0 0 / 0.5); }
 </style>

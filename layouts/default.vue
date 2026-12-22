@@ -1,3 +1,7 @@
+<script setup lang="ts">
+// Ana şablon: üst menü, içerik, alt bilgi ve ortak pencereler. Veri içermez.
+</script>
+
 <template>
   <div class="layout">
     <a href="#icerik" class="skip">İçeriğe geç</a>

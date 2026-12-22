@@ -1,3 +1,7 @@
+<script setup lang="ts">
+// Hesap sayfalarının yan menülü şablonu. Veri içermez.
+</script>
+
 <template>
   <div class="layout">
     <a href="#icerik" class="skip">İçeriğe geç</a>
