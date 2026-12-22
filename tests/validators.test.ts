@@ -1,5 +1,5 @@
 import { describe, expect, it } from 'vitest'
-import { cardExpiry, cardNumber, email, password, phone, postalCode } from '../app/utils/validators'
+import { cardExpiry, cardNumber, email, password, phone, postalCode } from '../utils/validators'
 
 describe('doğrulama kuralları', () => {
   it.each([[email, 'a@b.co', 'a@b'], [phone, '0532 111 22 33', '0212 111 22 33'], [postalCode, '34000', '3400'],

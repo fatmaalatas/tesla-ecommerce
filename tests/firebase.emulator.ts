@@ -3,7 +3,7 @@
  * Çalıştırma: npm run test:rules (Java gerekir, gerçek anahtar gerekmez)
  */
 import { beforeAll, describe, expect, it } from 'vitest'
-import { createFirebaseBackend } from '../app/services/firebaseBackend'
+import { createFirebaseBackend } from '../services/firebaseBackend'
 import type { Address, Order, Review, User } from '../types'
 
 const backend = createFirebaseBackend({ apiKey: 'demo', projectId: 'demo-tesla' }, true)

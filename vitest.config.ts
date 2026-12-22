@@ -4,6 +4,6 @@ import { defineConfig } from 'vitest/config'
 const path = (p: string) => fileURLToPath(new URL(p, import.meta.url))
 
 export default defineConfig({
-  resolve: { alias: { '~~': path('./'), '~': path('./app') } },
+  resolve: { alias: { '~~': path('./'), '~': path('./') } },
   test: { include: ['tests/**/*.test.ts'] }
 })

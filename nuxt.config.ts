@@ -16,10 +16,6 @@ export default defineNuxtConfig({
     '@pinia/nuxt'
   ],
 
-  pinia: {
-    storesDirs: ['./app/stores/**', './stores/**']
-  },
-
   typescript: {
     strict: true
   },

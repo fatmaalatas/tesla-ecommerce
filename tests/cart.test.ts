@@ -1,5 +1,5 @@
 import { describe, expect, it } from 'vitest'
-import { calculateTotals, cartItemId, couponProblem, mergeCarts } from '../app/utils/cart'
+import { calculateTotals, cartItemId, couponProblem, mergeCarts } from '../utils/cart'
 import type { Campaign, CartItem, Product } from '../types'
 
 const item = (id: string, price: number, quantity = 1, categoryId = 'apparel', stockCount = 10): CartItem => ({
