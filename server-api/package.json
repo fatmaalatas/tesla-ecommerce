@@ -1,11 +1,12 @@
 {
   "name": "server-api",
   "version": "1.0.0",
-  "description": "",
-  "main": "index.js",
+  "description": "Tesla klonu yerel katalog API sunucusu",
+  "main": "src/index.ts",
   "scripts": {
-    "test": "echo \"Error: no test specified\" && exit 1",
+    "start": "tsx src/index.ts",
     "dev": "tsx watch src/index.ts",
+    "data": "node scripts/generate-data.mjs",
     "typecheck": "tsc --noEmit"
   },
   "keywords": [],
