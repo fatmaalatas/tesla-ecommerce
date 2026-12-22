@@ -80,3 +80,10 @@
 - **Değerlendirme ve düzeltmeler:** `/drive` mobilde 266 px taşıyordu, ızgara sütunları düzeltildi.
 - **Öğrenci notu:** _(doldurulacak)_
 
+## Kayıt 13 - Hedef siteye yaklaştırılan sayfa düzeni
+- **Araç:** Claude Code
+- **İstem:** "Her şey birebir aynı olsun: logo, ikon, sayfalama."
+- **Çıktı:** Tesla'nın düzeni tarayıcıda incelendi; saydam üst menü, tam ekran görsel, kart karuseli, yapışkan model çubuğu, iki sütunlu tasarlama sayfası ve sade mağaza kartları VOLTA için sıfırdan yazıldı. Logo, fotoğraf, ikon ve metin kopyalanmadı.
+- **Değerlendirme ve düzeltmeler:** Yeni kaydırmalı şerit sayfada yatay taşma yarattı ve düzeltildi. SUV çizimi sedana benzediği için yeniden çizildi.
+- **Öğrenci notu:** _(doldurulacak)_
+
