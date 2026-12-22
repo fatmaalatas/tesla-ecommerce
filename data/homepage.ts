@@ -7,7 +7,7 @@ export interface CarouselSlide { title: string, image: string, primaryCta: NavLi
 
 const model = (label: string, slug: string): NavCard => ({
   label, image: vehicleImage(slug, slug === 'cybertruck' ? 'silver' : slug === 'roadster' ? 'red' : 'white'),
-  links: [{ label: 'İncele', href: `/models/${slug}` }, { label: 'Şimdi tasarla', href: `/design/${slug}` }]
+  links: [{ label: 'İncele', href: `/models/${slug}` }, { label: 'Şimdi Tasarla', href: `/design/${slug}` }]
 })
 const category = (label: string, slug: string): NavCard => ({
   label, image: `/images/categories/${slug}.webp`, links: [{ label: 'Ürünleri gör', href: `/category/${slug}` }]
@@ -37,8 +37,11 @@ export const navGroups: NavGroup[] = [
   },
   {
     id: 'sarj', name: 'Şarj',
-    cards: [category('Evde şarj', 'charging')],
-    links: [{ label: 'Şarj ekipmanları', href: '/category/charging' }, { label: 'Şarj noktaları', href: '/locations?type=charger' }]
+    cards: [
+      { label: 'Evde Şarj', image: '/images/categories/charging.webp', links: [{ label: 'İncele', href: '/charging' }, { label: 'Satın Al', href: '/category/charging' }] },
+      { label: 'Şarj Noktaları', image: '/images/stories/supercharger.webp', links: [{ label: 'Haritada Bul', href: '/locations?type=charger' }] }
+    ],
+    links: [{ label: 'Evde şarj', href: '/charging' }, { label: 'Şarj ekipmanları', href: '/category/charging' }, { label: 'Şarj noktaları', href: '/locations?type=charger' }, { label: 'Mobil şarj kiti', href: '/product/mobil-sarj-kiti' }, { label: 'Kurulum desteği', href: '/contact' }]
   },
   {
     id: 'kesfet', name: 'Keşfet',
@@ -64,14 +67,15 @@ export const footerLinks: NavLink[] = [
 ]
 
 const vehicleSlide = (tag: string, title: string, slug: string, image = `/images/scenes/${slug}.webp`): CarouselSlide => ({
-  tag, title, image, primaryCta: { label: 'Kendin tasarla', href: `/design/${slug}` }, secondaryCta: { label: 'İncele', href: `/models/${slug}` }
+  tag, title, image, primaryCta: { label: 'Kendin Tasarla', href: `/design/${slug}` }, secondaryCta: { label: 'İncele', href: `/models/${slug}` }
 })
 export const vehicleSlides: CarouselSlide[] = [
   vehicleSlide('Orta boy SUV', 'Model Y', 'model-y', '/images/carousel-model-y.webp'),
   vehicleSlide('Sedan', 'Model 3', 'model-3', '/images/carousel-model-3.webp'),
+  vehicleSlide('Büyük sedan', 'Model S', 'model-s', '/images/stories/model-s-road.webp'),
   vehicleSlide('Spor otomobil', 'Roadster', 'roadster', '/images/carousel-roadster.webp'),
-  vehicleSlide('Yedi koltuklu SUV', 'Model X', 'model-x'),
-  vehicleSlide('Pikap', 'Cybertruck', 'cybertruck')
+  vehicleSlide('Yedi koltuklu SUV', 'Model X', 'model-x', '/images/stories/model-x-road.webp'),
+  vehicleSlide('Pikap', 'Cybertruck', 'cybertruck', '/images/stories/cybertruck-mountain.webp')
 ]
 
 export const energySlides: CarouselSlide[] = [

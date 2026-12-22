@@ -61,6 +61,7 @@ export default defineNuxtConfig({
     '/compare': { ssr: true },
     '/locations': { ssr: true },
     // SSG: nadiren değişen içerik, derleme sırasında HTML üretilir
+    '/charging': { prerender: true },
     '/about': { prerender: true },
     '/faq': { prerender: true },
     '/contact': { prerender: true },

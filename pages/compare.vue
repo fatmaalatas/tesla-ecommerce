@@ -27,7 +27,7 @@ const rows = computed(() => [
           <article v-for="(v, i) in columns" :key="i">
             <div class="car"><BaseImage v-if="v" :src="v.image" :alt="v.name" /></div>
             <BaseSelect v-model="picks[i]" :options="options" :label="`${i + 1}. model`" />
-            <template v-if="v"><p>{{ v.tagline }}</p><BaseButton :to="`/design/${v.slug}`" block>Kendin tasarla</BaseButton><BaseButton :to="`/models/${v.slug}`" variant="surface" block>İncele</BaseButton></template>
+            <template v-if="v"><p>{{ v.tagline }}</p><BaseButton :to="`/design/${v.slug}`" block>Kendin Tasarla</BaseButton><BaseButton :to="`/models/${v.slug}`" variant="surface" block>İncele</BaseButton></template>
           </article>
         </div>
         <section v-for="row in rows" :id="row.id" :key="row.id"><h2>{{ row.title }}</h2><div class="columns"><p v-for="(value, i) in row.values" :key="i">{{ value }}</p></div></section>
