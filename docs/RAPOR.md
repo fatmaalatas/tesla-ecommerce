@@ -9,7 +9,7 @@
 - **Yetkilendirme:** Middleware yalnızca kullanıcıyı yönlendirir; asıl koruma Firestore kurallarındadır.
 
 ## Yapay zekanın katkısı
-Denetim, kodun büyük bölümü, örnek veri, SVG çizimler ve testler yapay zeka ile üretildi (`AI-LOG.md`).
+Denetim, kodun büyük bölümü, örnek veri ve testler yapay zeka ile üretildi (`AI-LOG.md`).
 
 ## Yetersiz kaldığı noktalar
 - İlk hidrasyon çözümü hatalıydı, tarayıcı testiyle yakalandı.

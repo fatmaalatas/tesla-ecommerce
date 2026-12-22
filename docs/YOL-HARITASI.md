@@ -41,6 +41,7 @@ Kaynak: Web Programlama – Dönem Projesi Gereksinim Belgesi.
 - [x] **H. Kalite:** testler, build/generate, hidrasyon, responsive
 - [x] **I. Belgeler:** README, AI-LOG, rapor taslağı
 - [x] **J. Son gözden geçirme:** Tesla adları, gerçek harita, test sürüşü, konum ve karşılaştırma sayfaları
+- [x] **K. Fotoğraflar:** çizimler özgür lisanslı fotoğraflarla değiştirildi, kaynak sayfası eklendi
 
 ## 3. Öğrencinin yapması gerekenler
 

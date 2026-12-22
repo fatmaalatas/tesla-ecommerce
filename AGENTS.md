@@ -3,9 +3,9 @@
 Bu dosya, projede çalışan tüm yapay zeka kodlama ajanları (Gemini Code Assist, Gemini CLI vb.) ve geliştiriciler için bağlayıcı mimari ve kodlama kurallarını içerir.
 
 ## 1. Proje Kapsamı ve Hedef
-- **Hedef Site:** Tesla (sayfa kapsamı ve akışlar örnek alınır). Marka ve model adları (Tesla, Model Y vb.) öğretim üyesinin isteğiyle düz metin olarak kullanılır; çizimler ve metinler bu proje için üretilir, resmî logo ve fotoğraflar kullanılmaz.
+- **Hedef Site:** Tesla (sayfa kapsamı ve akışlar örnek alınır). Marka ve model adları (Tesla, Model Y vb.) öğretim üyesinin isteğiyle düz metin olarak kullanılır; metinler bu proje için üretilir, fotoğraflar özgür lisanslı kaynaklardan alınır; resmî logo çizimi ve Tesla'nın kendi fotoğrafları kullanılmaz.
 - **Katalog Yapısı:** En az 100 ürün, 10 kategori (Şarj, Model S/Model 3/Model X/Model Y/Cybertruck Aksesuarları, Giyim, Yaşam Tarzı, Yedek Parça, Enerji) ve 8 koleksiyon/seri (Model S, Model 3, Model X, Model Y, Cybertruck, Roadster, Tesla Energy, Tesla Apparel).
-- **Telif ve Etik:** Gerçek Tesla API'lerine scraping yapmak, orijinal logo veya telifli ürün görsellerini doğrudan kopyalamak YASAKTIR. Tüm katalog verileri yerel JSON dosyalarında simüle edilir; yer tutucu veya lisanssız görseller kullanılır.
+- **Telif ve Etik:** Gerçek Tesla API'lerine scraping yapmak, orijinal logo veya telifli ürün görsellerini doğrudan kopyalamak YASAKTIR. Tüm katalog verileri yerel JSON dosyalarında simüle edilir; yalnızca özgür lisanslı görseller kullanılır ve her biri `app/data/image-credits.json` içinde kaynağıyla yazılır.
 
 ## 2. Zorunlu Teknoloji Yığını
 - **Framework:** Nuxt 4 (Nuxt 3'ün devamı; arayüz klasörleri `app/` altındadır; Dosya tabanlı yönlendirme, `layouts/`, `middleware/`, `routeRules`).
@@ -35,7 +35,7 @@ Bileşenler `components/` altında katı bir hiyerarşiyle ayrılır. **Bağıml
 
 ## 4. Render Stratejisi (`nuxt.config.ts` -> `routeRules`)
 - **SSR (En az 6 sayfa):** `/`, `/category/**`, `/product/**`, `/search`, `/collection/**`, `/campaigns` (SEO ve güncel katalog verisi için).
-- **SSG / Prerender (En az 4 sayfa):** `/about`, `/faq`, `/contact`, `/privacy`, `/returns`, `/terms` (Değişmeyen statik içerikler).
+- **SSG / Prerender (En az 4 sayfa):** `/about`, `/faq`, `/contact`, `/privacy`, `/returns`, `/terms`, `/credits` (Değişmeyen statik içerikler).
 - **CSR / `ssr: false` (En az 2 sayfa):** `/cart`, `/checkout`, `/auth/**`, `/account/**` (Kullanıcıya özel Firebase verileri).
 - **SEO & Hidrasyon:** Tüm herkese açık sayfalarda `useSeoMeta` / `useHead` kullanılmalıdır. SSR sayfalarında hidrasyon (hydration) hatası olmamalıdır.
 

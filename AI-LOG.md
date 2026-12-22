@@ -93,3 +93,10 @@
 - **Çıktı:** VOLTA ve model adları Tesla adlarıyla değiştirildi. Test sürüşü sayfası tek akış halinde yeniden yazıldı; Leaflet ve OpenStreetMap ile gerçek harita eklendi. Konum sayfası liste ve harita, karşılaştırma sayfası üç sütun oldu; mağaza filtreleri çekmeceye taşındı. Resmî logo, fotoğraf ve metin kopyalanmadı.
 - **Değerlendirme ve düzeltmeler:** Önceki toplu ad değişikliği "Model Seçin" başlığını "Vegaeçin" yapmıştı; yeni betik yalnızca tam sözcükleri değiştiriyor. Haritadaki iğneler ilk denemede yanlış yerdeydi: CSS `rotate`, Leaflet'in `transform` konumunu da döndürüyordu. Döndürme iç öğeye taşındı.
 - **Öğrenci notu (taslak):** Toplu değiştirme hızlı ama riskli; sonucu mutlaka ekranda kontrol etmek gerekiyor.
+
+## Kayıt 15 - Çizimlerden gerçek fotoğraflara geçiş
+- **Araç:** Claude Code
+- **İstem:** "Aynısı olmasa da fotoğrafların çok benzerlerini bulmanı ve kullanmanı istiyorum."
+- **Çıktı:** SVG çizimlerin yerini Unsplash, Wikimedia Commons ve rawpixel üzerinde özgür lisansla paylaşılan 223 fotoğraf aldı. Araç renkleri ve ürün renk seçenekleri eldeki fotoğraflara göre düzenlendi. Her fotoğrafın sahibi, kaynağı ve lisansı `/credits` sayfasında yazıyor.
+- **Değerlendirme ve düzeltmeler:** Bütün ürünler fotoğraflarıyla yan yana kontrol edildi. "Dağ Baskılı Tişört" gibi fotoğrafa uymayan beş ürünün adı ya da açıklaması değiştirildi; saydam zemin deseni fotoğrafın içine işlenmiş bir filtre görseli ve konu dışı bir lastik fotoğrafı değiştirildi.
+- **Öğrenci notu (taslak):** İnternetteki her fotoğraf serbestçe kullanılamıyor. CC BY-SA gibi lisanslarda fotoğrafçının adını ve lisansı yazmak zorunlu.
