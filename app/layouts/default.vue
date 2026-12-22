@@ -1,24 +1,20 @@
 <template>
-  <div class="default-layout">
+  <div class="layout">
+    <a href="#icerik" class="skip">İçeriğe geç</a>
     <TheHeader />
-    <main class="page-main">
-      <slot />
-    </main>
+    <main id="icerik"><slot /></main>
     <TheFooter />
     <FloatingTestDriveBar />
+    <MiniCart />
+    <MobileMenu />
+    <SearchModal />
+    <LoginModal />
+    <QuickViewModal />
+    <ToastContainer />
   </div>
 </template>
 
 <style scoped>
-.default-layout {
-  display: flex;
-  flex-direction: column;
-  min-height: 100vh;
-  background: var(--color-white, #FFFFFF);
-}
-
-.page-main {
-  flex: 1;
-  padding-top: var(--nav-height, 56px);
-}
+.layout { min-height: 100vh; display: flex; flex-direction: column; } main { flex: 1; }
+.skip { position: absolute; left: -999px; } .skip:focus { left: 12px; top: 12px; z-index: 99; background: #fff; padding: 10px; }
 </style>
