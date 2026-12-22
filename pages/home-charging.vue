@@ -23,7 +23,7 @@ const specs = [
 <template>
   <div>
     <section class="full-hero overlay hero">
-      <picture><source media="(max-width: 900px)" srcset="/images/stories/home-charging-mobile.webp"><BaseImage src="/images/stories/home-charging.webp" alt="Evin önünde duran elektrikli araç" eager /></picture>
+      <picture><source media="(max-width: 900px) and (max-aspect-ratio: 1/1)" srcset="/images/stories/home-charging-mobile.webp"><BaseImage src="/images/stories/home-charging.webp" alt="Evin önünde duran elektrikli araç" eager /></picture>
       <h1>Wall Connector</h1>
       <div class="strip"><ul><li v-for="item in highlights" :key="item">{{ item }}</li></ul><BaseButton :to="PRODUCT">Şimdi Satın Al</BaseButton></div>
     </section>

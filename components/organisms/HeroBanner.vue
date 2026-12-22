@@ -10,6 +10,8 @@ const copy = computed(() => {
   const own = images.value[active.value]
   return own?.title ? { title: own.title, text: own.text, primary: own.primary ?? props.primary } : props
 })
+/** Dikey fotoğrafta araç kareyi doldurur; yatay kaydırma yalnızca yatay ekranda uygulanır. */
+const focusOf = (item: HeroImage) => ({ '--focus': item.focus ?? 'center', '--focus-portrait': (item.focus ?? 'center').replace(/^\S+/, 'center') })
 /** İlk görsel dışındakiler sayfa açıldıktan sonra yüklenir. */
 const ready = ref(false)
 let timer: ReturnType<typeof setInterval> | undefined
@@ -31,8 +33,9 @@ onBeforeUnmount(stop)
     <template v-for="(item, i) in images" :key="item.src">
       <BaseVideo v-if="item.video" :src="item.video" :poster="item.src" eager :paused="i !== active" :class="['film', { on: i === active }]" :style="{ objectPosition: item.focus ?? 'center' }" />
       <picture v-else-if="i === 0 || ready" :class="{ on: i === active }">
-        <source v-if="item.mobile" media="(max-width: 900px)" :srcset="item.mobile">
-        <BaseImage :src="item.src" alt="" eager :style="{ objectPosition: item.focus ?? 'center' }" />
+        <!-- Dikey fotoğraf yalnızca dikey ekranda kullanılır; yatay pencerede araç kesilir. -->
+        <source v-if="item.mobile" media="(max-width: 900px) and (max-aspect-ratio: 1/1)" :srcset="item.mobile">
+        <BaseImage :src="item.src" alt="" eager :style="focusOf(item)" />
       </picture>
     </template>
     <div class="copy">
@@ -56,6 +59,8 @@ onBeforeUnmount(stop)
 .overlay { height: calc(100svh - 198px); min-height: 520px; }
 .overlay.bottom, .overlay.left, .overlay.tall { height: 100svh; } .overlay.tall .copy { padding-top: 120px; }
 picture { position: absolute; inset: 0; opacity: 0; transition: opacity 0.9s ease; } picture.on { opacity: 1; }
+picture .base-image { object-position: var(--focus); }
+@media (max-width: 900px) and (max-aspect-ratio: 1/1) { picture .base-image { object-position: var(--focus-portrait); } }
 .full-hero > .film { position: absolute; inset: 0; opacity: 0; transition: opacity 0.9s ease; } .full-hero > .film.on { opacity: 1; }
 .film :deep(button) { z-index: 3; bottom: 24px; left: 24px; }
 /* Tesla'daki gibi fotoğraf aydınlık kalır; yalnızca yazının arkası hafifçe koyulaşır. */

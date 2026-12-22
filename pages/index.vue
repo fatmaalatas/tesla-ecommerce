@@ -6,7 +6,7 @@ useSeoMeta({ title: 'Elektrikli araçlar, enerji ve aksesuar', description: 'Tes
 
 <template>
   <div>
-    <HeroBanner title="Model Y" image="/images/scenes/model-y.webp" mobile-image="/images/scenes/model-y-mobile.webp" :primary="{ label: 'Kendin Tasarla', href: '/design/model-y' }" :secondary="{ label: 'Test sürüşü', href: '/drive' }" />
+    <HeroBanner title="Model Y" image="/images/scenes/model-y.webp" mobile-image="/images/scenes/model-y-mobile.webp" focus="center bottom" :primary="{ label: 'Kendin Tasarla', href: '/design/model-y' }" :secondary="{ label: 'Test sürüşü', href: '/drive' }" />
     <section class="band" aria-label="Modeller"><CardCarousel :slides="vehicleSlides" /></section>
     <section class="promos" aria-label="Keşfet">
       <article v-for="card in promoCards" :key="card.title">

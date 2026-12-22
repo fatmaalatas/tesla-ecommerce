@@ -56,7 +56,7 @@ export const modelStories: Record<string, ModelStory> = {
   'model-y': {
     theme: 'light', exploreTitle: "Model Y'yi Keşfedin",
     heroImages: [
-      { src: '/images/scenes/model-y.webp', mobile: '/images/scenes/model-y-mobile.webp' },
+      { src: '/images/scenes/model-y.webp', mobile: '/images/scenes/model-y-mobile.webp', focus: 'center bottom' },
       { src: img('model-y-road'), mobile: img('model-y-road-mobile'), focus: 'center 35%' },
       { src: '/images/carousel-model-y.webp' }
     ],
@@ -89,7 +89,7 @@ export const modelStories: Record<string, ModelStory> = {
   'model-3': {
     theme: 'light', exploreTitle: "Model 3'ü Keşfedin",
     heroImages: [
-      { src: '/images/scenes/model-3.webp', mobile: '/images/scenes/model-3-mobile.webp', focus: 'center bottom' },
+      { src: '/images/scenes/model-3.webp', mobile: '/images/scenes/model-3-mobile.webp', focus: '78% bottom' },
       { src: img('model-3-road'), mobile: img('model-3-road-mobile'), focus: 'center 60%' },
       { src: img('model-3-dusk'), mobile: img('model-3-dusk-mobile'), focus: 'center 18%' }
     ],
@@ -171,7 +171,7 @@ export const modelStories: Record<string, ModelStory> = {
   'cybertruck': {
     theme: 'light', tallHero: true,
     heroImages: [
-      { src: img('cybertruck-mountain'), mobile: img('cybertruck-mountain-mobile'), focus: 'center 80%' },
+      { src: img('cybertruck-mountain'), mobile: img('cybertruck-mountain-mobile'), focus: '72% bottom' },
       { src: img('cybertruck-forest'), mobile: img('cybertruck-forest-mobile'), focus: 'center 60%' },
       { src: '/images/scenes/cybertruck.webp', mobile: '/images/scenes/cybertruck-mobile.webp', focus: 'center top' }
     ],
