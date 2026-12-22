@@ -12,6 +12,6 @@ defineProps<{ steps: string[], current: number }>()
 .steps { display: flex; gap: 20px; font-size: 14px; color: var(--color-muted); }
 li { display: flex; align-items: center; gap: 8px; }
 b { width: 26px; height: 26px; border-radius: 50%; display: grid; place-items: center; background: var(--color-divider); font-size: 13px; }
-[aria-current] { color: var(--color-ink); font-weight: 600; } [aria-current] b, .done b { background: var(--color-accent); color: #fff; }
+[aria-current] { color: var(--color-ink); font-weight: 500; } [aria-current] b, .done b { background: var(--color-accent); color: #fff; }
 @media (max-width: 480px) { .steps { gap: 10px; font-size: 12px; } }
 </style>

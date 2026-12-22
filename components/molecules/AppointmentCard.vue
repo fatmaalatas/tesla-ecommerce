@@ -19,5 +19,5 @@ defineEmits<{ cancel: [] }>()
 <style scoped>
 .appointment { display: grid; gap: 6px; justify-items: start; font-size: 14px; }
 .head { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 6px 16px; width: 100%; } .head span { color: var(--color-muted); }
-h2 { font-size: 17px; font-weight: 600; } p { color: var(--color-text-secondary); } .time { color: var(--color-ink); font-weight: 600; }
+h2 { font-size: 17px; font-weight: 500; } p { color: var(--color-text-secondary); } .time { color: var(--color-ink); font-weight: 500; }
 </style>

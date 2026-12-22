@@ -22,7 +22,7 @@ function select(name: string, value: string): void {
 <style scoped>
 .variants { display: grid; gap: 16px; }
 fieldset { border: 0; display: flex; flex-wrap: wrap; gap: 8px; }
-legend { font-size: 14px; font-weight: 600; margin-bottom: 8px; }
+legend { font-size: 14px; font-weight: 500; margin-bottom: 8px; }
 button { min-width: 44px; min-height: 42px; padding: 0 16px; border: 1px solid var(--color-border); border-radius: var(--radius-sm); background: #fff; font-size: 14px; }
-[aria-pressed='true'] { border-color: var(--color-accent); background: var(--color-accent-soft); font-weight: 600; }
+[aria-pressed='true'] { border-color: var(--color-accent); background: var(--color-accent-soft); font-weight: 500; }
 </style>

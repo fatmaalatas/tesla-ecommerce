@@ -13,7 +13,7 @@ defineProps<{ value: number, original?: number, large?: boolean }>()
 
 <style scoped>
 .price-text { display: inline-flex; align-items: baseline; gap: 8px; flex-wrap: wrap; }
-.now { font-weight: 700; }
+.now { font-weight: 600; }
 s { color: var(--color-muted); font-size: 0.85em; }
 .large { font-size: 26px; }
 </style>

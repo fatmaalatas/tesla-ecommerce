@@ -26,7 +26,7 @@ defineEmits<{ update: [quantity: number], remove: [], navigate: [] }>()
 .cart-item { display: grid; grid-template-columns: 120px 1fr auto; gap: 18px; padding: 18px 0; border-bottom: 1px solid var(--color-divider); }
 .compact { grid-template-columns: 76px 1fr auto; gap: 12px; font-size: 14px; }
 .thumb { aspect-ratio: 4 / 3; border-radius: var(--radius-sm); overflow: hidden; align-self: start; }
-.title { font-weight: 600; color: inherit; text-decoration: none; }
+.title { font-weight: 500; color: inherit; text-decoration: none; }
 .options { color: var(--color-muted); font-size: 13px; }
 .controls { display: flex; align-items: center; gap: 8px; margin-top: 10px; }
 .remove { background: none; border: 0; padding: 9px; color: var(--color-muted); }

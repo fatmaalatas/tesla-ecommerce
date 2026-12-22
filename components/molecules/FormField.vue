@@ -16,7 +16,7 @@ const id = useId()
 
 <style scoped>
 .form-field { display: grid; gap: 6px; align-content: start; }
-label { font-size: 14px; font-weight: 600; }
+label { font-size: 14px; font-weight: 500; }
 .error { color: var(--color-danger); font-size: 13px; }
 .hint { color: var(--color-muted); font-size: 13px; }
 </style>

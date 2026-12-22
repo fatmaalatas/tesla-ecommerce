@@ -17,6 +17,6 @@ defineProps<{ totals: CartTotals }>()
 
 <style scoped>
 .totals { display: grid; gap: 10px; font-size: 15px; } .totals div { display: flex; justify-content: space-between; }
-.discount { color: var(--color-success); } .total { font-size: 18px; font-weight: 700; padding-top: 12px; border-top: 1px solid var(--color-divider); }
+.discount { color: var(--color-success); } .total { font-size: 18px; font-weight: 600; padding-top: 12px; border-top: 1px solid var(--color-divider); }
 p { font-size: 12px; color: var(--color-muted); }
 </style>

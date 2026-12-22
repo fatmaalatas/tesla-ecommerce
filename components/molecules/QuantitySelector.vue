@@ -15,5 +15,5 @@ defineEmits<{ 'update:modelValue': [value: number] }>()
 .quantity { display: inline-flex; align-items: center; border: 1px solid var(--color-border); border-radius: var(--radius-sm); }
 button { width: 38px; height: 38px; background: none; border: 0; }
 button:disabled { opacity: 0.35; }
-output { min-width: 24px; text-align: center; font-weight: 600; font-size: 14px; }
+output { min-width: 24px; text-align: center; font-weight: 500; font-size: 14px; }
 </style>
