@@ -75,7 +75,8 @@
  },
  {
   "files": [
-   "carousel-model-y.webp"
+   "scenes/model-y.webp",
+   "scenes/model-y-mobile.webp"
   ],
   "title": "Unsplash fotoğrafı",
   "author": "Tyler Casey",
@@ -278,27 +279,6 @@
   "title": "Unsplash fotoğrafı",
   "author": "Watt A Lot",
   "url": "https://unsplash.com/photos/Ja8t8nJN2I4",
-  "license": "Unsplash Lisansı",
-  "licenseUrl": "https://unsplash.com/license"
- },
- {
-  "files": [
-   "hero-model-y-mobile.webp",
-   "scenes/model-y-mobile.webp"
-  ],
-  "title": "Unsplash fotoğrafı",
-  "author": "Craventure Media",
-  "url": "https://unsplash.com/photos/cYWS7QaH9uY",
-  "license": "Unsplash Lisansı",
-  "licenseUrl": "https://unsplash.com/license"
- },
- {
-  "files": [
-   "hero-model-y.webp"
-  ],
-  "title": "Unsplash fotoğrafı",
-  "author": "Michal Lauko",
-  "url": "https://unsplash.com/photos/N0h6ow055KY",
   "license": "Unsplash Lisansı",
   "licenseUrl": "https://unsplash.com/license"
  },
@@ -1929,8 +1909,7 @@
  },
  {
   "files": [
-   "promo-envanter.webp",
-   "vehicles/model-s-black.webp"
+   "promo-envanter.webp"
   ],
   "title": "Unsplash fotoğrafı",
   "author": "Daniel Shapiro",
@@ -1970,7 +1949,8 @@
  },
  {
   "files": [
-   "scenes/model-3.webp"
+   "scenes/model-3.webp",
+   "vehicles/model-3-white.webp"
   ],
   "title": "Unsplash fotoğrafı",
   "author": "Charlie Deets",
@@ -2020,7 +2000,8 @@
  },
  {
   "files": [
-   "scenes/model-y.webp"
+   "carousel-model-y.webp",
+   "vehicles/model-y-white.webp"
   ],
   "title": "Unsplash fotoğrafı",
   "author": "Craventure Media",
@@ -2070,16 +2051,6 @@
  },
  {
   "files": [
-   "vehicles/model-3-graphite.webp"
-  ],
-  "title": "(SGP-Singapore) Private Tesla Model 3 SJZ1989Z 2024-11-02",
-  "author": "S5A-0043",
-  "url": "https://commons.wikimedia.org/wiki/File:(SGP-Singapore)_Private_Tesla_Model_3_SJZ1989Z_2024-11-02.jpg",
-  "license": "CC BY 4.0",
-  "licenseUrl": "https://creativecommons.org/licenses/by/4.0"
- },
- {
-  "files": [
    "vehicles/model-3-red.webp"
   ],
   "title": "Unsplash fotoğrafı",
@@ -2090,31 +2061,11 @@
  },
  {
   "files": [
-   "vehicles/model-3-white.webp"
-  ],
-  "title": "Tesla Model 3 Performance (Facelift) – f 01012025",
-  "author": "© M 93",
-  "url": "https://commons.wikimedia.org/wiki/File:Tesla_Model_3_Performance_(Facelift)_%E2%80%93_f_01012025.jpg",
-  "license": "CC BY-SA 3.0 de",
-  "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/de/deed.en"
- },
- {
-  "files": [
    "vehicles/model-s-blue.webp"
   ],
   "title": "0 Tesla Model S (2016) 0",
   "author": "Benespit",
   "url": "https://commons.wikimedia.org/wiki/File:0_Tesla_Model_S_(2016)_0.jpg",
-  "license": "CC BY-SA 4.0",
-  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
- },
- {
-  "files": [
-   "vehicles/model-s-graphite.webp"
-  ],
-  "title": "2017 Tesla Model S 90D Front",
-  "author": "Vauxford",
-  "url": "https://commons.wikimedia.org/wiki/File:2017_Tesla_Model_S_90D_Front.jpg",
   "license": "CC BY-SA 4.0",
   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
  },
@@ -2230,16 +2181,6 @@
  },
  {
   "files": [
-   "vehicles/model-y-white.webp"
-  ],
-  "title": "Tesla Model Y facelift 001",
-  "author": "JustAnotherCarDesigner",
-  "url": "https://commons.wikimedia.org/wiki/File:Tesla_Model_Y_facelift_001.jpg",
-  "license": "CC0",
-  "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en"
- },
- {
-  "files": [
    "vehicles/roadster-graphite.webp"
   ],
   "title": "Tesla roadster 2020 prototype",
@@ -2257,5 +2198,16 @@
   "url": "https://commons.wikimedia.org/wiki/File:Roadster-2020-shareholder-meeting.jpg",
   "license": "CC BY-SA 4.0",
   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+ },
+ {
+  "files": [
+   "scenes/model-y.webp",
+   "scenes/model-y-mobile.webp"
+  ],
+  "title": "Kıyı manzarası (Model Y görselinin arka planı)",
+  "author": "Adrien Olichon",
+  "url": "https://www.pexels.com/photo/scenic-coastal-landscape-with-rolling-hills-34671908/",
+  "license": "Pexels Lisansı",
+  "licenseUrl": "https://www.pexels.com/license/"
  }
 ]

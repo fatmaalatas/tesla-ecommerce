@@ -52,8 +52,7 @@
       "white",
       "black",
       "blue",
-      "red",
-      "graphite"
+      "red"
     ],
     "specs": [
       {
@@ -91,10 +90,8 @@
     "basePrice": 5490000,
     "colors": [
       "white",
-      "black",
-      "red",
       "blue",
-      "graphite"
+      "red"
     ],
     "specs": [
       {
