@@ -91,7 +91,12 @@ export interface Order {
   status: OrderStatus
   paymentStatus: PaymentStatus
   paymentMethod: PaymentMethod
+  /** Kart numarasının yalnızca son dört hanesi saklanır. */
+  cardLast4?: string
+  shippingMethod: ShippingMethodId
   subtotal: number
+  discount: number
+  couponCode?: string
   tax: number
   shippingCost: number
   total: number
@@ -156,6 +161,8 @@ export interface Campaign {
   discountType: DiscountType
   discountValue: number
   code: string
+  /** Doluysa indirim yalnızca bu kategorideki ürünlere uygulanır. */
+  categoryId?: string
   minSpend?: number
   startDate: string
   endDate: string
@@ -208,8 +215,93 @@ export interface CatalogFilterParams {
   minPrice?: number
   maxPrice?: number
   inStock?: boolean
-  sortBy?: ProductSortOption
+  discounted?: boolean
+  sort?: ProductSortOption
   page?: number
   limit?: number
   search?: string
+}
+
+export interface FacetOption {
+  id: string
+  name: string
+  count: number
+}
+
+export interface CatalogFacets {
+  categories: FacetOption[]
+  collections: FacetOption[]
+  minPrice: number
+  maxPrice: number
+}
+
+export interface ProductListResponse extends PaginatedResponse<Product> {
+  facets: CatalogFacets
+}
+
+// 13. Arama önerisi
+export interface SearchSuggestion {
+  type: 'product' | 'category' | 'collection'
+  label: string
+  href: string
+}
+
+// 14. Araç / enerji ürünü tanıtım verisi
+export type VehicleKind = 'vehicle' | 'energy'
+export type VehicleBody = 'sedan' | 'suv' | 'roadster' | 'truck' | 'battery'
+
+export interface Vehicle {
+  id: string
+  slug: string
+  name: string
+  kind: VehicleKind
+  body: VehicleBody
+  tagline: string
+  description: string
+  basePrice: number
+  colors: string[]
+  specs: ProductSpec[]
+  image: string
+  sceneImage: string
+}
+
+// 15. Konum
+export type LocationType = 'store' | 'service' | 'charger'
+
+export interface StoreLocation {
+  id: string
+  name: string
+  city: string
+  district: string
+  type: LocationType
+  address: string
+  hours: string
+}
+
+// 16. Kargo
+export type ShippingMethodId = 'standard' | 'express' | 'pickup'
+
+export interface ShippingMethod {
+  id: ShippingMethodId
+  name: string
+  description: string
+  price: number
+}
+
+// 17. Sepet toplamları
+export interface CartTotals {
+  subtotal: number
+  discount: number
+  shippingCost: number
+  tax: number
+  total: number
+}
+
+// 18. Bildirim
+export type ToastType = 'success' | 'error' | 'info'
+
+export interface Toast {
+  id: number
+  type: ToastType
+  message: string
 }
