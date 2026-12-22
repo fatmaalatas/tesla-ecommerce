@@ -9,5 +9,5 @@
 </template>
 
 <style scoped>
-.volta-logo { display: inline-flex; align-items: center; gap: 8px; color: var(--color-ink); text-decoration: none; font-size: 22px; font-weight: 700; letter-spacing: -0.03em; }
+.volta-logo { display: inline-flex; align-items: center; gap: 8px; color: inherit; text-decoration: none; font-size: 22px; font-weight: 700; letter-spacing: -0.03em; }
 </style>

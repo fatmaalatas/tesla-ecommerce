@@ -10,5 +10,5 @@ defineEmits<{ remove: [] }>()
 </template>
 
 <style scoped>
-.filter-chip { border: 1px solid var(--color-border); background: #fff; border-radius: 999px; padding: 6px 12px; font-size: 13px; }
+.filter-chip { border: 1px solid var(--color-border); background: #fff; border-radius: var(--radius-sm); padding: 6px 12px; font-size: 13px; }
 </style>

@@ -33,7 +33,7 @@ defineEmits<{ click: [event: MouseEvent] }>()
 </template>
 
 <style scoped>
-.base-button { display: inline-flex; align-items: center; justify-content: center; gap: 8px; min-height: 44px; padding: 0 24px; border-radius: 999px; font-size: 14px; font-weight: 600; white-space: nowrap; text-decoration: none; border: 1px solid transparent; transition: background-color var(--transition-smooth), opacity var(--transition-smooth); }
+.base-button { display: inline-flex; align-items: center; justify-content: center; gap: 8px; min-height: 44px; padding: 0 24px; border-radius: var(--radius-sm); font-size: 14px; font-weight: 500; white-space: nowrap; text-decoration: none; border: 1px solid transparent; transition: background-color var(--transition-smooth), opacity var(--transition-smooth); }
 .base-button.block { width: 100%; }
 .base-button:disabled { opacity: 0.55; }
 .primary { background: var(--color-accent); color: #fff; }

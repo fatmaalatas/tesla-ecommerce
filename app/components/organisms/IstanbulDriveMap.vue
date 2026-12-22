@@ -101,10 +101,10 @@ const activeLocation = computed(() =>
 }
 .map-pin:hover {
   transform: translate(-50%, -50%) scale(1.05);
-  background: #0E8F7E;
+  background: #2F5FD8;
 }
 .map-pin.active {
-  background: #0E8F7E;
+  background: #2F5FD8;
   box-shadow: 0 0 0 4px rgba(62, 106, 225, 0.25), 0 4px 12px rgba(0, 0, 0, 0.3);
   z-index: 3;
 }

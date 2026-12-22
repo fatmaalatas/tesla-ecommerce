@@ -406,7 +406,7 @@ const resetBooking = () => {
 .vegaummary-card {
   background: #ffffff;
   border: 1px solid #e5e7eb;
-  border-radius: 12px;
+  border-radius: 6px;
   overflow: hidden;
   box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.05);
 }
@@ -438,12 +438,12 @@ const resetBooking = () => {
   position: absolute;
   top: 16px;
   right: 16px;
-  background: #0E8F7E;
+  background: #2F5FD8;
   color: #ffffff;
   font-size: 11px;
   font-weight: 700;
   padding: 4px 10px;
-  border-radius: 20px;
+  border-radius: 6px;
   text-transform: uppercase;
 }
 .model-info {
@@ -484,7 +484,7 @@ const resetBooking = () => {
 .booking-card {
   background: #ffffff;
   border: 1px solid #e5e7eb;
-  border-radius: 12px;
+  border-radius: 6px;
   padding: 32px;
   box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.05);
 }
@@ -516,7 +516,7 @@ const resetBooking = () => {
 .vegaelect-card, .location-select-card {
   background: #f9fafb;
   border: 2px solid #e5e7eb;
-  border-radius: 8px;
+  border-radius: 6px;
   padding: 16px;
   text-align: left;
   cursor: pointer;
@@ -529,7 +529,7 @@ const resetBooking = () => {
   border-color: #9ca3af;
 }
 .vegaelect-card.active, .location-select-card.active {
-  border-color: #0E8F7E;
+  border-color: #2F5FD8;
   background: #eff6ff;
 }
 .m-name, .l-name {
@@ -544,7 +544,7 @@ const resetBooking = () => {
 .l-side {
   font-size: 10px;
   font-weight: 700;
-  color: #0E8F7E;
+  color: #2F5FD8;
   text-transform: uppercase;
 }
 .dates-slider {
@@ -558,7 +558,7 @@ const resetBooking = () => {
   flex: 0 0 72px;
   background: #f9fafb;
   border: 2px solid #e5e7eb;
-  border-radius: 8px;
+  border-radius: 6px;
   padding: 12px 8px;
   text-align: center;
   cursor: pointer;
@@ -568,7 +568,7 @@ const resetBooking = () => {
   transition: all 0.2s ease;
 }
 .date-pill.active {
-  border-color: #0E8F7E;
+  border-color: #2F5FD8;
   background: #eff6ff;
 }
 .d-day {
@@ -577,7 +577,7 @@ const resetBooking = () => {
   color: #6b7280;
 }
 .date-pill.active .d-day {
-  color: #0E8F7E;
+  color: #2F5FD8;
 }
 .d-num {
   font-size: 16px;
@@ -610,12 +610,12 @@ const resetBooking = () => {
   transition: all 0.2s ease;
 }
 .time-slot-btn:hover:not(:disabled) {
-  border-color: #0E8F7E;
+  border-color: #2F5FD8;
 }
 .time-slot-btn.active {
-  background: #0E8F7E;
+  background: #2F5FD8;
   color: #ffffff;
-  border-color: #0E8F7E;
+  border-color: #2F5FD8;
 }
 .time-slot-btn:disabled {
   background: #f3f4f6;
@@ -650,7 +650,7 @@ const resetBooking = () => {
   transition: border-color 0.2s ease;
 }
 .input-group input:focus {
-  border-color: #0E8F7E;
+  border-color: #2F5FD8;
   box-shadow: 0 0 0 3px rgba(62, 106, 225, 0.15);
 }
 .error-msg {
@@ -673,11 +673,11 @@ const resetBooking = () => {
   margin-top: 2px;
   width: 16px;
   height: 16px;
-  accent-color: #0E8F7E;
+  accent-color: #2F5FD8;
 }
 .submit-btn {
   width: 100%;
-  background: #0E8F7E;
+  background: #2F5FD8;
   color: #ffffff;
   border: none;
   border-radius: 6px;
@@ -702,7 +702,7 @@ const resetBooking = () => {
 .confirmation-card {
   background: #ffffff;
   border: 1px solid #e5e7eb;
-  border-radius: 12px;
+  border-radius: 6px;
   padding: 40px;
   text-align: center;
   box-shadow: 0 10px 25px -5px rgba(0, 0, 0, 0.05);
@@ -722,11 +722,11 @@ const resetBooking = () => {
 }
 .ref-badge {
   background: #eff6ff;
-  color: #0E8F7E;
+  color: #2F5FD8;
   font-size: 13px;
   font-weight: 700;
   padding: 6px 16px;
-  border-radius: 20px;
+  border-radius: 6px;
   display: inline-block;
   margin-bottom: 16px;
 }
@@ -744,7 +744,7 @@ const resetBooking = () => {
 .conf-details {
   background: #f9fafb;
   border: 1px solid #e5e7eb;
-  border-radius: 8px;
+  border-radius: 6px;
   padding: 20px;
   text-align: left;
   display: flex;

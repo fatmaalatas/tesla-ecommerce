@@ -4,7 +4,7 @@ useHead({ titleTemplate: title => title && title !== 'VOLTA' ? `${title} | VOLTA
 
 <template>
   <div>
-    <NuxtLoadingIndicator color="#0E8F7E" />
+    <NuxtLoadingIndicator color="#2F5FD8" />
     <NuxtLayout><NuxtPage /></NuxtLayout>
   </div>
 </template>
