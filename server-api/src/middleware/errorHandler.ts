@@ -1,5 +1,5 @@
-import { Request, Response, NextFunction } from 'express';
-import { ApiResponse } from '../types';
+import type { NextFunction, Request, Response } from 'express';
+import type { ApiResponse } from '../types';
 
 /**
  * Özel Hata Arayüzü

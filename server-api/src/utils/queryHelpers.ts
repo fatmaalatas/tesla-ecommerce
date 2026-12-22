@@ -1,3 +1,7 @@
+import type { CatalogFilterParams, ProductSortOption } from '../types';
+import { SORT_OPTIONS } from '../services/catalog';
+import { badRequest } from './httpError';
+
 /**
  * Express Query ve Params değerlerinden güvenli tip okuması yapan yardımcılar.
  * 'any' kullanımı kesinlikle yasaktır.
@@ -27,7 +31,31 @@ export const getBooleanQuery = (value: unknown): boolean | undefined => {
 };
 
 export const getPageLimit = (pageVal: unknown, limitVal: unknown) => {
-  const page = Math.max(1, getNumberQuery(pageVal) || 1);
-  const limit = Math.max(1, Math.min(100, getNumberQuery(limitVal) || 12));
+  const page = Math.max(1, Math.floor(getNumberQuery(pageVal) || 1));
+  const limit = Math.max(1, Math.min(100, Math.floor(getNumberQuery(limitVal) || 12)));
   return { page, limit };
+};
+
+/** Ürün listesi uçlarının ortak sorgu parametrelerini doğrular ve tipler. */
+export const parseCatalogQuery = (query: Record<string, unknown>): CatalogFilterParams => {
+  const sort = getStringQuery(query.sort);
+  if (sort !== undefined && !(SORT_OPTIONS as readonly string[]).includes(sort)) {
+    throw badRequest(`Geçersiz sıralama: ${sort}. Geçerli değerler: ${SORT_OPTIONS.join(', ')}`);
+  }
+  for (const key of ['minPrice', 'maxPrice', 'page', 'limit']) {
+    if (query[key] !== undefined && query[key] !== '' && getNumberQuery(query[key]) === undefined) {
+      throw badRequest(`${key} sayı olmalıdır`);
+    }
+  }
+  return {
+    category: getStringQuery(query.category),
+    collection: getStringQuery(query.collection),
+    search: getStringQuery(query.search) ?? getStringQuery(query.q),
+    minPrice: getNumberQuery(query.minPrice),
+    maxPrice: getNumberQuery(query.maxPrice),
+    inStock: getBooleanQuery(query.inStock),
+    discounted: getBooleanQuery(query.discounted),
+    sort: sort as ProductSortOption | undefined,
+    ...getPageLimit(query.page, query.limit)
+  };
 };
