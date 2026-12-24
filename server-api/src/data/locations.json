@@ -97,5 +97,137 @@
     "hours": "7/24 açık",
     "lat": 38.4662,
     "lng": 27.2192
+  },
+  {
+    "id": "eskisehir-hizli",
+    "name": "Eskişehir Hızlı Şarj",
+    "city": "Eskişehir",
+    "district": "Tepebaşı",
+    "type": "charger",
+    "address": "Tepebaşı/Eskişehir",
+    "hours": "7/24 açık",
+    "lat": 39.79,
+    "lng": 30.49
+  },
+  {
+    "id": "bursa-hizli",
+    "name": "Bursa Hızlı Şarj",
+    "city": "Bursa",
+    "district": "Nilüfer",
+    "type": "charger",
+    "address": "Nilüfer/Bursa",
+    "hours": "7/24 açık",
+    "lat": 40.225,
+    "lng": 28.9
+  },
+  {
+    "id": "afyon-hizli",
+    "name": "Afyonkarahisar Hızlı Şarj",
+    "city": "Afyonkarahisar",
+    "district": "Merkez",
+    "type": "charger",
+    "address": "Merkez/Afyonkarahisar",
+    "hours": "7/24 açık",
+    "lat": 38.77,
+    "lng": 30.53
+  },
+  {
+    "id": "konya-hizli",
+    "name": "Konya Hızlı Şarj",
+    "city": "Konya",
+    "district": "Selçuklu",
+    "type": "charger",
+    "address": "Selçuklu/Konya",
+    "hours": "7/24 açık",
+    "lat": 37.95,
+    "lng": 32.5
+  },
+  {
+    "id": "antalya-hizli",
+    "name": "Antalya Hızlı Şarj",
+    "city": "Antalya",
+    "district": "Kepez",
+    "type": "charger",
+    "address": "Kepez/Antalya",
+    "hours": "7/24 açık",
+    "lat": 36.95,
+    "lng": 30.68
+  },
+  {
+    "id": "adana-hizli",
+    "name": "Adana Hızlı Şarj",
+    "city": "Adana",
+    "district": "Seyhan",
+    "type": "charger",
+    "address": "Seyhan/Adana",
+    "hours": "7/24 açık",
+    "lat": 37,
+    "lng": 35.28
+  },
+  {
+    "id": "edirne-hizli",
+    "name": "Edirne Hızlı Şarj",
+    "city": "Edirne",
+    "district": "Merkez",
+    "type": "charger",
+    "address": "Merkez/Edirne",
+    "hours": "7/24 açık",
+    "lat": 41.66,
+    "lng": 26.59
+  },
+  {
+    "id": "samsun-hizli",
+    "name": "Samsun Hızlı Şarj",
+    "city": "Samsun",
+    "district": "Atakum",
+    "type": "charger",
+    "address": "Atakum/Samsun",
+    "hours": "7/24 açık",
+    "lat": 41.31,
+    "lng": 36.27
+  },
+  {
+    "id": "mugla-hizli",
+    "name": "Muğla Hızlı Şarj",
+    "city": "Muğla",
+    "district": "Menteşe",
+    "type": "charger",
+    "address": "Menteşe/Muğla",
+    "hours": "7/24 açık",
+    "lat": 37.21,
+    "lng": 28.36
+  },
+  {
+    "id": "aksaray-hizli",
+    "name": "Aksaray Hızlı Şarj",
+    "city": "Aksaray",
+    "district": "Merkez",
+    "type": "charger",
+    "address": "Merkez/Aksaray",
+    "hours": "7/24 açık",
+    "lat": 38.36,
+    "lng": 34.02
+  },
+  {
+    "id": "corum-hizli",
+    "name": "Çorum Hızlı Şarj",
+    "city": "Çorum",
+    "district": "Merkez",
+    "type": "charger",
+    "address": "Merkez/Çorum",
+    "hours": "7/24 açık",
+    "lat": 40.54,
+    "lng": 34.93
+  },
+  {
+    "id": "gaziantep-hizli",
+    "name": "Gaziantep Hızlı Şarj",
+    "city": "Gaziantep",
+    "district": "Şehitkamil",
+    "type": "charger",
+    "address": "Şehitkamil/Gaziantep",
+    "hours": "7/24 açık",
+    "lat": 37.1,
+    "lng": 37.35
   }
 ]

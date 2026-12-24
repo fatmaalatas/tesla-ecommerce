@@ -409,3 +409,52 @@ export interface ModelStory {
   /** Sayfa sonundaki çağrı; araç sayfaları özellik tablosuyla biter. */
   closing?: { title: string, text: string, image?: string, action?: StoryLink }
 }
+
+// 22. Bilgi formu: alanlar sayfanın veri dosyasında tanımlanır
+export type LeadFieldKind = 'text' | 'email' | 'tel' | 'zip' | 'number' | 'select' | 'textarea' | 'checkbox' | 'heading'
+export interface LeadField {
+  key: string
+  label: string
+  /** Varsayılan: `text`. `heading` yalnızca ara başlık yazar. */
+  kind?: LeadFieldKind
+  options?: string[]
+  /** Zorunlu olmayan alanlarda `true`. */
+  optional?: boolean
+  autocomplete?: string
+  /** Satırın tamamını kaplasın mı? */
+  wide?: boolean
+}
+export interface LeadFormConfig {
+  title: string
+  text?: string
+  submit?: string
+  fields: LeadField[]
+}
+
+// 23. Yalnızca kapak, anlatım bölümleri ve formdan oluşan tanıtım sayfası
+export interface BrochurePage {
+  title: string
+  subtitle?: string
+  description: string
+  image: string
+  video?: string
+  actions?: StoryLink[]
+  facts?: StoryStat[]
+  blocks: StoryBlock[]
+  form?: LeadFormConfig
+  closing?: { title: string, text?: string, image: string, actions: StoryLink[] }
+}
+
+// 24. Kaporta atölyesi ve kurulum uzmanı
+export type PartnerKind = 'body-center' | 'body-shop' | 'installer'
+export interface ServicePartner {
+  id: string
+  name: string
+  kind: PartnerKind
+  city: string
+  district: string
+  address: string
+  services: string[]
+  lat: number
+  lng: number
+}

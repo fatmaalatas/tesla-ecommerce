@@ -1,7 +1,7 @@
 import { Router } from 'express';
 import type { Request, Response } from 'express';
-import { banners, locations, vehicles } from '../data';
-import type { ApiResponse, Banner, StoreLocation, Vehicle } from '../types';
+import { banners, locations, partners, vehicles } from '../data';
+import type { ApiResponse, Banner, ServicePartner, StoreLocation, Vehicle } from '../types';
 import { notFound } from '../utils/httpError';
 import { getStringQuery } from '../utils/queryHelpers';
 
@@ -34,6 +34,13 @@ router.get('/locations', (req: Request, res: Response<ApiResponse<StoreLocation[
   const type = getStringQuery(req.query.type);
   const city = getStringQuery(req.query.city);
   res.json({ success: true, data: locations.filter(l => (!type || l.type === type) && (!city || l.city === city)) });
+});
+
+/** GET /api/partners?kind=body&city=İzmir — `body`, kaporta merkezleri ile atölyelerin ikisini de verir. */
+router.get('/partners', (req: Request, res: Response<ApiResponse<ServicePartner[]>>) => {
+  const kind = getStringQuery(req.query.kind);
+  const city = getStringQuery(req.query.city);
+  res.json({ success: true, data: partners.filter(p => (!kind || p.kind.startsWith(kind)) && (!city || p.city === city)) });
 });
 
 export default router;

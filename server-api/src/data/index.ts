@@ -1,7 +1,7 @@
 import { readFileSync } from 'node:fs';
 import { join } from 'node:path';
 import type {
-  Banner, Campaign, Category, Collection, Product, Review, StoreLocation, Vehicle
+  Banner, Campaign, Category, Collection, Product, Review, ServicePartner, StoreLocation, Vehicle
 } from '../types';
 
 /** Katalog kaynağı yerel .json dosyalarıdır; sunucu açılırken bir kez okunur. */
@@ -16,6 +16,7 @@ export const reviews = readJson<Review[]>('reviews');
 export const banners = readJson<Banner[]>('banners');
 export const vehicles = readJson<Vehicle[]>('vehicles');
 export const locations = readJson<StoreLocation[]>('locations');
+export const partners = readJson<ServicePartner[]>('partners');
 
 type CampaignRecord = Omit<Campaign, 'isActive'>;
 const campaignRecords = readJson<CampaignRecord[]>('campaigns');

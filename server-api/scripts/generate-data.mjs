@@ -346,10 +346,39 @@ const locations = [
   { id: 'ankara', name: 'Ankara Servis', city: 'Ankara', district: 'Çankaya', type: 'service', address: 'Çankaya/Ankara', hours: 'Pzt - Cum 09:00 - 18:00', lat: 39.9208, lng: 32.854 },
   { id: 'ankara-hizli', name: 'Ankara Hızlı Şarj', city: 'Ankara', district: 'Gölbaşı', type: 'charger', address: 'Gölbaşı/Ankara', hours: '7/24 açık', lat: 39.7925, lng: 32.8067 },
   { id: 'bolu-hizli', name: 'Bolu Hızlı Şarj', city: 'Bolu', district: 'Merkez', type: 'charger', address: 'Merkez/Bolu', hours: '7/24 açık', lat: 40.7333, lng: 31.611 },
-  { id: 'izmir-hizli', name: 'İzmir Hızlı Şarj', city: 'İzmir', district: 'Bornova', type: 'charger', address: 'Bornova/İzmir', hours: '7/24 açık', lat: 38.4662, lng: 27.2192 }
+  { id: 'izmir-hizli', name: 'İzmir Hızlı Şarj', city: 'İzmir', district: 'Bornova', type: 'charger', address: 'Bornova/İzmir', hours: '7/24 açık', lat: 38.4662, lng: 27.2192 },
+  // Trip Planner'ın uzun yolda mola önerebilmesi için: [il kodu, il, ilçe, enlem, boylam]
+  ...[
+    ['eskisehir', 'Eskişehir', 'Tepebaşı', 39.79, 30.49],
+    ['bursa', 'Bursa', 'Nilüfer', 40.225, 28.9],
+    ['afyon', 'Afyonkarahisar', 'Merkez', 38.77, 30.53],
+    ['konya', 'Konya', 'Selçuklu', 37.95, 32.5],
+    ['antalya', 'Antalya', 'Kepez', 36.95, 30.68],
+    ['adana', 'Adana', 'Seyhan', 37, 35.28],
+    ['edirne', 'Edirne', 'Merkez', 41.66, 26.59],
+    ['samsun', 'Samsun', 'Atakum', 41.31, 36.27],
+    ['mugla', 'Muğla', 'Menteşe', 37.21, 28.36],
+    ['aksaray', 'Aksaray', 'Merkez', 38.36, 34.02],
+    ['corum', 'Çorum', 'Merkez', 40.54, 34.93],
+    ['gaziantep', 'Gaziantep', 'Şehitkamil', 37.1, 37.35]
+  ].map(([id, city, district, lat, lng]) => ({ id: `${id}-hizli`, name: `${city} Hızlı Şarj`, city, district, type: 'charger', address: `${district}/${city}`, hours: '7/24 açık', lat, lng }))
 ]
 
-const files = { products, categories, collections, reviews, campaigns, banners, vehicles, locations }
+// Kaporta atölyeleri ve kurulum uzmanları: ad ve adresler uydurmadır, gerçek işletme değildir.
+const partners = [
+  ['kaporta-istanbul-avrupa', 'Tesla Kaporta Merkezi Avrupa', 'body-center', 'İstanbul', 'Kağıthane', 'Örnek Sanayi Sitesi A Blok', ['Kaporta', 'Boya', 'Yapısal onarım'], 41.083, 28.976],
+  ['kaporta-ankara', 'Tesla Kaporta Merkezi Ankara', 'body-center', 'Ankara', 'Yenimahalle', 'Örnek Sanayi Sitesi 12', ['Kaporta', 'Boya', 'Yapısal onarım'], 39.968, 32.78],
+  ['mavi-oto', 'Mavi Oto Kaporta', 'body-shop', 'İstanbul', 'Ataşehir', 'Örnek Cd. No 14', ['Kaporta', 'Boya'], 40.985, 29.12],
+  ['ege-govde', 'Ege Gövde Onarım', 'body-shop', 'İzmir', 'Bornova', 'Örnek Sk. No 8', ['Kaporta', 'Boya', 'Cam'], 38.455, 27.21],
+  ['akdeniz-boya', 'Akdeniz Oto Boya', 'body-shop', 'Antalya', 'Kepez', 'Örnek Sanayi Sitesi 45', ['Boya', 'Göçük düzeltme'], 36.93, 30.7],
+  ['uludag-kaporta', 'Uludağ Kaporta', 'body-shop', 'Bursa', 'Nilüfer', 'Örnek Bulvarı No 21', ['Kaporta', 'Göçük düzeltme'], 40.215, 28.95],
+  ['volt-kurulum', 'Volt Kurulum', 'installer', 'İstanbul', 'Kadıköy', 'Örnek Sk. No 3', ['Wall Connector', 'Powerwall'], 40.99, 29.03],
+  ['anadolu-elektrik', 'Anadolu Enerji Kurulum', 'installer', 'Ankara', 'Çankaya', 'Örnek Cd. No 57', ['Wall Connector', 'Powerwall'], 39.9, 32.86],
+  ['korfez-elektrik', 'Körfez Elektrik', 'installer', 'İzmir', 'Karşıyaka', 'Örnek Sk. No 19', ['Wall Connector'], 38.46, 27.11],
+  ['toros-enerji', 'Toros Enerji', 'installer', 'Antalya', 'Muratpaşa', 'Örnek Cd. No 6', ['Wall Connector', 'Powerwall'], 36.89, 30.71]
+].map(([id, name, kind, city, district, street, services, lat, lng]) => ({ id, name, kind, city, district, address: `${street}, ${district}/${city}`, services, lat, lng }))
+
+const files = { products, categories, collections, reviews, campaigns, banners, vehicles, locations, partners }
 for (const [name, data] of Object.entries(files)) {
   writeFileSync(join(outDir, `${name}.json`), JSON.stringify(data, null, 2) + '\n')
   console.log(`${name}.json: ${data.length} kayıt`)
