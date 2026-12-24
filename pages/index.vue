@@ -24,6 +24,6 @@ useSeoMeta({ title: 'Elektrikli araçlar, enerji ve aksesuar', description: 'Tes
 .promos article { display: grid; grid-template-columns: 2fr 1fr; min-height: 220px; border-radius: var(--radius); overflow: hidden; background: var(--color-surface); }
 .promos article > div { padding: 32px 24px 32px 48px; display: flex; flex-direction: column; align-items: flex-start; gap: 4px; } .promos article .base-button { margin-top: auto; min-width: 180px; border-color: transparent; }
 .promos article > img { height: 100%; min-height: 0; }
-.promos h2 { font-size: clamp(24px, 2.36vw, 34px); line-height: 1.3; font-weight: 500; letter-spacing: -0.02em; } .promos p { color: var(--color-muted); font-size: 14px; line-height: 20px; }
+.promos h2 { font-size: clamp(24px, 2.36vw, 34px); line-height: 1.3; font-weight: 500; letter-spacing: -0.02em; } .promos p { color: var(--color-muted); font-size: clamp(14px, 1.4vw, 20px); line-height: 1.4; }
 @media (max-width: 860px) { .promos { grid-template-columns: minmax(0, 1fr); } .promos { padding: 32px 20px 0; } .promos article > div { padding: 28px 16px 28px 24px; } }
 </style>

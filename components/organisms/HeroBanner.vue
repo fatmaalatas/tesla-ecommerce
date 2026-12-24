@@ -83,5 +83,6 @@ p { margin-top: 8px; font-size: 20px; font-weight: 500; line-height: 28px; lette
 .arrow { position: absolute; z-index: 2; top: 50%; width: 40px; height: 40px; margin-top: -20px; display: grid; place-items: center; border: 0; border-radius: var(--radius-sm); background: rgb(255 255 255 / 0.8); color: var(--color-ink); } .arrow:hover { background: #fff; }
 .prev { left: 48px; } .next { right: 48px; }
 .dots { position: absolute; z-index: 2; bottom: 14px; left: 50%; display: flex; transform: translateX(-50%); } .dots button { width: 24px; height: 24px; padding: 0; border: 0; background: radial-gradient(circle, rgb(255 255 255 / 0.55) 5px, transparent 6px); } .dots [aria-current='true'] { background: radial-gradient(circle, #fff 5px, transparent 6px); }
+@media (max-width: 900px) { .full-hero:not(.overlay) .copy { padding-top: 76px; } }
 @media (max-width: 700px) { .cta > * { flex: 1 1 0; padding: 0 12px; } .arrow { display: none; } .left::after { background: linear-gradient(rgb(0 0 0 / 0.6), transparent 45%, rgb(0 0 0 / 0.8)); } .left .copy { justify-content: flex-start; padding-top: 120px; } }
 </style>

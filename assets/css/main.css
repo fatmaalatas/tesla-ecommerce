@@ -68,6 +68,11 @@ b, strong { font-weight: 600; }
 /* Üst menü, model ve mağaza sayfalarında görselin üstünde saydam durur; ana sayfada beyazdır. */
 .layout:has(.full-hero.overlay) .site-header { margin-bottom: calc(-1 * var(--nav-height)); }
 .layout:has(.full-hero.overlay) .site-header:not(.solid) { background: transparent; color: #fff; }
+/* Telefonda ana sayfada da başlık çubuğu fotoğrafın üzerinde durur. */
+@media (max-width: 900px) {
+  .layout:has(.full-hero) .site-header { margin-bottom: calc(-1 * var(--nav-height)); }
+  .layout:has(.full-hero) .site-header:not(.solid) { background: transparent; color: #fff; }
+}
 
 .page-enter-active, .page-leave-active { transition: opacity 0.15s ease; }
 .page-enter-from, .page-leave-to { opacity: 0; }

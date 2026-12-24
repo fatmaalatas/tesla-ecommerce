@@ -69,7 +69,7 @@ export const navGroups: NavGroup[] = [
       { label: 'Şarj', image: '/images/menu/charge-port.webp', links: [{ label: 'Öğren', href: '/charging' }] },
       { label: 'Evde Şarj', image: '/images/menu/wall-charger.webp', links: [{ label: 'Öğren', href: '/home-charging' }] },
       { label: 'Supercharge', image: '/images/menu/supercharger.webp', links: [{ label: 'Öğren', href: '/supercharger' }, { label: 'Bul', href: '/locations?type=charger' }] },
-      { label: 'İşletmeler İçin Supercharger', image: '/images/menu/supercharger-business.webp', links: [{ label: 'Öğren', href: '/supercharger-for-business' }, { label: 'Sipariş', href: '/supercharger-for-business#siparis' }] }
+      { label: 'İşletmeler İçin Supercharger', image: '/images/menu/supercharger-business.webp', links: [{ label: 'Öğren', href: '/supercharger-for-business' }, { label: 'Sipariş', href: '/supercharger-for-business#form' }] }
     ],
     links: [
       { label: 'Şarj', href: '/charging' }, { label: 'Evde Şarj', href: '/home-charging' }, { label: 'Supercharge', href: '/supercharger' }, { label: 'İşletmeler İçin Supercharger', href: '/supercharger-for-business' },
@@ -98,16 +98,16 @@ export const footerLinks: NavLink[] = [
 
 export const vehicleSlides: CarouselSlide[] = [
   { tag: 'Orta boyutlu SUV', title: 'Model Y', image: '/images/carousel-model-y.webp', primaryCta: { label: 'Kendin Tasarla', href: '/design/model-y' }, secondaryCta: { label: 'Ek Bilgi', href: '/models/model-y' } },
-  { tag: 'Spor Sedan', title: 'Model 3', image: '/images/carousel-model-3.webp', primaryCta: { label: 'Kendin Tasarla', href: '/design/model-3' }, secondaryCta: { label: 'Ek Bilgi', href: '/models/model-3' } },
+  { tag: 'Spor Sedan', title: 'Model 3', image: '/images/carousel-model-3.webp', primaryCta: { label: 'Güncellemeleri Al', href: '/updates' }, secondaryCta: { label: 'Ek Bilgi', href: '/models/model-3' } },
   { tag: 'Spor Araç', title: 'Roadster', image: '/images/carousel-roadster.webp', primaryCta: { label: 'Güncellemeleri Al', href: '/models/roadster#guncellemeler' }, secondaryCta: { label: 'Ek Bilgi', href: '/models/roadster' } }
 ]
 
 export const energySlides: CarouselSlide[] = [
-  { title: 'Powerwall', subtitle: 'Kesintiler Sırasında Işıklarınızı Açık Tutun', image: '/images/carousel-powerwall.webp', primaryCta: { label: 'Güncellemeleri Al', href: '/models/powerwall#guncellemeler' }, secondaryCta: { label: 'Ek Bilgi', href: '/models/powerwall' } },
+  { title: 'Powerwall', subtitle: 'Kesintiler Sırasında Işıklarınızı Açık Tutun', image: '/images/carousel-powerwall.webp', primaryCta: { label: 'Ek Bilgi', href: '/models/powerwall' } },
   { title: 'Megapack', subtitle: 'Devasa Enerji Desteği İçin Devasa Bataryalar', image: '/images/stories/megapack-field.webp', primaryCta: { label: 'Ek Bilgi', href: '/models/megapack' } }
 ]
 
 export const promoCards = [
-  { title: 'Envanter', text: 'Teslime hazır Tesla araçlarını bulun', image: '/images/promo-envanter.webp', link: { label: 'Envanteri Keşfedin', href: '/inventory' } },
-  { title: 'Tesla Shop', text: 'Araç aksesuarları ve Tesla ürünleri satın alın', image: '/images/promo-shop.webp', link: { label: 'Şimdi satın al', href: '/shop' } }
+  { title: 'Envanter', text: 'Teslime hazır Tesla araçları bul', image: '/images/promo-envanter.webp', link: { label: 'Envanteri Keşfedin', href: '/inventory' } },
+  { title: 'Tesla Shop', text: 'Araç aksesuarları ve Tesla markalı ürünler satın alın.', image: '/images/promo-shop.webp', link: { label: 'Şimdi satın al', href: '/shop' } }
 ]
