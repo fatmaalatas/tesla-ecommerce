@@ -20,14 +20,15 @@ const connected = (name: string, media: { image: string, video?: string }): Stor
 })
 const assisted: StoryBlock = {
   type: 'media', title: 'Seyahatin Geleceği Otonomide', ...clip('drive-assist'),
-  text: 'Sürüş destekleri şeridi, hızı ve mesafeyi sizinle birlikte izler. Kontrol her zaman sizdedir; bu özellikler aracı kendi başına süremez ve dikkatinizi yoldan ayırmamanızı gerektirir.',
+  text: 'Sürüş destekleri şeridi, hızı ve mesafeyi sizinle birlikte izler. Kontrol her zaman sizdedir; bu özellikler aracı kendi başına süremez ve dikkatinizi yoldan ayırmamanızı gerektirir.', link: { label: 'Ek Bilgi', href: '/tesla-assisted-driving/safety' },
   items: [
     { title: 'Tesla Assisted Driving Basic', text: 'Uzun yolda aracı şeridin ortasında tutmaya yardım eder, trafiğin temposuna uyar. Şerit değiştirirken ve park ederken de size destek olur.' },
     { title: 'Ön Kameralar', text: 'Dar bir yere girerken aracın önünü ve yanlarını orta ekranda bir arada görün, kaldırımla aranızdaki payı ölçün.' },
     { title: 'Kör nokta izleme', text: 'Sinyal verdiğinizde yan şeridi ekranda gösterir, yaklaşan bir araç varsa sizi uyarır.' }
   ]
 }
-const safety = (image: string): StoryBlock => ({ type: 'media', id: 'guvenlik', title: 'Güvenliğiniz İçin Tasarlandı', image, text: 'Batarya zemine yerleştiği için ağırlık merkezi alçaktır; araç virajda dengesini korur, devrilme riski azalır. Güçlendirilmiş gövde çarpmanın etkisini yolcu bölümünden uzak tutar. Ön, yan ve perde hava yastıkları her koltuğu kapsar. Çevredeki kameralar ise tehlikeyi sizden önce fark edip uyarır, gerekirse frene yardım eder.' })
+const safety = (image: string): StoryBlock => ({ type: 'media', id: 'guvenlik', title: 'Güvenliğiniz İçin Tasarlandı', image, text: 'Batarya zemine yerleştiği için ağırlık merkezi alçaktır; araç virajda dengesini korur, devrilme riski azalır. Güçlendirilmiş gövde çarpmanın etkisini yolcu bölümünden uzak tutar. Ön, yan ve perde hava yastıkları her koltuğu kapsar. Çevredeki kameralar ise tehlikeyi sizden önce fark edip uyarır, gerekirse frene yardım eder.', link: { label: 'Ek Bilgi', href: '/tesla-assisted-driving/safety' } })
+const updates = { primary: { label: 'Güncellemeleri Al', href: '/updates' } }
 /** Model S ve Model X sayfalarının ortak iç mekân, şarj ve güvenlik bölümleri. */
 const nextLevel = (rear: string, comfort: string): StoryBlock => ({ type: 'media', title: 'İç Mekanda Bir Sonraki Seviye', text: 'Yatay ekran, kesintisiz bir görüş alanı ve parmaklarınızın ucundaki kumandalar.', image: img('interior-yoke'), items: [
   { title: 'Üç Ultra Duyarlı Ekran', text: 'Sürücü göstergesi, orta ekran ve arka ekran birlikte çalışır. Harita, film ve oyun aynı netlikte açılır, dokunuşlara anında yanıt verir.' },
@@ -41,16 +42,29 @@ const spectrum = (space: { title: string, text: string }): StoryBlock => ({ type
   { title: 'Stüdyo Kalitesinde Ses', text: 'Kabine dağılan hoparlörler ve gürültü engelleme, her koltukta aynı dengeyi kurar.' }
 ] })
 const triMotor: StoryBlock = { type: 'text', large: true, title: 'Üç Motor Gücü', text: 'Biri önde, ikisi arkada üç motor. Güç tekerleklere ayrı ayrı dağıtılır, araç her zeminde yola daha sıkı tutunur.' }
-const goAnywhere = (added: string, range: string): StoryBlock => ({ type: 'media', id: 'sarj', title: 'İstediğiniz Yere Gidin', image: img('supercharger'), text: 'Rotanızı girin; araç nerede duracağınızı ve ne kadar şarj olmanız gerektiğini kendisi hesaplar, bataryayı istasyona varmadan hazırlar. Kabloyu takıp kahvenizi alırsınız, ödeme hesabınızdan kendiliğinden yapılır.', stats: [
-  { value: range, unit: 'km', label: 'Menzil (WLTP)' }, { value: '15', unit: 'dk.', label: `Şarj ederek ${added} km'ye kadar menzil ekleme` }, { value: '80.000', unit: '+', label: 'Global Supercharger' }
+const goAnywhere = (added: string, range: string): StoryBlock => ({ type: 'media', id: 'sarj', title: 'İstediğiniz Yere Gidin', link: { label: 'Rotamı Bul', href: '/trips' }, image: img('supercharger'), text: 'Rotanızı girin; araç nerede duracağınızı ve ne kadar şarj olmanız gerektiğini kendisi hesaplar, bataryayı istasyona varmadan hazırlar. Kabloyu takıp kahvenizi alırsınız, ödeme hesabınızdan kendiliğinden yapılır.', stats: [
+  { value: range, unit: 'km', label: range === '649' ? 'Menzil (tah.)' : 'Menzil (WLTP)' }, { value: '15', unit: 'dk.', label: `Şarj ederek ${added} km'ye kadar menzil ekleme` }, { value: '80.000', unit: '+', label: 'Global Supercharger' }
 ] })
-const homeCharge: StoryBlock = { type: 'media', title: 'Evde Şarj Edin', image: img('home-charging'), text: 'Akşam eve gelince takın, sabah dolu bataryayla çıkın. Wall Connector elektriğin ucuz olduğu saatleri bekler, siz uyurken işini bitirir.', actions: [{ label: 'Ek Bilgi', href: '/home-charging' }] }
+const homeCharge: StoryBlock = { type: 'media', title: 'Evde Şarj Edin', image: img('home-charging'), text: 'Akşam eve gelince takın, sabah dolu bataryayla çıkın. Wall Connector elektriğin ucuz olduğu saatleri bekler, siz uyurken işini bitirir.', link: { label: 'Evde şarj hakkında ek bilgi', href: '/home-charging' } }
 const standardSafety = (image: string): StoryBlock => ({ type: 'media', id: 'guvenlik', title: 'Güvenlik Standart Olarak Sunulur', image, text: 'Alçak ağırlık merkezi aracı dengede tutar, güçlendirilmiş gövde yolcu bölümünü korur. Kameralar çevreyi sürekli izler; çarpışma ve şerit uyarıları her donanımda bulunur.', stats: [
   { value: '360˚', label: 'Kameralarla çepeçevre görüş' }, { value: '250', unit: 'm', label: 'Öndeki araçları algılama mesafesi' }
-] })
+], link: { label: 'Ek Bilgi', href: '/tesla-assisted-driving/safety' } })
 const spec = (name: string, value: string) => ({ name, value })
 const warranty = (battery: string) => ({ title: 'Garanti', specs: [spec('Temel Araç', '4 yıl veya 80.000 km'), spec('Batarya ve Tahrik Ünitesi', `8 yıl veya ${battery} km`)] })
 const usage = (value: string) => ({ title: 'Güç Tüketimi', specs: [spec('Resmi Güç Tüketimi', `${value} kWh/100 km`), spec('CO2 Emisyonları', '0 gr/km'), spec('CO2 verimlilik sınıfı', 'A')] })
+const superchargeS = { title: 'Şarj', specs: [spec('Maksimum Süperşarj', '250 kW')] }
+const powerwallTabs = [
+  { name: 'Powerwall 3', groups: [
+    { title: 'Güç', specs: [spec('Enerji Kapasitesi', '13,5 kWh'), spec('Şebekeye Bağlı Güç', "Yerel koşullara göre 11,04 kW'a kadar"), spec('Backup Güç', "Yerel koşullara göre 11,04 kW'a kadar"), spec('İnvertör', '%97,5 verimlilik, 3 solar giriş')] },
+    { title: 'Öne Çıkanlar', specs: [spec('Boyut (Y x G x D)', '1.105 mm x 609 mm x 193 mm'), spec('Ağırlık', '130 kg'), spec('Ölçeklenebilir', 'Ünite başına 40,5 kWh ekleme'), spec('Kurulum', '-20°C - 50°C, iç ya da dış mekan')] },
+    { title: 'Garanti', specs: [spec('Süre', '10 yıl')] }
+  ] },
+  { name: 'Powerwall 2', groups: [
+    { title: 'Güç', specs: [spec('Enerji Kapasitesi', '13,5 kWh'), spec('Sürekli Güç', "5 kW'a kadar"), spec('İnvertör', 'Panel invertörü ayrıca gerekir')] },
+    { title: 'Öne Çıkanlar', specs: [spec('Boyut (Y x G x D)', '1.150 mm x 753 mm x 147 mm'), spec('Ağırlık', '114 kg'), spec('Ölçeklenebilir', '10 üniteye kadar'), spec('Kurulum', '-20°C - 50°C, iç ya da dış mekan')] },
+    { title: 'Garanti', specs: [spec('Süre', '10 yıl')] }
+  ] }
+]
 
 export const modelStories: Record<string, ModelStory> = {
   'model-y': {
@@ -74,7 +88,7 @@ export const modelStories: Record<string, ModelStory> = {
       { type: 'media', id: 'sarj', title: 'İhtiyacınız Olan Tüm Menzil', image: img('supercharger'), text: 'Rotanızı girin; araç nerede duracağınızı ve ne kadar şarj olmanız gerektiğini kendisi hesaplar. Batarya istasyona varmadan ısınır, böylece molanız kısa sürer.', stats: [
         { value: '15', unit: 'dk.', label: "Şarj ederek 260 km'ye kadar menzil ekleme" }, { value: '80.000', unit: '+', label: 'Global Supercharger' }, { value: '99', unit: '%', label: 'Supercharger çalışma süresi' }
       ] },
-      { type: 'media', id: 'verimlilik', title: 'Benzinli Araçtan Daha Uygun Fiyat', image: img('home-charging'), text: 'Aracın fiyatı yalnızca ilk gün ödediğiniz tutar değildir. Yakıt, yağ değişimi ve parça masrafı azaldıkça aradaki fark her ay kapanır. Evde şarj ettiğinizde bu fark daha da büyür.', items: [
+      { type: 'media', id: 'verimlilik', title: 'Benzinli Araçtan Daha Uygun Fiyat', image: img('home-charging'), link: { label: 'Ek Bilgi', href: '/charging' }, text: 'Aracın fiyatı yalnızca ilk gün ödediğiniz tutar değildir. Yakıt, yağ değişimi ve parça masrafı azaldıkça aradaki fark her ay kapanır. Evde şarj ettiğinizde bu fark daha da büyür.', items: [
         { title: 'Daha Düşük Şarj Maliyeti', text: 'Kabloyu akşam takın, şarj ucuz tarifede başlasın. Bir haftalık şehir içi yolunuz için gereken enerji, çoğu zaman tek bir depo benzinin küçük bir bölümüne mal olur.' },
         { title: 'Neredeyse Bakım Yok', text: 'Yağ, buji ve triger kayışı yoktur. Lastikleri, silecekleri ve kabin filtresini izlemeniz çoğunlukla yeter.' },
         { title: 'Değiştirilecek Daha Az Parça', text: 'Elektrik motorunda birkaç hareketli parça bulunur. Araç yavaşlarken enerjiyi bataryaya geri kazandığı için fren balataları da daha uzun ömürlü olur. Az parça, az arıza ve serviste daha az zaman demektir.' }
@@ -84,10 +98,11 @@ export const modelStories: Record<string, ModelStory> = {
     specGroups: [
       { title: 'Boyutlar', specs: [spec('Ağırlık (Boş Kütle)', '1.906 kg'), spec('Bagaj', '2.118 litre'), spec('Jantlar', '18" veya 19"'), spec('Koltuk', '5 yetişkin'), spec('Ekranlar', '16" Orta Dokunmatik Ekran'), spec('Yerden Yükseklik', '164 mm'), spec('Toplam Genişlik', '1.920 mm (aynalar kapalı)'), spec('Toplam Yükseklik', '1.621 mm'), spec('Toplam Uzunluk', '4.790 mm')] },
       usage('13,1'), { title: 'Şarj', specs: [spec('Maksimum Supercharging', '175 kW'), spec('Şarj Hızı', "15 dakikada 260 km'ye kadar")] }, warranty('160.000')
-    ]
+    ],
+    closing: { title: 'Model Y', image: img('model-y-road') }
   },
   'model-3': {
-    theme: 'light', exploreTitle: "Model 3'ü Keşfedin",
+    theme: 'light', exploreTitle: "Model 3'ü Keşfedin", actions: updates,
     heroImages: [
       { src: '/images/scenes/model-3.webp', mobile: '/images/scenes/model-3-mobile.webp', focus: '78% bottom' },
       { src: img('model-3-road'), mobile: img('model-3-road-mobile'), focus: 'center 60%' },
@@ -108,10 +123,11 @@ export const modelStories: Record<string, ModelStory> = {
     specGroups: [
       { title: 'Boyutlar', specs: [spec('Ağırlık (Boş Kütle)', '1.772 kg'), spec('Bagaj', '682 litre'), spec('Jantlar', '18"'), spec('Koltuk', '5 yetişkin'), spec('Ekranlar', '16" Orta Dokunmatik Ekran'), spec('Yerden Yükseklik', '138 mm'), spec('Toplam Genişlik', '1.850 mm (aynalar kapalı)'), spec('Toplam Yükseklik', '1.440 mm'), spec('Toplam Uzunluk', '4.720 mm')] },
       usage('12,2'), { title: 'Şarj', specs: [spec('Maksimum Supercharging', '175 kW'), spec('Şarj Hızı', "15 dakikada 286 km'ye kadar")] }, warranty('160.000')
-    ]
+    ],
+    closing: { title: 'Model 3', image: img('model-3-dusk') }
   },
   'model-s': {
-    theme: 'light', tallHero: true,
+    theme: 'light', tallHero: true, actions: updates, closing: { title: 'Model S', image: '/images/scenes/model-s.webp' },
     heroImages: [
       { src: img('model-s-road'), mobile: img('model-s-road-mobile'), focus: 'center 60%' },
       { src: '/images/scenes/model-s.webp', mobile: '/images/scenes/model-s-mobile.webp', focus: 'center' }
@@ -132,14 +148,20 @@ export const modelStories: Record<string, ModelStory> = {
       ] },
       goAnywhere('330', '744'), homeCharge, standardSafety(img('model-s-road'))
     ],
-    specGroups: [
-      { title: 'Model S Plaid', specs: [spec('Menzil (WLTP)', '611 km'), spec('0-100 km/s', '2,1 sn'), spec('Azami Hız', '322 km/s'), spec('Güç Aktarım Mekanizması', 'Üç Motor'), spec('Azami Güç', '1.020 bg'), spec('Sürtünme Katsayısı', '0,23 Cd')] },
-      { title: 'Boyutlar', specs: [spec('Ağırlık (Boş Kütle)', '2.197 kg'), spec('Bagaj', '799 litre'), spec('Jantlar', '21"')] },
-      usage('18'), { title: 'Şarj', specs: [spec('Maksimum Süperşarj', '250 kW')] }, warranty('240.000')
+    specGroups: [],
+    specTabs: [
+      { name: 'Model S Plaid', groups: [
+        { title: 'Sürüş', specs: [spec('Menzil (WLTP)', '611 km'), spec('İvmelenme (0-100 km/s)', '2,1 sn'), spec('Azami Hız', '322 km/s'), spec('1/4 Mil', '9,23 sn'), spec('Güç Aktarım Mekanizması', 'Üç Motor'), spec('Azami Güç', '1.020 bg'), spec('Sürtünme Katsayısı', '0,23 Cd')] },
+        { title: 'Boyutlar', specs: [spec('Ağırlık (Boş Kütle)', '2.197 kg'), spec('Bagaj', '799 litre'), spec('Jantlar', '21"')] }, usage('18'), superchargeS, warranty('240.000')
+      ] },
+      { name: 'Model S', groups: [
+        { title: 'Sürüş', specs: [spec('Menzil (WLTP)', '744 km'), spec('İvmelenme (0-100 km/s)', '3,2 sn'), spec('Güç Aktarım Mekanizması', 'Çift Motor'), spec('Azami Güç', '670 bg')] },
+        { title: 'Boyutlar', specs: [spec('Bagaj', '799 litre'), spec('Jantlar', '19" veya 21"')] }, superchargeS, warranty('240.000')
+      ] }
     ]
   },
   'model-x': {
-    theme: 'light', tallHero: true,
+    theme: 'light', tallHero: true, actions: updates, closing: { title: 'Model X', image: img('model-x-road') },
     heroImages: [
       { src: '/images/scenes/model-x.webp', mobile: '/images/scenes/model-x-mobile.webp' },
       { src: img('model-x-road'), mobile: img('model-x-road-mobile'), focus: 'center 60%' }
@@ -162,10 +184,16 @@ export const modelStories: Record<string, ModelStory> = {
       ] },
       goAnywhere('267', '649'), homeCharge, standardSafety(img('model-x-road'))
     ],
-    specGroups: [
-      { title: 'Model X Plaid', specs: [spec('Menzil (tah.)', '609 km'), spec('0-100 km/s', '2,6 sn'), spec('Azami Hız', '262 km/s'), spec('Güç Aktarım Mekanizması', 'Üç Motor'), spec('Azami Güç', '1.020 bg'), spec('Sürtünme Katsayısı', '0,24 Cd'), spec('Çekici', '2.250 kg')] },
-      { title: 'Boyutlar', specs: [spec('Ağırlık (Boş Kütle)', '2.470 kg'), spec('Bagaj', '2.675 litre'), spec('Jantlar', '20" veya 22"'), spec('Koltuk', '6 yetişkine kadar')] },
-      usage('19,3'), { title: 'Şarj', specs: [spec('Maksimum Süperşarj', '250 kW')] }, warranty('240.000')
+    specGroups: [],
+    specTabs: [
+      { name: 'Model X Plaid', groups: [
+        { title: 'Sürüş', specs: [spec('Menzil (tah.)', '609 km'), spec('İvmelenme (0-100 km/s)', '2,6 sn'), spec('Azami Hız', '262 km/s'), spec('1/4 Mil', '9,9 sn'), spec('Güç Aktarım Mekanizması', 'Üç Motor'), spec('Azami Güç', '1.020 bg'), spec('Sürtünme Katsayısı', '0,24 Cd'), spec('Çekici', '2.250 kg')] },
+        { title: 'Boyutlar', specs: [spec('Ağırlık (Boş Kütle)', '2.470 kg'), spec('Bagaj', '2.675 litre'), spec('Jantlar', '20" veya 22"'), spec('Koltuk', '6 yetişkine kadar')] }, usage('19,3'), superchargeS, warranty('240.000')
+      ] },
+      { name: 'Model X', groups: [
+        { title: 'Sürüş', specs: [spec('Menzil (tah.)', '649 km'), spec('İvmelenme (0-100 km/s)', '3,9 sn'), spec('Güç Aktarım Mekanizması', 'Çift Motor'), spec('Azami Güç', '670 bg'), spec('Çekici', '2.250 kg')] },
+        { title: 'Boyutlar', specs: [spec('Bagaj', '2.675 litre'), spec('Jantlar', '20" veya 22"')] }, superchargeS, warranty('240.000')
+      ] }
     ]
   },
   'cybertruck': {
@@ -188,13 +216,15 @@ export const modelStories: Record<string, ModelStory> = {
   },
   'roadster': {
     theme: 'dark',
-    actions: { primary: { label: 'Güncellemeleri Al', href: '#guncellemeler' }, secondary: { label: 'Koleksiyon', href: '/collection/roadster' } },
+    actions: { primary: { label: 'Güncellemeleri Al', href: '#guncellemeler' } },
+    closing: { title: 'Kendiniz Görün', image: '/images/pages/night-street.webp' },
     heroImages: [{ src: '/images/scenes/roadster.webp', mobile: '/images/scenes/roadster-mobile.webp', focus: 'center top' }],
     blocks: [
       { type: 'text', large: true, title: 'Gerçek Bir Pilot Aracı', text: 'Roadster hız için çizildi. Alçak gövdesi yolu neredeyse sıyırır, direksiyon en küçük harekete yanıt verir. Aktif aerodinamik yüzeyler hıza göre açılıp kapanır; amaç rahat bir gezinti değil, her virajda sürücüyü işin içinde tutmaktır.' },
       { type: 'tabs', title: 'Roadster ayrıntıları', items: [
         { title: 'Gizli Aerodinamik', text: 'Kanatçıklar gövdenin içinde bekler, yalnızca gerektiğinde ortaya çıkar.', image: '/images/scenes/roadster.webp' },
         { title: 'Ano White', text: 'Işığı ince bir metal parıltısıyla geri veren açık renk gövde.', image: product('roadster-poster-1') },
+        { title: 'Altın Sırlı', text: 'Koyu gövdenin üzerinde sıcak bir altın tonu; ışık vurdukça derinleşir.', image: '/images/carousel-roadster.webp' },
         { title: 'Süpersonik', text: 'Tek parça gibi görünen burun, havayı yanlara ve alta böler.', image: product('roadster-model-arac-1-18-2') },
         { title: 'Kütle Kontrolü', text: 'Zemine yayılan batarya ağırlığı tekerleklerin arasında tutar.', image: '/images/collections/roadster.webp' }
       ] },
@@ -212,6 +242,7 @@ export const modelStories: Record<string, ModelStory> = {
   'powerwall': {
     theme: 'dark', subtitle: 'Dünya Çapında 1 Milyondan Fazla Kurulum', heroImages: [],
     actions: { primary: { label: 'Güncellemeleri Al', href: '#guncellemeler' }, secondary: { label: 'Hemen Satın Al', href: '/product/ev-bataryasi-13-5-kwh' } },
+    specTabs: powerwallTabs,
     blocks: [
       { type: 'stats', items: [{ value: '6,7', unit: 'GW', label: 'Batarya Gücü' }, { value: '17,3', unit: 'TWh', label: 'Sağlanan Enerji' }, { value: '142,9', unit: 'Milyon', label: 'Koruma Süresi (Saat)' }] },
       { type: 'tabs', title: "Powerwall'un geçmişi", items: [
@@ -240,10 +271,7 @@ export const modelStories: Record<string, ModelStory> = {
       { type: 'text', title: 'Güneş Enerjisiyle Şarj Edin', text: 'Kesinti uzun sürse bile paneller her sabah bataryayı yeniden doldurur. Buzdolabı soğutmayı, internet çalışmayı sürdürür. Elektrikli aracınız varsa o da güneşten payını alır; ihtiyacınız büyürse yeni üniteler ekleyebilirsiniz.' },
       { type: 'updates', id: 'guncellemeler', title: 'Güncellemeleri Al' }
     ],
-    specGroups: [
-      { title: 'Öne Çıkanlar', specs: [spec('Boyut (Y x G x D)', '1.105 mm x 609 mm x 193 mm'), spec('Ağırlık', '130 kg'), spec('Ölçeklenebilir', 'Genişletme üniteleri eklenebilir'), spec('Kurulum', 'Zemine veya duvara; iç ya da dış mekan')] },
-      { title: 'Garanti', specs: [spec('Süre', '10 yıl')] }
-    ],
+    specGroups: [],
     closing: { title: 'Her Şeye Güç Verin', text: 'Ev bataryasını sepete ekleyin ya da haberleri e-postayla alın.' }
   },
   'megapack': {
@@ -285,7 +313,7 @@ export const modelStories: Record<string, ModelStory> = {
         { title: 'Şebeke Oluşturma', text: 'Santral olmadan da ayakta duran bir ağ.' },
         { title: 'Veri Merkezleri', text: 'Yapay zekâ ve bulut için kesintisiz güç.' }
       ], actions: [{ label: 'Ek Bilgi', href: '/faq' }, { label: 'Güncellemeleri Al', href: '#guncellemeler' }] },
-      { type: 'media', shape: 'full', title: 'Megapack Sunar', text: 'Depolanan her birim temiz enerji, yakılmayan yakıt demektir. Megapack güneşi ve rüzgârı günün her saatinde kullanılabilir kılar, büyük ölçekli depolamayı daha çok kuruma ulaştırır.', image: img('megapack-meadow'), alt: 'Yeşil bir alanda güneş panelleri ve batarya üniteleri', actions: [{ label: 'Etkiyi Keşfet', href: '/about' }] },
+      { type: 'media', shape: 'full', title: 'Megapack Sunar', text: 'Depolanan her birim temiz enerji, yakılmayan yakıt demektir. Megapack güneşi ve rüzgârı günün her saatinde kullanılabilir kılar, büyük ölçekli depolamayı daha çok kuruma ulaştırır.', image: img('megapack-meadow'), alt: 'Yeşil bir alanda güneş panelleri ve batarya üniteleri', link: { label: 'Ana Plan Bölüm 4\'ten ek bilgi edinin', href: '/about' }, actions: [{ label: 'Etki Raporunu Görüntüle', href: '/about' }] },
       { type: 'updates', id: 'guncellemeler', title: 'Güncellemeleri Al' },
       { type: 'notes', items: ['Bakım sözleşmesi olan sistemlerin yıllık ortalaması.', 'Bu sayfadaki değerler tanıtım amaçlı örneklerdir; metinler bu ödev için yazılmıştır.'] }
     ],
