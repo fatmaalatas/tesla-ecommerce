@@ -1,15 +1,17 @@
 <script setup lang="ts">
-import type { Map as LeafletMap, Marker } from 'leaflet'
+import type { Map as LeafletMap, Marker, Polyline } from 'leaflet'
 import type { StoreLocation } from '~~/types'
 import 'leaflet/dist/leaflet.css'
 
-const props = defineProps<{ locations: StoreLocation[], selected?: string }>()
+/** `route` verilirse noktalar çizgiyle birleştirilir ve harita rotaya odaklanır. */
+const props = defineProps<{ locations: Pick<StoreLocation, 'id' | 'name' | 'lat' | 'lng'>[], selected?: string, route?: { lat: number, lng: number }[] }>()
 const emit = defineEmits<{ select: [id: string] }>()
 const root = ref<HTMLElement | null>(null)
 const offline = ref(false)
 let map: LeafletMap | undefined
 let leaflet: typeof import('leaflet') | undefined
 let markers: Marker[] = []
+let line: Polyline | undefined
 
 function draw(): void {
   if (!map || !leaflet) return
@@ -23,9 +25,14 @@ function draw(): void {
       .addTo(map as LeafletMap)
   })
 }
+function drawRoute(): void {
+  line?.remove()
+  if (map && leaflet && props.route?.length) line = leaflet.polyline(props.route.map(p => [p.lat, p.lng]), { color: '#3E6AE1', weight: 4 }).addTo(map)
+}
 function fit(): void {
-  if (!map || !leaflet || !props.locations.length) return
-  map.fitBounds(leaflet.latLngBounds(props.locations.map(l => [l.lat, l.lng])), { padding: [48, 48], maxZoom: 13 })
+  const points = props.route?.length ? props.route : props.locations
+  if (!map || !leaflet || !points.length) return
+  map.fitBounds(leaflet.latLngBounds(points.map(l => [l.lat, l.lng])), { padding: [48, 48], maxZoom: 13 })
 }
 
 // Leaflet pencere nesnesine ihtiyaç duyduğu için yalnızca tarayıcıda yüklenir.
@@ -39,9 +46,11 @@ onMounted(async () => {
     .addTo(map)
   fit()
   draw()
+  drawRoute()
 })
 onBeforeUnmount(() => map?.remove())
 watch(() => props.locations, () => { fit(); draw() })
+watch(() => props.route, () => { drawRoute(); fit() })
 watch(() => props.selected, (id) => {
   draw()
   const target = props.locations.find(l => l.id === id)
@@ -61,7 +70,7 @@ watch(() => props.selected, (id) => {
 .canvas { position: absolute; inset: 0; }
 .canvas :deep(.leaflet-tile-pane) { filter: grayscale(0.85) contrast(0.95) brightness(1.04); }
 /* Leaflet konumu transform ile verir; döndürme bu yüzden iç öğeye uygulanır. */
-.canvas :deep(.store-pin)::before { content: ''; position: absolute; inset: 0; border: 3px solid #fff; border-radius: 50% 50% 50% 0; transform: rotate(-45deg); background: var(--color-ink); box-shadow: -2px 2px 6px rgb(0 0 0 / 0.35); }
-.canvas :deep(.store-pin.active)::before { background: var(--color-accent); transform: rotate(-45deg) scale(1.25); }
+.canvas :deep(.store-pin)::before { content: ''; position: absolute; inset: 0; border: 3px solid #fff; border-radius: 50% 50% 50% 0; transform: rotate(-45deg); background: #cc0000; box-shadow: -2px 2px 6px rgb(0 0 0 / 0.35); }
+.canvas :deep(.store-pin.active)::before { background: #a80000; transform: rotate(-45deg) scale(1.35); }
 .offline { position: absolute; inset: auto 12px 28px; z-index: 500; padding: 10px 14px; border-radius: var(--radius-sm); background: #fff; font-size: 14px; }
 </style>
