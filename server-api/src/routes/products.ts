@@ -21,9 +21,9 @@ router.get('/', (req: Request, res: Response<ApiResponse<ProductListResponse>>) 
   res.json({ success: true, data: queryProducts(products, parseCatalogQuery(req.query), { categories, collections }) });
 });
 
-/** GET /api/products/featured — öne çıkan ilk 8 ürün */
+/** GET /api/products/featured — en çok satan ilk 8 ürün */
 router.get('/featured', (_req: Request, res: Response<ApiResponse<Product[]>>) => {
-  const featured = products.filter(p => p.isFeatured && p.inStock).sort((a, b) => b.rating - a.rating).slice(0, 8);
+  const featured = products.filter(p => p.isFeatured && p.inStock).sort((a, b) => (a.featuredRank ?? 99) - (b.featuredRank ?? 99)).slice(0, 8);
   res.json({ success: true, data: featured });
 });
 

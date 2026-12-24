@@ -183,9 +183,10 @@
  },
  "p024": {
   "colors": {
-   "black": "model-3-konsol-duzenleyici-1.webp"
+   "black": "model-3-konsol-duzenleyici-2.webp"
   },
   "extra": [
+   "model-3-konsol-duzenleyici-1.webp",
    "model-3-her-mevsim-paspas-seti-2.webp"
   ]
  },
@@ -335,9 +336,10 @@
  },
  "p043": {
   "colors": {
-   "graphite": "model-x-evcil-hayvan-ortusu-2.webp"
+   "graphite": "model-y-evcil-hayvan-ortusu-1.webp"
   },
   "extra": [
+   "model-x-evcil-hayvan-ortusu-2.webp",
    "model-x-evcil-hayvan-ortusu-1.webp"
   ]
  },

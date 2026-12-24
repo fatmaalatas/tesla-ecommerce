@@ -16,7 +16,7 @@
     "title": "Model Y Portbagaj",
     "ctaText": "Şimdi Satın Al",
     "ctaLink": "/product/model-y-tavan-tasiyici",
-    "imageUrl": "/images/carousel-model-y.webp",
+    "imageUrl": "/images/shop/portbagaj.webp",
     "position": "hero",
     "order": 2,
     "isActive": true
@@ -26,7 +26,7 @@
     "title": "Model Y Aksesuarları",
     "ctaText": "Şimdi Satın Al",
     "ctaLink": "/category/model-y-accessories",
-    "imageUrl": "/images/stories/model-y-road.webp",
+    "imageUrl": "/images/shop/model-y.webp",
     "position": "promo",
     "order": 1,
     "isActive": true
@@ -36,7 +36,7 @@
     "title": "Model 3 Aksesuarları",
     "ctaText": "Şimdi Satın Al",
     "ctaLink": "/category/model-3-accessories",
-    "imageUrl": "/images/carousel-model-3.webp",
+    "imageUrl": "/images/shop/model-3.webp",
     "position": "promo",
     "order": 2,
     "isActive": true
@@ -46,7 +46,7 @@
     "title": "Model S Aksesuarları",
     "ctaText": "Şimdi Satın Al",
     "ctaLink": "/category/model-s-accessories",
-    "imageUrl": "/images/stories/model-s-road.webp",
+    "imageUrl": "/images/shop/model-s.webp",
     "position": "promo",
     "order": 3,
     "isActive": true
@@ -56,7 +56,7 @@
     "title": "Model X Aksesuarları",
     "ctaText": "Şimdi Satın Al",
     "ctaLink": "/category/model-x-accessories",
-    "imageUrl": "/images/scenes/model-x.webp",
+    "imageUrl": "/images/shop/model-x.webp",
     "position": "promo",
     "order": 4,
     "isActive": true
@@ -66,7 +66,7 @@
     "title": "Şarj",
     "ctaText": "Şimdi Satın Al",
     "ctaLink": "/category/charging",
-    "imageUrl": "/images/stories/garage-charging.webp",
+    "imageUrl": "/images/shop/charging.webp",
     "position": "promo",
     "order": 5,
     "isActive": true

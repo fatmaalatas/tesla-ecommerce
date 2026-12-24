@@ -55,6 +55,7 @@
     ],
     "isNew": false,
     "isFeatured": true,
+    "featuredRank": 5,
     "createdAt": "2025-09-21T09:00:00.000Z"
   },
   {
@@ -357,7 +358,7 @@
   },
   {
     "id": "p009",
-    "title": "Wall Connector Standı",
+    "title": "Wall Connector Kaidesi",
     "slug": "sarj-unitesi-ayagi",
     "description": "Duvar bulunmayan alanlar için paslanmaz çelik zemin ayağı.",
     "price": 26170,
@@ -403,6 +404,7 @@
     ],
     "isNew": false,
     "isFeatured": true,
+    "featuredRank": 1,
     "createdAt": "2025-01-11T09:00:00.000Z"
   },
   {
@@ -741,6 +743,7 @@
     ],
     "isNew": false,
     "isFeatured": true,
+    "featuredRank": 4,
     "createdAt": "2025-07-29T09:00:00.000Z"
   },
   {
@@ -995,12 +998,13 @@
   },
   {
     "id": "p024",
-    "title": "Model 3 Orta Konsol Tepsileri",
+    "title": "2017-2023 Model 3 ve 2020-2024 Model Y | Orta Konsol Tepsileri",
     "slug": "model-3-konsol-duzenleyici",
     "description": "Orta konsol için iki katlı, keçe kaplı bölme.",
     "price": 1600,
     "currency": "TRY",
     "images": [
+      "/images/products/model-3-konsol-duzenleyici-2.webp",
       "/images/products/model-3-konsol-duzenleyici-1.webp",
       "/images/products/model-3-her-mevsim-paspas-seti-2.webp"
     ],
@@ -1032,6 +1036,7 @@
     ],
     "isNew": false,
     "isFeatured": true,
+    "featuredRank": 2,
     "createdAt": "2026-05-31T09:00:00.000Z"
   },
   {
@@ -1413,6 +1418,7 @@
     ],
     "isNew": false,
     "isFeatured": true,
+    "featuredRank": 8,
     "createdAt": "2025-01-10T09:00:00.000Z"
   },
   {
@@ -1745,6 +1751,7 @@
     ],
     "isNew": false,
     "isFeatured": true,
+    "featuredRank": 6,
     "createdAt": "2025-12-08T09:00:00.000Z"
   },
   {
@@ -1790,13 +1797,14 @@
   },
   {
     "id": "p043",
-    "title": "Model Y Evcil Hayvan Örtüsü",
+    "title": "Model S/3/Y Evcil Hayvan Örtüsü",
     "slug": "model-y-evcil-hayvan-ortusu",
     "description": "Hamak tipi, su geçirmez arka koltuk örtüsü.",
     "price": 8480,
     "originalPrice": 9750,
     "currency": "TRY",
     "images": [
+      "/images/products/model-y-evcil-hayvan-ortusu-1.webp",
       "/images/products/model-x-evcil-hayvan-ortusu-2.webp",
       "/images/products/model-x-evcil-hayvan-ortusu-1.webp"
     ],
@@ -1829,6 +1837,7 @@
     ],
     "isNew": false,
     "isFeatured": true,
+    "featuredRank": 3,
     "createdAt": "2025-06-16T09:00:00.000Z"
   },
   {
@@ -2046,6 +2055,7 @@
     ],
     "isNew": false,
     "isFeatured": true,
+    "featuredRank": 7,
     "createdAt": "2025-12-04T09:00:00.000Z"
   },
   {
@@ -2087,6 +2097,7 @@
     ],
     "isNew": false,
     "isFeatured": true,
+    "featuredRank": 9,
     "createdAt": "2026-02-01T09:00:00.000Z"
   },
   {
@@ -2484,6 +2495,7 @@
     ],
     "isNew": false,
     "isFeatured": true,
+    "featuredRank": 10,
     "createdAt": "2026-08-22T09:00:00.000Z"
   },
   {
@@ -3222,6 +3234,7 @@
     ],
     "isNew": false,
     "isFeatured": true,
+    "featuredRank": 11,
     "createdAt": "2025-06-15T09:00:00.000Z"
   },
   {
@@ -3889,6 +3902,7 @@
     ],
     "isNew": true,
     "isFeatured": true,
+    "featuredRank": 12,
     "createdAt": "2026-11-15T09:00:00.000Z"
   },
   {
@@ -4352,6 +4366,7 @@
     ],
     "isNew": false,
     "isFeatured": true,
+    "featuredRank": 13,
     "createdAt": "2026-01-13T09:00:00.000Z"
   },
   {

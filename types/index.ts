@@ -35,6 +35,8 @@ export interface Product {
   tags: string[]
   isNew?: boolean
   isFeatured?: boolean
+  /** "En Çok Satanlar" listesindeki sıra. */
+  featuredRank?: number
   createdAt: string
   updatedAt?: string
 }

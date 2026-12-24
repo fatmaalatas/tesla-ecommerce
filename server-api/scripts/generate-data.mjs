@@ -174,16 +174,16 @@ const rows = [
 const LISTING = {
   'Duvar Tipi Şarj Ünitesi': ['Wall Connector', 29670], 'Mobil Şarj Kiti': ['Mobil Konnektör', 11000], 'CCS Hızlı Şarj Adaptörü': ['CCS Combo 2 Adaptörü'],
   'Schuko Priz Başlığı': ['Schuko Adaptör', 2940], 'CEE Kırmızı 16A Başlık': ['Kırmızı Adaptör - 16 A', 2660], 'CEE Mavi 32A Başlık': ['Mavi Adaptör - 16 A/32 A', 2660],
-  'Şarj Kablosu Düzenleyici': ['Wall Connector Kablo Düzenleyici'], 'Şarj Ünitesi Ayağı': ['Wall Connector Standı', 26170], 'Mobil Kit Taşıma Çantası': ['Mobil Konnektör Çantası'],
+  'Şarj Kablosu Düzenleyici': ['Wall Connector Kablo Düzenleyici'], 'Şarj Ünitesi Ayağı': ['Wall Connector Kaidesi', 26170], 'Mobil Kit Taşıma Çantası': ['Mobil Konnektör Çantası'],
   'Model S Her Mevsim Paspas Seti': ['Model S Dört Mevsim İç Mekan Paspasları', 13300], 'Model S Bagaj Havuzu': ['Model S Dört Mevsim Arka Bagaj Paspası', 8310], 'Model S Cam Tavan Güneşliği': ['Model S Güneşlikler', 5790],
   'Model S Çamurluk Seti': ['Model S Çamurluklar', 2270], 'Model S Ön Bagaj Düzenleyici': ['Model S Bagaj Saklama Kutuları', 4990], 'Model S Kapı Eşiği Koruması': ['Model S Aydınlatmalı Kapı Eşikleri', 14580], 'Model S 21" Kış Jant Seti': ['Model S 21" Kışlık Jant ve Lastik Paketi'],
   'Model 3 Her Mevsim Paspas Seti': ['Model 3 Dört Mevsim İç Mekan Paspasları', 12750], 'Model 3 Bagaj Havuzu': ['Model 3 Dört Mevsim Arka Bagaj Paspası', 8310], 'Model 3 Cam Tavan Güneşliği': ['Model 3 Güneşlikler', 5790],
-  'Model 3 Çamurluk Seti': ['Model 3 Çamurluklar', 2270], 'Model 3 Telefon Şarj Yüzeyi': ['Model 3 Kablosuz Telefon Şarjı'], 'Model 3 Konsol Düzenleyici': ['Model 3 Orta Konsol Tepsileri', 1600],
+  'Model 3 Çamurluk Seti': ['Model 3 Çamurluklar', 2270], 'Model 3 Telefon Şarj Yüzeyi': ['Model 3 Kablosuz Telefon Şarjı'], 'Model 3 Konsol Düzenleyici': ['2017-2023 Model 3 ve 2020-2024 Model Y | Orta Konsol Tepsileri', 1600],
   'Model 3 Tavan Taşıyıcı': ['Model 3 Portbagaj', 29000], 'Model 3 Araç Örtüsü': ['Model 3 Araç Örtüsü', 9980], 'Model 3 19" Kış Jant Seti': ['Model 3 19" Kışlık Jant ve Lastik Paketi'],
   'Model X Her Mevsim Paspas Seti': ['Model X Dört Mevsim İç Mekan Paspasları', 14900], 'Model X Evcil Hayvan Örtüsü': ['Model X Evcil Hayvan Örtüsü', 8480], 'Model X Bagaj Havuzu': ['Model X Dört Mevsim Arka Bagaj Paspası', 8310],
   'Model X Cam Güneşliği': ['Model X Güneşlikler', 6930], 'Model X Bisiklet Taşıyıcı': ['Model X Bisiklet Taşıyıcı', 30500], 'Model X Koltuk Arkası Koruma': ['Model X Koltuk Sırtı Kaplaması'],
   'Model Y Her Mevsim Paspas Seti': ['Model Y Dört Mevsim İç Mekan Paspasları', 13300], 'Model Y Bagaj Havuzu': ['Model Y Dört Mevsim Arka Bagaj Paspası', 8310], 'Model Y Cam Tavan Güneşliği': ['Model Y Güneşlikler', 5790],
-  'Model Y Tavan Taşıyıcı': ['Model Y Portbagaj', 29000], 'Model Y Evcil Hayvan Örtüsü': ['Model Y Evcil Hayvan Örtüsü', 8480], 'Model Y Çamurluk Seti': ['Model Y Çamurluklar', 2270],
+  'Model Y Tavan Taşıyıcı': ['Model Y Portbagaj', 29000], 'Model Y Evcil Hayvan Örtüsü': ['Model S/3/Y Evcil Hayvan Örtüsü', 8480], 'Model Y Çamurluk Seti': ['Model Y Çamurluklar', 2270],
   'Model Y Yan Bölme Kutusu': ['Model Y Bagaj Saklama Kutuları', 4990], 'Model Y 20" Jant Seti': ['Model Y 20" Jant ve Lastik Paketi'], 'Model Y Şişme Yatak': ['Model Y Şişme Yatak', 12990],
   'Kabin Hava Filtresi': ['Model 3/Y Hava Filtresi', 1440], 'HEPA Filtre': ['Model Y HEPA Filtresi'], 'Silecek Takımı': ['Model Y Silecek Lastiği', 1350], 'Arka Silecek': ['Model X Arka Silecek Lastiği'],
   "Aero Jant Kapağı 4'lü": ['Model 3 Jant Kapağı Kiti', 5260], 'Bijon Kapağı Seti': ['Jant Kilitleri', 2940], 'Boya Rötuş Kalemi': ['Boya Rötuş Kiti'], 'Lastik Tamir Kiti': ['Yol Yardımı Güvenlik Kiti', 3880],
@@ -204,7 +204,8 @@ const SECTIONS = {
   energy: [['Batarya', ['battery', 'gateway', 'powerbank']], ['Güneş Enerjisi', ['solar']]]
 }
 const sectionsOf = categoryId => SECTIONS[categoryId] ?? vehicleSections
-const BESTSELLERS = ['Duvar Tipi Şarj Ünitesi', 'Şarj Ünitesi Ayağı', 'Model 3 Konsol Düzenleyici', 'Model Y Evcil Hayvan Örtüsü', 'Model S Kapı Eşiği Koruması', 'Model Y Tavan Taşıyıcı', 'Model Y Şişme Yatak', 'Model X Cam Güneşliği', 'Cybertruck Kasa Çadırı', 'Klasik Kapüşonlu', 'Çelik Termos 750 ml', 'Kabin Hava Filtresi', 'Ev Bataryası 13,5 kWh']
+// Sıra, mağaza sayfasındaki "En Çok Satanlar" sırasıdır.
+const BESTSELLERS = ['Şarj Ünitesi Ayağı', 'Model 3 Konsol Düzenleyici', 'Model Y Evcil Hayvan Örtüsü', 'Model S Kapı Eşiği Koruması', 'Duvar Tipi Şarj Ünitesi', 'Model Y Tavan Taşıyıcı', 'Model Y Şişme Yatak', 'Model X Cam Güneşliği', 'Cybertruck Kasa Çadırı', 'Klasik Kapüşonlu', 'Çelik Termos 750 ml', 'Kabin Hava Filtresi', 'Ev Bataryası 13,5 kWh']
 
 const COLOR_NAMES = {
   black: 'Siyah', white: 'Beyaz', graphite: 'Grafit', silver: 'Gümüş', red: 'Kırmızı',
@@ -252,6 +253,7 @@ const products = rows.map(([name, categoryId, collectionId, art, basePrice, desc
     tags: [categoryId, collectionId, art, ...(discounted ? ['indirim'] : [])],
     isNew: day > 600,
     isFeatured: BESTSELLERS.includes(name),
+    ...(BESTSELLERS.includes(name) ? { featuredRank: BESTSELLERS.indexOf(name) + 1 } : {}),
     createdAt
   }
 })
@@ -316,12 +318,12 @@ const campaigns = [
 const shopBand = (id, title, link, image, order) => ({ id, title, ctaText: 'Şimdi Satın Al', ctaLink: link, imageUrl: image, position: 'promo', order, isActive: true })
 const banners = [
   { id: 'shop-wall-connector', title: 'Wall Connector', subtitle: 'Evde şarj etmenin en hızlı yolu', ctaText: 'Şimdi Satın Al', ctaLink: '/product/duvar-tipi-sarj-unitesi', imageUrl: '/images/hero-shop.webp', mobileImageUrl: '/images/hero-shop-mobile.webp', position: 'hero', order: 1, isActive: true },
-  { id: 'shop-portbagaj', title: 'Model Y Portbagaj', ctaText: 'Şimdi Satın Al', ctaLink: '/product/model-y-tavan-tasiyici', imageUrl: '/images/carousel-model-y.webp', position: 'hero', order: 2, isActive: true },
-  shopBand('shop-model-y', 'Model Y Aksesuarları', '/category/model-y-accessories', '/images/stories/model-y-road.webp', 1),
-  shopBand('shop-model-3', 'Model 3 Aksesuarları', '/category/model-3-accessories', '/images/carousel-model-3.webp', 2),
-  shopBand('shop-model-s', 'Model S Aksesuarları', '/category/model-s-accessories', '/images/stories/model-s-road.webp', 3),
-  shopBand('shop-model-x', 'Model X Aksesuarları', '/category/model-x-accessories', '/images/scenes/model-x.webp', 4),
-  shopBand('shop-sarj', 'Şarj', '/category/charging', '/images/stories/garage-charging.webp', 5)
+  { id: 'shop-portbagaj', title: 'Model Y Portbagaj', ctaText: 'Şimdi Satın Al', ctaLink: '/product/model-y-tavan-tasiyici', imageUrl: '/images/shop/portbagaj.webp', position: 'hero', order: 2, isActive: true },
+  shopBand('shop-model-y', 'Model Y Aksesuarları', '/category/model-y-accessories', '/images/shop/model-y.webp', 1),
+  shopBand('shop-model-3', 'Model 3 Aksesuarları', '/category/model-3-accessories', '/images/shop/model-3.webp', 2),
+  shopBand('shop-model-s', 'Model S Aksesuarları', '/category/model-s-accessories', '/images/shop/model-s.webp', 3),
+  shopBand('shop-model-x', 'Model X Aksesuarları', '/category/model-x-accessories', '/images/shop/model-x.webp', 4),
+  shopBand('shop-sarj', 'Şarj', '/category/charging', '/images/shop/charging.webp', 5)
 ]
 
 const spec = (name, value) => ({ name, value })
