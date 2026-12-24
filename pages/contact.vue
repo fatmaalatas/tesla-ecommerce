@@ -4,7 +4,7 @@ import { email, minLength, required } from '~/utils/validators'
 useSeoMeta({ title: 'İletişim', description: 'Sorularınız ve önerileriniz için bize ulaşın.', ogTitle: 'İletişim | Tesla', ogDescription: 'Sorularınız ve önerileriniz için bize ulaşın.' })
 const TOPICS = [
   { title: 'Satış', text: 'Bir aracı yakından görmek için size en yakın mağazayı bulun ya da test sürüşü planlayın.', links: [{ label: 'Konumlar', href: '/locations?type=store' }, { label: 'Test sürüşü', href: '/drive' }] },
-  { title: 'Müşteri Desteği ve Yol Yardımı', text: 'Sipariş, kargo ve hesap sorularının yanıtları destek sayfasında.', links: [{ label: 'Cevaplara ulaşın', href: '/faq' }] },
+  { title: 'Müşteri Desteği ve Yol Yardımı', text: 'Sipariş, kargo ve hesap sorularının yanıtları destek sayfasında.', links: [{ label: 'Cevaplara ulaşın', href: '/support' }] },
   { title: 'Servis', text: 'Bakım ve onarım için servis noktalarını haritada görün.', links: [{ label: 'Servis noktaları', href: '/locations?type=service' }] },
   { title: 'İade ve Değişim', text: 'Mağazadan aldığınız ürünü geri göndermeden önce koşulları okuyun.', links: [{ label: 'İade koşulları', href: '/returns' }] }
 ]
