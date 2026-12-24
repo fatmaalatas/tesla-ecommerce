@@ -7,7 +7,7 @@ const auth = useAuthStore()
 const route = useRoute()
 const active = ref<string | null>(null)
 const scrolled = ref(false)
-const inShop = computed(() => ['/shop', '/category', '/collection', '/product', '/search', '/cart'].some(p => route.path.startsWith(p)))
+const { inShop } = useShopArea()
 const groups = computed(() => inShop.value ? shopNavGroups : navGroups)
 const activeGroup = computed(() => groups.value.find(g => g.id === active.value))
 const extraLinks = computed(() => {
@@ -43,7 +43,7 @@ watch(() => route.fullPath, () => {
         <button v-if="inShop" type="button" aria-label="Ara" @click="ui.open('search')"><NavIcon name="search" :size="24" /></button>
         <!-- Araç sayfalarında sepet yalnızca doluyken görünür. -->
         <button v-if="inShop || cart.totalItems" type="button" class="cart" :aria-label="`Sepet, ${cart.totalItems} ürün`" @click="ui.open('cart')"><NavIcon name="cart" :size="24" /><b v-if="cart.totalItems">{{ cart.totalItems }}</b></button>
-        <NuxtLink to="/faq" class="wide" aria-label="Destek" title="Destek"><NavIcon name="help" :size="24" /></NuxtLink>
+        <NuxtLink to="/support" class="wide" aria-label="Destek" title="Destek"><NavIcon name="help" :size="24" /></NuxtLink>
         <button type="button" class="wide" aria-label="Bölge ve Dil" title="Bölge ve Dil" @click="ui.open('region')"><NavIcon name="globe" :size="24" /></button>
         <NuxtLink v-if="auth.isLoggedIn" to="/account" class="wide" aria-label="Hesabım" title="Hesabım"><NavIcon name="account" :size="24" /></NuxtLink>
         <button v-else type="button" class="wide" aria-label="Giriş yap" title="Hesap" @click="ui.open('login')"><NavIcon name="account" :size="24" /></button>

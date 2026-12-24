@@ -41,8 +41,8 @@ export const navGroups: NavGroup[] = [
     cards: [model('Model 3', 'model-3'), model('Model Y', 'model-y'), model('Roadster', 'roadster')],
     links: [
       { label: 'Model 3', href: '/models/model-3' }, { label: 'Model Y', href: '/models/model-y' }, { label: 'Roadster', href: '/models/roadster' },
-      { label: 'Test sürüşü', href: '/drive' }, { label: 'Trip Planner', href: '/charging#rota' }, { label: 'Envanter', href: '/inventory' }, { label: 'Sertifikalı İkinci El', href: '/inventory?condition=used' },
-      { label: 'Karşılaştır', href: '/compare' }, { label: 'Model S', href: '/models/model-s' }, { label: 'Model X', href: '/models/model-x' }, { label: 'Cybertruck', href: '/models/cybertruck' }
+      { label: 'Test sürüşü', href: '/drive' }, { label: 'Trip Planner', href: '/trips' }, { label: 'Sertifikalı İkinci El', href: '/certified-pre-owned' }, { label: 'Karşılaştır', href: '/compare' },
+      { label: 'Şirket Aracı', href: '/fleet' }, { label: 'We, Robot', href: '/we-robot' }, { label: 'Araç Güvenlik Raporu', href: '/tesla-assisted-driving/safety' }, { label: 'Model S', href: '/models/model-s' }, { label: 'Model X', href: '/models/model-x' }
     ]
   },
   {
@@ -53,7 +53,7 @@ export const navGroups: NavGroup[] = [
     ],
     links: [
       { label: 'Powerwall', href: '/models/powerwall' }, { label: 'Megapack', href: '/models/megapack' },
-      { label: 'Tesla ile Ortaklık Yapın', href: '/contact' }, { label: 'Cihazlar', href: '/category/energy' }, { label: 'Ticari', href: `/contact?konu=${encodeURIComponent('Ticari enerji projesi')}` }
+      { label: 'Tesla ile Ortaklık Yapın', href: '/energy_partner-with-tesla' }, { label: 'Cihazlar', href: '/utilities' }, { label: 'Ticari', href: '/commercial' }
     ]
   },
   {
@@ -66,16 +66,14 @@ export const navGroups: NavGroup[] = [
     ],
     links: [
       { label: 'Şarj', href: '/charging' }, { label: 'Evde Şarj', href: '/home-charging' }, { label: 'Supercharge', href: '/supercharger' }, { label: 'İşletmeler İçin Supercharger', href: '/supercharger-for-business' },
-      { label: 'Destination Charging', href: '/destination-charging' }, { label: 'Wall Connector Sahibi Ol', href: '/product/duvar-tipi-sarj-unitesi' }
+      { label: 'Destination Charging', href: '/destination-charging' }, { label: 'Wall Connector Sahibi Ol', href: '/charging-partners' }
     ]
   },
   exploreGroup([
-    { label: 'Kaynaklar', links: [{ label: 'Test sürüşü', href: '/drive' }, { label: 'Kampanyalar', href: '/campaigns' }, { label: 'Bilgi', href: '/learn' }, { label: 'Destek', href: '/faq' }] },
-    { label: 'Konum Hizmetleri', links: [{ label: 'Bizi bul', href: '/locations' }, { label: 'Servis Merkezleri', href: '/locations?type=service' }, { label: 'Supercharger\'lar', href: '/locations?type=charger' }] },
-    { label: 'Şirket', links: [{ label: 'Hakkında', href: '/about' }, { label: 'İletişim', href: '/contact' }, { label: 'Güncellemeleri Al', href: '/updates' }] },
-    { label: 'Mağaza', links: [{ label: 'Ürün ara', href: '/search' }, { label: 'Favorilerim', href: '/account/favorites' }, { label: 'İade ve değişim', href: '/returns' }] }
-  ]),
-  {
+    { label: 'Kaynaklar', links: [{ label: 'Test sürüşü', href: '/drive' }, { label: 'Etkinlikler', href: '/events' }, { label: 'Bilgi', href: '/learn' }, { label: 'Video Kılavuzları', href: '/support/meet-your-tesla' }] },
+    { label: 'Konum Hizmetleri', links: [{ label: 'Bizi bul', href: '/locations' }, { label: 'Tesla Sertifikalı Kurulum Uzmanı Bul', href: '/support/certified-installers' }, { label: 'Bir Kaporta Atölyesi Bulun', href: '/support/body-shop-support' }] },
+    { label: 'Şirket', links: [{ label: 'Hakkında', href: '/about' }, { label: 'Kariyer', href: '/careers' }, { label: 'Yatırımcı İlişkileri', href: 'https://ir.tesla.com/' }] }
+  ]),  {
     // Tesla'daki gibi üzerine gelince iki kategori açılır, tıklanınca mağazaya gider.
     id: 'magaza', name: 'Shop', href: '/shop',
     cards: [{ label: 'Şarj', image: '/images/menu/wall-charger.webp', href: '/category/charging' }, { label: 'Araç Aksesuarları', image: '/images/menu/wheel.webp', href: '/category/model-y-accessories' }],
