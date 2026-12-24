@@ -15,7 +15,7 @@ export const fleetPage: BrochurePage = {
       { title: 'Sürücü Avantajları', text: 'Sessiz kabin, geniş ekran ve her güncellemeyle yenilenen özellikler.' },
       { title: 'Topluluk Avantajları', text: 'Egzozsuz sürüş, çalıştığınız mahallenin havasını temiz tutar.' }
     ] },
-    { type: 'media', title: 'Filonuza Gerçek Zamanlı Olarak Erişin', text: 'Araçların konumu, şarjı ve durumu tek ekranda.', image: '/images/stories/video-touchscreen.webp', video: '/videos/touchscreen.mp4', layout: 'rail', items: [
+    { type: 'media', title: 'Filonuza Gerçek Zamanlı Olarak Erişin', text: 'Araçların konumu, şarjı ve durumu tek ekranda.', link: { label: 'Ek Bilgi', href: '/support' }, image: '/images/stories/video-touchscreen.webp', video: '/videos/touchscreen.mp4', layout: 'rail', items: [
       { title: 'Araç Verilerini İzleyin', text: 'Konum, menzil ve kilometre bilgisi anlık olarak güncellenir.' },
       { title: 'Yönetim Platformlarını Entegre Edin', text: 'Kullandığınız filo yazılımını Tesla verilerine bağlayın.' },
       { title: 'İstediğiniz Yerden Kontrol Edin', text: 'Kapıları açın, klimayı başlatın, şarjı telefonunuzdan yönetin.' }
@@ -29,7 +29,8 @@ export const fleetPage: BrochurePage = {
       { title: 'Kendiniz Şarj Edin', text: 'İş yerinize şarj ünitesi kurun, erişimi siz belirleyin.' }
     ] },
     { type: 'media', title: 'Entegre Güvenlik', text: 'Çelik ağırlıklı gövde, alçak ağırlık merkezi ve çevreyi izleyen kameralar her sürücüyü aynı düzeyde korur.', image: '/images/stories/video-drive-assist.webp', video: '/videos/drive-assist.mp4', actions: [{ label: 'Güvenlik Raporunu Görüntüle', href: '/tesla-assisted-driving/safety' }] },
-    { type: 'media', title: 'Her Yerdeki Sürücüler İçin Her Yerde Servis', text: 'Araçlarınız serviste değil, yolda olsun.', image: '/images/pages/car-advisor-photo.webp', items: [
+    { type: 'media', title: 'Seyahatin Geleceği Otonomide', text: 'Otomatik acil fren ve şeritte tutma her araçta standarttır. Sürüş desteği uzun yolda sürücünüzün yükünü hafifletir; dikkat ve kontrol yine sürücüdedir.', image: '/images/stories/video-cabin-open-road.webp', video: '/videos/cabin-open-road.mp4', link: { label: 'Ek Bilgi', href: '/tesla-assisted-driving/safety' } },
+    { type: 'media', title: 'Her Yerdeki Sürücüler İçin Her Yerde Servis', text: 'Araçlarınız serviste değil, yolda olsun.', link: { label: 'Ek Bilgi', href: '/locations?type=service' }, image: '/images/pages/car-advisor-photo.webp', items: [
       { title: 'Servise Erişin', text: 'Servis merkezine gelin ya da gezici ekibi iş yerinize çağırın.' },
       { title: 'Randevunuzu Yönetin', text: 'Tarihi uygulamadan seçin, işlemi adım adım izleyin.' },
       { title: 'Kolay Bakım', text: 'Yağ değişimi yoktur; pek çok sorun yazılım güncellemesiyle çözülür.' }
@@ -47,11 +48,11 @@ export const fleetPage: BrochurePage = {
     { key: 'delivery', label: 'Teslimat zamanı', kind: 'select', options: ['1 ay içinde', '3 ay içinde', '6 ay içinde', 'Henüz belli değil'] }, { key: 'payment', label: 'Ödeme yöntemi', kind: 'select', options: ['Peşin', 'Kredi', 'Kiralama'] },
     { key: 'model3', label: 'Model 3 ile ilgileniyorum', kind: 'checkbox' }, { key: 'modelY', label: 'Model Y ile ilgileniyorum', kind: 'checkbox' }, { key: 'notes', label: 'Ek Yorumlar', kind: 'textarea', optional: true }
   ] },
-  closing: { title: 'Filonuzu Elektriğe Geçirin', image: '/images/stories/model-3-road.webp', actions: [{ label: 'Ek Bilgi', href: '/models/model-y' }, { label: 'Bize Ulaşın', href: '#form' }] }
+  closing: { title: 'Tesla for Business', text: 'Sıfır Sürüş Emisyonu, Düşük Sahip Olma Maliyeti', image: '/images/stories/model-3-road.webp', actions: [{ label: 'Ek Bilgi', href: '/models/model-y' }, { label: 'Bize Ulaşın', href: '#form' }] }
 }
 
 export const chargingPartnersPage: BrochurePage = {
-  title: 'Şarj İş Ortakları', subtitle: 'Tesisinize Wall Connector Kurun',
+  compact: true, title: 'Şarj İş Ortakları', subtitle: 'Tesisinize Wall Connector Kurun',
   description: 'Oteller, siteler ve iş yerleri için Wall Connector ve Destination Charging ortaklığı.',
   image: '/images/pages/red-car-charger.webp', actions: [{ label: 'Başlarken', href: '#form' }],
   blocks: [
@@ -81,9 +82,48 @@ export const certifiedPage: BrochurePage = {
       { title: 'Batarya Sağlığı', text: 'Bataryanın kapasitesi ölçülür, sonucu ilanda görürsünüz.' }, { title: 'Sahip Olma Maliyeti', text: 'Daha düşük fiyat, daha az bakım ve evde ucuz enerji.' }
     ] },
     { type: 'media', title: 'Tesla\'nız Gittikçe Daha İyi Oluyor', text: 'Aracın yaşı ne olursa olsun yazılımı güncel kalır.', image: '/images/stories/video-touchscreen.webp', video: '/videos/touchscreen.mp4', items: [
-      { title: 'Kablosuz Güncellemeler', text: 'Yeni özellikler gece, park hâlindeyken yüklenir.' }, { title: 'Tek Uygulama', text: 'Kilit, klima, şarj ve servis telefonunuzda.' }
+      { title: 'En Yeni Özelliklere Sahip Olun', text: 'Kablosuz güncellemeler gece, park hâlindeyken yüklenir. Aracınız sabaha yeni özelliklerle uyanır.' }, { title: 'Güvenlik Standart Olarak Sunulur', text: 'Çarpışma uyarısı ve otomatik acil fren her araçta bulunur; kazayı önlemeye ya da etkisini azaltmaya yardım eder.' }
     ] }
   ],
   form: { title: 'Arama Talep Et', text: 'Ne aradığınızı yazın, uygun araç bulununca konuşalım.', fields: [...PERSON, { key: 'zip', label: 'Posta Kodu', kind: 'zip', autocomplete: 'postal-code' }, { key: 'budget', label: 'Bütçeniz nedir?', kind: 'select', options: ['2 milyon ₺ altı', '2 - 3 milyon ₺', '3 - 4 milyon ₺', '4 milyon ₺ üzeri'] }] },
   closing: { title: 'Şimdi Mevcut Yerel Envanter', image: '/images/stories/model-3-dusk.webp', actions: [{ label: 'Envantere Göz At', href: '/inventory?condition=used' }] }
+}
+
+export const superchargerBusinessPage: BrochurePage = {
+  title: 'İşletmeler İçin Supercharger', subtitle: 'İşletmeniz İçin Hızlı Şarj Satın Alın',
+  description: 'İşletmeniz için Supercharger: nasıl çalışır, teknik özellikler ve sipariş formu.',
+  image: '/images/stories/video-charge-port.webp', video: '/videos/charge-port.mp4', actions: [{ label: 'Bize Ulaşın', href: '#form' }],
+  blocks: [
+    { type: 'stats', items: [{ value: '80.000', unit: '+', label: 'Dünya Çapında Supercharger\'lar' }, { value: '99', unit: '%+', label: 'Çalışma Süresi' }, { value: '60', unit: 'milyon+', label: 'Yollardaki EV\'ler' }] },
+    { type: 'media', title: 'Dünyanın En Büyük Hızlı Şarj Ağına Katılın', text: 'Otoparkınıza kurulan üniteler, sürücülerin zaten kullandığı haritada yerini alır. Uyumlu bütün elektrikli araçlar şarj olur, mola veren sürücü işletmenize uğrar.', image: '/images/pages/superchargers-day.webp', alt: 'Gündüz yan yana dizili şarj üniteleri', shape: 'half' },
+    { type: 'media', title: 'İşletme Sahipleri için Tasarlandı', text: 'On yılı aşkın işletme deneyimi, kendi istasyonunuzda sizinle. Her şarj, ünitenin maliyetini biraz daha geri kazandırır.', image: '/images/categories/charging.webp', alt: 'Yan yana duran iki şarj ünitesi', layout: 'cards', items: [
+      { title: 'Tam Donanımlı', text: 'Üzerinde kendi logonuz bulunan ünite, Tesla ağındakiyle aynı donanımı ve yazılımı kullanır. Fiyatı siz belirlersiniz, kesintiler anında bildirilir.' },
+      { title: 'Daha Fazla Ziyaretçi', text: 'Konumunuz araç içi haritada görünür. Trip Planner, yolu uygun olan sürücüyü istasyonunuza yönlendirir.' },
+      { title: 'Güvenilir Hizmet', text: 'İzleme, bakım ve sürücü desteği pakete dahildir; %97 çalışma süresi garanti edilir.' }
+    ] },
+    { type: 'media', title: 'Sürücüler İçin Tasarlandı', text: 'Sürücü nerede şarj ederse etsin aynı deneyimi bulur. Üniteler yıllar içinde kablosuz güncellemelerle yenilenir.', image: '/images/stories/video-superchargers.webp', video: '/videos/superchargers.mp4', layout: 'rail', items: [
+      { title: 'Yolculuk Planlama', text: 'Rotaya istasyonunuzu ekler, bekleme süresini görür, bataryayı varmadan ısıtır.' },
+      { title: 'Hızlı Şarj', text: '15 dakikada 322 kilometreye kadar menzil. Kısa bir mola yolun kalanına yeter.' },
+      { title: 'Evrensel Olarak Uyumlu', text: 'Farklı markaların elektrikli araçları da aynı üniteyi kullanabilir.' }
+    ] },
+    { type: 'media', title: 'Nasıl Çalışır?', text: 'Başvurudan ilk şarja üç adım.', image: '/images/pages/solar-carport-aerial.webp', alt: 'Güneş panelli bir otoparkın üstten görünümü', shape: 'strip', items: [
+      { title: 'Sipariş', text: 'Aşağıdaki formu doldurun. En az dört şarj yerinden başlayan küçük ya da büyük projeler desteklenir.' },
+      { title: 'Kurulum', text: 'Kurulumu seçtiğiniz uzman yapar, bir tasarım mühendisi süreç boyunca size yol gösterir.' },
+      { title: 'Yönet', text: 'Kullanımı, fiyatı ve geliri tek ekrandan izlersiniz. Ekipman bakımı Tesla\'nın işidir.' }
+    ] },
+    { type: 'media', title: 'Tüm Teknoloji', text: 'Donanım, yazılım ve servis birlikte çalışır; siz üniteyle değil müşterinizle ilgilenirsiniz.', image: '/images/stories/video-solar-carport.webp', video: '/videos/solar-carport.mp4', layout: 'rail', items: [
+      { title: 'Sürekli İyileştirme', text: 'Yeni özellikler yazılım güncellemesiyle kendiliğinden gelir.' },
+      { title: 'Evrensel Erişim', text: 'Sürücü istediği uygulamayla başlatır, istediği yöntemle öder.' },
+      { title: 'Gerçek Zamanlı Görünürlük', text: 'Boş yer ve bekleme süresi sürücünün haritasında anlık görünür.' },
+      { title: 'Bataryayı Önceden Isıtma', text: 'Soğuk havada batarya şarjdan önce uygun sıcaklığa getirilir.' },
+      { title: 'Verimli Tasarım', text: 'Yerler önceden monte edilmiş gelir; bu, %15\'in üzerinde tasarruf sağlar.' },
+      { title: 'Gelişmiş Güç', text: 'V4 kabin 400 - 1.000 V arasındaki araçları destekler ve her yere 500 kW\'a kadar güç verir.' }
+    ] }
+  ],
+  form: { title: 'Bize Ulaşın', text: 'Bilgilerinizi yazın, işletmenize uygun kurulumu konuşalım.', fields: [
+    { key: 'company', label: 'Şirket Adı', autocomplete: 'organization' }, { key: 'count', label: 'Supercharger Sayısı', kind: 'number' }, ...PERSON,
+    { key: 'site', label: 'Tesis Türü', kind: 'select', options: ['Otel', 'Restoran', 'Alışveriş merkezi', 'Akaryakıt istasyonu', 'Otopark', 'Diğer'] }, { key: 'address', label: 'Adres', autocomplete: 'street-address' },
+    { key: 'notes', label: 'Ek Yorumlar', kind: 'textarea', optional: true }
+  ] },
+  closing: { title: 'Şarj Etmeye Başlayın', image: '/images/pages/superchargers-night.webp', actions: [{ label: 'Bize Ulaşın', href: '#form' }] }
 }

@@ -8,7 +8,7 @@ const contact: LeadField[] = [
 ]
 
 export const utilitiesPage: BrochurePage = {
-  title: 'Cihazlar', subtitle: 'Elektrik Şebekeleri İçin Enerji Depolama', description: 'Elektrik şirketleri için Megapack, şebeke yazılımları ve tamamlanmış projeler.',
+  compact: true, title: 'Cihazlar', subtitle: 'Elektrik Şebekeleri İçin Enerji Depolama', description: 'Elektrik şirketleri için Megapack, şebeke yazılımları ve tamamlanmış projeler.',
   image: '/images/stories/megapack-field.webp', actions: [{ label: 'Bize Ulaşın', href: '#form' }], facts,
   blocks: [
     { type: 'text', large: true, title: 'Ölçek için Tasarlandı', text: 'Güneş ve rüzgâr her zaman ihtiyaç anında üretmez. Büyük bataryalar fazla enerjiyi saklar, talep yükselince saniyeden kısa sürede şebekeye verir.' },
@@ -31,7 +31,7 @@ export const utilitiesPage: BrochurePage = {
 }
 
 export const commercialPage: BrochurePage = {
-  title: 'Ticari Enerji', subtitle: 'İşletmenizin Elektriğini Kendiniz Yönetin', description: 'İşletmeler için güneş, batarya ve enerji yazılımı.',
+  compact: true, title: 'Ticari Enerji', subtitle: 'İşletmenizin Elektriğini Kendiniz Yönetin', description: 'İşletmeler için güneş, batarya ve enerji yazılımı.',
   image: '/images/stories/video-solar-carport.webp', video: '/videos/solar-carport.mp4', actions: [{ label: 'Bize Ulaşın', href: '#form' }], facts,
   blocks: [
     { type: 'media', title: 'Tam Entegre', text: 'Batarya, invertör, soğutma ve yazılım aynı kabinde gelir; sahada az iş kalır.', image: '/images/stories/megapack-unit.webp', actions: [{ label: 'Ek Bilgi', href: '/models/megapack' }] },
