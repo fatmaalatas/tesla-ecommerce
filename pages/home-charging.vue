@@ -4,11 +4,11 @@ useSeoMeta({
   ogTitle: 'Evde Şarj', ogDescription: 'Wall Connector ile aracınız her sabah hazır.', ogImage: '/images/stories/home-charging.webp'
 })
 const PRODUCT = '/product/duvar-tipi-sarj-unitesi'
-const highlights = ['Her Mülke Uygun Tasarım', 'Sertifikalı Kurulum Uzmanları', 'İstediğiniz Zaman Şarj Edin']
+const highlights = ['Her Mülke Uygun Tasarım', '4.000+ Sertifikalı Kurulum Uzmanı', 'İstediğiniz Zaman Şarj Edin']
 const sections = [
   { tag: 'Kolaylık', title: 'İstediğiniz Zaman Şarj Edin', text: 'Akşam eve gelince kabloyu takın, gerisini unutun. Sabah aracınız gideceğiniz yola yetecek enerjiyle sizi bekler. İstasyon sırası, yol üstü molası yok.', image: '/images/stories/garage-charging.webp', more: { label: 'Ek Bilgi', href: '/charging' } },
-  { tag: 'Kurulum', title: 'Hızlı ve Esnek', text: 'Müstakil evde, site otoparkında ya da iş yerinde kullanılabilir. Yetkili bir elektrikçi hattınızı inceler, üniteyi uygun güce ayarlayıp aynı gün teslim eder.', image: '/images/products/duvar-tipi-sarj-unitesi-2.webp', more: { label: 'Kurulum Desteği', href: '/contact' } },
-  { tag: 'Sahip Olma Maliyeti', title: 'Tasarruflarınıza Güç Katın', text: 'Uygulamadan bir başlangıç saati seçin, ünite elektriğin uygun olduğu dilimi beklesin. Kabloyu taktığınız an ile şarjın başladığı an aynı olmak zorunda değil.', image: '/images/hero-shop.webp', more: { label: 'Şarj Ürünleri', href: '/category/charging' } }
+  { tag: 'Kurulum', title: 'Hızlı ve Esnek', text: 'Müstakil evde, site otoparkında ya da iş yerinde kullanılabilir. Yetkili bir elektrikçi hattınızı inceler, üniteyi uygun güce ayarlayıp aynı gün teslim eder.', image: '/images/products/duvar-tipi-sarj-unitesi-2.webp', more: { label: 'Ek Bilgi', href: '/support/certified-installers' } },
+  { tag: 'Sahip Olma Maliyeti', title: 'Tasarruflarınıza Güç Katın', text: 'Uygulamadan bir başlangıç saati seçin, ünite elektriğin uygun olduğu dilimi beklesin. Kabloyu taktığınız an ile şarjın başladığı an aynı olmak zorunda değil.', image: '/images/hero-shop.webp', more: { label: 'Ek Bilgi', href: '/category/charging' } }
 ]
 const specs = [
   { name: 'Voltaj', value: '230 V tek faz, 230 V üç faz delta veya 400 V üç faz' }, { name: 'Güvenlik', value: 'Entegre RCD Tip A + DC 6 mA' },
@@ -25,7 +25,7 @@ const specs = [
     <section class="full-hero overlay hero">
       <picture><source media="(max-width: 900px) and (max-aspect-ratio: 1/1)" srcset="/images/stories/home-charging-mobile.webp"><BaseImage src="/images/stories/home-charging.webp" alt="Evin önünde duran elektrikli araç" eager /></picture>
       <h1>Wall Connector</h1>
-      <div class="strip"><ul><li v-for="item in highlights" :key="item">{{ item }}</li></ul><BaseButton :to="PRODUCT">Şimdi Satın Al</BaseButton></div>
+      <div class="strip"><ul><li v-for="item in highlights" :key="item">{{ item }}</li></ul><BaseButton :to="PRODUCT">Şimdi satın al</BaseButton></div>
     </section>
 
     <section v-for="(section, i) in sections" :key="section.tag" :class="['row', { reverse: i % 2 }]">
@@ -33,7 +33,7 @@ const specs = [
         <p class="tag">{{ section.tag }}/:</p>
         <h2>{{ section.title }}</h2>
         <p>{{ section.text }}</p>
-        <div class="buttons"><BaseButton :to="PRODUCT">Şimdi Satın Al</BaseButton><BaseButton variant="surface" :to="section.more.href">{{ section.more.label }}</BaseButton></div>
+        <div class="buttons"><BaseButton :to="PRODUCT">Şimdi satın al</BaseButton><BaseButton variant="surface" :to="section.more.href">{{ section.more.label }}</BaseButton></div>
       </div>
       <BaseImage :src="section.image" alt="" class="photo" />
     </section>
@@ -46,7 +46,7 @@ const specs = [
     <section class="order">
       <BaseImage src="/images/products/duvar-tipi-sarj-unitesi-1.webp" alt="" />
       <h2>Wall Connector Siparişi Ver</h2>
-      <div><BaseButton :to="PRODUCT">Şimdi Satın Al</BaseButton><BaseButton variant="surface" to="/contact">Kurulum Desteği</BaseButton></div>
+      <div><BaseButton :to="PRODUCT">Şimdi satın al</BaseButton><BaseButton variant="surface" to="/support/certified-installers">Kurulum Desteği</BaseButton></div>
     </section>
   </div>
 </template>

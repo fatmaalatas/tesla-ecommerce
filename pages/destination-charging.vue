@@ -8,7 +8,7 @@ const facts = [
 ]
 const steps = [
   { title: 'Ara', text: 'Dokunmatik ekrandan konaklayacağınız yeri seçin, yola çıkmadan planınızı yapın.', image: '/images/products/model-3-ekran-koruyucu-2.webp' },
-  { title: 'Şarja takın', text: 'Otoparka girince kabloyu bağlayın. Araç, siz valizi indirirken şarja başlar.', image: '/images/stories/garage-charging.webp' },
+  { title: 'Şarja takın', text: 'Otoparka girince kabloyu bağlayın. Araç, siz valizi indirirken şarja başlar.', image: '/images/stories/video-charge-port.webp', video: '/videos/charge-port.mp4' },
   { title: 'Rahatlayın', text: 'Yemeğinizi yiyin, uyuyun ya da çevreyi gezin. Araç bu sırada dolar.', image: '/images/stories/house-palm.webp' },
   { title: 'İzleyin', text: 'Doluluğu ve kalan süreyi telefonunuzdan takip edin.', image: '/images/products/model-3-telefon-sarj-yuzeyi-1.webp' }
 ]
@@ -31,7 +31,7 @@ const steps = [
     <section class="landing-center">
       <p class="tag">Bizi Bulun</p><h2>Şarjsız Kalmayın</h2>
       <p>Haritadan size yakın noktaları görün. Uzun yolda kısa mola için Supercharger, uzun konaklama için Destination Charging uygundur.</p>
-      <div class="landing-actions"><BaseButton to="/locations?type=charger">Bizi bul</BaseButton><BaseButton variant="surface" to="/supercharger">Supercharger</BaseButton></div>
+      <BaseButton to="/locations?type=charger">Bizi bul</BaseButton>
     </section>
   </div>
 </template>
