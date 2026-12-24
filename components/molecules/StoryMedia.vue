@@ -1,7 +1,7 @@
 <script setup lang="ts">
 import type { StoryItem, StoryLayout, StoryLink, StoryStat } from '~~/types'
 
-withDefaults(defineProps<{ title: string, text: string, image: string, video?: string, alt?: string, shape?: 'strip' | 'half' | 'full', layout?: StoryLayout, items?: StoryItem[], stats?: StoryStat[], actions?: StoryLink[] }>(), { video: undefined, alt: '', shape: undefined, layout: 'columns', items: () => [], stats: () => [], actions: () => [] })
+withDefaults(defineProps<{ title: string, text: string, image: string, video?: string, alt?: string, shape?: 'strip' | 'half' | 'full', layout?: StoryLayout, items?: StoryItem[], stats?: StoryStat[], link?: StoryLink, actions?: StoryLink[] }>(), { link: undefined, video: undefined, alt: '', shape: undefined, layout: 'columns', items: () => [], stats: () => [], actions: () => [] })
 </script>
 
 <template>
@@ -10,7 +10,7 @@ withDefaults(defineProps<{ title: string, text: string, image: string, video?: s
     <BaseImage v-else :src="image" :alt="alt" :class="['wide', 'reveal', shape]" />
     <div class="story-inner reveal">
       <h2>{{ title }}</h2>
-      <p class="lead">{{ text }}</p>
+      <p class="lead">{{ text }} <NuxtLink v-if="link" :to="link.href">{{ link.label }}</NuxtLink></p>
       <StatRow v-if="stats.length" :items="stats" />
       <div v-if="items.length && layout !== 'rail'" :class="['columns', layout]" :style="{ '--columns': items.length }">
         <div v-for="item in items" :key="item.title"><h3>{{ item.title }}</h3><p>{{ item.text }} <NuxtLink v-if="item.link" :to="item.link.href">{{ item.link.label }}</NuxtLink></p></div>
@@ -27,7 +27,7 @@ withDefaults(defineProps<{ title: string, text: string, image: string, video?: s
 .stat-row { justify-content: flex-start; margin-top: 40px; padding: 0; } .stat-row :deep(div:first-child) { padding-left: 0; } .stat-row :deep(dt) { max-width: 260px; }
 .columns { display: grid; grid-template-columns: repeat(var(--columns), minmax(0, 1fr)); gap: 40px 24px; margin-top: 64px; }
 .cards > div { padding: 24px 24px 40px; border-radius: var(--radius-sm); background: var(--color-surface); }
-.columns a { color: inherit; font-weight: 500; text-underline-offset: 5px; }
+.lead a, .columns a { color: inherit; font-weight: 500; text-underline-offset: 5px; }
 .actions { display: flex; gap: 8px; margin-top: 40px; } .actions > * { flex: 0 1 200px; }
 h3 { margin-bottom: 8px; }
 @media (max-width: 1000px) { .columns { grid-template-columns: repeat(2, minmax(0, 1fr)); } }

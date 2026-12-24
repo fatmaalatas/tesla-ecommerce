@@ -24,7 +24,9 @@ const PATHS = {
   'pin': 'M12 21s-6-6-6-11a6 6 0 0 1 12 0c0 5-6 11-6 11zM12 8a2 2 0 1 0 0 4 2 2 0 0 0 0-4z',
   'star': 'M12 4l2.400 5 5.600.7-4.100 3.800 1 5.500-4.900-2.700L7.100 19l1-5.500L4 9.700 9.600 9z',
   'calendar': 'M5 6h14v14H5zM5 10h14M9 3v4M15 3v4',
-  'logout': 'M14 4H5v16h9M10 12h10M17 9l3 3-3 3'
+  'logout': 'M14 4H5v16h9M10 12h10M17 9l3 3-3 3',
+  'car-crash': 'M4 18v-3.500l2-5h12l2 5V18M4 14.500h16M7 18v1.500M17 18v1.500M12 2.500v3M6.500 3.500l1.500 2.500M17.500 3.500L16 6',
+  'building': 'M5 21V3h10v18M15 9h4v12M3 21h18M8.500 7h3M8.500 11h3M8.500 15h3'
 } as const
 
 export type IconName = keyof typeof PATHS

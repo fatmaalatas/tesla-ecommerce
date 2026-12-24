@@ -8,13 +8,15 @@ defineProps<{ blocks: StoryBlock[], theme: 'light' | 'dark', brochure?: boolean 
   <div :class="['model-story', theme, { brochure }]">
     <template v-for="(block, i) in blocks" :key="i">
       <StatRow v-if="block.type === 'stats'" :items="block.items" />
-      <StoryMedia v-else-if="block.type === 'media'" :id="block.id" :title="block.title" :text="block.text" :image="block.image" :video="block.video" :alt="block.alt" :shape="block.shape" :layout="block.layout" :items="block.items" :stats="block.stats" :actions="block.actions" />
+      <StoryMedia v-else-if="block.type === 'media'" :id="block.id" :title="block.title" :text="block.text" :image="block.image" :video="block.video" :alt="block.alt" :shape="block.shape" :layout="block.layout" :items="block.items" :stats="block.stats" :link="block.link" :actions="block.actions" />
       <UpdatesForm v-else-if="block.type === 'updates'" :id="block.id" :title="block.title" />
       <ol v-else-if="block.type === 'notes'" class="story-inner notes"><li v-for="note in block.items" :key="note">{{ note }}</li></ol>
       <StorySplit v-else-if="block.type === 'split'" :title="block.title" :text="block.text" :image="block.image" :video="block.video" :reverse="block.reverse" />
       <StoryBanner v-else-if="block.type === 'banner'" :title="block.title" :text="block.text" :image="block.image" :align="block.align" />
       <StoryTabs v-else-if="block.type === 'tabs'" :title="block.title" :items="block.items" />
       <StoryAccordion v-else-if="block.type === 'accordion'" :title="block.title" :items="block.items" />
+      <StoryQuestions v-else-if="block.type === 'questions'" :title="block.title" :items="block.items" />
+      <StoryBars v-else-if="block.type === 'bars'" :title="block.title" :text="block.text" :series="block.series" :groups="block.groups" :max="block.max" />
       <section v-else-if="block.type === 'app'" class="story-inner app">
         <div class="reveal"><h2>{{ block.title }}</h2><p class="lead">{{ block.text }}</p><ul><li v-for="item in block.items" :key="item.title"><strong>{{ item.title }}</strong>{{ item.text }}</li></ul></div>
         <EnergyAppPreview :title="block.title" />
@@ -31,7 +33,7 @@ defineProps<{ blocks: StoryBlock[], theme: 'light' | 'dark', brochure?: boolean 
 .dark > .stat-row { border-bottom: 1px solid var(--story-line); }
 .model-story :deep(.story-inner) { width: 100%; padding-inline: clamp(20px, 11.2vw, 168px); }
 .model-story :deep(h2) { font-size: clamp(28px, 3.34vw, 48px); font-weight: 500; line-height: 1.17; letter-spacing: -0.02em; }
-.model-story :deep(h3) { font-size: clamp(24px, 2.36vw, 34px); font-weight: 500; line-height: 1.3; letter-spacing: -0.02em; }
+.model-story :deep(h3) { font-size: clamp(24px, 2.37vw, 34px); font-weight: 500; line-height: 1.3; letter-spacing: -0.02em; }
 .model-story :deep(.lead), .model-story :deep(.columns p) { margin-top: 4px; color: var(--story-muted); font-size: clamp(17px, 1.4vw, 20px); line-height: 1.4; }
 .model-story :deep(.story-banner h2), .two h2 { font-size: clamp(26px, 1.95vw, 32px); line-height: 1.28; }
 /* Tanıtım sayfasında bölümler arasında geniş beyaz boşluk bırakılır. */

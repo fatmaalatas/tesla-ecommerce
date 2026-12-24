@@ -35,7 +35,7 @@ function send(): void {
 </script>
 
 <template>
-  <form id="form" class="lead-form" novalidate @submit.prevent="send">
+  <form id="form" :class="['lead-form', { large }]" novalidate @submit.prevent="send">
     <header><h2>{{ title }}</h2><p v-if="text">{{ text }}</p></header>
     <template v-for="f in fields" :key="f.key">
       <h3 v-if="f.kind === 'heading'" class="wide">{{ f.label }}</h3>
@@ -52,7 +52,7 @@ function send(): void {
 
 <style scoped>
 .lead-form { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 24px 16px; width: min(600px, 100% - 40px); margin: 0 auto; scroll-margin-top: 88px; }
-header, .wide { grid-column: 1 / -1; } h2 { font-size: clamp(24px, 1.95vw, 28px); font-weight: 500; line-height: 36px; } header p { margin-top: 8px; color: var(--color-text-secondary); font-size: 14px; line-height: 20px; } h3 { margin-top: 8px; font-size: 17px; font-weight: 500; line-height: 24px; }
+header, .wide { grid-column: 1 / -1; } h2 { font-size: clamp(24px, 1.95vw, 28px); font-weight: 500; line-height: 36px; } .large h2 { font-size: clamp(28px, 3.34vw, 48px); line-height: 1.17; } header p { margin-top: 8px; color: var(--color-text-secondary); font-size: 14px; line-height: 20px; } h3 { margin-top: 8px; font-size: 17px; font-weight: 500; line-height: 24px; }
 .lead-form :deep(.base-input), .lead-form :deep(.base-select), .lead-form :deep(.base-textarea) { min-height: 40px; border-color: transparent; background-color: var(--color-surface); } .lead-form :deep(.invalid) { border-color: var(--color-danger); }
 .end { display: grid; gap: 16px; } .end .base-button { width: 264px; max-width: 100%; } .note { color: var(--color-muted); font-size: 12px; line-height: 18px; }
 @media (max-width: 600px) { .lead-form { grid-template-columns: minmax(0, 1fr); } }

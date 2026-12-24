@@ -353,6 +353,8 @@ export interface StoryItem {
   image?: string
   video?: string
   link?: StoryLink
+  /** Kaydırmalı kartta ikinci bağlantı. */
+  more?: StoryLink
 }
 export interface StoryStat {
   value: string
@@ -361,23 +363,34 @@ export interface StoryStat {
   /** Değer yerine çizim gösterilecekse. */
   icon?: 'globe'
 }
+/** Sütun grafikteki bir öbek: her değer, aynı sıradaki seriye aittir. */
+export interface BarGroup {
+  name: string
+  values: { value: number, label: string }[]
+}
 /** Görselin altındaki maddelerin dizilişi. */
 export type StoryLayout = 'columns' | 'cards' | 'rail'
 export type StoryBlock =
   | { type: 'stats', items: StoryStat[] }
-  | { type: 'media', id?: string, title: string, text: string, image: string, video?: string, alt?: string, shape?: 'strip' | 'half' | 'full', layout?: StoryLayout, items?: StoryItem[], stats?: StoryStat[], actions?: StoryLink[] }
+  | { type: 'media', id?: string, title: string, text: string, image: string, video?: string, alt?: string, shape?: 'strip' | 'half' | 'full', layout?: StoryLayout, items?: StoryItem[], stats?: StoryStat[], /** Açıklamanın sonundaki metin bağlantısı. */ link?: StoryLink, actions?: StoryLink[] }
   | { type: 'updates', id: string, title: string }
   | { type: 'notes', items: string[] }
   | { type: 'split', title: string, text: string, image: string, video?: string, reverse?: boolean }
   | { type: 'banner', title: string, text?: string, image: string, align: 'top' | 'bottom' }
   | { type: 'tabs', title: string, items: StoryItem[] }
   | { type: 'accordion', title: string, items: StoryItem[] }
+  | { type: 'questions', title: string, items: StoryItem[] }
+  | { type: 'bars', title: string, text: string, series: string[], groups: BarGroup[], /** Eksenin en büyük değeri. */ max: number }
   | { type: 'text', title: string, text: string, /** Başlık, görselli bölümlerdeki boyutta yazılsın mı? */ large?: boolean }
   | { type: 'app', title: string, text: string, items: StoryItem[] }
 
 export interface SpecGroup {
   title: string
   specs: ProductSpec[]
+}
+export interface SpecTab {
+  name: string
+  groups: SpecGroup[]
 }
 
 /** Model sayfasındaki sürüm sekmesi. `blocks` verilmezse modelin ana anlatımı ve değerleri gösterilir. */
@@ -407,9 +420,11 @@ export interface ModelStory {
   specGroups: SpecGroup[]
   /** Tanıtım sayfası: geniş aralıklı bölümler; alt çubuk, özellik tablosu ve ürün rafı yok. */
   brochure?: boolean
-  actions?: { primary: StoryLink, secondary: StoryLink }
-  /** Sayfa sonundaki çağrı; araç sayfaları özellik tablosuyla biter. */
-  closing?: { title: string, text: string, image?: string, action?: StoryLink }
+  actions?: { primary: StoryLink, secondary?: StoryLink }
+  /** Özellik tablosunun üstündeki sürüm sekmeleri; verilirse `specGroups` yerine geçer. */
+  specTabs?: SpecTab[]
+  /** Sayfa sonundaki çağrı. `text` verilmezse fotoğrafın üzerinde yalnızca başlık ve kapaktaki düğmeler durur. */
+  closing?: { title: string, text?: string, image?: string, action?: StoryLink }
 }
 
 // 22. Bilgi formu: alanlar sayfanın veri dosyasında tanımlanır
@@ -430,6 +445,8 @@ export interface LeadFormConfig {
   title: string
   text?: string
   submit?: string
+  /** Başlık, büyük bölümlerdeki boyutta yazılsın mı? */
+  large?: boolean
   fields: LeadField[]
 }
 
@@ -443,6 +460,8 @@ export interface BrochurePage {
   actions?: StoryLink[]
   facts?: StoryStat[]
   blocks: StoryBlock[]
+  /** Başlıkların bir boy küçük yazıldığı sayfalar (enerji, şarj iş ortakları). */
+  compact?: boolean
   form?: LeadFormConfig
   closing?: { title: string, text?: string, image: string, actions: StoryLink[] }
 }
