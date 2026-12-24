@@ -22,7 +22,7 @@ const found = computed(() => query.value.trim() ? searchQuestions(query.value) :
 </template>
 
 <style scoped>
-.support { max-width: 848px; margin: 0 auto; padding: 152px 24px 96px; text-align: center; } h1 { font-size: clamp(36px, 3.9vw, 56px); font-weight: 500; line-height: 1.15; }
+.support { max-width: 848px; margin: 0 auto; padding: 152px 24px 96px; text-align: center; } h1 { font-size: clamp(32px, 3.34vw, 48px); font-weight: 500; line-height: 1.15; }
 .find { position: relative; margin-top: 48px; text-align: left; } .find > svg { position: absolute; top: 15px; left: 18px; z-index: 1; color: var(--color-muted); } .find :deep(.base-input) { min-height: 52px; padding-left: 54px; border-color: transparent; background: var(--color-surface); } .find > p { margin-top: 16px; font-size: 14px; } .answers { margin-top: 12px; }
 section { margin-top: 96px; } h2 { font-size: clamp(24px, 1.95vw, 28px); font-weight: 500; line-height: 36px; } section p { margin: 8px 0 24px; color: var(--color-text-secondary); font-size: 14px; } section .base-button { width: 264px; max-width: 100%; }
 nav { display: flex; flex-wrap: wrap; justify-content: center; gap: 12px 28px; margin-top: 72px; font-size: 14px; } nav a { color: var(--color-muted); text-underline-offset: 4px; }

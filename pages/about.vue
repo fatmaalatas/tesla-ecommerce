@@ -16,7 +16,7 @@ const chapters = [
 <template>
   <article class="about">
     <header><h1>Hakkımızda</h1><p>Temiz enerjiyi herkes için ulaşılır kılmak</p></header>
-    <BaseImage src="/images/stories/megapack-meadow.webp" alt="Yeşil bir alanda güneş panelleri ve bataryalar" class="cover" eager />
+    <BaseVideo src="/videos/solar-carport.mp4" poster="/images/stories/video-solar-carport.webp" alt="Güneş panelli otoparkın üstten görünümü" class="cover" eager />
     <dl><div v-for="fact in facts" :key="fact.label"><dd>{{ fact.value }}</dd><dt>{{ fact.label }}</dt></div></dl>
 
     <section class="two"><h2>Gelecek Sürdürülebilirdir</h2><div><p>Güneşten üretilen, bataryada saklanan ve yolda kullanılan enerji. Bu üç halka birleştiğinde fosil yakıta duyulan ihtiyaç azalır; şehirler sessizleşir, hava temizlenir.</p><BaseButton to="/models/megapack">Etkiyi Keşfet</BaseButton></div></section>
@@ -39,7 +39,7 @@ const chapters = [
 <style scoped>
 .about { max-width: 1104px; margin: 0 auto; padding: 72px 24px 96px; font-size: 14px; line-height: 20px; color: var(--color-text-secondary); }
 header { text-align: center; } h1 { font-size: clamp(28px, 2.8vw, 40px); line-height: 48px; color: var(--color-ink); } h2 { font-size: 28px; line-height: 36px; color: var(--color-ink); } h3 { font-size: 24px; line-height: 28px; color: var(--color-ink); }
-.base-image.cover { height: auto; aspect-ratio: 16 / 7; margin-top: 40px; border-radius: var(--radius); object-fit: cover; }
+.cover { display: block; width: 100%; height: auto; aspect-ratio: 16 / 7; margin-top: 40px; border-radius: var(--radius); object-fit: cover; }
 dl { display: grid; grid-template-columns: repeat(3, 1fr); gap: 24px; margin: 40px 0 0; text-align: center; } dd { font-size: 28px; font-weight: 500; line-height: 36px; color: var(--color-ink); } dt { font-weight: 500; }
 .two { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1.4fr); gap: 24px 48px; margin-top: 96px; } .two .base-button { width: 204px; margin-top: 20px; }
 .energy { --story-ink: var(--color-ink); --story-muted: var(--color-muted); --story-line: var(--color-border); margin-top: 48px; }
