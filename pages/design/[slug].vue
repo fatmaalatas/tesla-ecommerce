@@ -13,15 +13,18 @@ useSeoMeta({ title: () => `${vehicle.value?.name ?? 'Model'} tasarla`, descripti
 const { trims: PACKS, wheels: WHEELS, cabins: CABINS } = optionsFor(slug)
 const COLOR_PRICE = 42000
 const colors = computed(() => vehicle.value?.colors ?? [])
+/** Fiyata dahil olan renk; sayfa bu renkle açılır. */
+const included = computed(() => colors.value.includes('graphite') ? 'graphite' : colors.value[0] ?? 'white')
 const asked = useRoute().query.color
-const color = ref(typeof asked === 'string' && colors.value.includes(asked) ? asked : colors.value[0] ?? 'white')
+const color = ref(typeof asked === 'string' && colors.value.includes(asked) ? asked : included.value)
 const pack = ref('base')
 const wheel = ref(WHEELS[0]?.id ?? '')
 const cabin = ref(CABINS[0]?.id ?? '')
 const subscribed = ref(false)
 const pick = (list: DesignOption[], id: string): DesignOption => list.find(o => o.id === id) ?? { id: '', name: '', price: 0 }
 const choices = computed(() => [pick(PACKS, pack.value), pick(WHEELS, wheel.value), pick(CABINS, cabin.value)])
-const colorPrice = computed(() => color.value === colors.value[0] ? 0 : COLOR_PRICE)
+const facts = computed(() => ['Menzil (WLTP)', 'Azami Hız', '0-100 km/s'].flatMap(name => vehicle.value?.specs.filter(s => s.name === name) ?? []))
+const colorPrice = computed(() => color.value === included.value ? 0 : COLOR_PRICE)
 const total = computed(() => (vehicle.value?.basePrice ?? 0) + colorPrice.value + choices.value.reduce((sum, o) => sum + o.price, 0))
 const summary = computed(() => [choices.value[0]?.note, PAINT_NAMES[color.value], ...choices.value.slice(1).map(o => o.name)].filter(Boolean).join(' · '))
 const chosenName = computed(() => PACKS.length && choices.value[0]?.name.startsWith(vehicle.value?.name ?? '-') ? choices.value[0].name : vehicle.value?.name ?? '')
@@ -51,7 +54,7 @@ function shiftColor(step: number): void {
           <h1 class="page-title">{{ vehicle.name }}</h1>
           <p class="lead">{{ vehicle.tagline }}</p>
           <div class="box">
-            <dl><div v-for="s in vehicle.specs.slice(0, 3)" :key="s.name"><dd>{{ s.value }}</dd><dt>{{ s.name }}</dt></div></dl>
+            <dl><div v-for="s in facts" :key="s.name"><dd>{{ s.value }}</dd><dt>{{ s.name }}</dt></div></dl>
             <BaseRadio v-for="o in PACKS" :key="o.id" v-model="pack" name="pack" :value="o.id"><span class="row"><span>{{ o.name }}<small v-if="o.note">{{ o.note }}</small></span> <b>{{ formatPrice(vehicle.basePrice + o.price) }}</b></span></BaseRadio>
             <NuxtLink to="/compare" class="compare">Modelleri Karşılaştırın <NavIcon name="chevron-right" :size="16" /></NuxtLink>
           </div>
