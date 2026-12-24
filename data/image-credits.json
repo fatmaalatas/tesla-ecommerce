@@ -222,7 +222,6 @@
  },
  {
   "files": [
-   "hero-shop-mobile.webp",
    "products/mobil-sarj-kiti-2.webp"
   ],
   "title": "Unsplash fotoğrafı",
@@ -233,7 +232,6 @@
  },
  {
   "files": [
-   "hero-shop.webp",
    "products/duvar-tipi-sarj-unitesi-3.webp"
   ],
   "title": "Unsplash fotoğrafı",
@@ -1389,7 +1387,8 @@
  },
  {
   "files": [
-   "products/sarj-kablosu-duzenleyici-1.webp"
+   "products/sarj-kablosu-duzenleyici-1.webp",
+   "shop/charging.webp"
   ],
   "title": "Unsplash fotoğrafı",
   "author": "Mulberry Digital",
@@ -2227,7 +2226,8 @@
  },
  {
   "files": [
-   "carousel-model-y.webp"
+   "carousel-model-y.webp",
+   "shop/portbagaj.webp"
   ],
   "title": "2025 Tesla Model Y rear",
   "author": "LuvsMG481",
@@ -2459,7 +2459,8 @@
  },
  {
   "files": [
-   "vehicles/model-s-red.webp"
+   "vehicles/model-s-red.webp",
+   "shop/model-s.webp"
   ],
   "title": "May 2022 A&W Cruise Night 83 (arka plan silindi)",
   "author": "Crown Star Images",
@@ -2480,7 +2481,8 @@
  },
  {
   "files": [
-   "vehicles/model-3-white.webp"
+   "vehicles/model-3-white.webp",
+   "shop/model-3.webp"
   ],
   "title": "(SGP-Singapore) Private Tesla Model 3 STU888T 2024-11-02 (arka plan silindi)",
   "author": "S5A-0043",
@@ -2490,7 +2492,8 @@
  },
  {
   "files": [
-   "vehicles/model-y-white.webp"
+   "vehicles/model-y-white.webp",
+   "shop/model-y.webp"
   ],
   "title": "2025 Tesla Model Y RWD front (arka plan silindi)",
   "author": "LuvsMG481",
@@ -2513,7 +2516,8 @@
    "vehicles/model-x-red.webp",
    "vehicles/model-x-blue.webp",
    "vehicles/model-x-black.webp",
-   "vehicles/model-x-white.webp"
+   "vehicles/model-x-white.webp",
+   "shop/model-x.webp"
   ],
   "title": "Tesla Model X Plaid Shadow Grey 01 (arka plan silindi, boya rengi değiştirildi)",
   "author": "Ethan Llamas",
@@ -2846,6 +2850,87 @@
   "title": "Pexels videosu (videos/car-advisor.mp4 ve kapak görseli)",
   "author": "Antoni Shkraba",
   "url": "https://www.pexels.com/video/a-woman-having-a-chat-with-a-car-dealer-7154222/",
+  "license": "Pexels Lisansı",
+  "licenseUrl": "https://www.pexels.com/license/"
+ },
+ {
+  "files": [
+   "hero-shop.webp",
+   "hero-shop-mobile.webp"
+  ],
+  "title": "Tesla Charging at Station (araç kesildi; duvar, sütun ve şarj ünitesi proje için çizildi)",
+  "author": "ammar abbas",
+  "url": "https://www.pexels.com/photo/tesla-charging-at-station-in-erbil-iraq-35736759/",
+  "license": "Pexels Lisansı",
+  "licenseUrl": "https://www.pexels.com/license/"
+ },
+ {
+  "files": [
+   "shop/model-y.webp"
+  ],
+  "title": "Scenic Lake Vättern at Sunset (araç sonradan yerleştirildi)",
+  "author": "Damir K",
+  "url": "https://www.pexels.com/photo/scenic-lake-vattern-at-sunset-in-jonkoping-31222883/",
+  "license": "Pexels Lisansı",
+  "licenseUrl": "https://www.pexels.com/license/"
+ },
+ {
+  "files": [
+   "shop/model-3.webp"
+  ],
+  "title": "An Empty Road in the Desert (araç sonradan yerleştirildi)",
+  "author": "Andreas Brunn",
+  "url": "https://www.pexels.com/photo/an-empty-road-in-the-desert-5109377/",
+  "license": "Pexels Lisansı",
+  "licenseUrl": "https://www.pexels.com/license/"
+ },
+ {
+  "files": [
+   "shop/model-s.webp"
+  ],
+  "title": "Snow Covered Mountain Near the Road (araç sonradan yerleştirildi)",
+  "author": "salman kazmi",
+  "url": "https://www.pexels.com/photo/snow-covered-mountain-near-the-road-11655564/",
+  "license": "Pexels Lisansı",
+  "licenseUrl": "https://www.pexels.com/license/"
+ },
+ {
+  "files": [
+   "shop/model-x.webp"
+  ],
+  "title": "Bare Trees Beside the Road (araç sonradan yerleştirildi)",
+  "author": "Антон Залевський",
+  "url": "https://www.pexels.com/photo/bare-trees-beside-the-road-14951950/",
+  "license": "Pexels Lisansı",
+  "licenseUrl": "https://www.pexels.com/license/"
+ },
+ {
+  "files": [
+   "shop/portbagaj.webp"
+  ],
+  "title": "Asphalt Road Near the Snow Covered Mountain (araç sonradan yerleştirildi)",
+  "author": "Александр Максин",
+  "url": "https://www.pexels.com/photo/asphalt-road-near-the-snow-covered-mountain-9109276/",
+  "license": "Pexels Lisansı",
+  "licenseUrl": "https://www.pexels.com/license/"
+ },
+ {
+  "files": [
+   "products/model-y-evcil-hayvan-ortusu-1.webp"
+  ],
+  "title": "Man with Dog in Car",
+  "author": "Genadi Yakovlev",
+  "url": "https://www.pexels.com/photo/man-with-dog-in-car-16374265/",
+  "license": "Pexels Lisansı",
+  "licenseUrl": "https://www.pexels.com/license/"
+ },
+ {
+  "files": [
+   "products/model-3-konsol-duzenleyici-2.webp"
+  ],
+  "title": "Modern Car Interior with Sleek Center Console",
+  "author": "Dextar Studio ™",
+  "url": "https://www.pexels.com/photo/modern-car-interior-with-sleek-center-console-28957935/",
   "license": "Pexels Lisansı",
   "licenseUrl": "https://www.pexels.com/license/"
  }
