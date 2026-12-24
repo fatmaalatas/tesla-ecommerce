@@ -8,7 +8,7 @@ const route = useRoute()
 const active = ref<string | null>(null)
 const scrolled = ref(false)
 const { inShop } = useShopArea()
-const groups = computed(() => inShop.value ? shopNavGroups : navGroups)
+const groups = computed(() => (inShop.value ? shopNavGroups : navGroups).filter(g => !g.menuOnly))
 const activeGroup = computed(() => groups.value.find(g => g.id === active.value))
 const extraLinks = computed(() => {
   const inCards = new Set(activeGroup.value?.cards?.flatMap(c => c.links?.map(l => l.href) ?? []))
@@ -59,7 +59,7 @@ watch(() => route.fullPath, () => {
           <div v-if="card.links" class="card-links"><NuxtLink v-for="link in card.links" :key="link.href" :to="link.href" :aria-label="`${card.label}: ${link.label}`">{{ link.label }}</NuxtLink></div>
         </li>
       </ul>
-      <div v-if="activeGroup.columns" class="columns"><ul v-for="column in activeGroup.columns" :key="column.label"><li><NuxtLink v-if="column.href" :to="column.href">{{ column.label }}</NuxtLink><span v-else>{{ column.label }}</span></li><li v-for="link in column.links" :key="link.href"><NuxtLink :to="link.href">{{ link.label }}</NuxtLink></li></ul></div>
+      <div v-if="activeGroup.columns" class="columns"><ul v-for="column in activeGroup.columns.filter(c => !c.menuOnly)" :key="column.label"><li><NuxtLink v-if="column.href" :to="column.href">{{ column.label }}</NuxtLink><span v-else>{{ column.label }}</span></li><li v-for="link in column.links" :key="link.href"><NuxtLink :to="link.href">{{ link.label }}</NuxtLink></li></ul></div>
       <ul v-else-if="extraLinks.length" :class="['extra', { alone: !activeGroup.cards }]"><li v-for="link in extraLinks" :key="link.href"><NuxtLink :to="link.href">{{ link.label }}</NuxtLink></li></ul>
     </div>
   </header>
@@ -68,8 +68,8 @@ watch(() => route.fullPath, () => {
 <style scoped>
 .site-header { position: sticky; top: 0; z-index: 50; background: #fff; transition: background-color var(--transition-smooth), color var(--transition-smooth); }
 .bar { height: var(--nav-height); display: grid; grid-template-columns: 1fr auto 1fr; align-items: center; gap: 16px; padding: 0 clamp(16px, 4vw, 48px); }
-.brand { display: flex; align-items: center; gap: 14px; }
-.shop { color: inherit; text-decoration: none; font-weight: 500; font-size: 15px; padding-left: 14px; border-left: 1px solid currentColor; line-height: 1.1; }
+.brand { display: flex; align-items: center; gap: 24px; }
+.shop { position: relative; color: inherit; text-decoration: none; font-weight: 500; font-size: 14px; padding-left: 30px; line-height: 20px; } .shop::before { content: ''; position: absolute; top: 0; left: 0; width: 1.5px; height: 20px; background: currentColor; }
 .desktop { display: flex; }
 .desktop button, .desktop a { background: none; color: inherit; text-decoration: none; border: 0; padding: 6px 16px; border-radius: var(--radius-sm); font-size: 14px; line-height: 20px; font-weight: 500; transition: background-color var(--transition-smooth); }
 .desktop button:hover, .desktop a:hover, .desktop button[aria-expanded='true'], .desktop a.open { background: rgb(0 0 0 / 0.06); }
@@ -77,7 +77,7 @@ watch(() => route.fullPath, () => {
 .tools > * { position: relative; min-width: 32px; height: 32px; display: grid; place-items: center; background: none; border: 0; border-radius: var(--radius-sm); color: inherit; }
 .tools > *:hover { background: rgb(0 0 0 / 0.06); }
 .cart b { position: absolute; top: -5px; right: -7px; min-width: 18px; height: 18px; padding: 0 5px; border-radius: 9px; background: var(--color-accent); color: #fff; font-size: 11px; line-height: 18px; text-align: center; }
-.tools .burger { display: none; padding: 0 12px; font-weight: 500; font-size: 15px; }
+.tools .burger { display: none; padding: 0 12px; font-weight: 500; font-size: 14px; }
 /* Menü açıkken arkadaki sayfa Tesla'daki gibi bulanıklaşır. */
 .veil { position: fixed; inset: var(--nav-height) 0 0; z-index: -1; background: rgb(128 128 128 / 0.42); backdrop-filter: blur(8px); }
 .mega { position: absolute; inset: 100% 0 auto; min-height: 260px; display: flex; justify-content: center; gap: 47px; padding: 64px clamp(16px, 3.6vw, 48px) 56px; background: #fff; }
@@ -92,6 +92,8 @@ watch(() => route.fullPath, () => {
 .extra.alone { flex: 0 1 620px; columns: 2; border: 0; padding: 0; }
 .columns { display: flex; justify-content: center; gap: clamp(28px, 4.4vw, 64px); font-size: 14px; line-height: 20px; } .columns a { display: block; padding: 6px 0; color: var(--color-muted); text-decoration: none; } .columns a:hover { color: var(--color-ink); text-decoration: underline; text-underline-offset: 4px; } .columns li:first-child span { display: block; padding: 6px 0 14px; color: var(--color-muted); } .columns li:first-child span, .columns ul:has(li:first-child > span) a { font-weight: 500; } .columns ul:has(li:first-child > span) a { color: var(--color-ink); } .columns li:first-child a { color: var(--color-ink); font-weight: 500; font-size: 17px; }
 /* Mağazada Tesla'daki gibi yalnızca arama, sepet ve menü görünür; hesap ve favoriler menünün içindedir. */
-.in-shop .tools .wide { display: none; } .in-shop .tools .burger { display: grid; }
+.in-shop .tools { gap: 6px; } .in-shop .tools .wide { display: none; } .in-shop .tools .burger { display: grid; }
+.in-shop .mega { justify-content: flex-start; padding: 48px 100px 40px; } .in-shop .columns { justify-content: flex-start; gap: 24px; width: 100%; } .in-shop .columns ul { flex: 0 1 221px; }
+.in-shop .columns li:first-child a { margin-bottom: 25px; padding: 0 0 5px; border-bottom: 4px solid var(--color-divider); font-size: 16px; line-height: 20px; text-decoration: none; } .in-shop .columns li:first-child a:hover { border-color: var(--color-ink); }
 @media (max-width: 900px) { .bar { grid-template-columns: 1fr auto; } .tools { grid-column: 2; } .desktop, .mega, .tools .wide { display: none; } .tools .burger { display: grid; } }
 </style>

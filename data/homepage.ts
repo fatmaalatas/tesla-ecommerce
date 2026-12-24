@@ -5,8 +5,9 @@ export interface NavLink { label: string, href: string }
 /** `href` verilen kartın tamamı bağlantıdır; altında ayrıca bağlantı bulunmaz. */
 export interface NavCard { label: string, image: string, href?: string, links?: NavLink[] }
 /** Bağlantısı olmayan sütun başlığı düz metin olarak yazılır. */
-export interface NavColumn { label: string, href?: string, links: NavLink[] }
-export interface NavGroup { id: string, name: string, links: NavLink[], href?: string, cards?: NavCard[], columns?: NavColumn[] }
+export interface NavColumn { label: string, href?: string, links: NavLink[], menuOnly?: boolean }
+/** `menuOnly` olan grup ve sütunlar üst çubukta değil, yalnızca Menü düğmesinin açtığı listede görünür. */
+export interface NavGroup { id: string, name: string, links: NavLink[], href?: string, cards?: NavCard[], columns?: NavColumn[], menuOnly?: boolean }
 export interface CarouselSlide { title: string, image: string, primaryCta: NavLink, secondaryCta?: NavLink, tag?: string, subtitle?: string }
 
 const model = (label: string, slug: string): NavCard => ({
@@ -18,6 +19,12 @@ const column = (label: string, slug: string, sections: string[]): NavColumn => (
   label, href: `/category/${slug}`, links: sections.map(title => ({ label: title, href: `/category/${slug}#${sectionId(title)}` }))
 })
 const ACCESSORIES = ['En Çok Satanlar', 'Yer Paspasları', 'İç Mekan', 'Dış', 'Jantlar ve Lastikler']
+/** Tesla'daki gibi her modelin altında; ürünleri ortak Yedek Parça kategorisindedir. */
+const PARTS: NavLink[] = ['Parçalar', 'Anahtarlar'].map(title => ({ label: title, href: `/category/parts#${sectionId(title)}` }))
+const accessories = (label: string, slug: string, sections = ACCESSORIES): NavColumn => {
+  const base = column(label, slug, sections)
+  return { ...base, links: [...base.links, ...PARTS] }
+}
 const shopGroup = (id: string, name: string, columns: NavColumn[]): NavGroup => ({ id, name, columns, links: columns.flatMap(c => c.href ? [{ label: c.label, href: c.href }] : []) })
 const exploreGroup = (columns: NavColumn[]): NavGroup => ({ id: 'kesfet', name: 'Keşfet', columns, links: columns.flatMap(c => c.links) })
 
@@ -25,13 +32,13 @@ const exploreGroup = (columns: NavColumn[]): NavGroup => ({ id: 'kesfet', name: 
 export const shopNavGroups: NavGroup[] = [
   shopGroup('sarj', 'Şarj', [column('Şarj', 'charging', ['Şarj aletleri', 'Adaptörler', 'Parçalar'])]),
   shopGroup('araclar', 'Araç Aksesuarları', [
-    column('Model S', 'model-s-accessories', ACCESSORIES), column('Model 3', 'model-3-accessories', ACCESSORIES), column('Model X', 'model-x-accessories', ACCESSORIES.slice(0, 4)),
-    column('Model Y', 'model-y-accessories', ACCESSORIES), column('Cybertruck', 'cybertruck-accessories', ACCESSORIES), column('Yedek Parça', 'parts', ['Parçalar', 'Jantlar ve Lastikler', 'Anahtarlar'])
+    accessories('Model S', 'model-s-accessories'), accessories('Model 3', 'model-3-accessories'), accessories('Model X', 'model-x-accessories', ACCESSORIES.slice(0, 4)), accessories('Model Y', 'model-y-accessories'),
+    { ...column('Cybertruck', 'cybertruck-accessories', ACCESSORIES), menuOnly: true }, { ...column('Yedek Parça', 'parts', ['Parçalar', 'Jantlar ve Lastikler', 'Anahtarlar']), menuOnly: true }
   ]),
-  shopGroup('yasam', 'Giyim ve Yaşam Tarzı', [
+  { ...shopGroup('yasam', 'Giyim ve Yaşam Tarzı', [
     column('Giyim', 'apparel', ['Üst Giyim', 'Ceketler', 'Aksesuarlar']), column('Yaşam Tarzı', 'lifestyle', ['Bardak ve Termoslar', 'Model Araçlar', 'Çantalar', 'Teknoloji'])
-  ]),
-  shopGroup('enerji', 'Enerji', [column('Enerji', 'energy', ['Batarya', 'Güneş Enerjisi'])])
+  ]), menuOnly: true },
+  { ...shopGroup('enerji', 'Enerji', [column('Enerji', 'energy', ['Batarya', 'Güneş Enerjisi'])]), menuOnly: true }
 ]
 
 /** `links` mobil menüde tamamı, masaüstünde kartlarda yer almayanlar olarak gösterilir. */
