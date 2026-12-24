@@ -28,7 +28,7 @@ npm run dev      # 2. terminal: site, http://localhost:3000
 `.env` depoya eklenmez; başka bir bilgisayarda dosyayı yeniden oluşturmak gerekir. `npm run dev` bu dosyayı kendisi okur. Derlenmiş site şöyle açılır: `node --env-file=.env .output/server/index.mjs`
 
 ### Harita
-`/drive` ve `/locations` sayfaları Leaflet ile OpenStreetMap haritası gösterir; API anahtarı gerekmez, internet bağlantısı gerekir. Harita açılmazsa konum listeden seçilebilir.
+`/drive`, `/locations`, `/trips` ve `/support/body-shop-support` sayfaları Leaflet ile OpenStreetMap haritası gösterir; API anahtarı gerekmez, internet bağlantısı gerekir. Harita açılmazsa konum listeden seçilebilir.
 
 ## Komutlar
 
@@ -49,7 +49,7 @@ components/{atoms,molecules,organisms}   Atomic Design katmanları
 layouts          Şablonlar: default, auth, checkout, account
 pages            Rotalar
 stores           Pinia: auth, cart, favorites, catalog, account, ui
-composables      useApi, useAuth, useCart, useProducts, useFavorites, useFormValidation, useDebounce, useToast
+composables      useApi, useAuth, useCart, useProducts, useFavorites, useFormValidation, useDebounce, useToast, useShopArea
 middleware       auth, guest, cart-not-empty
 services         Kullanıcı verisi: ortak arayüz, Firebase ve demo uygulamaları
 plugins          firebase.client.ts, session.client.ts
@@ -62,15 +62,15 @@ tests            Vitest testleri
 
 | Mod | Sayfalar | Gerekçe |
 | --- | --- | --- |
-| SSR | `/`, `/shop`, `/category/[slug]`, `/collection`, `/collection/[slug]`, `/product/[id]`, `/search`, `/campaigns`, `/campaigns/[slug]`, `/models/[slug]`, `/design/[slug]`, `/compare`, `/inventory`, `/locations` | Arama motorları içeriği görmeli; fiyat, stok ve kampanya değişebilir |
-| SSG | `/charging`, `/home-charging`, `/supercharger`, `/supercharger-for-business`, `/destination-charging`, `/learn`, `/updates`, `/about`, `/faq`, `/contact`, `/privacy`, `/returns`, `/terms`, `/credits` | İçerik nadiren değişir, HTML derlemede üretilir |
+| SSR | `/`, `/shop`, `/category/[slug]`, `/collection`, `/collection/[slug]`, `/product/[id]`, `/search`, `/campaigns`, `/campaigns/[slug]`, `/models/[slug]`, `/design/[slug]`, `/compare`, `/inventory`, `/locations`, `/trips`, `/support/body-shop-support`, `/support/certified-installers` | Arama motorları içeriği görmeli; fiyat, stok ve kampanya değişebilir |
+| SSG | `/charging`, `/home-charging`, `/supercharger`, `/supercharger-for-business`, `/destination-charging`, `/charging-partners`, `/energy_partner-with-tesla`, `/utilities`, `/commercial`, `/fleet`, `/we-robot`, `/tesla-assisted-driving/safety`, `/certified-pre-owned`, `/careers`, `/events`, `/support`, `/support/meet-your-tesla`, `/learn`, `/updates`, `/about`, `/faq`, `/contact`, `/privacy`, `/returns`, `/terms`, `/credits` | İçerik nadiren değişir, HTML derlemede üretilir |
 | CSR | `/cart`, `/checkout/{address,shipping,payment}`, `/checkout/success/[id]`, `/auth/{login,register,forgot-password}`, `/account` ve alt sayfaları (`orders`, `orders/[id]`, `addresses`, `favorites`, `reviews`, `appointments`), `/drive` | Kullanıcıya özel; sunucu oturumu bilmez. `/drive` tarih listesini kullanıcının gününe göre üretir |
 
 **Pencereler:** mini sepet, mobil menü, mobil filtre, arama, giriş, adres ekle/düzenle, hızlı önizleme, bildirim. **Sistem:** 404 ve genel hata (`error.vue`).
 
 ## API uçları (GET)
 
-`/health`, `/products`*, `/products/featured`, `/products/:id`, `/products/:id/related`, `/products/:id/reviews`*, `/categories`, `/categories/:slug`, `/collections`, `/collections/:slug`, `/campaigns`, `/campaigns/:slug`, `/search`*, `/search/suggestions`, `/banners`, `/vehicles`, `/vehicles/:slug`, `/locations`
+`/health`, `/products`*, `/products/featured`, `/products/:id`, `/products/:id/related`, `/products/:id/reviews`*, `/categories`, `/categories/:slug`, `/collections`, `/collections/:slug`, `/campaigns`, `/campaigns/:slug`, `/search`*, `/search/suggestions`, `/banners`, `/vehicles`, `/vehicles/:slug`, `/locations`, `/partners`
 
 \* Sayfalama destekler. `/products` ve `/search` ayrıca `category`, `collection`, `minPrice`, `maxPrice`, `inStock`, `discounted`, `sort` alır. Hatalar `{ success, error, message, statusCode }` biçimindedir.
 
@@ -88,5 +88,6 @@ tests            Vitest testleri
 
 - Sipariş tutarı istemcide hesaplanır; gerçek bir sitede fiyat ve stok sunucuda doğrulanmalıdır.
 - Ödeme, kargo ve iletişim formu simülasyondur. Test sürüşü randevusu hesaba kaydedilir ama mağazaya iletilmez; aynı saatin iki kez alınması engellenmez.
+- Trip Planner mesafeyi kuş uçuşundan tahmin eder; gerçek yol verisi kullanmaz. Tamirhaneler, kurulum uzmanları, etkinlikler ve iş ilanları örnektir; kurumsal formlar gönderilmez.
 - Kullanıcı yorumları, listelerdeki ortalama puanı değiştirmez.
 - Demo modu güvenli bir kimlik sistemi değildir; yalnızca yerel deneme içindir.
