@@ -1711,7 +1711,8 @@
  },
  {
   "files": [
-   "vehicles/model-y-graphite.webp"
+   "vehicles/model-y-graphite.webp",
+   "pages/fleet-desert.webp"
   ],
   "title": "Model Y Junifer Stealth Grey (6)",
   "author": "Damian B Oh",
@@ -1721,7 +1722,8 @@
  },
  {
   "files": [
-   "vehicles/model-y-red.webp"
+   "vehicles/model-y-red.webp",
+   "pages/house-red-car.webp"
   ],
   "title": "Tesla Model Y Juniper First Edition RWD Ultra Red 01",
   "author": "Ethan Llamas",
@@ -1741,7 +1743,8 @@
  },
  {
   "files": [
-   "vehicles/roadster-graphite.webp"
+   "vehicles/roadster-graphite.webp",
+   "pages/night-street.webp"
   ],
   "title": "Tesla roadster 2020 prototype",
   "author": "Smnt",
@@ -2466,7 +2469,8 @@
  },
  {
   "files": [
-   "vehicles/model-3-red.webp"
+   "vehicles/model-3-red.webp",
+   "pages/fleet-desert.webp"
   ],
   "title": "Unsplash fotoğrafı (arka plan silindi)",
   "author": "Triyansh Gill",
@@ -2541,7 +2545,8 @@
  {
   "files": [
    "scenes/model-y.webp",
-   "scenes/model-y-mobile.webp"
+   "scenes/model-y-mobile.webp",
+   "pages/model-y-red.webp"
   ],
   "title": "2025 Tesla Model Y front (araç kesiti, boya mavi yapıldı, dağ yolu fotoğrafına yerleştirildi)",
   "author": "LuvsMG481",
@@ -2563,7 +2568,8 @@
  {
   "files": [
    "scenes/model-y.webp",
-   "scenes/model-y-mobile.webp"
+   "scenes/model-y-mobile.webp",
+   "pages/model-y-red.webp"
   ],
   "title": "Dağ yolu fotoğrafı (Model Y sahnesinin arka planı, renk düzeltildi)",
   "author": "Peter Robbins",
@@ -2592,5 +2598,255 @@
   "url": "https://github.com/fatmaalatas/tesla-ecommerce",
   "license": "Proje çizimi",
   "licenseUrl": "https://github.com/fatmaalatas/tesla-ecommerce"
+ },
+ {
+  "files": [
+   "pages/superchargers-day.webp"
+  ],
+  "title": "Pexels fotoğrafı",
+  "author": "Chad Russell",
+  "url": "https://www.pexels.com/photo/two-white-and-red-tesla-charging-station-2480315/",
+  "license": "Pexels Lisansı",
+  "licenseUrl": "https://www.pexels.com/license/"
+ },
+ {
+  "files": [
+   "pages/superchargers-night.webp"
+  ],
+  "title": "Pexels fotoğrafı",
+  "author": "Soly Moses",
+  "url": "https://www.pexels.com/photo/tesla-charging-station-during-the-night-12860663/",
+  "license": "Pexels Lisansı",
+  "licenseUrl": "https://www.pexels.com/license/"
+ },
+ {
+  "files": [
+   "pages/supercharger-row.webp"
+  ],
+  "title": "Pexels fotoğrafı",
+  "author": "Giant Asparagus",
+  "url": "https://www.pexels.com/photo/electric-car-charging-at-station-with-multiple-chargers-37576187/",
+  "license": "Pexels Lisansı",
+  "licenseUrl": "https://www.pexels.com/license/"
+ },
+ {
+  "files": [
+   "pages/red-car-charger.webp"
+  ],
+  "title": "Pexels fotoğrafı",
+  "author": "Makara Heng",
+  "url": "https://www.pexels.com/photo/red-tesla-car-parked-outside-a-building-12554289/",
+  "license": "Pexels Lisansı",
+  "licenseUrl": "https://www.pexels.com/license/"
+ },
+ {
+  "files": [
+   "pages/battery-cells.webp"
+  ],
+  "title": "Pexels fotoğrafı",
+  "author": "Hilary Halliwell",
+  "url": "https://www.pexels.com/photo/close-up-photo-of-batteries-698485/",
+  "license": "Pexels Lisansı",
+  "licenseUrl": "https://www.pexels.com/license/"
+ },
+ {
+  "files": [
+   "pages/house-red-car.webp"
+  ],
+  "title": "Ev fotoğrafı (araç sonradan yerleştirildi)",
+  "author": "Curtis Adams",
+  "url": "https://www.pexels.com/photo/view-of-a-house-7601153/",
+  "license": "Pexels Lisansı",
+  "licenseUrl": "https://www.pexels.com/license/"
+ },
+ {
+  "files": [
+   "pages/parking-aerial.webp"
+  ],
+  "title": "Pexels fotoğrafı",
+  "author": "Ezequiel Alfonso",
+  "url": "https://www.pexels.com/photo/top-view-of-cars-in-parking-lot-15095771/",
+  "license": "Pexels Lisansı",
+  "licenseUrl": "https://www.pexels.com/license/"
+ },
+ {
+  "files": [
+   "pages/solar-carport-aerial.webp"
+  ],
+  "title": "Pexels fotoğrafı",
+  "author": "Kindel Media",
+  "url": "https://www.pexels.com/photo/aerial-footage-of-solar-panels-9799757/",
+  "license": "Pexels Lisansı",
+  "licenseUrl": "https://www.pexels.com/license/"
+ },
+ {
+  "files": [
+   "pages/control-room.webp"
+  ],
+  "title": "Pexels fotoğrafı",
+  "author": "Fernando Narvaez",
+  "url": "https://www.pexels.com/photo/advanced-control-room-in-el-agustino-lima-32529341/",
+  "license": "Pexels Lisansı",
+  "licenseUrl": "https://www.pexels.com/license/"
+ },
+ {
+  "files": [
+   "pages/control-wall.webp"
+  ],
+  "title": "Pexels fotoğrafı",
+  "author": "Hyundai Motor Group",
+  "url": "https://www.pexels.com/photo/men-and-women-sitting-in-front-of-computers-and-a-large-screen-19317897/",
+  "license": "Pexels Lisansı",
+  "licenseUrl": "https://www.pexels.com/license/"
+ },
+ {
+  "files": [
+   "pages/robots-event.webp"
+  ],
+  "title": "Pexels fotoğrafı",
+  "author": "Tori D",
+  "url": "https://www.pexels.com/photo/robots-at-technology-exhibition-40049041/",
+  "license": "Pexels Lisansı",
+  "licenseUrl": "https://www.pexels.com/license/"
+ },
+ {
+  "files": [
+   "pages/robot-portrait.webp"
+  ],
+  "title": "Pexels fotoğrafı",
+  "author": "Tori D",
+  "url": "https://www.pexels.com/photo/futuristic-robot-at-tech-expo-40049040/",
+  "license": "Pexels Lisansı",
+  "licenseUrl": "https://www.pexels.com/license/"
+ },
+ {
+  "files": [
+   "pages/factory-robot.webp"
+  ],
+  "title": "Pexels fotoğrafı",
+  "author": "Freek Wolsink",
+  "url": "https://www.pexels.com/photo/industrial-robot-arm-in-a-manufacturing-facility-34207359/",
+  "license": "Pexels Lisansı",
+  "licenseUrl": "https://www.pexels.com/license/"
+ },
+ {
+  "files": [
+   "pages/factory-engineer.webp"
+  ],
+  "title": "Pexels fotoğrafı",
+  "author": "Hoang NC",
+  "url": "https://www.pexels.com/photo/engineer-supervises-robotic-machinery-in-factory-36692505/",
+  "license": "Pexels Lisansı",
+  "licenseUrl": "https://www.pexels.com/license/"
+ },
+ {
+  "files": [
+   "pages/lab-engineers.webp"
+  ],
+  "title": "Pexels fotoğrafı",
+  "author": "Pavel Danilyuk",
+  "url": "https://www.pexels.com/photo/man-and-woman-in-white-lab-coats-testing-a-new-machine-8438991/",
+  "license": "Pexels Lisansı",
+  "licenseUrl": "https://www.pexels.com/license/"
+ },
+ {
+  "files": [
+   "pages/door-handover.webp"
+  ],
+  "title": "Pexels fotoğrafı",
+  "author": "Vitaly Gariev",
+  "url": "https://www.pexels.com/photo/man-opening-car-door-in-modern-showroom-40895086/",
+  "license": "Pexels Lisansı",
+  "licenseUrl": "https://www.pexels.com/license/"
+ },
+ {
+  "files": [
+   "pages/car-advisor-photo.webp"
+  ],
+  "title": "Pexels fotoğrafı",
+  "author": "Vitaly Gariev",
+  "url": "https://www.pexels.com/photo/car-salesman-discussing-vehicle-features-indoors-36729881/",
+  "license": "Pexels Lisansı",
+  "licenseUrl": "https://www.pexels.com/license/"
+ },
+ {
+  "files": [
+   "pages/night-street.webp"
+  ],
+  "title": "Gece sokağı fotoğrafı (araç sonradan yerleştirildi)",
+  "author": "Piotr Wojnowski",
+  "url": "https://www.pexels.com/photo/nighttime-street-view-of-illuminated-urban-pub-40512916/",
+  "license": "Pexels Lisansı",
+  "licenseUrl": "https://www.pexels.com/license/"
+ },
+ {
+  "files": [
+   "pages/fleet-desert.webp"
+  ],
+  "title": "Çöl yolu fotoğrafı (araçlar sonradan yerleştirildi)",
+  "author": "Irfan Rahat",
+  "url": "https://www.pexels.com/photo/a-road-across-the-desert-11509895/",
+  "license": "Pexels Lisansı",
+  "licenseUrl": "https://www.pexels.com/license/"
+ },
+ {
+  "files": [
+   "pages/solar-charger.webp"
+  ],
+  "title": "Pexels fotoğrafı",
+  "author": "Kindel Media",
+  "url": "https://www.pexels.com/photo/modern-electric-car-charging-station-with-solar-panel-9800028/",
+  "license": "Pexels Lisansı",
+  "licenseUrl": "https://www.pexels.com/license/"
+ },
+ {
+  "files": [
+   "stories/video-charge-port.webp"
+  ],
+  "title": "Pexels videosu (videos/charge-port.mp4 ve kapak görseli)",
+  "author": "mygiguser",
+  "url": "https://www.pexels.com/video/ev-unplug-27421705/",
+  "license": "Pexels Lisansı",
+  "licenseUrl": "https://www.pexels.com/license/"
+ },
+ {
+  "files": [
+   "stories/video-solar-carport.webp"
+  ],
+  "title": "Pexels videosu (videos/solar-carport.mp4 ve kapak görseli)",
+  "author": "Kindel Media",
+  "url": "https://www.pexels.com/video/aerial-view-of-a-solar-panel-parking-lot-9790070/",
+  "license": "Pexels Lisansı",
+  "licenseUrl": "https://www.pexels.com/license/"
+ },
+ {
+  "files": [
+   "stories/video-superchargers.webp"
+  ],
+  "title": "Pexels videosu (videos/superchargers.mp4 ve kapak görseli)",
+  "author": "Kindel Media",
+  "url": "https://www.pexels.com/video/close-up-footage-of-parked-electric-cars-9790001/",
+  "license": "Pexels Lisansı",
+  "licenseUrl": "https://www.pexels.com/license/"
+ },
+ {
+  "files": [
+   "stories/video-robot.webp"
+  ],
+  "title": "Pexels videosu (videos/robot.mp4 ve kapak görseli)",
+  "author": "The Instagrapher",
+  "url": "https://www.pexels.com/video/humanoid-robot-moving-5854603/",
+  "license": "Pexels Lisansı",
+  "licenseUrl": "https://www.pexels.com/license/"
+ },
+ {
+  "files": [
+   "stories/video-car-advisor.webp"
+  ],
+  "title": "Pexels videosu (videos/car-advisor.mp4 ve kapak görseli)",
+  "author": "Antoni Shkraba",
+  "url": "https://www.pexels.com/video/a-woman-having-a-chat-with-a-car-dealer-7154222/",
+  "license": "Pexels Lisansı",
+  "licenseUrl": "https://www.pexels.com/license/"
  }
 ]
