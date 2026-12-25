@@ -74,6 +74,9 @@ b, strong { font-weight: 600; }
   .layout:has(.full-hero) .site-header:not(.solid) { background: transparent; color: #fff; }
 }
 
+/* Kendin Tasarla sayfasında gerçek sitedeki gibi yalnızca logo ve araç düğmeleri kalır. */
+.layout:has(.designer) .site-header .desktop { visibility: hidden; }
+
 .page-enter-active, .page-leave-active { transition: opacity 0.15s ease; }
 .page-enter-from, .page-leave-to { opacity: 0; }
 
