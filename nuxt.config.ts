@@ -43,13 +43,25 @@ export default defineNuxtConfig({
         { property: 'og:type', content: 'website' },
         { property: 'og:locale', content: 'tr_TR' }
       ],
-      link: [{ rel: 'icon', type: 'image/svg+xml', href: '/favicon.svg' }]
+      link: [
+        { rel: 'icon', type: 'image/svg+xml', href: '/favicon.svg' },
+        { rel: 'preload', as: 'font', type: 'font/woff2', href: '/fonts/inter-latin-opsz-normal.woff2', crossorigin: '' }
+      ],
+      // Hazır HTML'de tema bilinmez; çerez ilk çizimden önce okunur ki sayfa beyaz parlamasın.
+      script: [{ innerHTML: "if(/(^|; )theme=dark/.test(document.cookie))document.documentElement.dataset.theme='dark'", tagPriority: 'critical' }]
     },
     pageTransition: { name: 'page', mode: 'out-in' }
   },
 
   // `nuxt generate`: sorgulu adresler (?color=, ?page=) aynı dosyaya yazılır, ayrıca üretilmez.
-  nitro: { prerender: { ignore: [/\?/] } },
+  nitro: { compressPublicAssets: true, prerender: { ignore: [/\?/] } },
+
+  hooks: {
+    // Firebase gibi yalnızca gerekince yüklenen paketler her sayfada önden indirilmez.
+    'build:manifest': (manifest) => {
+      for (const item of Object.values(manifest)) if (item.isDynamicEntry) item.prefetch = false
+    }
+  },
 
   routeRules: {
     // SSR: SEO ve güncel katalog verisi
