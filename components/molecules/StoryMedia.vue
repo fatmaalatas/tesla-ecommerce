@@ -24,7 +24,7 @@ withDefaults(defineProps<{ title: string, text: string, image: string, video?: s
 <style scoped>
 .story-media > .wide { display: block; width: calc(100% - 2 * clamp(0px, 3.3vw, 48px)); height: auto; aspect-ratio: 1329 / 600; margin: 0 auto 48px; border-radius: var(--radius); object-fit: cover; }
 .story-media > .wide.strip { aspect-ratio: 1329 / 472; } .story-media > .wide.half { aspect-ratio: 2; } .story-media > .wide.full { aspect-ratio: 16 / 9; }
-.stat-row { justify-content: flex-start; margin-top: 40px; padding: 0; } .stat-row :deep(div:first-child) { padding-left: 0; } .stat-row :deep(dt) { max-width: 260px; }
+.stat-row.stat-row { justify-content: flex-start; margin-top: 40px; padding: 0; } .stat-row :deep(div:first-child) { padding-left: 0; } .stat-row :deep(dt) { max-width: 260px; }
 .columns { display: grid; grid-template-columns: repeat(var(--columns), minmax(0, 1fr)); gap: 40px 24px; margin-top: 64px; }
 .cards > div { padding: 24px 24px 40px; border-radius: var(--radius-sm); background: var(--color-surface); }
 .lead a, .columns a { color: inherit; font-weight: 500; text-underline-offset: 5px; }

@@ -53,7 +53,8 @@ watch(() => props.paused, () => void sync())
 </template>
 
 <style scoped>
-.base-video { position: relative; overflow: hidden; }
+/* :where → sayfanın verdiği sınıf, stil dosyaları hangi sırayla yüklenirse yüklensin kazanır. */
+:where(.base-video) { position: relative; overflow: hidden; }
 .base-video > img, video { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; object-position: inherit; }
 video { opacity: 0; transition: opacity 0.4s ease; } video.started { opacity: 1; }
 button { position: absolute; z-index: 2; bottom: 16px; left: 16px; width: 40px; height: 40px; display: grid; place-items: center; border: 0; border-radius: var(--radius-sm); background: rgb(0 0 0 / 0.28); color: #fff; } button:hover { background: rgb(0 0 0 / 0.5); }
