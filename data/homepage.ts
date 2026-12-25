@@ -79,7 +79,7 @@ export const navGroups: NavGroup[] = [
   exploreGroup([
     { label: 'Kaynaklar', links: [{ label: 'Test sürüşü', href: '/drive' }, { label: 'Etkinlikler', href: '/events' }, { label: 'Bilgi', href: '/learn' }, { label: 'Video Kılavuzları', href: '/support/meet-your-tesla' }] },
     { label: 'Konum Hizmetleri', links: [{ label: 'Bizi bul', href: '/locations' }, { label: 'Tesla Sertifikalı Kurulum Uzmanı Bul', href: '/support/certified-installers' }, { label: 'Bir Kaporta Atölyesi Bulun', href: '/support/body-shop-support' }] },
-    { label: 'Şirket', links: [{ label: 'Hakkında', href: '/about' }, { label: 'Kariyer', href: '/careers' }, { label: 'Yatırımcı İlişkileri', href: 'https://ir.tesla.com/' }] }
+    { label: 'Şirket', links: [{ label: 'Hakkında', href: '/about' }, { label: 'Kariyer', href: '/careers' }, { label: 'Yatırımcı İlişkileri', href: '/investor-relations' }] }
   ]),  {
     // Tesla'daki gibi üzerine gelince iki kategori açılır, tıklanınca mağazaya gider.
     id: 'magaza', name: 'Shop', href: '/shop',

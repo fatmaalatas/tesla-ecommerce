@@ -83,6 +83,7 @@ export default defineNuxtConfig({
     '/tesla-assisted-driving/safety': { prerender: true },
     '/certified-pre-owned': { prerender: true },
     '/careers': { prerender: true },
+    '/investor-relations': { prerender: true },
     '/events': { prerender: true },
     '/support': { prerender: true },
     '/support/meet-your-tesla': { prerender: true },
