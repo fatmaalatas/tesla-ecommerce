@@ -1,27 +1,35 @@
-# Kısa Rapor (taslak)
+# Kısa Rapor
 
-> Bu taslağı kendi deneyiminizle tamamlayın; teslim metni en çok 2 sayfa olmalı.
+**Fatma Alataş - 230101014** · Tesla sitesini örnek alan e-ticaret ön yüzü (Nuxt 3, Pinia, Express, Firebase)
+
+> Bu rapor, öğrencinin isteğiyle Claude Code tarafından proje kayıtlarına (`AI-LOG.md`, commit geçmişi) dayanarak yazılmıştır.
 
 ## Karşılaşılan zorluklar
-- **Hidrasyon:** Sunucu, tarayıcıdaki sepeti ve oturumu bilmez. Bu bilgiler hidrasyon bittikten sonra yüklenerek uyuşmazlık giderildi.
-- **İki veri kaynağı:** Herkese açık katalog Express'ten, kullanıcı verisi Firestore'dan gelir. `UserBackend` arayüzü bileşenleri Firebase ayrıntısından ayırır.
-- **Harita:** Leaflet yalnızca tarayıcıda çalıştığı için sayfa açıldıktan sonra yüklenir. İğnelerin yanlış yerde görünmesi, CSS döndürmesi iç öğeye taşınarak çözüldü.
-- **Yetkilendirme:** Middleware yalnızca kullanıcıyı yönlendirir; asıl koruma Firestore kurallarındadır.
+
+- **Hidrasyon:** Sunucu, tarayıcıdaki sepeti ve oturumu bilmez. İlk çizim ile sunucunun HTML'i farklı olunca hata çıktı. Bu bilgiler hidrasyon bittikten sonra yüklenerek giderildi (`plugins/session.client.ts`).
+- **İki veri kaynağı:** Katalog Express'ten, kullanıcı verisi Firestore'dan gelir. `UserBackend` arayüzü bileşenleri Firebase ayrıntısından ayırır; Firebase ayarı yoksa site demo modunda çalışır.
+- **Zamanlama hataları:** Giriş, profil yüklenmeden tamamlanmış sayılıyor ve kullanıcı yeniden giriş sayfasına dönüyordu. Demo modu anında yanıt verdiği için hata ancak gerçek Firebase ile görüldü.
+- **Hedef siteye benzerlik:** Sayfalar tek tek karşılaştırıldı; yazı tipi, ölçüler, menüler ve videolar aşamalı olarak düzeltildi. Sayfaları bölüm bileşenlerine ayırmak, benzer model sayfalarını yalnızca veriyle kurmayı sağladı.
+- **Harita:** Leaflet yalnızca tarayıcıda çalıştığı için sayfa açıldıktan sonra yüklenir.
+- **Sürüm uyumu:** Proje gereksinim belgesine uyması için Nuxt 3'e taşındı.
+- **Performans:** Hız için yapılan değişiklikler başka yerleri bozabildi (ilk tıklamada açılmayan pencereler, siyah kalan videolar). Her değişiklikten sonra sayfalar yeniden denendi.
 
 ## Yapay zekanın katkısı
-Denetim, kodun büyük bölümü, örnek veri ve testler yapay zeka ile üretildi (`AI-LOG.md`).
 
-## Yetersiz kaldığı noktalar
-- İlk hidrasyon çözümü hatalıydı, tarayıcı testiyle yakalandı.
-- Toplu ad değiştirme bazı başlıkları bozdu ("Model Seçin" → "Vegaeçin"); ekranda fark edilip düzeltildi.
-- Giriş, profil yüklenmeden tamamlanmış sayılıyordu ve kullanıcı yeniden giriş sayfasına dönüyordu. Demo modunda görünmeyen bu hata Firebase ile denenince ortaya çıktı.
-- Emülatör için önerilen araç sürümü kurulu Java ile uyumsuzdu.
+Kullanılan araçlar Gemini (ilk iskelet ve kural dosyası) ve Claude Code'dur. Denetim ve yol haritası, kodun büyük bölümü, örnek katalog verisi (104 ürün), testler ve belgeler yapay zeka ile üretildi. Hedef, kapsam ve düzeltme istekleri öğrenciden geldi; ekran görüntüleriyle bildirilen farklar ve hatalar sırayla giderildi. İstemler ve sonuçları `AI-LOG.md` dosyasındadır; kurallar `AGENTS.md` dosyasındadır.
 
-## Kendi değerlendirmem
-_(Taslak: Claude Code yazdı. Okuyup kendi deneyiminize göre değiştirin, ardından bu satırı silin.)_
+Kontrol araçları: TypeScript strict denetimi, 38 birim testi (Vitest), `nuxt build` / `nuxt generate`, tarayıcıda sayfa gezme, erişilebilirlik taraması ve Lighthouse.
 
-Projede en çok zaman alan konu, aynı sayfanın hem sunucuda hem tarayıcıda çalışması oldu. Sepet ve oturum gibi yalnızca tarayıcıda bulunan bilgilerin ne zaman yükleneceği, render modlarının neden ayrıldığını somut olarak gösterdi.
+## Yapay zekanın yetersiz kaldığı noktalar
 
-Yapay zeka kod yazmayı hızlandırdı, fakat ürettiği her çözüm doğru değildi. Hataların bir kısmı testlerle, bir kısmı ise yalnızca sayfaya bakınca ortaya çıktı. Bu yüzden kodu kabul etmeden önce çalıştırıp denemek gerekiyor.
+- İlk hidrasyon çözümü hatalıydı, tarayıcı testinde yakalandı.
+- Toplu ad değiştirme bazı başlıkları bozdu ("Model Seçin" → "Vegaeçin"); ekranda görülüp düzeltildi.
+- Hedef siteye benzerlik ilk denemelerde yetersizdi; farklar öğrencinin karşılaştırmalarıyla defalarca geri bildirildi.
+- Derlemenin hatasız olması yeterli değildi: sıralama parametresi uyuşmazlığı gibi sessiz hatalar ancak arayüz ile API birlikte denenince görüldü.
 
-Projenin zayıf yanı, sipariş tutarının tarayıcıda hesaplanmasıdır. Devam edilseydi ilk adım, fiyat ve stok kontrolünü sunucuya taşımak olurdu.
+## Bilinen eksikler
+
+- Sipariş tutarı tarayıcıda hesaplanıyor; gerçek bir sitede fiyat ve stok sunucuda doğrulanmalıdır.
+- Ödeme ve kargo simülasyondur.
+- Canlı yayın ve çoklu dil desteği yapılmadı.
+- Mobil Lighthouse performans puanı bazı sayfalarda 80'in altındadır (77-86); masaüstünde 96-98'dir.
