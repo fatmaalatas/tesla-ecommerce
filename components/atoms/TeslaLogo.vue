@@ -1,18 +1,19 @@
 <script setup lang="ts">
 // Marka adını ana sayfa bağlantısı olarak gösterir; prop almaz.
-// Harfler bu proje için çizildi: köşeleri pahlı, geniş ve eşit kalınlıkta. Tesla'nın tescilli logosu değildir.
+// Harfler bu proje için elle çizildi: E üç ayrı çizgi, A'nın üst çizgisi ayrık, uçlar eğik, köşeler pahlı.
+// Tesla'nın tescilli logosunun çizimi değildir.
 const LETTERS = [
-  'M0 7.5h17M8.5 7.5V18',
-  'M43 7.5H29.5l-2 2v6l2 2H43M27.5 12.5H41',
-  'M70 7.5H56.5l-1.5 1.5v2l1.5 1.5h12l1.5 1.5v2l-1.5 1.5H55',
-  'M81.5 6v9.5l2 2H97',
-  'M104 18v-7.5l3-3h9l3 3V18M104 13.5h15'
+  'M0 6H18L16 8.6H10.3V18H7.7V8.6H2Z',
+  'M26 6H43L41 8.6H28ZM26 10.7H43L41 13.3H28ZM26 15.4H43L41 18H28Z',
+  'M68 6L66 8.6H53.6V10.7H66.5L68 12.2V16.5L66.5 18H51L53 15.4H65.4V13.3H52.5L51 11.8V7.5L52.5 6Z',
+  'M77 6H79.6V15.4H93L91 18H78.5L77 16.5Z',
+  'M102 6H119L117 8.6H104ZM102 18V12.2L103.5 10.7H117.5L119 12.2V18H116.4V13.3H104.6V18Z'
 ]
 </script>
 
 <template>
   <NuxtLink to="/" class="tesla-logo" aria-label="Tesla ana sayfa">
-    <svg viewBox="0 0 120 24" width="120" height="24" fill="none" stroke="currentColor" stroke-width="2.6" aria-hidden="true">
+    <svg viewBox="0 0 120 24" width="120" height="24" fill="currentColor" aria-hidden="true">
       <path v-for="letter in LETTERS" :key="letter" :d="letter" />
     </svg>
   </NuxtLink>

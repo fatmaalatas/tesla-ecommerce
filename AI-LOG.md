@@ -219,3 +219,9 @@
 - **Çıktı:** Gerçek tasarım sayfasındaki sürüm, renk, jant ve kabin seçenekleri tek tek denenip fiyatları not alındı. Sayfa yeniden kuruldu: araç üzerindeki "+" işaretleri ve özellik panelleri, Premium'un alt seçenekleri, tasarruf hesabı, finansman penceresi, ÖTV ve KDV dökümü, sayfa içi ön talep formu. Hesap `utils/carPrice.ts` dosyasına ayrıldı ve 4 testle denetlendi. Menüdeki `ir.tesla.com` bağlantısının yerine proje içinde Yatırımcı İlişkileri sayfası yapıldı.
 - **Değerlendirme ve düzeltmeler:** Fiyatlar gerçek siteyle karşılaştırıldı; giriş sürümü 3.229.332, Premium 3.906.000, Performance 4.966.500 lira çıkıyor. Araç görselleri Tesla'dan alınmadı, özgür lisanslı bir kesitin boyası değiştirilerek üretildi. Gerçek formdaki T.C. kimlik numarası alanı gizlilik nedeniyle konmadı. Yatırımcı belgelerinin kendisi projede yok, pencerede bu açıkça yazıyor.
 - **Öğrenci notu (taslak):** Fiyatın nasıl hesaplandığını çözünce (vergi matrahı, ÖTV, KDV) seçenek değiştikçe toplamı elle yazmaya gerek kalmadı.
+
+## Kayıt 33 - Logo yazısının stili
+- **Araç:** Claude Code
+- **İstem:** İki ekran görüntüsüyle: "bu yazıyı böyle yap."
+- **Çıktı:** `TeslaLogo.vue` içindeki harfler yeniden çizildi: E üç ayrı çizgi, A'nın üst çizgisi ayrık, uçlar eğik kesim.
+- **Değerlendirme ve düzeltmeler:** Tescilli logo kopyalanmadı; harfler aynı stilde ama kendi ölçüleriyle ve pahlı köşelerle çizildi. Beyaz ve koyu zeminde, geniş ve dar ekranda kontrol edildi.
