@@ -479,3 +479,34 @@ export interface ServicePartner {
   lat: number
   lng: number
 }
+
+// Kendin Tasarla sayfası
+export interface DesignChoice { id: string, name: string, price: number, image?: string }
+/** `color` görsel dosyasının adını, `swatch` düğmenin rengini seçer. */
+export interface DesignPaint { id: string, name: string, price: number, color: string }
+export interface DesignFeature { id: 'exterior' | 'interior' | 'tech' | 'comfort', label: string, tab: string, items: string[], image: string }
+export interface DesignFacts { range?: string, speed?: string, accel?: string }
+
+export interface DesignTrim {
+  id: string
+  /** Aynı kartta toplanan sürümler: Premium'un arkadan ve dört çeker seçenekleri gibi. */
+  group: string
+  badge?: string
+  note: string
+  choice?: string
+  engine: string
+  /** Vergiler hariç, giriş sürümüne eklenen tutar. */
+  price: number
+  /** Özel Tüketim Vergisi oranı. */
+  taxRate: number
+  facts: DesignFacts
+  /** Jant seçimine göre değişen menzil. */
+  rangeByWheel?: Record<string, string>
+  paints: DesignPaint[]
+  wheels: DesignChoice[]
+  cabins: DesignChoice[]
+  features: DesignFeature[]
+}
+
+export interface CarQuote { vehicle: number, exciseTax: number, fee: number, vat: number, total: number }
+export interface FuelInput { consumption: number, distance: number, fuelPrice: number, electricityPrice: number }
