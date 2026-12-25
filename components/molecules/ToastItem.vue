@@ -13,6 +13,6 @@ defineEmits<{ close: [] }>()
 </template>
 
 <style scoped>
-.toast { display: flex; align-items: center; gap: 12px; padding: 12px 12px 12px 18px; border-radius: var(--radius-sm); background: var(--color-ink); color: #fff; font-size: 14px; border-left: 4px solid var(--color-accent); }
+.toast { display: flex; align-items: center; gap: 12px; padding: 12px 12px 12px 18px; border-radius: var(--radius-sm); background: var(--color-solid); color: #fff; font-size: 14px; border-left: 4px solid var(--color-accent); }
 .error { border-color: #F2A19B; } span { flex: 1; } button { background: none; border: 0; padding: 6px; color: inherit; }
 </style>

@@ -48,7 +48,7 @@ const sections = [
 h1 { font-size: clamp(28px, 2.8vw, 40px); line-height: 48px; } h2 { font-size: clamp(24px, 1.95vw, 28px); line-height: 36px; font-weight: 500; }
 p { font-size: 14px; line-height: 20px; color: var(--color-text-secondary); } .tag { color: var(--color-muted); font-weight: 500; }
 dl { display: flex; gap: 48px; } dd { font-size: 24px; line-height: 32px; font-weight: 500; } dt { font-size: 14px; line-height: 20px; }
-.hero { position: relative; height: 100svh; min-height: 520px; display: flex; flex-direction: column; align-items: center; justify-content: space-between; padding: 120px 24px 48px; overflow: hidden; color: #fff; background: var(--color-ink); } .hero > .film { position: absolute; inset: 0; } .hero::after { content: ''; position: absolute; inset: 0; background: linear-gradient(rgb(0 0 0 / 0.62), transparent 46%, rgb(0 0 0 / 0.6)); } .hero > h1, .hero > dl { position: relative; z-index: 1; }
+.hero { position: relative; height: 100svh; min-height: 520px; display: flex; flex-direction: column; align-items: center; justify-content: space-between; padding: 120px 24px 48px; overflow: hidden; color: #fff; background: var(--color-night); } .hero > .film { position: absolute; inset: 0; } .hero::after { content: ''; position: absolute; inset: 0; background: linear-gradient(rgb(0 0 0 / 0.62), transparent 46%, rgb(0 0 0 / 0.6)); } .hero > h1, .hero > dl { position: relative; z-index: 1; }
 .hero dl { justify-content: center; color: #fff; text-align: center; }
 .center { max-width: 640px; margin: 0 auto; padding: 96px 24px 0; text-align: center; } .center p { margin: 8px 0 20px; } .center .tag { margin: 0; } .center .base-button { min-width: 204px; }
 .host h2 { font-size: clamp(28px, 2.37vw, 34px); line-height: 1.3; }

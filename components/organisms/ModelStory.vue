@@ -27,7 +27,7 @@ defineProps<{ blocks: StoryBlock[], theme: 'light' | 'dark', brochure?: boolean 
 </template>
 
 <style scoped>
-.model-story { --story-ink: var(--color-ink); --story-muted: var(--color-muted); --story-line: var(--color-border); display: flex; flex-direction: column; gap: 128px; padding: 96px 0 128px; background: #fff; color: var(--story-ink); }
+.model-story { --story-ink: var(--color-ink); --story-muted: var(--color-muted); --story-line: var(--color-border); display: flex; flex-direction: column; gap: 128px; padding: 96px 0 128px; background: var(--color-white); color: var(--story-ink); }
 .dark { --story-ink: #fff; --story-muted: #d0d1d2; --story-line: #2c2d2f; background: #000; padding-top: 0; }
 .model-story > .stat-row:first-child { margin-bottom: -88px; }
 .dark > .stat-row { border-bottom: 1px solid var(--story-line); }

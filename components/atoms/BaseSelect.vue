@@ -10,6 +10,6 @@ const model = defineModel<string>({ default: '' })
 </template>
 
 <style scoped>
-.base-select { width: 100%; min-height: 46px; padding: 10px 14px; border: 1px solid var(--color-border); border-radius: var(--radius-sm); background: #fff; }
+.base-select { width: 100%; min-height: 46px; padding: 10px 14px; border: 1px solid var(--color-border); border-radius: var(--radius-sm); background: var(--color-card); }
 .base-select.invalid { border-color: var(--color-danger); }
 </style>

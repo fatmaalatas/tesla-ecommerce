@@ -31,7 +31,7 @@ const found = computed(() => {
 
 <style scoped>
 .bar { display: flex; gap: 16px; align-items: center; margin: 24px 0; } .find { position: relative; flex: 1; } .find > svg { position: absolute; z-index: 1; top: 13px; left: 18px; color: var(--color-muted); } .find :deep(.base-input) { padding-left: 50px; border-radius: 23px; border-color: transparent; background: var(--color-surface); }
-.views { display: flex; padding: 4px; border-radius: var(--radius-sm); background: var(--color-surface); } .views button { display: flex; align-items: center; gap: 6px; min-height: 36px; padding: 0 12px; border: 0; border-radius: var(--radius-sm); background: none; font-size: 14px; font-weight: 500; } .views [aria-pressed='true'] { background: #fff; }
+.views { display: flex; padding: 4px; border-radius: var(--radius-sm); background: var(--color-surface); } .views button { display: flex; align-items: center; gap: 6px; min-height: 36px; padding: 0 12px; border: 0; border-radius: var(--radius-sm); background: none; font-size: 14px; font-weight: 500; } .views [aria-pressed='true'] { background: var(--color-card); }
 .map { height: 420px; margin-bottom: 16px; } .form-note { margin-top: 20px; }
 @media (max-width: 600px) { .bar { flex-direction: column; align-items: stretch; } .views button { flex: 1; justify-content: center; } }
 </style>

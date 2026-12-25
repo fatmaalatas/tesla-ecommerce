@@ -33,7 +33,7 @@ defineEmits<{ toggleFavorite: [], preview: [] }>()
   .media:hover .round, .media:focus-within .round { opacity: 1; }
 }
 .badges { position: absolute; top: 10px; left: 10px; pointer-events: none; }
-.round { position: absolute; right: 10px; width: 40px; height: 40px; border-radius: 50%; border: 0; background: #fff; display: grid; place-items: center; }
+.round { position: absolute; right: 10px; width: 40px; height: 40px; border-radius: 50%; border: 0; background: var(--color-card); display: grid; place-items: center; }
 .fav { top: 10px; } .fav[aria-pressed='true'] { color: var(--color-danger); }
 .quick { bottom: 10px; }
 .product-card :deep(.price-text) { font-size: 14px; line-height: 20px; } .product-card :deep(.now) { font-weight: 600; }

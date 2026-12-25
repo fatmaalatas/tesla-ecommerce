@@ -117,7 +117,7 @@ dt { color: var(--color-muted); font-size: 14px; line-height: 20px; }
 /* Araç, Tesla'daki gibi beyazdan griye yumuşak geçen bir zeminde durur. */
 .explore { text-align: center; margin-top: 96px; padding: 0 24px 48px; background: linear-gradient(#fff 60px, #f1f1f1 210px, #e6e6e6 46%, #f2f2f2 72%, #fff 94%); }
 .tabs { display: inline-flex; flex-wrap: wrap; justify-content: center; gap: 4px; margin: 28px 0 12px; padding: 4px; border-radius: var(--radius); background: rgb(0 0 0 / 0.06); }
-.tabs button { min-width: clamp(96px, 11vw, 150px); height: 44px; padding: 0 16px; border: 0; border-radius: var(--radius-sm); background: none; font-weight: 500; font-size: 17px; color: var(--color-muted); } .tabs [aria-pressed='true'] { background: #fff; color: var(--color-ink); box-shadow: 0 1px 4px rgb(0 0 0 / 0.14); }
+.tabs button { min-width: clamp(96px, 11vw, 150px); height: 44px; padding: 0 16px; border: 0; border-radius: var(--radius-sm); background: none; font-weight: 500; font-size: 17px; color: var(--color-muted); } .tabs [aria-pressed='true'] { background: var(--color-card); color: var(--color-ink); box-shadow: 0 1px 4px rgb(0 0 0 / 0.14); }
 .compare { display: table; margin: 0 auto; font-size: 14px; font-weight: 500; color: var(--color-muted); text-underline-offset: 4px; }
 .trim-note { margin-top: 20px; font-size: 12px; color: var(--color-muted); }
 .car { max-width: 860px; aspect-ratio: 15 / 8; margin: 12px auto 0; }

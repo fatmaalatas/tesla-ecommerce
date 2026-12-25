@@ -33,7 +33,7 @@ const nameOf = (tick: number): string => tick ? `${Math.round(tick / 1_000_000)}
 </template>
 
 <style scoped>
-figure { position: relative; margin: 24px 0 0; padding: 28px clamp(16px, 3vw, 44px) 32px; border-radius: var(--radius); background: #fff; }
+figure { position: relative; margin: 24px 0 0; padding: 28px clamp(16px, 3vw, 44px) 32px; border-radius: var(--radius); background: var(--color-card); }
 .legend { display: flex; flex-wrap: wrap; gap: 8px 28px; margin: 0 0 36px; padding: 0; list-style: none; color: var(--color-text-secondary); font-size: 13px; line-height: 20px; } .legend li { display: flex; align-items: center; gap: 8px; } .legend i { flex: none; width: 14px; height: 14px; border-radius: 50%; }
 .s0 { background: var(--color-accent); } .s1 { background: #8e8e8e; } .s2 { background: #bdbebf; } .s3 { background: #dcdddf; }
 .plot { --height: 320px; position: relative; display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); margin-left: 40px; }

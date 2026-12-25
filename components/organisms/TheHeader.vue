@@ -66,21 +66,21 @@ watch(() => route.fullPath, () => {
 </template>
 
 <style scoped>
-.site-header { position: sticky; top: 0; z-index: 50; background: #fff; transition: background-color var(--transition-smooth), color var(--transition-smooth); }
+.site-header { position: sticky; top: 0; z-index: 50; background: var(--color-white); transition: background-color var(--transition-smooth), color var(--transition-smooth); }
 .bar { height: var(--nav-height); display: grid; grid-template-columns: 1fr auto 1fr; align-items: center; gap: 16px; padding: 0 clamp(16px, 4vw, 48px); }
 .brand { display: flex; align-items: center; gap: 24px; }
 .shop { position: relative; color: inherit; text-decoration: none; font-weight: 500; font-size: 14px; padding-left: 30px; line-height: 20px; } .shop::before { content: ''; position: absolute; top: 0; left: 0; width: 1.5px; height: 20px; background: currentColor; }
 .desktop { display: flex; }
 .desktop button, .desktop a { background: none; color: inherit; text-decoration: none; border: 0; padding: 6px 16px; border-radius: var(--radius-sm); font-size: 14px; line-height: 20px; font-weight: 500; transition: background-color var(--transition-smooth); }
-.desktop button:hover, .desktop a:hover, .desktop button[aria-expanded='true'], .desktop a.open { background: rgb(0 0 0 / 0.06); }
+.desktop button:hover, .desktop a:hover, .desktop button[aria-expanded='true'], .desktop a.open { background: var(--color-hover); }
 .tools { grid-column: 3; justify-self: end; display: flex; gap: 4px; }
 .tools > * { position: relative; min-width: 32px; height: 32px; display: grid; place-items: center; background: none; border: 0; border-radius: var(--radius-sm); color: inherit; }
-.tools > *:hover { background: rgb(0 0 0 / 0.06); }
+.tools > *:hover { background: var(--color-hover); }
 .cart b { position: absolute; top: -5px; right: -7px; min-width: 18px; height: 18px; padding: 0 5px; border-radius: 9px; background: var(--color-accent); color: #fff; font-size: 11px; line-height: 18px; text-align: center; }
 .tools .burger { display: none; padding: 0 12px; font-weight: 500; font-size: 14px; }
 /* Menü açıkken arkadaki sayfa Tesla'daki gibi bulanıklaşır. */
 .veil { position: fixed; inset: var(--nav-height) 0 0; z-index: -1; background: rgb(128 128 128 / 0.42); backdrop-filter: blur(8px); }
-.mega { position: absolute; inset: 100% 0 auto; min-height: 260px; display: flex; justify-content: center; gap: 47px; padding: 64px clamp(16px, 3.6vw, 48px) 56px; background: #fff; }
+.mega { position: absolute; inset: 100% 0 auto; min-height: 260px; display: flex; justify-content: center; gap: 47px; padding: 64px clamp(16px, 3.6vw, 48px) 56px; background: var(--color-white); }
 .cards { flex: 0 1 860px; display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 20px 28px; text-align: center; }
 .cards.sarj { flex: 0 1 662px; grid-template-columns: repeat(3, minmax(0, 210px)); gap: 24px 16px; } .cards.enerji { flex: 0 1 465px; grid-template-columns: repeat(2, minmax(0, 220px)); gap: 25px; }
 .art { display: block; aspect-ratio: 210 / 118; max-width: 230px; margin: 0 auto 8px; border-radius: var(--radius-sm); overflow: hidden; } .cards strong { display: block; font-weight: 500; font-size: 17px; line-height: 20px; }

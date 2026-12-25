@@ -30,7 +30,7 @@ const trip = [
       <div class="two"><div><h2>Güne Dolu Bataryayla Başlayın</h2><BaseButton variant="secondary" to="/home-charging">Ek Bilgi</BaseButton></div><p>Evde şarj, telefonunuzu şarja takmak kadar kolaydır. Eve gelince kabloyu bağlayın; araç, belirlediğiniz saatte ve elektriğin ucuz olduğu dilimde şarj olsun.</p></div>
     </section>
 
-    <section class="freedom">
+    <section class="freedom always-light">
       <BaseImage src="/images/pages/superchargers-day.webp" alt="Yan yana duran Supercharger üniteleri" />
       <div><h2>İstediğiniz Yere Gitme Özgürlüğü</h2><p>Dünya genelinde 80.000'den fazla Supercharger, sevilen güzergâhların üzerinde ve günün her saatinde açık. Kabloyu takın, gerisini araç halleder.</p><div class="buttons"><BaseButton variant="secondary" to="/locations?type=charger">Bizi bul</BaseButton><BaseButton variant="surface" to="/supercharger">Ek Bilgi</BaseButton></div></div>
     </section>
@@ -68,7 +68,7 @@ h2 { font-size: clamp(24px, 1.95vw, 28px); font-weight: 500; line-height: 36px; 
 .trip { padding-top: 96px; scroll-margin-top: 0; --story-ink: var(--color-ink); --story-muted: var(--color-muted); --story-line: var(--color-border); } .trip p { margin: 4px 0 32px; } .trip :deep(.story-inner) { padding-inline: clamp(20px, 11.2vw, 161px); }
 .skip { padding-top: 96px; } .skip > .base-image { height: auto; aspect-ratio: 1425 / 610; } .skip .inner { padding-top: 32px; } .skip p { max-width: 540px; margin-top: 8px; }
 .battery { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 24px; align-items: center; padding-top: 96px; } .battery > .base-image { height: auto; aspect-ratio: 540 / 404; border-radius: var(--radius); } .battery > div { padding-left: clamp(0px, 5vw, 72px); } .battery p { margin-top: 8px; }
-.last { padding-top: 96px; } .last > .base-image { height: auto; aspect-ratio: 1425 / 760; object-position: 46% center; } .dark { padding: 72px 24px 88px; background: #000; color: #fff; text-align: center; } .dark p { margin: 4px 0 24px; color: #fff; } .dark .base-button { width: 264px; border: 2px solid #fff; background: transparent; } .dark .base-button:hover { background: #fff; color: var(--color-ink); }
+.last { padding-top: 96px; } .last > .base-image { height: auto; aspect-ratio: 1425 / 760; object-position: 46% center; } .dark { padding: 72px 24px 88px; background: #000; color: #fff; text-align: center; } .dark p { margin: 4px 0 24px; color: #fff; } .dark .base-button { width: 264px; border: 2px solid #fff; background: transparent; } .dark .base-button:hover { background: #fff; color: var(--color-night); }
 .foot { padding-block: 32px 16px; color: var(--color-muted); font-size: 12px; }
 @media (max-width: 860px) { .intro, .home, .trip, .skip, .battery, .last { padding-top: 64px; } .freedom { display: flex; flex-direction: column; margin-top: 64px; aspect-ratio: auto; min-height: 0; } .freedom > .base-image { position: static; order: 1; height: 320px; margin-top: 32px; } .freedom > div { width: 100%; } .freedom::after { display: none; } .intro ul, .two, .battery { grid-template-columns: minmax(0, 1fr); } .intro li { min-height: 0; padding: 24px; } .battery > div { padding: 0; } .skip > .base-image, .last > .base-image { aspect-ratio: 4 / 3; } }
 </style>

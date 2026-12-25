@@ -36,7 +36,7 @@ const show = (index: number): void => track.value?.scrollTo({ left: index * step
 article { flex: 0 0 min(420px, 84vw); min-height: 270px; padding: 24px; border-radius: var(--radius-sm); background: var(--color-surface); scroll-snap-align: start; }
 h3 { margin-bottom: 8px; } p { color: var(--story-muted); font-size: clamp(17px, 1.4vw, 20px); line-height: 1.4; }
 .links { display: flex; gap: 20px; margin-top: 16px; font-size: 14px; line-height: 20px; } .links a { color: var(--color-text-secondary); font-weight: 500; text-underline-offset: 5px; }
-.arrow { position: absolute; top: 115px; width: 40px; height: 40px; display: grid; place-items: center; border: 0; border-radius: var(--radius-sm); background: #fff; box-shadow: 0 2px 8px rgb(0 0 0 / 0.18); } .prev { left: 48px; } .next { right: 48px; }
+.arrow { position: absolute; top: 115px; width: 40px; height: 40px; display: grid; place-items: center; border: 0; border-radius: var(--radius-sm); background: var(--color-card); box-shadow: 0 2px 8px rgb(0 0 0 / 0.18); } .prev { left: 48px; } .next { right: 48px; }
 .dots { display: flex; justify-content: center; margin-top: 20px; } .dots button { width: 20px; height: 24px; padding: 0; border: 0; background: radial-gradient(circle, #8e8e8e 5px, transparent 6px); } .dots [aria-current='true'] { background: radial-gradient(circle, var(--color-ink) 5px, transparent 6px); }
 @media (max-width: 700px) { .arrow { display: none; } article { min-height: 230px; } }
 </style>

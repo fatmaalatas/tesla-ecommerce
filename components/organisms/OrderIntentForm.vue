@@ -37,7 +37,7 @@ function send(): void { if (validate()) sent.value = true }
 
 <style scoped>
 .order-intent, .done { display: grid; gap: 20px; } h2 { font-size: 24px; font-weight: 500; text-align: center; } h3 { font-size: 14px; font-weight: 500; }
-.kinds { display: grid; grid-template-columns: 1fr 1fr; padding: 4px; border-radius: var(--radius-sm); background: var(--color-surface); } .kinds button { padding: 8px; border: 0; border-radius: var(--radius-sm); background: none; color: var(--color-muted); font-size: 14px; font-weight: 500; } .kinds [aria-pressed='true'] { background: #fff; color: var(--color-ink); box-shadow: 0 1px 3px rgb(0 0 0 / 0.14); }
+.kinds { display: grid; grid-template-columns: 1fr 1fr; padding: 4px; border-radius: var(--radius-sm); background: var(--color-surface); } .kinds button { padding: 8px; border: 0; border-radius: var(--radius-sm); background: none; color: var(--color-muted); font-size: 14px; font-weight: 500; } .kinds [aria-pressed='true'] { background: var(--color-card); color: var(--color-ink); box-shadow: 0 1px 3px rgb(0 0 0 / 0.14); }
 .order-intent :deep(.base-input) { min-height: 40px; border-color: transparent; background: var(--color-surface); } .order-intent :deep(.invalid) { border-color: var(--color-danger); }
 .note { color: var(--color-muted); font-size: 12px; line-height: 18px; } .done { justify-items: center; padding: 32px 0; text-align: center; font-size: 14px; }
 </style>

@@ -30,6 +30,6 @@ onBeforeUnmount(() => window.removeEventListener('resize', measure))
 .snap-rail { position: relative; }
 .track { position: relative; display: flex; gap: 18px; overflow-x: auto; scroll-snap-type: x mandatory; scrollbar-width: none; }
 .track > :slotted(*) { flex: 0 0 var(--item, clamp(250px, 29vw, 420px)); scroll-snap-align: start; }
-button { position: absolute; top: 38%; width: 40px; height: 40px; display: grid; place-items: center; border: 0; border-radius: var(--radius-sm); background: rgb(255 255 255 / 0.92); box-shadow: 0 2px 8px rgb(0 0 0 / 0.18); }
+button { position: absolute; top: 38%; width: 40px; height: 40px; display: grid; place-items: center; border: 0; border-radius: var(--radius-sm); background: var(--color-card); box-shadow: 0 2px 8px rgb(0 0 0 / 0.18); }
 .prev { left: 8px; } .next { right: 8px; }
 </style>

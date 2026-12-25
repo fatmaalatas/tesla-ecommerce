@@ -34,7 +34,7 @@ const found = computed(() => {
 <style scoped>
 .finder { display: grid; grid-template-columns: 400px minmax(0, 1fr); height: calc(100svh - var(--nav-height)); min-height: 560px; }
 .list { display: grid; gap: 12px; align-content: start; padding: 24px; overflow-y: auto; }
-.types { display: flex; flex-wrap: wrap; gap: 8px; margin: 4px 0 8px; } .types button { padding: 8px 14px; border: 0; border-radius: var(--radius-sm); background: var(--color-surface); font-size: 14px; font-weight: 500; } .types [aria-pressed='true'] { background: var(--color-ink); color: #fff; }
+.types { display: flex; flex-wrap: wrap; gap: 8px; margin: 4px 0 8px; } .types button { padding: 8px 14px; border: 0; border-radius: var(--radius-sm); background: var(--color-surface); font-size: 14px; font-weight: 500; } .types [aria-pressed='true'] { background: var(--color-solid); color: #fff; }
 .map { min-height: 380px; } .map > * { border-radius: 0; }
 @media (max-width: 860px) { .finder { grid-template-columns: minmax(0, 1fr); height: auto; } .map { order: -1; height: 380px; } }
 </style>

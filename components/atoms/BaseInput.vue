@@ -31,6 +31,6 @@ defineEmits<{ blur: [] }>()
 </template>
 
 <style scoped>
-.base-input { width: 100%; min-height: 46px; padding: 10px 14px; border: 1px solid var(--color-border); border-radius: var(--radius-sm); background: #fff; }
+.base-input { width: 100%; min-height: 46px; padding: 10px 14px; border: 1px solid var(--color-border); border-radius: var(--radius-sm); background: var(--color-card); }
 .base-input.invalid { border-color: var(--color-danger); }
 </style>

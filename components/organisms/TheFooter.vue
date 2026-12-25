@@ -1,5 +1,7 @@
 <script setup lang="ts">
 import { footerLinks } from '~/data/homepage'
+
+const { isDark, toggle } = useTheme()
 </script>
 
 <template>
@@ -7,6 +9,7 @@ import { footerLinks } from '~/data/homepage'
     <nav aria-label="Alt menü">
       <span>Tesla © 2026</span>
       <NuxtLink v-for="link in footerLinks" :key="link.href" :to="link.href">{{ link.label }}</NuxtLink>
+      <ThemeToggle :dark="isDark" @toggle="toggle" />
     </nav>
   </footer>
 </template>

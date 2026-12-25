@@ -5,6 +5,7 @@ import { navGroups, shopNavGroups } from '~/data/homepage'
 const ui = useUiStore()
 const auth = useAuthStore()
 const { inShop } = useShopArea()
+const { isDark, toggle } = useTheme()
 const openId = ref<string | null>(null)
 const groups = computed(() => inShop.value ? shopNavGroups : navGroups)
 const group = computed(() => groups.value.find(g => g.id === openId.value))
@@ -52,6 +53,7 @@ watch(() => ui.overlay, () => { openId.value = null })
       </template>
       <MenuRow label="Destek" to="/support" @choose="ui.close()" />
       <MenuRow label="Türkiye" note="Türkçe" icon="globe" @choose="ui.open('region')" />
+      <MenuRow :label="isDark ? 'Açık Tema' : 'Karanlık Tema'" :icon="isDark ? 'sun' : 'moon'" @choose="toggle()" />
       <MenuRow v-if="inShop" label="Favorilerim" icon="heart" to="/account/favorites" @choose="ui.close()" />
       <MenuRow label="Hesap" icon="account" :to="auth.isLoggedIn ? '/account' : '/auth/login'" @choose="ui.close()" />
     </nav>
@@ -60,7 +62,7 @@ watch(() => ui.overlay, () => { openId.value = null })
 
 <style scoped>
 .top { display: grid; grid-template-columns: 40px 1fr 40px; align-items: center; min-height: 56px; padding: 8px 12px; } .top h2 { font-size: 14px; line-height: 20px; text-align: center; }
-.top button { display: grid; place-items: center; width: 40px; height: 40px; border: 0; border-radius: var(--radius-sm); background: none; color: inherit; } .top button:hover { background: rgb(0 0 0 / 0.05); }
+.top button { display: grid; place-items: center; width: 40px; height: 40px; border: 0; border-radius: var(--radius-sm); background: none; color: inherit; } .top button:hover { background: var(--color-hover); }
 .level { padding-top: 8px; }
 .cards { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 24px 16px; margin: 0 16px 24px; padding-bottom: 32px; border-bottom: 1px solid var(--color-divider); text-align: center; }
 .cards .base-image { height: auto; max-width: 184px; margin: 0 auto 8px; aspect-ratio: 210 / 118; } .cards strong { display: block; font-size: 17px; font-weight: 500; line-height: 22px; }

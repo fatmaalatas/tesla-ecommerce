@@ -20,5 +20,5 @@ const pages = computed(() => Array.from({ length: props.totalPages }, (_, i) => 
 button { min-width: 42px; height: 42px; border-radius: var(--radius-sm); border: 0; background: none; font-weight: 500; }
 button:hover:not(:disabled) { background: var(--color-surface); }
 button:disabled { opacity: 0.3; }
-[aria-current] { background: var(--color-ink) !important; color: #fff; }
+[aria-current] { background: var(--color-solid) !important; color: #fff; }
 </style>

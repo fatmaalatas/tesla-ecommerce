@@ -17,7 +17,7 @@ const NuxtLinkTag = resolveComponent('NuxtLink')
 
 <style scoped>
 .menu-row { display: flex; align-items: center; gap: 12px; width: 100%; min-height: 56px; margin-bottom: 16px; padding: 8px 16px; border: 0; border-radius: var(--radius-sm); background: none; color: inherit; font-size: 17px; font-weight: 500; line-height: 24px; text-align: left; text-decoration: none; }
-.menu-row:hover { background: rgb(0 0 0 / 0.05); }
+.menu-row:hover { background: var(--color-hover); }
 small { display: block; color: var(--color-muted); font-size: 14px; font-weight: 400; line-height: 20px; }
 .more { margin-left: auto; color: var(--color-muted); }
 </style>

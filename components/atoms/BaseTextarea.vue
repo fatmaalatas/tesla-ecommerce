@@ -18,6 +18,6 @@ defineEmits<{ blur: [] }>()
 </template>
 
 <style scoped>
-.base-textarea { width: 100%; min-height: 46px; padding: 10px 14px; border: 1px solid var(--color-border); border-radius: var(--radius-sm); background: #fff; }
+.base-textarea { width: 100%; min-height: 46px; padding: 10px 14px; border: 1px solid var(--color-border); border-radius: var(--radius-sm); background: var(--color-card); }
 .base-textarea.invalid { border-color: var(--color-danger); }
 </style>

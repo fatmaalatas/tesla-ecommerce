@@ -72,5 +72,5 @@ watch(() => props.selected, (id) => {
 /* Leaflet konumu transform ile verir; döndürme bu yüzden iç öğeye uygulanır. */
 .canvas :deep(.store-pin)::before { content: ''; position: absolute; inset: 0; border: 3px solid #fff; border-radius: 50% 50% 50% 0; transform: rotate(-45deg); background: #cc0000; box-shadow: -2px 2px 6px rgb(0 0 0 / 0.35); }
 .canvas :deep(.store-pin.active)::before { background: #a80000; transform: rotate(-45deg) scale(1.35); }
-.offline { position: absolute; inset: auto 12px 28px; z-index: 500; padding: 10px 14px; border-radius: var(--radius-sm); background: #fff; font-size: 14px; }
+.offline { position: absolute; inset: auto 12px 28px; z-index: 500; padding: 10px 14px; border-radius: var(--radius-sm); background: var(--color-card); font-size: 14px; }
 </style>

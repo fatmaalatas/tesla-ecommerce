@@ -23,7 +23,7 @@ const open = computed(() => active.value && props.trims.length > 1)
 </template>
 
 <style scoped>
-.trim-card { border-radius: var(--radius-sm); box-shadow: inset 0 0 0 1px #8e8e8e; color: var(--color-muted); font-size: 14px; line-height: 20px; } .active { background: #fff; box-shadow: inset 0 0 0 2px var(--color-ink); color: var(--color-ink); }
+.trim-card { border-radius: var(--radius-sm); box-shadow: inset 0 0 0 1px #8e8e8e; color: var(--color-muted); font-size: 14px; line-height: 20px; } .active { background: var(--color-card); box-shadow: inset 0 0 0 2px var(--color-ink); color: var(--color-ink); }
 button { display: flex; flex-wrap: wrap; justify-content: space-between; column-gap: 12px; width: 100%; padding: 13px 16px; border: 0; background: none; color: inherit; text-align: left; } strong { display: block; color: var(--color-ink); font-weight: 500; } i { font-weight: 300; } small { flex-basis: 100%; font-size: 12px; } b { font-weight: 500; white-space: nowrap; }
 .more { align-items: center; width: calc(100% - 32px); margin: 0 16px 16px; padding: 10px 12px; border-radius: var(--radius-sm); background: var(--color-surface); font-weight: 500; } .more:hover { background: var(--color-divider); }
 label { display: flex; align-items: center; gap: 10px; padding: 0 16px 10px; cursor: pointer; } label b { margin-left: auto; } input { width: 16px; height: 16px; accent-color: var(--color-ink); }

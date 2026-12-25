@@ -1,5 +1,6 @@
 <script setup lang="ts">
-useHead({ titleTemplate: title => title && title !== 'Tesla' ? `${title} | Tesla` : 'Tesla' })
+const { theme } = useTheme()
+useHead({ htmlAttrs: { 'data-theme': theme }, titleTemplate: title => title && title !== 'Tesla' ? `${title} | Tesla` : 'Tesla' })
 </script>
 
 <template>

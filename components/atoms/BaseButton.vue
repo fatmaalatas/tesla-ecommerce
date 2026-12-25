@@ -38,10 +38,10 @@ defineEmits<{ click: [event: MouseEvent] }>()
 .base-button:disabled { opacity: 0.55; }
 .primary { background: var(--color-accent); color: #fff; }
 .primary:hover:not(:disabled) { background: var(--color-accent-hover); }
-.secondary { background: #fff; color: var(--color-text-secondary); border-color: var(--color-border); }
+.secondary { background: var(--color-card); color: var(--color-text-secondary); border-color: var(--color-border); }
 .secondary:hover:not(:disabled), .surface:hover:not(:disabled) { background: var(--color-divider); }
 .surface { background: var(--color-surface); color: var(--color-text-secondary); }
-.danger { background: #fff; color: var(--color-danger); border-color: var(--color-danger); }
+.danger { background: var(--color-card); color: var(--color-danger); border-color: var(--color-danger); }
 .dot { width: 14px; height: 14px; border: 2px solid currentColor; border-right-color: transparent; border-radius: 50%; animation: spin 0.8s linear infinite; }
 @keyframes spin { to { transform: rotate(360deg); } }
 </style>

@@ -57,7 +57,7 @@ onBeforeUnmount(() => document.removeEventListener('click', outside))
 <style scoped>
 .date-picker { position: relative; }
 .field { display: flex; align-items: center; justify-content: space-between; width: 100%; min-height: 40px; padding: 8px 16px; border: 0; border-radius: var(--radius-sm); background: var(--color-surface); font-size: 14px; font-weight: 500; }
-.calendar { position: absolute; z-index: 30; top: calc(100% + 8px); left: 0; width: 300px; padding: 16px; border-radius: var(--radius); background: #fff; box-shadow: 0 4px 24px rgb(0 0 0 / 0.18); }
+.calendar { position: absolute; z-index: 30; top: calc(100% + 8px); left: 0; width: 300px; padding: 16px; border-radius: var(--radius); background: var(--color-card); box-shadow: 0 4px 24px rgb(0 0 0 / 0.18); }
 .top { display: flex; align-items: center; justify-content: space-between; margin-bottom: 12px; } strong { font-size: 14px; font-weight: 500; }
 .calendar button { display: grid; place-items: center; height: 36px; padding: 0; border: 0; border-radius: var(--radius-sm); background: none; font-size: 14px; } .top button { width: 36px; }
 .calendar button:hover:not(:disabled) { background: var(--color-surface); } .calendar button:disabled { color: #a3a5a8; } .calendar .grid [aria-pressed='true'] { background: var(--color-accent); color: #fff; }
