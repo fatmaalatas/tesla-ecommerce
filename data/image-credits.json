@@ -2933,5 +2933,62 @@
   "url": "https://www.pexels.com/photo/modern-car-interior-with-sleek-center-console-28957935/",
   "license": "Pexels Lisansı",
   "licenseUrl": "https://www.pexels.com/license/"
+ },
+ {
+  "files": [
+   "design/model-y-white.webp",
+   "design/model-y-graphite.webp",
+   "design/model-y-black.webp",
+   "design/model-y-blue.webp",
+   "design/model-y-marine.webp",
+   "design/model-y-silver.webp",
+   "design/model-y-red.webp",
+   "design/wheel-aperture.webp"
+  ],
+  "title": "2025 Tesla Model Y RWD front (arka plan silindi, boya rengi değiştirildi)",
+  "author": "LuvsMG481",
+  "url": "https://commons.wikimedia.org/wiki/File:2025_Tesla_Model_Y_RWD_front.jpg",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+ },
+ {
+  "files": [
+   "design/wheel-helix.webp"
+  ],
+  "title": "2025 Tesla Model Y front (jant kesiti)",
+  "author": "LuvsMG481",
+  "url": "https://commons.wikimedia.org/wiki/File:2025_Tesla_Model_Y_front.jpg",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+ },
+ {
+  "files": [
+   "design/wheel-machina.webp"
+  ],
+  "title": "Tesla Model X Plaid Shadow Grey 01 (jant kesiti)",
+  "author": "Ethan Llamas",
+  "url": "https://commons.wikimedia.org/wiki/File:Tesla_Model_X_Plaid_Shadow_Grey_01.jpg",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+ },
+ {
+  "files": [
+   "design/wheel-arachnid.webp"
+  ],
+  "title": "Tesla Model S (2023) Motorworld Munich 1X7A0025 (jant kesiti)",
+  "author": "Alexander-93",
+  "url": "https://commons.wikimedia.org/wiki/File:Tesla_Model_S_(2023)_Motorworld_Munich_1X7A0025.jpg",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+ },
+ {
+  "files": [
+   "design/wheel-nova.webp"
+  ],
+  "title": "Tesla Model 3 facelift 001 (jant kesiti)",
+  "author": "JustAnotherCarDesigner",
+  "url": "https://commons.wikimedia.org/wiki/File:Tesla_Model_3_facelift_001.jpg",
+  "license": "CC0",
+  "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en"
  }
 ]
