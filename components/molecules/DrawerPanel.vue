@@ -1,5 +1,5 @@
 <script setup lang="ts">
-import { nextTick, onBeforeUnmount, ref, watch } from 'vue'
+import { onBeforeUnmount, ref, watch } from 'vue'
 
 /** `full`: dar ekranda sayfanın tamamını kaplar; başlık çubuğunu `header` yuvası çizer. */
 const props = defineProps<{ open: boolean, title: string, side?: 'left' | 'right', full?: boolean }>()
@@ -7,12 +7,13 @@ const emit = defineEmits<{ close: [] }>()
 const dialog = ref<HTMLDialogElement | null>(null)
 
 // Yerel <dialog>: odak kilidi, Esc ile kapanma ve arka planın devre dışı kalması tarayıcıdan gelir.
-watch(() => props.open, async (open) => {
-  await nextTick()
-  if (open && !dialog.value?.open) dialog.value?.showModal()
-  if (!open) dialog.value?.close()
-  if (import.meta.client) document.documentElement.style.overflow = open ? 'hidden' : ''
-}, { immediate: import.meta.client, flush: 'post' })
+// `dialog` da izlenir: pencere geç yüklendiyse açma komutu öğe sayfaya eklenince çalışır.
+watch([() => props.open, dialog], ([open, element]) => {
+  if (!element) return
+  if (open && !element.open) element.showModal()
+  if (!open && element.open) element.close()
+  document.documentElement.style.overflow = open ? 'hidden' : ''
+}, { flush: 'post' })
 onBeforeUnmount(() => { document.documentElement.style.overflow = '' })
 </script>
 
@@ -27,7 +28,7 @@ onBeforeUnmount(() => { document.documentElement.style.overflow = '' })
 </template>
 
 <style scoped>
-.drawer { border: 0; height: 100dvh; max-height: none; width: min(430px, 100vw); max-width: none; color: inherit; }
+.drawer { border: 0; background: var(--color-white); height: 100dvh; max-height: none; width: min(430px, 100vw); max-width: none; color: inherit; }
 .right { margin: 0 0 0 auto; } .left { margin: 0 auto 0 0; }
 .box { height: 100%; display: flex; flex-direction: column; }
 dialog::backdrop { background: rgb(10 20 18 / 0.5); }
