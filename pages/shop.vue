@@ -30,8 +30,8 @@ const slides = computed(() => (data.value?.hero ?? []).map(b => ({
 .section :deep(.track) { gap: 24px; } .section :deep(.badges) { display: none; } .section :deep(.title) { margin-top: 16px; font-size: 17px; font-weight: 500; line-height: 24px; }
 /* Ölçüler Tesla mağazasının kapağından okundu; oklar yerine yalnızca noktalar vardır. */
 .shop-hero :deep(.arrow) { display: none; } .shop-hero :deep(.copy) { padding-bottom: 94px; } .shop-hero :deep(h1) { font-size: 40px; font-weight: 600; line-height: 48px; letter-spacing: -0.01em; } .shop-hero :deep(p) { margin-top: 12px; font-size: 24px; line-height: 28px; letter-spacing: -0.02em; }
-.shop-hero :deep(.cta) { margin-top: 32px; } .shop-hero :deep(.cta .base-button) { flex: 0 1 283px; border-color: transparent; background: #f4f4f4; color: var(--color-text-secondary); } .shop-hero :deep(.cta .base-button:hover) { background: #fff; }
-.shop-hero :deep(.dots) { bottom: 46px; } .shop-hero :deep(.dots button) { width: 16px; background: radial-gradient(circle, rgb(255 255 255 / 0.45) 4px, transparent 5px); } .shop-hero :deep(.dots [aria-current='true']) { background: radial-gradient(circle, #fff 4px, transparent 5px); }
+.shop-hero :deep(.cta) { margin-top: 32px; } .shop-hero :deep(.cta .base-button) { flex: 0 1 283px; border-color: transparent; background: #f4f4f4; color: #393c41; } .shop-hero :deep(.cta .base-button:hover) { background: #fff; }
+.shop-hero :deep(.dots) { bottom: 46px; } .shop-hero :deep(.dots button) { width: 24px; background: radial-gradient(circle, rgb(255 255 255 / 0.45) 4px, transparent 5px); } .shop-hero :deep(.dots [aria-current='true']) { background: radial-gradient(circle, #fff 4px, transparent 5px); }
 .shop-band:last-child { height: 100svh; }
 @media (max-width: 640px) { .shop-band:last-child { height: 600px; } .shop-hero :deep(.cta .base-button) { flex-basis: 100%; } }
 </style>

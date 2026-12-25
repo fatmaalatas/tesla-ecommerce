@@ -1,6 +1,7 @@
 <script setup lang="ts">
 import { computed, ref, onMounted } from 'vue'
 import type { CarouselSlide } from '~/data/homepage'
+import { SMALL_IMAGES } from '~/utils/smallImages'
 
 const props = defineProps<{
   slides: CarouselSlide[]
@@ -96,6 +97,9 @@ onMounted(() => {
           <img
             v-if="!failedImages[slide.image]"
             :src="slide.image"
+            :srcset="SMALL_IMAGES[slide.image] ? `${slide.image.replace('.webp', '-small.webp')} 800w, ${slide.image} ${SMALL_IMAGES[slide.image]}w` : undefined"
+            sizes="(max-width: 860px) 86vw, 72vw"
+            loading="lazy"
             :alt="slide.title"
             class="carousel-image"
             @error="handleImageError(slide.image)"
@@ -318,23 +322,21 @@ onMounted(() => {
   display: flex;
   justify-content: center;
   align-items: center;
-  gap: 8px;
-  margin-top: 24px;
+  margin-top: 18px;
 }
 
 .carousel-dot {
-  width: 12px;
-  height: 12px;
-  border-radius: 50%;
+  /* Nokta 12 pikseldir; dokunma alanı erişilebilirlik için 24 pikseldir. */
+  width: 24px;
+  height: 24px;
   border: none;
-  background-color: #B8B9BC;
+  background: radial-gradient(circle, #B8B9BC 5.5px, transparent 6.5px);
   cursor: pointer;
-  transition: background-color 0.25s ease;
   padding: 0;
 }
 
 .carousel-dot.active {
-  background-color: var(--color-ink);
+  background: radial-gradient(circle, var(--color-ink) 5.5px, transparent 6.5px);
 }
 
 @media (max-width: 860px) {

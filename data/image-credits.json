@@ -12,6 +12,7 @@
  {
   "files": [
    "campaigns/gardirop.webp",
+   "campaigns/gardirop-small.webp",
    "products/klasik-kapusonlu-3.webp",
    "promo-shop.webp"
   ],
@@ -24,6 +25,7 @@
  {
   "files": [
    "campaigns/hosgeldin.webp",
+   "campaigns/hosgeldin-small.webp",
    "categories/model-s-accessories.webp",
    "products/model-s-her-mevsim-paspas-seti-1.webp"
   ],
@@ -35,7 +37,8 @@
  },
  {
   "files": [
-   "campaigns/kis-hazirligi.webp"
+   "campaigns/kis-hazirligi.webp",
+   "campaigns/kis-hazirligi-small.webp"
   ],
   "title": "Unsplash fotoğrafı",
   "author": "Yannik Zimmermann",
@@ -46,6 +49,7 @@
  {
   "files": [
    "campaigns/yaz-2026.webp",
+   "campaigns/yaz-2026-small.webp",
    "products/cybertruck-kasa-cadiri-1.webp"
   ],
   "title": "Unsplash fotoğrafı",
@@ -56,7 +60,8 @@
  },
  {
   "files": [
-   "scenes/megapack.webp"
+   "scenes/megapack.webp",
+   "scenes/megapack-small.webp"
   ],
   "title": "Unsplash fotoğrafı",
   "author": "Sungrow EMEA",
@@ -67,6 +72,7 @@
  {
   "files": [
    "carousel-powerwall.webp",
+   "carousel-powerwall-small.webp",
    "products/gunes-cati-karosu-1.webp"
   ],
   "title": "Unsplash fotoğrafı",
@@ -78,10 +84,14 @@
  {
   "files": [
    "carousel-roadster.webp",
+   "carousel-roadster-small.webp",
    "collections/roadster.webp",
+   "collections/roadster-small.webp",
    "products/roadster-poster-1.webp",
    "scenes/roadster.webp",
-   "vehicles/roadster-white.webp"
+   "scenes/roadster-small.webp",
+   "vehicles/roadster-white.webp",
+   "vehicles/roadster-white-small.webp"
   ],
   "title": "Unsplash fotoğrafı",
   "author": "Tesla Fans Schweiz",
@@ -201,7 +211,8 @@
  },
  {
   "files": [
-   "stories/falcon-door.webp"
+   "stories/falcon-door.webp",
+   "stories/falcon-door-small.webp"
   ],
   "title": "Unsplash fotoğrafı",
   "author": "Robbie",
@@ -212,6 +223,7 @@
  {
   "files": [
    "collections/tesla-energy.webp",
+   "collections/tesla-energy-small.webp",
    "products/gunes-paneli-420-w-2.webp"
   ],
   "title": "Unsplash fotoğrafı",
@@ -583,7 +595,8 @@
  {
   "files": [
    "products/cybertruck-paspas-seti-1.webp",
-   "vehicles/cybertruck-silver.webp"
+   "vehicles/cybertruck-silver.webp",
+   "vehicles/cybertruck-silver-small.webp"
   ],
   "title": "Unsplash fotoğrafı",
   "author": "Sven Piper",
@@ -674,7 +687,8 @@
  {
   "files": [
    "products/ev-bataryasi-13-5-kwh-3.webp",
-   "scenes/powerwall.webp"
+   "scenes/powerwall.webp",
+   "scenes/powerwall-small.webp"
   ],
   "title": "Unsplash fotoğrafı",
   "author": "Zendure Power Station",
@@ -1388,7 +1402,9 @@
  {
   "files": [
    "products/sarj-kablosu-duzenleyici-1.webp",
-   "shop/charging.webp"
+   "shop/charging.webp",
+   "shop/charging-small.webp",
+   "shop/charging-mobile.webp"
   ],
   "title": "Unsplash fotoğrafı",
   "author": "Mulberry Digital",
@@ -1638,7 +1654,8 @@
  },
  {
   "files": [
-   "scenes/cybertruck.webp"
+   "scenes/cybertruck.webp",
+   "scenes/cybertruck-small.webp"
   ],
   "title": "Unsplash fotoğrafı",
   "author": "Somalia Veteran",
@@ -1648,7 +1665,8 @@
  },
  {
   "files": [
-   "vehicles/cybertruck-black.webp"
+   "vehicles/cybertruck-black.webp",
+   "vehicles/cybertruck-black-small.webp"
   ],
   "title": "Unsplash fotoğrafı",
   "author": "Varun Palaniappan",
@@ -1658,7 +1676,8 @@
  },
  {
   "files": [
-   "vehicles/megapack.webp"
+   "vehicles/megapack.webp",
+   "vehicles/megapack-small.webp"
   ],
   "title": "Nirazuka Battery Storage Power Station 3",
   "author": "Qurren",
@@ -1669,7 +1688,9 @@
  {
   "files": [
    "vehicles/model-3-black.webp",
+   "vehicles/model-3-black-small.webp",
    "stories/home-charging.webp",
+   "stories/home-charging-small.webp",
    "stories/home-charging-mobile.webp"
   ],
   "title": "Tesla Model 3 at KOMTAR (240921) 01",
@@ -1680,7 +1701,8 @@
  },
  {
   "files": [
-   "vehicles/model-3-blue.webp"
+   "vehicles/model-3-blue.webp",
+   "vehicles/model-3-blue-small.webp"
   ],
   "title": "Tesla Model 3 facelift 001",
   "author": "JustAnotherCarDesigner",
@@ -1690,7 +1712,8 @@
  },
  {
   "files": [
-   "vehicles/model-s-white.webp"
+   "vehicles/model-s-white.webp",
+   "vehicles/model-s-white-small.webp"
   ],
   "title": "Tesla Model S (2023) Motorworld Munich 1X7A0025",
   "author": "Alexander-93",
@@ -1700,7 +1723,8 @@
  },
  {
   "files": [
-   "vehicles/model-y-black.webp"
+   "vehicles/model-y-black.webp",
+   "vehicles/model-y-black-small.webp"
   ],
   "title": "Tesla Model Y Standard dllu",
   "author": "Dllu",
@@ -1711,7 +1735,9 @@
  {
   "files": [
    "vehicles/model-y-graphite.webp",
-   "pages/fleet-desert.webp"
+   "vehicles/model-y-graphite-small.webp",
+   "pages/fleet-desert.webp",
+   "pages/fleet-desert-small.webp"
   ],
   "title": "Model Y Junifer Stealth Grey (6)",
   "author": "Damian B Oh",
@@ -1722,7 +1748,9 @@
  {
   "files": [
    "vehicles/model-y-red.webp",
-   "pages/house-red-car.webp"
+   "vehicles/model-y-red-small.webp",
+   "pages/house-red-car.webp",
+   "pages/house-red-car-small.webp"
   ],
   "title": "Tesla Model Y Juniper First Edition RWD Ultra Red 01",
   "author": "Ethan Llamas",
@@ -1732,7 +1760,8 @@
  },
  {
   "files": [
-   "vehicles/model-y-silver.webp"
+   "vehicles/model-y-silver.webp",
+   "vehicles/model-y-silver-small.webp"
   ],
   "title": "Tesla Model Y at Grand Green Osaka",
   "author": "Aos.1905",
@@ -1743,7 +1772,9 @@
  {
   "files": [
    "vehicles/roadster-graphite.webp",
-   "pages/night-street.webp"
+   "vehicles/roadster-graphite-small.webp",
+   "pages/night-street.webp",
+   "pages/night-street-small.webp"
   ],
   "title": "Tesla roadster 2020 prototype",
   "author": "Smnt",
@@ -1753,7 +1784,8 @@
  },
  {
   "files": [
-   "vehicles/roadster-red.webp"
+   "vehicles/roadster-red.webp",
+   "vehicles/roadster-red-small.webp"
   ],
   "title": "Roadster-2020-shareholder-meeting",
   "author": "Editor928",
@@ -1764,6 +1796,7 @@
  {
   "files": [
    "stories/cybertruck-mountain.webp",
+   "stories/cybertruck-mountain-small.webp",
    "stories/cybertruck-mountain-mobile.webp"
   ],
   "title": "Pexels fotoğrafı",
@@ -1775,6 +1808,7 @@
  {
   "files": [
    "stories/cybertruck-forest.webp",
+   "stories/cybertruck-forest-small.webp",
    "stories/cybertruck-forest-mobile.webp"
   ],
   "title": "Pexels fotoğrafı",
@@ -1785,7 +1819,8 @@
  },
  {
   "files": [
-   "stories/roof-aerial.webp"
+   "stories/roof-aerial.webp",
+   "stories/roof-aerial-small.webp"
   ],
   "title": "Pexels fotoğrafı",
   "author": "Kindel Media",
@@ -1795,7 +1830,8 @@
  },
  {
   "files": [
-   "stories/house-palm.webp"
+   "stories/house-palm.webp",
+   "stories/house-palm-small.webp"
   ],
   "title": "Pexels fotoğrafı",
   "author": "Robert So",
@@ -1805,7 +1841,8 @@
  },
  {
   "files": [
-   "stories/interior-yoke.webp"
+   "stories/interior-yoke.webp",
+   "stories/interior-yoke-small.webp"
   ],
   "title": "Pexels fotoğrafı",
   "author": "Vladimir Srajber",
@@ -1815,7 +1852,8 @@
  },
  {
   "files": [
-   "stories/supercharger.webp"
+   "stories/supercharger.webp",
+   "stories/supercharger-small.webp"
   ],
   "title": "Pexels fotoğrafı",
   "author": "DaeYeoung Ahn",
@@ -1825,7 +1863,8 @@
  },
  {
   "files": [
-   "stories/cybertruck-lake.webp"
+   "stories/cybertruck-lake.webp",
+   "stories/cybertruck-lake-small.webp"
   ],
   "title": "Pexels fotoğrafı",
   "author": "Impact Dog Crates",
@@ -1845,7 +1884,8 @@
  },
  {
   "files": [
-   "stories/house-snow.webp"
+   "stories/house-snow.webp",
+   "stories/house-snow-small.webp"
   ],
   "title": "Pexels fotoğrafı",
   "author": "Cara Denison",
@@ -1855,7 +1895,8 @@
  },
  {
   "files": [
-   "stories/interior-black.webp"
+   "stories/interior-black.webp",
+   "stories/interior-black-small.webp"
   ],
   "title": "Pexels fotoğrafı",
   "author": "ammar abbas",
@@ -1865,7 +1906,8 @@
  },
  {
   "files": [
-   "stories/powerwall-globe.webp"
+   "stories/powerwall-globe.webp",
+   "stories/powerwall-globe-small.webp"
   ],
   "title": "Döşemeli dünya küresi (proje için çizildi)",
   "author": "Proje çizimi; kıyı verisi Natural Earth",
@@ -1876,6 +1918,7 @@
  {
   "files": [
    "stories/home-charging.webp",
+   "stories/home-charging-small.webp",
    "stories/home-charging-mobile.webp"
   ],
   "title": "Ev ve avlu (evde şarj görselinin arka planı)",
@@ -1886,7 +1929,8 @@
  },
  {
   "files": [
-   "stories/garage-charging.webp"
+   "stories/garage-charging.webp",
+   "stories/garage-charging-small.webp"
   ],
   "title": "Pexels fotoğrafı",
   "author": "Jakub Zerdzicki",
@@ -1896,7 +1940,8 @@
  },
  {
   "files": [
-   "stories/megapack-desert.webp"
+   "stories/megapack-desert.webp",
+   "stories/megapack-desert-small.webp"
   ],
   "title": "Pexels fotoğrafı; batarya üniteleri proje için çizildi",
   "author": "K",
@@ -1906,7 +1951,8 @@
  },
  {
   "files": [
-   "stories/megapack-field.webp"
+   "stories/megapack-field.webp",
+   "stories/megapack-field-small.webp"
   ],
   "title": "Pexels fotoğrafı; batarya üniteleri proje için çizildi",
   "author": "K",
@@ -1916,7 +1962,8 @@
  },
  {
   "files": [
-   "stories/megapack-meadow.webp"
+   "stories/megapack-meadow.webp",
+   "stories/megapack-meadow-small.webp"
   ],
   "title": "Pexels fotoğrafı; batarya üniteleri proje için çizildi",
   "author": "Anonim Zero",
@@ -1926,7 +1973,8 @@
  },
  {
   "files": [
-   "stories/megapack-build.webp"
+   "stories/megapack-build.webp",
+   "stories/megapack-build-small.webp"
   ],
   "title": "Pexels fotoğrafı; batarya üniteleri proje için çizildi",
   "author": "Brett Jordan",
@@ -1936,7 +1984,8 @@
  },
  {
   "files": [
-   "stories/megapack-service.webp"
+   "stories/megapack-service.webp",
+   "stories/megapack-service-small.webp"
   ],
   "title": "Pexels fotoğrafı",
   "author": "ThisIsEngineering",
@@ -1947,8 +1996,11 @@
  {
   "files": [
    "stories/megapack-close.webp",
+   "stories/megapack-close-small.webp",
    "stories/megapack-block.webp",
+   "stories/megapack-block-small.webp",
    "stories/megapack-rows.webp",
+   "stories/megapack-rows-small.webp",
    "stories/megapack-software.webp",
    "stories/megapack-unit.webp",
    "stories/powerwall-unit.webp"
@@ -1961,7 +2013,8 @@
  },
  {
   "files": [
-   "stories/video-megapack-crew.webp"
+   "stories/video-megapack-crew.webp",
+   "stories/video-megapack-crew-small.webp"
   ],
   "title": "Pexels videosu",
   "author": "Tamoor Ahmed",
@@ -1971,7 +2024,8 @@
  },
  {
   "files": [
-   "stories/video-megapack-factory.webp"
+   "stories/video-megapack-factory.webp",
+   "stories/video-megapack-factory-small.webp"
   ],
   "title": "Pexels videosu",
   "author": "Usman AbdulrasheedGambo",
@@ -1981,7 +2035,8 @@
  },
  {
   "files": [
-   "stories/video-powerwall-roof.webp"
+   "stories/video-powerwall-roof.webp",
+   "stories/video-powerwall-roof-small.webp"
   ],
   "title": "Pexels videosu",
   "author": "K Enagonio",
@@ -1991,7 +2046,8 @@
  },
  {
   "files": [
-   "stories/video-drive-assist.webp"
+   "stories/video-drive-assist.webp",
+   "stories/video-drive-assist-small.webp"
   ],
   "title": "Pexels videosu",
   "author": "mygiguser",
@@ -2012,7 +2068,9 @@
  {
   "files": [
    "stories/video-cabin-open-road.webp",
-   "stories/video-cabin-suburb.webp"
+   "stories/video-cabin-open-road-small.webp",
+   "stories/video-cabin-suburb.webp",
+   "stories/video-cabin-suburb-small.webp"
   ],
   "title": "Pexels videosu",
   "author": "mygiguser",
@@ -2042,7 +2100,8 @@
  },
  {
   "files": [
-   "stories/video-model-x-front.webp"
+   "stories/video-model-x-front.webp",
+   "stories/video-model-x-front-small.webp"
   ],
   "title": "Pexels videosu",
   "author": "Foster",
@@ -2052,7 +2111,8 @@
  },
  {
   "files": [
-   "stories/video-megapack-factory.webp"
+   "stories/video-megapack-factory.webp",
+   "stories/video-megapack-factory-small.webp"
   ],
   "title": "Pexels videosu",
   "author": "Usman AbdulrasheedGambo",
@@ -2062,7 +2122,8 @@
  },
  {
   "files": [
-   "stories/video-megapack-factory.webp"
+   "stories/video-megapack-factory.webp",
+   "stories/video-megapack-factory-small.webp"
   ],
   "title": "Pexels videosu",
   "author": "Usman AbdulrasheedGambo",
@@ -2073,6 +2134,7 @@
  {
   "files": [
    "stories/model-s-road.webp",
+   "stories/model-s-road-small.webp",
    "stories/model-s-road-mobile.webp"
   ],
   "title": "Unsplash fotoğrafı",
@@ -2083,7 +2145,8 @@
  },
  {
   "files": [
-   "scenes/model-s.webp"
+   "scenes/model-s.webp",
+   "scenes/model-s-small.webp"
   ],
   "title": "Unsplash fotoğrafı",
   "author": "Jonathan Varghese",
@@ -2103,7 +2166,8 @@
  },
  {
   "files": [
-   "collections/model-s.webp"
+   "collections/model-s.webp",
+   "collections/model-s-small.webp"
   ],
   "title": "May 2022 A&W Cruise Night 83",
   "author": "Crown Star Images",
@@ -2113,7 +2177,8 @@
  },
  {
   "files": [
-   "scenes/model-x.webp"
+   "scenes/model-x.webp",
+   "scenes/model-x-small.webp"
   ],
   "title": "23 Tesla Model X Plaid",
   "author": "HJUdall",
@@ -2133,7 +2198,8 @@
  },
  {
   "files": [
-   "stories/model-x-doors.webp"
+   "stories/model-x-doors.webp",
+   "stories/model-x-doors-small.webp"
   ],
   "title": "Tesla Model X Plaid Front",
   "author": "Mpelas199",
@@ -2144,7 +2210,9 @@
  {
   "files": [
    "stories/model-x-road.webp",
-   "collections/model-x.webp"
+   "stories/model-x-road-small.webp",
+   "collections/model-x.webp",
+   "collections/model-x-small.webp"
   ],
   "title": "Tesla Model X Plaid Shadow Grey 01",
   "author": "Ethan Llamas",
@@ -2154,7 +2222,8 @@
  },
  {
   "files": [
-   "stories/model-3-road.webp"
+   "stories/model-3-road.webp",
+   "stories/model-3-road-small.webp"
   ],
   "title": "Unsplash fotoğrafı",
   "author": "Bram Van Oost",
@@ -2175,6 +2244,7 @@
  {
   "files": [
    "stories/model-3-dusk.webp",
+   "stories/model-3-dusk-small.webp",
    "stories/model-3-dusk-mobile.webp"
   ],
   "title": "Unsplash fotoğrafı",
@@ -2185,7 +2255,8 @@
  },
  {
   "files": [
-   "collections/model-3.webp"
+   "collections/model-3.webp",
+   "collections/model-3-small.webp"
   ],
   "title": "(SGP-Singapore) Private Tesla Model 3 STU888T 2024-11-02",
   "author": "S5A-0043",
@@ -2195,7 +2266,8 @@
  },
  {
   "files": [
-   "carousel-model-3.webp"
+   "carousel-model-3.webp",
+   "carousel-model-3-small.webp"
   ],
   "title": "Unsplash fotoğrafı",
   "author": "Triyansh Gill",
@@ -2206,6 +2278,7 @@
  {
   "files": [
    "stories/model-y-road.webp",
+   "stories/model-y-road-small.webp",
    "stories/model-y-road-mobile.webp"
   ],
   "title": "Unsplash fotoğrafı",
@@ -2216,7 +2289,8 @@
  },
  {
   "files": [
-   "collections/model-y.webp"
+   "collections/model-y.webp",
+   "collections/model-y-small.webp"
   ],
   "title": "2025 Tesla Model Y front",
   "author": "LuvsMG481",
@@ -2227,7 +2301,10 @@
  {
   "files": [
    "carousel-model-y.webp",
-   "shop/portbagaj.webp"
+   "carousel-model-y-small.webp",
+   "shop/portbagaj.webp",
+   "shop/portbagaj-small.webp",
+   "shop/portbagaj-mobile.webp"
   ],
   "title": "2025 Tesla Model Y rear",
   "author": "LuvsMG481",
@@ -2449,7 +2526,8 @@
  },
  {
   "files": [
-   "vehicles/model-s-blue.webp"
+   "vehicles/model-s-blue.webp",
+   "vehicles/model-s-blue-small.webp"
   ],
   "title": "Tesla Model S Plaid Autofrühling Ulm IMG 9278 (cropped) (arka plan silindi)",
   "author": "Alexander-93",
@@ -2460,7 +2538,10 @@
  {
   "files": [
    "vehicles/model-s-red.webp",
-   "shop/model-s.webp"
+   "vehicles/model-s-red-small.webp",
+   "shop/model-s.webp",
+   "shop/model-s-small.webp",
+   "shop/model-s-mobile.webp"
   ],
   "title": "May 2022 A&W Cruise Night 83 (arka plan silindi)",
   "author": "Crown Star Images",
@@ -2471,7 +2552,9 @@
  {
   "files": [
    "vehicles/model-3-red.webp",
-   "pages/fleet-desert.webp"
+   "vehicles/model-3-red-small.webp",
+   "pages/fleet-desert.webp",
+   "pages/fleet-desert-small.webp"
   ],
   "title": "Unsplash fotoğrafı (arka plan silindi)",
   "author": "Triyansh Gill",
@@ -2482,7 +2565,10 @@
  {
   "files": [
    "vehicles/model-3-white.webp",
-   "shop/model-3.webp"
+   "vehicles/model-3-white-small.webp",
+   "shop/model-3.webp",
+   "shop/model-3-small.webp",
+   "shop/model-3-mobile.webp"
   ],
   "title": "(SGP-Singapore) Private Tesla Model 3 STU888T 2024-11-02 (arka plan silindi)",
   "author": "S5A-0043",
@@ -2493,7 +2579,10 @@
  {
   "files": [
    "vehicles/model-y-white.webp",
-   "shop/model-y.webp"
+   "vehicles/model-y-white-small.webp",
+   "shop/model-y.webp",
+   "shop/model-y-small.webp",
+   "shop/model-y-mobile.webp"
   ],
   "title": "2025 Tesla Model Y RWD front (arka plan silindi)",
   "author": "LuvsMG481",
@@ -2503,7 +2592,8 @@
  },
  {
   "files": [
-   "vehicles/model-x-silver.webp"
+   "vehicles/model-x-silver.webp",
+   "vehicles/model-x-silver-small.webp"
   ],
   "title": "Tesla Model X Plaid Shadow Grey 01 (arka plan silindi)",
   "author": "Ethan Llamas",
@@ -2514,10 +2604,16 @@
  {
   "files": [
    "vehicles/model-x-red.webp",
+   "vehicles/model-x-red-small.webp",
    "vehicles/model-x-blue.webp",
+   "vehicles/model-x-blue-small.webp",
    "vehicles/model-x-black.webp",
+   "vehicles/model-x-black-small.webp",
    "vehicles/model-x-white.webp",
-   "shop/model-x.webp"
+   "vehicles/model-x-white-small.webp",
+   "shop/model-x.webp",
+   "shop/model-x-small.webp",
+   "shop/model-x-mobile.webp"
   ],
   "title": "Tesla Model X Plaid Shadow Grey 01 (arka plan silindi, boya rengi değiştirildi)",
   "author": "Ethan Llamas",
@@ -2528,6 +2624,7 @@
  {
   "files": [
    "scenes/model-3.webp",
+   "scenes/model-3-small.webp",
    "scenes/model-3-mobile.webp"
   ],
   "title": "(SGP-Singapore) Private Tesla Model 3 STU888T 2024-11-02 (araç kesiti, tepe fotoğrafına yerleştirildi)",
@@ -2549,8 +2646,10 @@
  {
   "files": [
    "scenes/model-y.webp",
+   "scenes/model-y-small.webp",
    "scenes/model-y-mobile.webp",
-   "pages/model-y-red.webp"
+   "pages/model-y-red.webp",
+   "pages/model-y-red-small.webp"
   ],
   "title": "2025 Tesla Model Y front (araç kesiti, boya mavi yapıldı, dağ yolu fotoğrafına yerleştirildi)",
   "author": "LuvsMG481",
@@ -2561,6 +2660,7 @@
  {
   "files": [
    "scenes/model-3.webp",
+   "scenes/model-3-small.webp",
    "scenes/model-3-mobile.webp"
   ],
   "title": "Tepe fotoğrafı (Model 3 sahnesinin arka planı, araç değiştirildi)",
@@ -2572,8 +2672,10 @@
  {
   "files": [
    "scenes/model-y.webp",
+   "scenes/model-y-small.webp",
    "scenes/model-y-mobile.webp",
-   "pages/model-y-red.webp"
+   "pages/model-y-red.webp",
+   "pages/model-y-red-small.webp"
   ],
   "title": "Dağ yolu fotoğrafı (Model Y sahnesinin arka planı, renk düzeltildi)",
   "author": "Peter Robbins",
@@ -2605,7 +2707,8 @@
  },
  {
   "files": [
-   "pages/superchargers-day.webp"
+   "pages/superchargers-day.webp",
+   "pages/superchargers-day-small.webp"
   ],
   "title": "Pexels fotoğrafı",
   "author": "Chad Russell",
@@ -2615,7 +2718,8 @@
  },
  {
   "files": [
-   "pages/superchargers-night.webp"
+   "pages/superchargers-night.webp",
+   "pages/superchargers-night-small.webp"
   ],
   "title": "Pexels fotoğrafı",
   "author": "Soly Moses",
@@ -2625,7 +2729,8 @@
  },
  {
   "files": [
-   "pages/supercharger-row.webp"
+   "pages/supercharger-row.webp",
+   "pages/supercharger-row-small.webp"
   ],
   "title": "Pexels fotoğrafı",
   "author": "Giant Asparagus",
@@ -2635,7 +2740,8 @@
  },
  {
   "files": [
-   "pages/red-car-charger.webp"
+   "pages/red-car-charger.webp",
+   "pages/red-car-charger-small.webp"
   ],
   "title": "Pexels fotoğrafı",
   "author": "Makara Heng",
@@ -2645,7 +2751,8 @@
  },
  {
   "files": [
-   "pages/battery-cells.webp"
+   "pages/battery-cells.webp",
+   "pages/battery-cells-small.webp"
   ],
   "title": "Pexels fotoğrafı",
   "author": "Hilary Halliwell",
@@ -2655,7 +2762,8 @@
  },
  {
   "files": [
-   "pages/house-red-car.webp"
+   "pages/house-red-car.webp",
+   "pages/house-red-car-small.webp"
   ],
   "title": "Ev fotoğrafı (araç sonradan yerleştirildi)",
   "author": "Curtis Adams",
@@ -2665,7 +2773,8 @@
  },
  {
   "files": [
-   "pages/parking-aerial.webp"
+   "pages/parking-aerial.webp",
+   "pages/parking-aerial-small.webp"
   ],
   "title": "Pexels fotoğrafı",
   "author": "Ezequiel Alfonso",
@@ -2675,7 +2784,8 @@
  },
  {
   "files": [
-   "pages/solar-carport-aerial.webp"
+   "pages/solar-carport-aerial.webp",
+   "pages/solar-carport-aerial-small.webp"
   ],
   "title": "Pexels fotoğrafı",
   "author": "Kindel Media",
@@ -2685,7 +2795,8 @@
  },
  {
   "files": [
-   "pages/control-room.webp"
+   "pages/control-room.webp",
+   "pages/control-room-small.webp"
   ],
   "title": "Pexels fotoğrafı",
   "author": "Fernando Narvaez",
@@ -2695,7 +2806,8 @@
  },
  {
   "files": [
-   "pages/control-wall.webp"
+   "pages/control-wall.webp",
+   "pages/control-wall-small.webp"
   ],
   "title": "Pexels fotoğrafı",
   "author": "Hyundai Motor Group",
@@ -2705,7 +2817,8 @@
  },
  {
   "files": [
-   "pages/robots-event.webp"
+   "pages/robots-event.webp",
+   "pages/robots-event-small.webp"
   ],
   "title": "Pexels fotoğrafı",
   "author": "Tori D",
@@ -2725,7 +2838,8 @@
  },
  {
   "files": [
-   "pages/factory-robot.webp"
+   "pages/factory-robot.webp",
+   "pages/factory-robot-small.webp"
   ],
   "title": "Pexels fotoğrafı",
   "author": "Freek Wolsink",
@@ -2735,7 +2849,8 @@
  },
  {
   "files": [
-   "pages/factory-engineer.webp"
+   "pages/factory-engineer.webp",
+   "pages/factory-engineer-small.webp"
   ],
   "title": "Pexels fotoğrafı",
   "author": "Hoang NC",
@@ -2745,7 +2860,8 @@
  },
  {
   "files": [
-   "pages/lab-engineers.webp"
+   "pages/lab-engineers.webp",
+   "pages/lab-engineers-small.webp"
   ],
   "title": "Pexels fotoğrafı",
   "author": "Pavel Danilyuk",
@@ -2755,7 +2871,8 @@
  },
  {
   "files": [
-   "pages/door-handover.webp"
+   "pages/door-handover.webp",
+   "pages/door-handover-small.webp"
   ],
   "title": "Pexels fotoğrafı",
   "author": "Vitaly Gariev",
@@ -2765,7 +2882,8 @@
  },
  {
   "files": [
-   "pages/car-advisor-photo.webp"
+   "pages/car-advisor-photo.webp",
+   "pages/car-advisor-photo-small.webp"
   ],
   "title": "Pexels fotoğrafı",
   "author": "Vitaly Gariev",
@@ -2775,7 +2893,8 @@
  },
  {
   "files": [
-   "pages/night-street.webp"
+   "pages/night-street.webp",
+   "pages/night-street-small.webp"
   ],
   "title": "Gece sokağı fotoğrafı (araç sonradan yerleştirildi)",
   "author": "Piotr Wojnowski",
@@ -2785,7 +2904,8 @@
  },
  {
   "files": [
-   "pages/fleet-desert.webp"
+   "pages/fleet-desert.webp",
+   "pages/fleet-desert-small.webp"
   ],
   "title": "Çöl yolu fotoğrafı (araçlar sonradan yerleştirildi)",
   "author": "Irfan Rahat",
@@ -2795,7 +2915,8 @@
  },
  {
   "files": [
-   "pages/solar-charger.webp"
+   "pages/solar-charger.webp",
+   "pages/solar-charger-small.webp"
   ],
   "title": "Pexels fotoğrafı",
   "author": "Kindel Media",
@@ -2815,7 +2936,8 @@
  },
  {
   "files": [
-   "stories/video-solar-carport.webp"
+   "stories/video-solar-carport.webp",
+   "stories/video-solar-carport-small.webp"
   ],
   "title": "Pexels videosu (videos/solar-carport.mp4 ve kapak görseli)",
   "author": "Kindel Media",
@@ -2825,7 +2947,8 @@
  },
  {
   "files": [
-   "stories/video-superchargers.webp"
+   "stories/video-superchargers.webp",
+   "stories/video-superchargers-small.webp"
   ],
   "title": "Pexels videosu (videos/superchargers.mp4 ve kapak görseli)",
   "author": "Kindel Media",
@@ -2835,7 +2958,8 @@
  },
  {
   "files": [
-   "stories/video-robot.webp"
+   "stories/video-robot.webp",
+   "stories/video-robot-small.webp"
   ],
   "title": "Pexels videosu (videos/robot.mp4 ve kapak görseli)",
   "author": "The Instagrapher",
@@ -2845,7 +2969,8 @@
  },
  {
   "files": [
-   "stories/video-car-advisor.webp"
+   "stories/video-car-advisor.webp",
+   "stories/video-car-advisor-small.webp"
   ],
   "title": "Pexels videosu (videos/car-advisor.mp4 ve kapak görseli)",
   "author": "Antoni Shkraba",
@@ -2856,6 +2981,7 @@
  {
   "files": [
    "hero-shop.webp",
+   "hero-shop-small.webp",
    "hero-shop-mobile.webp"
   ],
   "title": "Tesla Charging at Station (araç kesildi; duvar, sütun ve şarj ünitesi proje için çizildi)",
@@ -2866,7 +2992,9 @@
  },
  {
   "files": [
-   "shop/model-y.webp"
+   "shop/model-y.webp",
+   "shop/model-y-small.webp",
+   "shop/model-y-mobile.webp"
   ],
   "title": "Scenic Lake Vättern at Sunset (araç sonradan yerleştirildi)",
   "author": "Damir K",
@@ -2876,7 +3004,9 @@
  },
  {
   "files": [
-   "shop/model-3.webp"
+   "shop/model-3.webp",
+   "shop/model-3-small.webp",
+   "shop/model-3-mobile.webp"
   ],
   "title": "An Empty Road in the Desert (araç sonradan yerleştirildi)",
   "author": "Andreas Brunn",
@@ -2886,7 +3016,9 @@
  },
  {
   "files": [
-   "shop/model-s.webp"
+   "shop/model-s.webp",
+   "shop/model-s-small.webp",
+   "shop/model-s-mobile.webp"
   ],
   "title": "Snow Covered Mountain Near the Road (araç sonradan yerleştirildi)",
   "author": "salman kazmi",
@@ -2896,7 +3028,9 @@
  },
  {
   "files": [
-   "shop/model-x.webp"
+   "shop/model-x.webp",
+   "shop/model-x-small.webp",
+   "shop/model-x-mobile.webp"
   ],
   "title": "Bare Trees Beside the Road (araç sonradan yerleştirildi)",
   "author": "Антон Залевський",
@@ -2906,7 +3040,9 @@
  },
  {
   "files": [
-   "shop/portbagaj.webp"
+   "shop/portbagaj.webp",
+   "shop/portbagaj-small.webp",
+   "shop/portbagaj-mobile.webp"
   ],
   "title": "Asphalt Road Near the Snow Covered Mountain (araç sonradan yerleştirildi)",
   "author": "Александр Максин",
@@ -2937,12 +3073,19 @@
  {
   "files": [
    "design/model-y-white.webp",
+   "design/model-y-white-small.webp",
    "design/model-y-graphite.webp",
+   "design/model-y-graphite-small.webp",
    "design/model-y-black.webp",
+   "design/model-y-black-small.webp",
    "design/model-y-blue.webp",
+   "design/model-y-blue-small.webp",
    "design/model-y-marine.webp",
+   "design/model-y-marine-small.webp",
    "design/model-y-silver.webp",
+   "design/model-y-silver-small.webp",
    "design/model-y-red.webp",
+   "design/model-y-red-small.webp",
    "design/wheel-aperture.webp"
   ],
   "title": "2025 Tesla Model Y RWD front (arka plan silindi, boya rengi değiştirildi)",

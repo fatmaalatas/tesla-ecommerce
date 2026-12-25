@@ -26,7 +26,7 @@ onMounted(() => { if (props.selected) show(props.images.indexOf(props.selected),
 <template>
   <div class="gallery">
     <div ref="track" class="track" role="group" :aria-label="`${title} görselleri`" tabindex="0" @scrollend.passive="follow">
-      <div v-for="(image, i) in images" :key="image" class="slide"><BaseImage :src="image" :alt="i ? '' : title" :eager="i === 0" /></div>
+      <div v-for="(image, i) in images" :key="image" class="slide"><BaseImage :src="image" :alt="i ? '' : title" :eager="i === 0" :priority="i === 0" /></div>
     </div>
     <div v-if="images.length > 1" class="thumbs">
       <button v-for="(image, i) in images" :key="image" type="button" :aria-label="`${i + 1}. görsel`" :aria-pressed="i === active" @click="show(i)"><BaseImage :src="image" alt="" /></button>

@@ -17,6 +17,7 @@
     "ctaText": "Şimdi Satın Al",
     "ctaLink": "/product/model-y-tavan-tasiyici",
     "imageUrl": "/images/shop/portbagaj.webp",
+    "mobileImageUrl": "/images/shop/portbagaj-mobile.webp",
     "position": "hero",
     "order": 2,
     "isActive": true
@@ -27,6 +28,7 @@
     "ctaText": "Şimdi Satın Al",
     "ctaLink": "/category/model-y-accessories",
     "imageUrl": "/images/shop/model-y.webp",
+    "mobileImageUrl": "/images/shop/model-y-mobile.webp",
     "position": "promo",
     "order": 1,
     "isActive": true
@@ -37,6 +39,7 @@
     "ctaText": "Şimdi Satın Al",
     "ctaLink": "/category/model-3-accessories",
     "imageUrl": "/images/shop/model-3.webp",
+    "mobileImageUrl": "/images/shop/model-3-mobile.webp",
     "position": "promo",
     "order": 2,
     "isActive": true
@@ -47,6 +50,7 @@
     "ctaText": "Şimdi Satın Al",
     "ctaLink": "/category/model-s-accessories",
     "imageUrl": "/images/shop/model-s.webp",
+    "mobileImageUrl": "/images/shop/model-s-mobile.webp",
     "position": "promo",
     "order": 3,
     "isActive": true
@@ -57,6 +61,7 @@
     "ctaText": "Şimdi Satın Al",
     "ctaLink": "/category/model-x-accessories",
     "imageUrl": "/images/shop/model-x.webp",
+    "mobileImageUrl": "/images/shop/model-x-mobile.webp",
     "position": "promo",
     "order": 4,
     "isActive": true
@@ -67,6 +72,7 @@
     "ctaText": "Şimdi Satın Al",
     "ctaLink": "/category/charging",
     "imageUrl": "/images/shop/charging.webp",
+    "mobileImageUrl": "/images/shop/charging-mobile.webp",
     "position": "promo",
     "order": 5,
     "isActive": true

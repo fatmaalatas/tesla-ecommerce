@@ -315,10 +315,10 @@ const campaigns = [
   { id: 'yaz-2026', title: 'Yaz Yolculuğu', slug: 'yaz-2026', description: 'Yaşam tarzı ürünlerinde %10 indirim. Bu kampanya sona erdi.', discountType: 'percentage', discountValue: 10, code: 'YAZ10', categoryId: 'lifestyle', startDate: '2026-06-01T00:00:00Z', endDate: '2026-08-31T23:59:59Z', bannerImage: '/images/campaigns/yaz-2026.webp' }
 ]
 
-const shopBand = (id, title, link, image, order) => ({ id, title, ctaText: 'Şimdi Satın Al', ctaLink: link, imageUrl: image, position: 'promo', order, isActive: true })
+const shopBand = (id, title, link, image, order) => ({ id, title, ctaText: 'Şimdi Satın Al', ctaLink: link, imageUrl: image, mobileImageUrl: image.replace('.webp', '-mobile.webp'), position: 'promo', order, isActive: true })
 const banners = [
   { id: 'shop-wall-connector', title: 'Wall Connector', subtitle: 'Evde şarj etmenin en hızlı yolu', ctaText: 'Şimdi Satın Al', ctaLink: '/product/duvar-tipi-sarj-unitesi', imageUrl: '/images/hero-shop.webp', mobileImageUrl: '/images/hero-shop-mobile.webp', position: 'hero', order: 1, isActive: true },
-  { id: 'shop-portbagaj', title: 'Model Y Portbagaj', ctaText: 'Şimdi Satın Al', ctaLink: '/product/model-y-tavan-tasiyici', imageUrl: '/images/shop/portbagaj.webp', position: 'hero', order: 2, isActive: true },
+  { id: 'shop-portbagaj', title: 'Model Y Portbagaj', ctaText: 'Şimdi Satın Al', ctaLink: '/product/model-y-tavan-tasiyici', imageUrl: '/images/shop/portbagaj.webp', mobileImageUrl: '/images/shop/portbagaj-mobile.webp', position: 'hero', order: 2, isActive: true },
   shopBand('shop-model-y', 'Model Y Aksesuarları', '/category/model-y-accessories', '/images/shop/model-y.webp', 1),
   shopBand('shop-model-3', 'Model 3 Aksesuarları', '/category/model-3-accessories', '/images/shop/model-3.webp', 2),
   shopBand('shop-model-s', 'Model S Aksesuarları', '/category/model-s-accessories', '/images/shop/model-s.webp', 3),
