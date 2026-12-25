@@ -231,3 +231,10 @@
 - **İstem:** "Renk değişince fiyat artışını gözlemleyemedim, bu kısmı test etmeni istiyorum ve kendin tasarla kısmında videolar var mı orijinal sitede?"
 - **Çıktı:** Sürüm kartına "Özellikleri Görüntüleyin" düğmesi ve tam ekran, sekmeli, videolu `FeaturesDialog.vue` penceresi eklendi. Araç üzerindeki "+" panelleri de video gösteriyor.
 - **Değerlendirme ve düzeltmeler:** Her sürümde bütün renkler denendi. Temel Model Y'de dört rengin de fiyatı 36.200 lira olduğu için toplam değişmiyor; gerçek sitede de böyle. Hesap değiştirilmedi, bunu anlatan kısa bir satır eklendi. Tesla'nın videoları alınmadı, projedeki özgür lisanslı videolar kullanıldı.
+
+## Kayıt 35 - Bonuslar: karanlık tema, performans ve erişilebilirlik
+- **Araç:** Claude Code
+- **İstem:** "Bunlar da hocanın bonusları, canlıya almak projeyi bozabilir, dil ayarları da; yapılabilecek olanları projeme eklemeni istiyorum."
+- **Çıktı:** `useTheme` ve `ThemeToggle` ile karanlık tema eklendi. Büyük fotoğrafların küçük kopyaları üretildi (`utils/smallImages.ts`), ortak pencereler ilk açıldıklarında yüklenir oldu (`OverlayHost.vue`), HTML sıkıştırıldı. Tema kontrastı ve görsel listesi için 5 test yazıldı.
+- **Değerlendirme ve düzeltmeler:** Yeni sürüm eskisiyle 42 ekran görüntüsünde karşılaştırıldı. Şarj ve Kariyer kapaklarının derlenmiş sitede siyah çıktığı görüldü; neden, aynı güçteki iki stil kuralının dosya sırasına bağlı olmasıydı, `:where()` ile giderildi. Pencereler geç yüklenince ilk tıklamada açılmıyordu, pencere öğesinin hazır olması beklenerek düzeltildi. Soluk sekme yazılarının kontrastı artırıldı. Mobil performans puanı bazı sayfalarda 80'in altında kaldı. Canlı yayın ve çoklu dil yapılmadı.
+- **Öğrenci notu (taslak):** Hız için yapılan bir değişiklik başka bir yeri bozabiliyor; her değişiklikten sonra hem puana hem de sayfanın çalışmasına bakmak gerekiyor.

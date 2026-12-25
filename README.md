@@ -49,13 +49,14 @@ components/{atoms,molecules,organisms}   Atomic Design katmanları
 layouts          Şablonlar: default, auth, checkout, account
 pages            Rotalar
 stores           Pinia: auth, cart, favorites, catalog, account, ui
-composables      useApi, useAuth, useCart, useProducts, useFavorites, useFormValidation, useDebounce, useToast, useShopArea
+composables      useApi, useAuth, useCart, useProducts, useFavorites, useFormValidation, useDebounce, useToast, useShopArea, useTheme
 middleware       auth, guest, cart-not-empty
 services         Kullanıcı verisi: ortak arayüz, Firebase ve demo uygulamaları
 plugins          firebase.client.ts, session.client.ts
 types            Merkezi tipler (API de aynı dosyayı kullanır)
 server-api       Express API ve src/data/*.json
 tests            Vitest testleri
+server/plugins   Üretimde HTML yanıtını sıkıştırır
 ```
 
 ## Sayfalar ve render modları
@@ -67,6 +68,14 @@ tests            Vitest testleri
 | CSR | `/cart`, `/checkout/{address,shipping,payment}`, `/checkout/success/[id]`, `/auth/{login,register,forgot-password}`, `/account` ve alt sayfaları (`orders`, `orders/[id]`, `addresses`, `favorites`, `reviews`, `appointments`), `/drive` | Kullanıcıya özel; sunucu oturumu bilmez. `/drive` tarih listesini kullanıcının gününe göre üretir |
 
 **Pencereler:** mini sepet, mobil menü, mobil filtre, arama, giriş, adres ekle/düzenle, hızlı önizleme, bildirim. **Sistem:** 404 ve genel hata (`error.vue`).
+
+## Bonus çalışmalar
+
+- **Birim testleri:** Vitest ile 38 test (fiyat, sepet, katalog, doğrulama, rota, tema kontrastı). `npm test` ile çalışır.
+- **Karanlık tema:** Alt bilgideki veya mobil menüdeki düğmeyle açılır. Seçim çerezde saklanır; sunucu sayfayı doğru renkte ürettiği için açılışta beyaz ekran görünmez.
+- **Lighthouse (üretim derlemesi, yerel bilgisayar):** ana sayfa, mağaza, Model Y ve ürün sayfasında masaüstü performansı 96–98, mobil 77–86; erişilebilirlik, en iyi uygulamalar ve SEO 100. Mobilde ana sayfa dışındaki üç sayfa 77–78 aldı.
+- **Erişilebilirlik:** 34 sayfa, açık ve karanlık temada axe ile WCAG 2.1 A/AA kurallarına göre denetlendi; otomatik denetimde hata çıkmadı.
+- **Yapılmayanlar:** Canlı yayın ve çoklu dil.
 
 ## API uçları (GET)
 
