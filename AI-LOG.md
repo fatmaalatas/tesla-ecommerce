@@ -225,3 +225,9 @@
 - **İstem:** İki ekran görüntüsüyle: "bu yazıyı böyle yap."
 - **Çıktı:** `TeslaLogo.vue` içindeki harfler yeniden çizildi: E üç ayrı çizgi, A'nın üst çizgisi ayrık, uçlar eğik kesim.
 - **Değerlendirme ve düzeltmeler:** Tescilli logo kopyalanmadı; harfler aynı stilde ama kendi ölçüleriyle ve pahlı köşelerle çizildi. Beyaz ve koyu zeminde, geniş ve dar ekranda kontrol edildi.
+
+## Kayıt 34 - Tasarım sayfasında renk fiyatı ve videolar
+- **Araç:** Claude Code
+- **İstem:** "Renk değişince fiyat artışını gözlemleyemedim, bu kısmı test etmeni istiyorum ve kendin tasarla kısmında videolar var mı orijinal sitede?"
+- **Çıktı:** Sürüm kartına "Özellikleri Görüntüleyin" düğmesi ve tam ekran, sekmeli, videolu `FeaturesDialog.vue` penceresi eklendi. Araç üzerindeki "+" panelleri de video gösteriyor.
+- **Değerlendirme ve düzeltmeler:** Her sürümde bütün renkler denendi. Temel Model Y'de dört rengin de fiyatı 36.200 lira olduğu için toplam değişmiyor; gerçek sitede de böyle. Hesap değiştirilmedi, bunu anlatan kısa bir satır eklendi. Tesla'nın videoları alınmadı, projedeki özgür lisanslı videolar kullanıldı.
