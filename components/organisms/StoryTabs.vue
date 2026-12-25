@@ -35,7 +35,7 @@ const next = (): void => { if (auto.value) active.value = (active.value + 1) % p
 .stage { position: relative; aspect-ratio: 1103 / 473; border-radius: var(--radius); overflow: hidden; background: #17181a; }
 .stage > .layer { position: absolute; inset: 0; opacity: 0; visibility: hidden; transition: opacity 0.8s ease, visibility 0.8s; } .stage > .on { opacity: 1; visibility: visible; }
 .tabs { display: grid; grid-template-columns: repeat(var(--columns), minmax(0, 1fr)); gap: 24px; margin-top: 32px; }
-button { display: flex; flex-direction: column; gap: 8px; padding: 0; border: 0; background: none; color: var(--story-muted); text-align: left; opacity: 0.62; transition: opacity 0.4s ease; }
+button { display: flex; flex-direction: column; gap: 8px; padding: 0; border: 0; background: none; color: var(--story-muted); text-align: left; opacity: 0.86; transition: opacity 0.4s ease; }
 button:hover, [aria-pressed='true'] { opacity: 1; } [aria-pressed='true'] { color: var(--story-ink); }
 strong { font-size: 14px; font-weight: 500; line-height: 20px; } .text { font-size: 14px; line-height: 20px; }
 .bar { height: 2px; width: 100%; margin-bottom: 8px; background: var(--story-line); overflow: hidden; } .bar i { display: block; height: 100%; background: currentColor; transform: scaleX(0); transform-origin: left; } .bar .full { transform: none; }
