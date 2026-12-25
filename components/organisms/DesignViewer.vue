@@ -17,7 +17,8 @@ watch(() => [props.section, props.car], () => { slide.value = 0; panel.value = n
 <template>
   <div :class="['design-viewer', { photo: feature || !onCar && section !== 'assist' }]">
     <template v-if="feature">
-      <BaseImage :src="feature.image" :alt="feature.label" class="fill" eager />
+      <BaseVideo v-if="feature.video" :key="feature.video" :src="feature.video" :poster="feature.image" :alt="feature.label" class="fill" eager />
+      <BaseImage v-else :src="feature.image" :alt="feature.label" class="fill" eager />
       <div class="note" role="status"><h2>{{ feature.label }}</h2><ul><li v-for="item in feature.items" :key="item">{{ item }}</li></ul></div>
       <button type="button" class="close" aria-label="Kapat" @click="panel = null"><NavIcon name="close" :size="20" /></button>
       <div class="tabs"><button type="button" @click="panel = null">Genel Bakış</button><button v-for="f in features" :key="f.id" type="button" :aria-pressed="f.id === panel" @click="panel = f.id">{{ f.tab }}</button></div>
@@ -46,6 +47,7 @@ watch(() => [props.section, props.car], () => { slide.value = 0; panel.value = n
 .stage { position: relative; width: 100%; padding: 0 5% 40px; } .stage .base-image { height: auto; aspect-ratio: 1400 / 691; object-fit: contain; }
 .spot { position: absolute; display: flex; align-items: center; gap: 10px; padding: 4px 0 4px 10px; border: 0; border-left: 1px solid #b8b9bc; background: none; color: var(--color-muted); font-size: 14px; font-weight: 500; line-height: 20px; } .spot span { display: grid; place-items: center; width: 22px; height: 22px; border-radius: var(--radius-sm); background: var(--color-surface); color: var(--color-ink); } .spot:hover span { background: var(--color-divider); }
 .tech, .interior { bottom: calc(100% - 44px); padding-bottom: 54px; align-items: flex-start; } .tech { left: 24%; } .interior { left: 52%; } .exterior, .comfort { top: calc(100% - 108px); padding-top: 52px; align-items: flex-end; } .exterior { left: 78%; white-space: nowrap; transform: translateX(-40%); } .comfort { left: 26%; }
+.fill :deep(button) { bottom: 76px; left: 24px; }
 .note { position: absolute; top: 24px; left: 40px; max-width: min(420px, 70%); padding: 16px 20px; border-radius: var(--radius); background: rgb(40 40 42 / 0.62); color: #fff; } .note h2 { font-size: 20px; font-weight: 500; } ul { display: grid; gap: 6px; margin-top: 8px; padding-left: 26px; list-style: disc; font-size: 13px; font-weight: 500; line-height: 18px; }
 .close { position: absolute; top: 24px; right: 28px; width: 36px; height: 36px; display: grid; place-items: center; border: 0; border-radius: var(--radius-sm); background: rgb(244 244 244 / 0.9); }
 .tabs { position: absolute; bottom: 24px; left: 0; right: 0; display: flex; flex-wrap: wrap; justify-content: center; gap: 8px; } .tabs button { padding: 9px 20px; border: 0; border-radius: var(--radius-sm); background: rgb(57 60 65 / 0.72); color: #fff; font-size: 13px; font-weight: 500; } .tabs [aria-pressed='true'] { background: #fff; color: var(--color-ink); }

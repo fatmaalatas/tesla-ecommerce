@@ -1,4 +1,4 @@
-import type { DesignChoice, DesignFacts, DesignFeature, DesignPaint, DesignTrim } from '~~/types'
+import type { DesignChoice, DesignFacts, DesignFeature, DesignMedia, DesignPaint, DesignTrim } from '~~/types'
 import { netPrice, quoteCar } from '~/utils/carPrice'
 
 /**
@@ -16,17 +16,21 @@ const wheel = (id: string, name: string, image: string, price = 0): DesignChoice
 const BLACK: DesignChoice = { id: 'black', name: 'All Black İç Mekan', price: 0 }
 const WHITE: DesignChoice = { id: 'white', name: 'Siyah ve Beyaz İç Mekan', price: PAINT }
 
+const clip = (name: string): DesignMedia => ({ image: `/images/stories/video-${name}.webp`, video: `/videos/${name}.mp4` })
+const still = (name: string): DesignMedia => ({ image: `/images/stories/${name}.webp` })
+const OVERVIEW = clip('charge-port')
+
 type Panel = [label: string, items: string[]]
-function features(images: Record<DesignFeature['id'], string>, panels: Partial<Record<DesignFeature['id'], Panel>>, tabs: Partial<Record<DesignFeature['id'], string>> = {}): DesignFeature[] {
+function features(media: Record<DesignFeature['id'], DesignMedia>, panels: Partial<Record<DesignFeature['id'], Panel>>, tabs: Partial<Record<DesignFeature['id'], string>> = {}): DesignFeature[] {
   const names: Record<DesignFeature['id'], string> = { exterior: 'Dış', interior: 'İç Mekan', tech: 'Teknoloji', comfort: 'Sürüş Konforu' }
   return (['exterior', 'interior', 'tech', 'comfort'] as const).flatMap((id) => {
     const panel = panels[id]
-    return panel ? [{ id, label: panel[0], items: panel[1], tab: tabs[id] ?? names[id], image: images[id] }] : []
+    return panel ? [{ id, label: panel[0], items: panel[1], tab: tabs[id] ?? names[id], ...media[id] }] : []
   })
 }
 
-const Y_IMAGES = { exterior: '/images/stories/model-y-road.webp', interior: '/images/stories/interior-black.webp', tech: '/images/stories/video-touchscreen.webp', comfort: '/images/stories/video-cabin-open-road.webp' }
-const Y_PREMIUM = features(Y_IMAGES, {
+const Y_MEDIA = { exterior: still('model-y-road'), interior: clip('cabin-suburb'), tech: clip('touchscreen'), comfort: clip('cabin-open-road') }
+const Y_PREMIUM = features({ ...Y_MEDIA, interior: clip('night-cabin') }, {
   exterior: ['Geliştirilmiş Dış Görünüm', ['Önde ve arkada LED ışık şeridi', 'Daha uzun menzil için geliştirilmiş aerodinami', 'Otomatik kararan, elektrikli katlanır yan aynalar']],
   interior: ['Premium İç Mekan', ['Isıtmalı ve havalandırmalı ön koltuklar', 'Cam tavan', 'Elektrikle katlanan ikinci sıra koltuklar', 'Kapaklı orta konsol']],
   tech: ['Premium Teknoloji', ['15 hoparlöre kadar ve 1 subwoofer\'lı ses sistemi', '8" ikinci sıra dokunmatik ekran', 'Kabini saran ortam ışıkları', 'HEPA filtresi']],
@@ -41,19 +45,19 @@ const MODEL_Y: DesignTrim[] = [
     facts: { range: '534 km', speed: '201 km/s', accel: '7,8 sn' },
     paints: [paint('graphite'), paint('black'), paint('white'), paint('blue', PAINT, 'Coastal Blue')],
     wheels: [wheel('18', '18" Aperture Jantlar', 'aperture')], cabins: [BLACK],
-    features: features(Y_IMAGES, {
+    overview: OVERVIEW, features: features(Y_MEDIA, {
       exterior: ['Dış', ['Menzili artıran aerodinamik gövde', 'Elleriniz doluyken açılan bagaj', 'Elektrikli katlanır yan aynalar']],
       interior: ['İç Mekan', ['Örgü tekstil tavan', 'Dokuma tekstil ve vegan deri koltuklar', 'Isıtmalı ön koltuklar', 'Elle katlanan ikinci sıra koltuklar', 'Açık orta konsol']],
       tech: ['Teknoloji', ['7 hoparlörlü ses sistemi', '16" QHD ön dokunmatik ekran', '3 adet USB-C girişi', 'Kablosuz telefon şarjı']],
       comfort: ['Sürüş Konforu', ['Pasif amortisörler', 'Ayarlı süspansiyon', 'Sessiz kabin için akustik cam']]
     })
   },
-  { id: 'premium-rwd', group: 'premium', badge: 'Premium', note: 'Arkadan Çekiş ve Dört Çeker', choice: 'Long Range Arkadan Çekiş', engine: 'Long Range Arkadan Çekiş', price: 400000, taxRate: RWD, facts: { range: '603 km', speed: '201 km/s', accel: '7,6 sn' }, paints: Y_PAINTS, wheels: Y_WHEELS, cabins: [BLACK, WHITE], features: Y_PREMIUM },
-  { id: 'premium-awd', group: 'premium', badge: 'Premium', note: 'Arkadan Çekiş ve Dört Çeker', choice: 'Long Range Dört Çeker', engine: 'Long Range Çift Motor Dört Çeker', price: 500000, taxRate: AWD, facts: { range: '622 km', speed: '201 km/s', accel: '4,6 sn' }, rangeByWheel: { 20: '600 km' }, paints: Y_PAINTS, wheels: Y_WHEELS, cabins: [BLACK, WHITE], features: Y_PREMIUM },
+  { id: 'premium-rwd', group: 'premium', badge: 'Premium', note: 'Arkadan Çekiş ve Dört Çeker', choice: 'Long Range Arkadan Çekiş', engine: 'Long Range Arkadan Çekiş', price: 400000, taxRate: RWD, facts: { range: '603 km', speed: '201 km/s', accel: '7,6 sn' }, paints: Y_PAINTS, wheels: Y_WHEELS, cabins: [BLACK, WHITE], overview: OVERVIEW, features: Y_PREMIUM },
+  { id: 'premium-awd', group: 'premium', badge: 'Premium', note: 'Arkadan Çekiş ve Dört Çeker', choice: 'Long Range Dört Çeker', engine: 'Long Range Çift Motor Dört Çeker', price: 500000, taxRate: AWD, facts: { range: '622 km', speed: '201 km/s', accel: '4,6 sn' }, rangeByWheel: { 20: '600 km' }, paints: Y_PAINTS, wheels: Y_WHEELS, cabins: [BLACK, WHITE], overview: OVERVIEW, features: Y_PREMIUM },
   {
     id: 'performance', group: 'performance', badge: 'Performance', note: 'Dört Çeker', engine: 'Çift Motorlu Dört Çeker', price: 665000, taxRate: AWD,
     facts: { range: '580 km', speed: '250 km/s', accel: '3,5 sn' }, paints: Y_PAINTS, wheels: [wheel('21', '21" Arachnid 2.0 Jantlar', 'arachnid')], cabins: [BLACK, WHITE],
-    features: features({ ...Y_IMAGES, comfort: '/images/stories/video-steering.webp' }, {
+    overview: clip('drive-assist'), features: features({ ...Y_MEDIA, comfort: clip('steering') }, {
       exterior: ['Aerodinamik Dış', ['Performance tamponları ve arka spoyler', 'Hızda dengeyi artıran gövde ayrıntıları', 'Elektrikli katlanır yan aynalar']],
       interior: ['Zarif İç Mekan', ['Karbon fiber ayrıntılar ve Performance rozetleri', 'Havalandırmalı spor koltuklar', 'Elektrikli baldır desteği', 'Isıtmalı, elektrikle katlanan ikinci sıra']],
       comfort: ['Performanslı Sürüş', ['Uyarlanır süspansiyon', 'Kırmızı kaliperli güçlü frenler', 'Pist kullanımına uygun sürüş modu']]
@@ -62,13 +66,13 @@ const MODEL_Y: DesignTrim[] = [
 ]
 
 interface Extra { badge: string, note: string, price: number, taxRate?: number, facts: DesignFacts }
-interface Line { drive: string, taxRate: number, colors: string[], wheels: DesignChoice[], extras: Extra[], image: string, interior: string }
+interface Line { drive: string, taxRate: number, colors: string[], wheels: DesignChoice[], extras: Extra[], photo: string, overview?: DesignMedia }
 
 /** Türkiye'de satılmayan modeller: sürümler aynı renk, jant ve kabin listesini paylaşır. */
-function lineup({ drive, taxRate, colors, wheels, extras, image, interior }: Line): DesignTrim[] {
+function lineup({ drive, taxRate, colors, wheels, extras, photo, overview = OVERVIEW }: Line): DesignTrim[] {
   const shared = {
-    paints: colors.map((c, i) => paint(c, i ? PAINT : 0)), wheels, cabins: [BLACK, WHITE],
-    features: features({ exterior: image, interior, tech: '/images/stories/video-touchscreen.webp', comfort: '/images/stories/video-cabin-open-road.webp' }, {
+    paints: colors.map((c, i) => paint(c, i ? PAINT : 0)), wheels, cabins: [BLACK, WHITE], overview,
+    features: features({ ...Y_MEDIA, exterior: still(photo) }, {
       exterior: ['Dış', ['Düşük sürtünmeli gövde', 'LED farlar', 'Elektrikli katlanır yan aynalar']],
       interior: ['İç Mekan', ['Isıtmalı ve havalandırmalı ön koltuklar', 'Cam tavan', 'Katlanan arka koltuklar']],
       tech: ['Teknoloji', ['Büyük orta dokunmatik ekran', 'Premium ses sistemi', 'Kablosuz telefon şarjı']],
@@ -83,16 +87,16 @@ function lineup({ drive, taxRate, colors, wheels, extras, image, interior }: Lin
 
 export const DESIGNS: Record<string, DesignTrim[]> = {
   'model-y': MODEL_Y,
-  'model-3': lineup({ drive: 'Arkadan Çekiş', taxRate: RWD, colors: ['white', 'black', 'blue', 'red'], image: '/images/stories/model-3-road.webp', interior: '/images/stories/interior-black.webp',
+  'model-3': lineup({ drive: 'Arkadan Çekiş', taxRate: RWD, colors: ['white', 'black', 'blue', 'red'], photo: 'model-3-road',
     wheels: [wheel('18', '18" Photon Jantlar', 'aperture'), wheel('19', '19" Nova Jantlar', 'nova', 60000)],
     extras: [{ badge: 'Premium', note: 'Long Range Arkadan Çekiş', price: 290000, facts: {} }, { badge: 'Performance', note: 'Çift Motorlu Dört Çeker', price: 520000, taxRate: AWD, facts: { accel: '3,1 sn', speed: '262 km/s' } }] }),
-  'model-s': lineup({ drive: 'Dört Çeker', taxRate: AWD, colors: ['white', 'blue', 'red'], image: '/images/stories/model-s-road.webp', interior: '/images/stories/interior-yoke.webp',
+  'model-s': lineup({ drive: 'Dört Çeker', taxRate: AWD, colors: ['white', 'blue', 'red'], photo: 'model-s-road',
     wheels: [wheel('19', '19" Magnetite Jantlar', 'nova'), wheel('21', '21" Velarium Jantlar', 'arachnid', 160000)],
     extras: [{ badge: 'Plaid', note: 'Üç Motorlu Dört Çeker', price: 570000, facts: { accel: '2,1 sn', speed: '322 km/s' } }] }),
-  'model-x': lineup({ drive: 'Dört Çeker', taxRate: AWD, colors: ['white', 'black', 'blue', 'silver', 'red'], image: '/images/stories/model-x-road.webp', interior: '/images/stories/interior-yoke.webp',
+  'model-x': lineup({ drive: 'Dört Çeker', taxRate: AWD, colors: ['white', 'black', 'blue', 'silver', 'red'], photo: 'model-x-road', overview: clip('model-x-front'),
     wheels: [wheel('20', '20" Perihelix Jantlar', 'nova'), wheel('22', '22" Machina Jantlar', 'machina', 190000)],
     extras: [{ badge: 'Plaid', note: 'Üç Motorlu Dört Çeker', price: 520000, facts: { accel: '2,6 sn', speed: '262 km/s' } }] }),
-  'cybertruck': lineup({ drive: 'Dört Çeker', taxRate: AWD, colors: ['silver', 'black'], image: '/images/stories/cybertruck-detail.webp', interior: '/images/stories/interior-yoke.webp',
+  'cybertruck': lineup({ drive: 'Dört Çeker', taxRate: AWD, colors: ['silver', 'black'], photo: 'cybertruck-detail',
     wheels: [wheel('20', '20" Cyber Jantlar', 'machina')],
     extras: [{ badge: 'Cyberbeast', note: 'Üç Motorlu Dört Çeker', price: 660000, facts: { accel: '2,7 sn' } }] })
 }

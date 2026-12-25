@@ -37,6 +37,8 @@ const entry = computed(() => entryPrice(vehicle.value?.basePrice ?? 0, trims))
 const trimPrice = computed(() => entry.value + (trim.value?.price ?? 0))
 const quote = computed(() => quoteCar(trimPrice.value + (paint.value?.price ?? 0) + (wheel.value?.price ?? 0) + (cabin.value?.price ?? 0), trim.value?.taxRate ?? 0.55))
 const extra = (price = 0): string => price ? `${formatPrice(price)}*` : 'Dahil'
+/** Temel Model Y gibi sürümlerde her renk aynı fiyattadır; toplam bu yüzden değişmez. */
+const flatPaint = computed(() => new Set(trim.value?.paints.map(p => p.price)).size === 1)
 const plain = (price = 0): string => price ? formatPrice(price) : 'Dahil'
 
 const specOf = (name: string): string => vehicle.value?.specs.find(s => s.name === name)?.value ?? '-'
@@ -47,6 +49,7 @@ const facts = computed(() => [
 const seats = computed(() => specOf('Koltuklar') === '5' ? 'Beş Koltuklu İç Mekan' : `${specOf('Koltuklar')} Koltuklu İç Mekan`)
 const picked = computed(() => [trim.value?.engine, paint.value?.name, wheel.value?.name, cabin.value?.name, seats.value].filter(Boolean).join(' · '))
 const fullName = computed(() => [vehicle.value?.name, trim.value?.badge].filter(Boolean).join(' '))
+const featuresTitle = computed(() => trim.value?.badge ? `${trim.value.badge === 'Performance' ? 'Performans' : trim.value.badge} ${trim.value.badge === 'Premium' ? 'Özellikler' : 'Özellikleri'}` : `${vehicle.value?.name} Özellikleri`)
 const lines = computed(() => [
   { label: `${fullName.value} ${trim.value?.engine ?? ''}`, value: formatPrice(trimPrice.value) }, { label: `${paint.value?.name ?? ''} Boya`, value: plain(paint.value?.price) },
   { label: wheel.value?.name ?? '', value: plain(wheel.value?.price) }, { label: cabin.value?.name ?? '', value: plain(cabin.value?.price) },
@@ -58,7 +61,7 @@ const saving = computed(() => fuelSaving(fuel.value))
 const FINANCE = [{ value: 'person', label: 'Bireysel: Nakit' }, { value: 'company', label: 'Kurumsal: Nakit' }]
 const finance = ref('person')
 const subscribed = ref(false)
-const dialog = ref<'price' | 'savings' | 'range' | 'process' | ''>('')
+const dialog = ref<'price' | 'savings' | 'range' | 'process' | 'features' | ''>('')
 
 const now = useState('design-now', () => Date.now())
 const month = (add: number): string => { const d = new Date(now.value); return new Date(Date.UTC(d.getUTCFullYear(), d.getUTCMonth() + add, 1)).toLocaleDateString('tr-TR', { month: 'short', year: 'numeric', timeZone: 'UTC' }) }
@@ -100,7 +103,7 @@ const goOrder = (): void => document.getElementById('siparis')?.scrollIntoView({
           <BaseSelect v-model="finance" class="finance" :options="FINANCE" label="Ödeme türü" />
           <section class="box trims" data-view="exterior" aria-label="Sürüm">
             <dl><div v-for="(f, i) in facts" :key="f.label"><dd>{{ f.value }}<small>{{ f.unit }}</small></dd><dt>{{ f.label }} <button v-if="!i" type="button" class="link" @click="dialog = 'range'">(WLTP)</button></dt></div></dl>
-            <TrimCard v-for="g in groups" :key="g[0]?.group" :model="vehicle.name" :trims="g" :base-price="entry" :selected="trim.id" @select="pickTrim" />
+            <TrimCard v-for="g in groups" :key="g[0]?.group" :model="vehicle.name" :trims="g" :base-price="entry" :selected="trim.id" @select="pickTrim" @features="dialog = 'features'" />
             <NuxtLink to="/compare" class="compare">Modelleri Karşılaştırın <NavIcon name="chevron-right" :size="18" /></NuxtLink>
             <p class="small">*Görüntülenen fiyatlar tahminidir. ÖTV ve KDV hariçtir.</p>
             <p class="small">Fiyata {{ SAVING_YEARS }} yılda tah. {{ formatPrice(saving) }} yakıt tasarrufu dahil değildir</p>
@@ -110,6 +113,7 @@ const goOrder = (): void => document.getElementById('siparis')?.scrollIntoView({
             <h2>Dış</h2>
             <p class="pick"><strong>{{ paint?.name }}</strong><b>{{ extra(paint?.price) }}</b></p>
             <div class="swatches"><ColorSwatch v-for="p in trim.paints" :key="p.id" glossy :color="p.color" :label="p.name" :selected="p.id === paint?.id" @select="paintId = p.id" /></div>
+            <p v-if="flatPaint" class="small">Bu sürümde bütün renkler aynı fiyattadır, renk seçimi toplamı değiştirmez.</p>
             <p class="pick"><strong>{{ wheel?.name }}</strong><b>{{ extra(wheel?.price) }}</b></p>
             <p class="small tight">Sertifikalı Menzil (WLTP): {{ range }}</p>
             <div class="swatches"><RoundOption v-for="w in trim.wheels" :key="w.id" :image="w.image" :label="w.name" :selected="w.id === wheel?.id" @select="wheelId = w.id" /></div>
@@ -156,6 +160,7 @@ const goOrder = (): void => document.getElementById('siparis')?.scrollIntoView({
         <BaseButton @click="goOrder">Ön Talep Beyanı Gönder</BaseButton>
       </div>
       <PriceDialog v-model:finance="finance" :open="dialog === 'price'" :quote="quote" :tax-rate="trim.taxRate" :saving="saving" :image="car" :alt="vehicle.name" :finance-options="FINANCE" @close="dialog = ''" @customize="dialog = 'savings'" />
+      <FeaturesDialog :open="dialog === 'features'" :title="featuresTitle" :overview="trim.overview" :features="trim.features" @close="dialog = ''" />
       <SavingsDialog v-model="fuel" :open="dialog === 'savings'" @close="dialog = ''" />
       <ModalDialog :open="dialog === 'range'" title="Menzil (WLTP)" @close="dialog = ''"><p class="dialog-text">WLTP, araçların tüketim ve menzilini aynı koşullarda ölçen bir test yöntemidir. Hız, hava sıcaklığı, yük ve klima kullanımı gerçek menzili değiştirir. Seçtiğiniz jant da bu değeri etkileyebilir.</p></ModalDialog>
       <ModalDialog :open="dialog === 'process'" title="Türkiye satın alım süreci" @close="dialog = ''"><ol class="dialog-text"><li>Aracınızı tasarlayın ve ön talep beyanınızı doldurun.</li><li>Araç hazır olduğunda satış ekibi sizi arar ve son fiyatı bildirir.</li><li>Onaylarsanız sözleşme, ödeme ve tescil işlemleri yapılır.</li><li>Aracınızı teslim merkezinden alırsınız.</li></ol><p class="dialog-text">Bu site bir ödevdir; gerçek satış yapılmaz.</p></ModalDialog>

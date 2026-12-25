@@ -484,7 +484,8 @@ export interface ServicePartner {
 export interface DesignChoice { id: string, name: string, price: number, image?: string }
 /** `color` görsel dosyasının adını, `swatch` düğmenin rengini seçer. */
 export interface DesignPaint { id: string, name: string, price: number, color: string }
-export interface DesignFeature { id: 'exterior' | 'interior' | 'tech' | 'comfort', label: string, tab: string, items: string[], image: string }
+export interface DesignMedia { image: string, video?: string }
+export interface DesignFeature extends DesignMedia { id: 'exterior' | 'interior' | 'tech' | 'comfort', label: string, tab: string, items: string[] }
 export interface DesignFacts { range?: string, speed?: string, accel?: string }
 
 export interface DesignTrim {
@@ -505,6 +506,8 @@ export interface DesignTrim {
   paints: DesignPaint[]
   wheels: DesignChoice[]
   cabins: DesignChoice[]
+  /** Özellik penceresinin "Genel Bakış" sekmesi. */
+  overview: DesignMedia
   features: DesignFeature[]
 }
 
